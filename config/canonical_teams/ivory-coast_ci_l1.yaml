@@ -1,0 +1,388 @@
+# config/canonical_teams/ivory-coast_ci_l1.yaml
+# Canonical team names for the Ivory Coast Ligue 1.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Académie de Football Amadou Diallo
+    slug: afad-djekanou
+    aliases:
+      - AFAD
+      - AFAD Djékanou
+      - Acad. F Amadou Diallo
+      - Djékanou
+
+  - canonical: Africa Sports d'Abidjan
+    slug: africa-sports-abidjan
+    aliases:
+      - Africa Sports
+      - Africa
+      - Africa Sport
+      - Africa Sport National
+      - Africa Sports National
+      - Africa Sports (Abidjan)
+      - Africa Sport National (Abidjan)
+      - Africa Sports National (Abidjan)
+
+  - canonical: Alliance FC de Bouaké
+    slug: alliance-bouake
+    aliases:
+      - Alliance
+      - Alliance Bouaké
+      - Alliance (Bouaké)
+      - Bouake
+
+  - canonical: AS Denguélé d'Odienné
+    slug: as-denguele-odienne
+    aliases:
+      - Denguélé
+      - Denguélé d'Odienné
+      - Denguélé Sports d'Odienné
+      - Denguélé Sport
+      - AS Denguélé Sports d'Odienné
+      - AS Denguélé (Odienné)
+      - Denguelé
+      - Denguele
+
+  - canonical: AS Indénié d'Abengourou
+    slug: as-indenie-abengourou
+    aliases:
+      - ASI
+      - ASI Abengourou
+      - ASI (Abengourou)
+      - AS Indenié (Abengourou)
+      - Abengourou
+
+  - canonical: AS Tanda
+    slug: as-tanda
+    aliases:
+      - Tanda
+      - AS Tanda (Tanda)
+
+  # Not Alliance FC de Bouaké: both clubs are in the same tables (1999 to 2002). The 1987 and 1988 label Bouaké is this club (1987 Cup winners), but the alias Bouaké belongs to Bouaké FC.
+  - canonical: ASC Bouaké
+    slug: asc-bouake
+    aliases:
+      - ASC Bouaké (Bouaké)
+      - AS Bouake
+
+  - canonical: ASC Ouragahio
+    slug: asc-ouragahio
+    aliases:
+      - Ouragahio
+
+  - canonical: ASEC Mimosas
+    slug: asec-mimosas
+    aliases:
+      - ASEC
+      - ASEC (Abidjan)
+      - ASEC Mimosas (Abidjan)
+
+  - canonical: ASPA
+    slug: aspa
+    aliases: []
+
+  - canonical: ASRAN
+    slug: asran
+    aliases: []
+
+  - canonical: Bouaké FC
+    slug: bouake-fc
+    aliases:
+      - Bouaké
+      - Bouaké FC (Bouaké)
+
+  - canonical: CO Bouaflé
+    slug: co-bouafle
+    aliases:
+      - Bouaflé
+      - CO de Bouaflé
+
+  - canonical: CO Korhogo
+    slug: co-korhogo
+    aliases:
+      - Korhogo
+      - CO Korhogo (Korhogo)
+      - CO de Korhogo
+
+  - canonical: Dabou
+    slug: dabou
+    aliases: []
+
+  - canonical: EECI
+    slug: eeci
+    aliases: []
+
+  - canonical: ES Agboville
+    slug: es-agboville
+    aliases: []
+
+  - canonical: ES Bafing
+    slug: es-bafing
+    aliases: []
+
+  - canonical: ES Bingerville
+    slug: es-bingerville
+    aliases:
+      - Bingerville
+      - Entente Sportive de Bingerville
+
+  - canonical: FC Hiré
+    slug: fc-hire
+    aliases:
+      - Hiré
+
+  - canonical: FC Moossou
+    slug: fc-moossou-grand-bassam
+    aliases:
+      - Moossou
+      - FC Moossou (Grand-Bassam)
+
+  - canonical: FC San-Pédro
+    slug: fc-san-pedro
+    aliases:
+      - San-Pédro
+      - San-Pédro FC
+      - San-Pédro FC (San Pédro)
+
+  - canonical: FC Toumodi
+    slug: fc-toumodi
+    aliases:
+      - Toumodi
+      - Toumodi FC
+      - FC Toumodi (Toumodi)
+
+  - canonical: Inova Sporting Club Association
+    slug: inova-sca-abidjan
+    aliases:
+      - ISCA
+      - Inova SCA (Abidjan)
+
+  - canonical: Issia Wazi FC
+    slug: issia-wazi
+    aliases:
+      - Issia
+      - Issia Wazi
+      - Issia Wazi FC
+      - Wazi
+      - Wazi (Issia)
+
+  - canonical: Jeunesse Club d'Abidjan Treichville
+    slug: jeunesse-club-abidjan-treichville
+    aliases:
+      - Jeunesse Club
+      - Jeunesse Club d'Abidjan
+      - JCA
+      - JC Abidjan
+      - JCAT
+      - Jeunesse Club d'Abidjan (Treichville)
+      - Jeunesse Club (Abidjan)
+      - Jeunesse Club d'Abidjan (Abidjan)
+
+  - canonical: Lagoké FC
+    slug: lagoke-fc
+    aliases:
+      - Lagoké
+
+  - canonical: Lakota FC
+    slug: lakota-fc
+    aliases:
+      - Lakota
+
+  - canonical: Lazer
+    slug: lazer
+    aliases: []
+
+  - canonical: Limane Yacouba Sylla FC Sassandra
+    slug: lys-sassandra
+    aliases:
+      - LYS Sassandra
+
+  - canonical: Man FC
+    slug: man-fc
+    aliases:
+      - Man
+      - FC Man (Man)
+
+  - canonical: Mouna FC
+    slug: mouna-fc-agbaou
+    aliases:
+      - Mouna
+      - Mouna FC (Agbaou)
+
+  - canonical: OCA
+    slug: oca
+    aliases: []
+
+  - canonical: OFC Adiaké
+    slug: ofc-adiake
+    aliases: []
+
+  - canonical: Olympique Sport Abobo
+    slug: olympique-sport-abobo
+    aliases:
+      - OSA
+
+  - canonical: Oumé
+    slug: oume
+    aliases:
+      - Oume
+
+  - canonical: Racing Club d'Abidjan
+    slug: racing-club-abidjan
+    aliases:
+      - Racing Club
+
+  - canonical: RFC Daoukro
+    slug: rfc-daoukro
+    aliases:
+      - Daoukro
+      - RFC Daoukro (Daoukro)
+
+  - canonical: Rio Sports d'Anyama
+    slug: rio-sports-anyama
+    aliases:
+      - Rio
+      - Rio Sport
+      - Rio Sports
+      - Rio Anyama
+      - Rio Sports (Anyama)
+      - Rio Sports d'Anyama
+      - Anyama
+
+  - canonical: Réveil Club de Daloa
+    slug: reveil-club-daloa
+    aliases:
+      - Daloa
+      - Réveil Daloa
+      - Réveil de Daloa
+      - Réveil Club de Daloa
+      - RC Daloa
+
+  - canonical: Sabé Sports de Bouna
+    slug: sabe-sports-bouna
+    aliases:
+      - Sabe
+      - Sabé
+      - Sabé (Bouna)
+      - Sabé de Bouna
+      - Sabé Sports
+      - Sabé Sports de Bouna
+      - Bouna
+
+  - canonical: Satellite FC d'Abidjan
+    slug: satellite-fc-abidjan
+    aliases:
+      - Satellite
+      - Satellite FC
+      - Satellite FC (Abidjan)
+      - Satellite FC du Plateau
+
+  - canonical: SO Armée
+    slug: so-armee-yamoussoukro
+    aliases:
+      - SOA
+      - SOA (Abidjan)
+      - SO Armée (Yamoussoukro)
+
+  - canonical: SOL FC
+    slug: sol-fc-abobo
+    aliases:
+      - SOL
+      - SOL FC (Abobo)
+
+  - canonical: Sporting Club de Gagnoa
+    slug: sporting-club-gagnoa
+    aliases:
+      - Gagnoa
+      - SC Gagnoa
+      - Sporting Gagnoa
+      - Sporting de Gagnoa
+      - Sporting Club de Gagnoa (Gagnoa)
+      - ASC Gagnoa
+      - ASC Gagnoa (Gagnoa)
+
+  - canonical: Stade d'Abidjan
+    slug: stade-abidjan
+    aliases:
+      - Stade
+      - Stade (Abidjan)
+
+  - canonical: Stella Club d'Adjamé
+    slug: stella-club-adjame
+    aliases:
+      - Stella
+      - Stella Club
+      - Stella (Abidjan)
+      - Stella (Adjamé)
+      - Stella d'Adjamé
+      - Stella d'Adjamé (Abidjan)
+      - Stella Club d'Adjamé
+      - Stella Club d'Adjamé (Abidjan)
+      - Stella        ´
+
+  - canonical: Séwé Sport de San Pédro
+    slug: sewe-sport-san-pedro
+    aliases:
+      - Séwé
+      - Sewé
+      - Sewe
+      - Séwé Sport
+      - Séwé Sport (San Pédro)
+      - Séwé Sport de San Pedro
+      - Séwé (San Pedro)
+      - San Pedro
+
+  - canonical: Touba
+    slug: touba
+    aliases: []
+
+  # Not Bouaké FC: Unisport played in 1964, Bouaké FC in 2015 and later.
+  - canonical: Unisport Bouaké
+    slug: unisport-bouake
+    aliases:
+      - Unisport (Bouaké)
+
+  - canonical: US Tchologo
+    slug: us-tchologo-gagnoa
+    aliases:
+      - US Tchologo (Gagnoa)
+
+  - canonical: USC Bassam
+    slug: usc-bassam
+    aliases:
+      - Bassam
+      - USC Bassam (Bassam)
+      - USC Bassam (Grand-Bassam)
+
+  - canonical: USFA
+    slug: usfa
+    aliases: []
+
+  - canonical: USY
+    slug: usy
+    aliases: []
+
+  - canonical: Williamsville Athletic Club
+    slug: williamsville-athletic-club
+    aliases:
+      - WAC
+
+  - canonical: Yamoussoukro
+    slug: yamoussoukro
+    aliases: []
+
+  - canonical: Yopougon FC
+    slug: yopougon-fc
+    aliases:
+      - Yopougon
+
+  - canonical: Zoman FC
+    slug: zoman-fc-abidjan
+    aliases:
+      - Zoman
+
+  - canonical: École de Football Yéo Martial
+    slug: efym-abidjan
+    aliases:
+      - EFYM
+      - EF Yéo Martial

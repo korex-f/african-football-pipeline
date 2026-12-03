@@ -1,0 +1,455 @@
+# config/canonical_teams/senegal_sn_l1.yaml
+# Canonical team names for the Senegal Ligue 1.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: AJEL de Rufisque
+    slug: ajel-rufisque
+    aliases:
+      - AJEL
+      - AJEL (Rufisque)
+
+  - canonical: Amicale de Kaolack
+    slug: amicale-kaolack
+    aliases:
+      - Amicale Kaolack
+
+  - canonical: AS Cambérène
+    slug: as-camberene-dakar
+    aliases:
+      - Cambérène
+
+  - canonical: AS Douanes
+    slug: as-douanes-dakar
+    aliases:
+      - AS des Douanes
+      - AS Douanes (Dakar)
+      - AS Douane
+      - ASC Douane (Dakar)
+      - AS Douanes
+      - Douane
+      - Douanes
+      - Doaunes
+
+  # ASC Niayes-Pikine (2000), AS Pikine (2007)
+  - canonical: AS Pikine
+    slug: as-pikine
+    aliases:
+      - Pikine
+      - ASC Niayes-Pikine (Dakar)
+      - Niayes
+      - Niayès
+
+  - canonical: ASAC Ndiambour
+    slug: ndiambour-louga
+    aliases:
+      - Ndiambour
+      - Ndiambiour
+      - Ndiambou
+      - ASEC Ndiambour
+      - ASC Ndiambour (Louga)
+      - ASEC Ndiambour (Louga)
+
+  - canonical: ASC Diamono de Diourbel
+    slug: diamono-diourbel
+    aliases:
+      - Diamono
+      - ASC Diamono (Diourbel)
+
+  - canonical: ASC Diaraf
+    slug: diaraf-dakar
+    aliases:
+      - Diaraf
+      - ASC Diaraf (Dakar)
+
+  - canonical: ASC HLM
+    slug: asc-hlm-dakar
+    aliases:
+      - HLM
+      - ASC HLM (Dakar)
+
+  - canonical: ASC Jaraaf
+    slug: jaraaf-dakar
+    aliases:
+      - Jaraaf
+      - Jaaraf
+
+  - canonical: ASC Jeanne d'Arc
+    slug: jeanne-darc-dakar
+    aliases:
+      - Jeanne d'Arc
+      - Jeanne D'Arc
+      - Jeanne d’Arc
+      - Je. d'Arc
+      - Jne d'Arc
+      - JA Dakar
+      - ASC Jeanne d'Arc (Dakar)
+
+  - canonical: ASC Khombole
+    slug: asc-khombole
+    aliases:
+      - Khombole
+
+  - canonical: ASC La Linguère
+    slug: linguere-saint-louis
+    aliases:
+      - Linguère
+      - Linguére
+      - Linguere
+      - ASC Linguère (Saint Louis)
+      - ASC Linguère (Saint-Louis)
+      - Linguère (Saint-Louis)
+      - ASC La Linguère
+
+  - canonical: ASC Mbosse de Kaolack
+    slug: mbosse-kaolack
+    aliases:
+      - Mbosse
+      - ASC Mbosse (Kaolack)
+
+  - canonical: ASC Niary Tally
+    slug: niary-tally-dakar
+    aliases:
+      - Niary Tally
+      - ASC Niary Tally (Dakar)
+
+  - canonical: ASC Police
+    slug: police-dakar
+    aliases:
+      - Police
+      - Police (Dakar)
+      - ASC Police (Dakar)
+
+  # ASC Renaissance de Dakar (1999) is not Renaissance Sportive de Yoff (1957).
+  - canonical: ASC Renaissance
+    slug: renaissance-dakar
+    aliases:
+      - Renaissance
+      - ASC Renaissance de Dakar
+
+  - canonical: ASC Saloum
+    slug: saloum-kaolack
+    aliases:
+      - Saloum
+      - ASC Saloum
+      - ASC Saloum (Kaolack)
+
+  # SONACOS (1991), SUNEOR (2007), SONACOS (2016)
+  # SEIB Diourbel is a separate club: SEIB and SONACOS played each other in 1988/89 and merged in 1991.
+  - canonical: ASC Sonacos
+    slug: sonacos-diourbel
+    aliases:
+      - SONACOS
+      - Sonacos
+      - SONACOS (Diourbel)
+      - SONACOS (Djourbel)
+      - Sonacos (Diourbel)
+      - Sonacos (Djourbel)
+      - Sonacos BFP (Diourbel)
+      - SUNEOR
+      - Suneor
+      - ASC SUNEOR
+      - ASC Suneor (Diourbel)
+
+  - canonical: ASC Xam-Xam
+    slug: xam-xam-dakar
+    aliases:
+      - Xam Xam
+      - Xam-Xam
+      - ASC Xam Xam
+      - ASC Xam-Xam (Dakar)
+
+  - canonical: ASC Yakaar
+    slug: yakaar-rufisque
+    aliases:
+      - Yakaar
+      - ASC Yakaar (Rufisque)
+
+  - canonical: ASC Yeggo
+    slug: yeggo-dakar
+    aliases:
+      - Yeggo
+      - Yeggo (Dakar)
+      - ASC Yeggo (Dakar)
+
+  - canonical: Association Sportive des Forces Armées
+    slug: asfa-dakar
+    aliases:
+      - ASFA
+      - ASFA Dakar
+      - ASFA (Dakar)
+      - Asfa
+
+  - canonical: Assur de Richard-Toll
+    slug: assur-richard-toll
+    aliases:
+      - Assur
+      - Assur (Richard-Toll)
+
+  - canonical: Casa Sports
+    slug: casa-sports-ziguinchor
+    aliases:
+      - Casa Sport
+      - Casa Sports (Ziguinchor)
+      - Casa Sport (Ziguinchor)
+
+  - canonical: CNEPS Excellence
+    slug: cneps-excellence-thies
+    aliases:
+      - CNEPS
+      - CNEPS Excellence (Thiès)
+
+  - canonical: CO Thiès
+    slug: co-thies
+    aliases:
+      - CO Thies
+
+  - canonical: Compagnie Sucrière Sénégalaise
+    slug: css-richard-toll
+    aliases:
+      - CSS
+      - CSS (Richard-Toll)
+      - CSS Richard-Toll
+
+  - canonical: Dakar Sacré-Cœur
+    slug: dakar-sacre-coeur
+    aliases:
+      - Sacré-Cœur
+      - Dakar Sacré-Cœur
+
+  - canonical: Dakar Université Club
+    slug: duc-dakar
+    aliases:
+      - DUC
+      - DUC (Dakar)
+      - Dakar Universite Club
+
+  - canonical: Damel de Tivaouane
+    slug: damel-tivaouane
+    aliases:
+      - Damel
+      - Damel (Tivaouane)
+
+  - canonical: Dial Diop SC
+    slug: dial-diop-dakar
+    aliases:
+      - Dial Diop
+      - Dial Diop SC (Dakar)
+
+  - canonical: Diambars FC
+    slug: diambars-saly
+    aliases:
+      - Diambars
+      - Diambars de Saly
+
+  # Merger of US Ouakam and SOTRAC (1994)
+  - canonical: Entente Sotrac Ouakam
+    slug: entente-sotrac-ouakam
+    aliases:
+      - Dakar Entente Sotrac Ouakam
+      - ESO
+      - ESO (Grand Dakar)
+
+  # Espoir (1957), Espoirs (1956), Espoir de Saint-Louis (1959)
+  - canonical: Espoir de Saint-Louis
+    slug: espoir-saint-louis
+    aliases:
+      - Espoir
+      - Espoirs
+      - Espoir Saint-Louis
+
+  # Not Espoir de Saint-Louis: Bignona is another town.
+  - canonical: Espoirs de Bignona
+    slug: espoirs-bignona
+    aliases:
+      - Espoirs Bignona
+
+  - canonical: Essamaye
+    slug: essamaye-ziguinchor
+    aliases: []
+
+  - canonical: ETICS de Mboro
+    slug: etics-mboro
+    aliases:
+      - ETICS
+      - ETICS (Mboro)
+
+  - canonical: Foyer France
+    slug: foyer-france-dakar
+    aliases:
+      - Foyer France S.
+      - Foyer France Senegal
+
+  - canonical: Guet-Ndarou
+    slug: guet-ndarou
+    aliases: []
+
+  - canonical: Guédiawaye FC
+    slug: guediawaye-fc
+    aliases:
+      - Guédiawaye
+      - GFC
+      - Grand Yoff FC
+      - Guédiawaye FC
+
+  - canonical: Génération Foot
+    slug: generation-foot
+    aliases: []
+
+  - canonical: Jamono Fatick
+    slug: jamono-fatick
+    aliases:
+      - Jamono
+
+  - canonical: Jeunesse ouvrière
+    slug: jeunesse-ouvriere
+    aliases:
+      - Jeunesse ouvrière
+
+  - canonical: Mbour Petite Côte
+    slug: mbour-petite-cote
+    aliases:
+      - Mbour PC
+
+  - canonical: Olympique de Ngor
+    slug: olympique-ngor
+    aliases:
+      - Olympique Ngor
+
+  - canonical: Olympique de Saint-Louis
+    slug: olympique-saint-louis
+    aliases:
+      - Olympic Saint-Louis
+
+  # Not Olympique de Ngor or Olympique de Saint-Louis: other towns.
+  - canonical: Olympique de Thiès
+    slug: olympique-thies
+    aliases:
+      - Olympique (Thiès)
+
+  - canonical: Oslo Football Academy
+    slug: oslo-fa
+    aliases:
+      - Oslo
+      - Oslo FA
+
+  - canonical: Port Autonome de Dakar
+    slug: port-autonome-dakar
+    aliases:
+      - Port
+      - Port Autonome
+      - Port Autonome Dakar
+      - Port Autonome (Dakar)
+      - UCST Port Autonome
+      - ASC Port Autonome
+
+  - canonical: Racing Club de Dakar
+    slug: racing-club-dakar
+    aliases:
+      - Racing Club Dakar
+
+  - canonical: Renaissance Sportive de Yoff
+    slug: renaissance-sportive-yoff
+    aliases:
+      - RS Yoff
+      - Yoff
+      - Renaissance Sportive de Yoff
+
+  - canonical: Réveil de Saint-Louis
+    slug: reveil-saint-louis
+    aliases:
+      - Réveil
+      - Réveil Saint-Louis
+
+  - canonical: Saint-Louisienne
+    slug: saint-louisienne-saint-louis
+    aliases: []
+
+  - canonical: Saltigué
+    slug: saltigue
+    aliases:
+      - Saltigue
+
+  # SEIB Diourbel is a separate club from ASC Sonacos. The two clubs played each other in 1988/89.
+  - canonical: SEIB Diourbel
+    slug: seib-diourbel
+    aliases:
+      - SEIB
+
+  - canonical: SIDEC
+    slug: sidec
+    aliases: []
+
+  - canonical: SODEFITEX de Tambacounda
+    slug: sodefitex-tambacounda
+    aliases:
+      - SODEFITEX
+      - SODEFITEX (Tambacounda)
+
+  - canonical: SOTRAC
+    slug: sotrac-dakar
+    aliases:
+      - SOTRAC (Dakar)
+
+  - canonical: Stade de Mbour
+    slug: stade-mbour
+    aliases:
+      - Stade Mbour
+      - Stade Mbour (Mbour)
+      - Mbour
+
+  - canonical: Teungueth FC
+    slug: teungueth-fc
+    aliases:
+      - Teungueth
+      - Teunguéth
+      - Teunguéth FC
+
+  # Merger of CO Thiès and OTEC. CO Thiès, Olympique de Thiès and US Rail stay separate.
+  - canonical: Thiès FC
+    slug: thies-fc
+    aliases:
+      - Thiès
+      - Thiès Football Club
+
+  - canonical: Touré Kounda
+    slug: toure-kounda-mbour
+    aliases:
+      - Touré Kunda
+      - Touré Kounda (Mbour)
+
+  - canonical: Union Sportive de Gorée
+    slug: us-goree
+    aliases:
+      - Gorée
+      - Goree
+      - US Gorée
+      - US Goree
+      - US Gorée (Gorée)
+      - Union Sportive Goréenne
+      - Union Sportive de Gorée
+
+  - canonical: US Ouakam
+    slug: us-ouakam
+    aliases:
+      - Ouakam
+      - USO
+      - US Ouakam (Grand Dakar)
+
+  - canonical: US Rail de Thiès
+    slug: us-rail-thies
+    aliases:
+      - Rail
+      - US Rail
+      - US Rail (Thiès)
+
+  - canonical: USDN Thiès
+    slug: usdn-thies
+    aliases:
+      - USDN Thiès
+
+  - canonical: Wally Daan FC
+    slug: wally-daan-thies
+    aliases:
+      - Wally Daan
+      - Wally Daan (Thiès)
