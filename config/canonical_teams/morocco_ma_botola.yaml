@@ -1,0 +1,559 @@
+# config/canonical_teams/morocco_ma_botola.yaml
+# Canonical team names for the Moroccan Botola Pro.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: AS Marrakech
+    slug: as-marrakech
+    aliases:
+      - AS Marrakech
+
+  - canonical: AS Rabat
+    slug: as-rabat
+    aliases:
+      - AS Rabat
+
+  - canonical: AS Tanger-Fès
+    slug: as-tanger-fes
+    aliases:
+      - AS Tanger Fes
+
+  - canonical: ASPTT Casablanca
+    slug: asptt-casablanca
+    aliases:
+      - ASPTT (Casablanca)
+      - ASPTT
+      - ASPTT Casaablanca
+      - ASPTT Casablanca)
+      - ASPTT Csablanca
+      - ASPTTCasablanca
+
+  - canonical: ASPTT Fès
+    slug: asptt-fes
+    aliases:
+      - ASPTT Fes
+
+  - canonical: ASPTT Rabat
+    slug: asptt-rabat
+    aliases:
+      - ASPPT Rabat
+
+  # AS Salé and Sporting de Salé are two rival clubs. Sporting merged into AS Salé in 2002.
+  - canonical: Association Sportive de Salé
+    slug: as-sale
+    aliases:
+      - AS Sale
+      - AS Salé
+      - ASS Salé
+
+  - canonical: Belksiri
+    slug: belksiri
+    aliases:
+      - Belksiri
+
+  - canonical: CA Khénifra
+    slug: ca-khenifra
+    aliases:
+      - CA Khénifra
+
+  - canonical: CA Marocain Casablanca
+    slug: ca-marocain-casablanca
+    aliases:
+      - CA Marocain Casablanca
+
+  - canonical: CAY Berrechid
+    slug: cay-berrechid
+    aliases:
+      - CAY Berrechid
+
+  - canonical: Chabab Kasbah Tadla
+    slug: chabab-kasbah-tadla
+    aliases:
+      - Kasbah Tadla
+
+  - canonical: Cheminots Rabat
+    slug: cheminots-rabat
+    aliases:
+      - Cheminots
+
+  - canonical: CLAS Casablanca
+    slug: clas-casablanca
+    aliases:
+      - CLAS Casablanca
+
+  - canonical: COD Meknès
+    slug: cod-meknes
+    aliases:
+      - COD Meknes
+      - COD Meknés
+      - COD Mèknes
+      - COD Méknès
+      - CODM de Meknés
+      - Meknes
+      - Meknès
+      - CODM de Meknès
+      - CODM Meknes
+      - CODM Meknès
+      - CODM Méknès
+      - Club Omnisport De Meknès
+
+  - canonical: CR Al Hoceima
+    slug: cr-al-hoceima
+    aliases:
+      - CR Al Hoceima
+
+  - canonical: Difaâ Hassani El Jadidi
+    slug: dh-el-jadida
+    aliases:
+      - DH El Jadida
+      - DH Jadida
+      - El Jadida
+      - Difah Hassani Jadidi (El Jadida)
+      - DH Jadidi
+
+  - canonical: FAR Rabat
+    slug: far-rabat
+    aliases:
+      - FAR de Rabat
+      - FAR
+      - FAR Ranat
+      - AS Forces Armées Royales (Rabat)
+
+  - canonical: Fedala Sport
+    slug: fedala-sport
+    aliases:
+      - Fedala Sport
+
+  - canonical: Forces Auxiliaires de Ben Slimane
+    slug: fa-benslimane
+    aliases:
+      - FA Benslimane
+      - FA Ben Slimane
+
+  - canonical: FUS Rabat
+    slug: fus-rabat
+    aliases:
+      - FUS de Rabat
+      - FUS
+      - Fath de Rabat
+      - Fath Rabat
+      - Fath Union Sport (Rabat)
+
+  - canonical: Hassania Union Sport Agadir
+    slug: hassania-agadir
+    aliases:
+      - 'Hassania Union Sport d''Agadir'
+      - Hassania Agadir
+      - Hassania US Agadir
+      - Agadir
+      - HUS Agadir
+      - Hassania
+      - HUSA Agadir
+      - 'Hassania US d''Agadir'
+      - 'Hassania d''Agadir'
+      - H. Agadir
+      - HUS
+
+  - canonical: Hilal Association de Nador
+    slug: hilal-association-de-nador
+    aliases:
+      - Hilal Nador
+
+  - canonical: Hilal Tanger
+    slug: hilal-tanger
+    aliases:
+      - Hilal Tanger
+
+  - canonical: Ideal Casablanca
+    slug: ideal-casablanca
+    aliases:
+      - Ideal Casablanca
+
+  - canonical: IS Casablanca
+    slug: is-casablanca
+    aliases:
+      - IS Casablanca
+
+  - canonical: Ittihad Tanger
+    slug: ittihad-tanger
+    aliases:
+      - IR Tanger
+      - Ittihad Riadhi de Tanger
+      - Ittihad Ryadi de Tanger
+      - Tanger
+      - Ittihad Tangier
+      - Tangier
+      - Ittihad de Tanger
+      - I. Tanger
+      - Tihad Tangiers
+      - TS Ittihad
+      - TS Ittihad R
+      - TS Ittihad Ryadi
+      - Ittihad
+
+  - canonical: Ittihad Zemmouri de Khémisset
+    slug: ittihad-zemmouri-khemisset
+    aliases:
+      - Ittihad Zemmouri de Khemisset
+      - IZ Khémisset
+      - IZ Khemisset
+      - Ittihad Khemisset
+      - Ittihad Khémisset
+      - IZK Khémisset
+      - Ittihad de Khémisset
+      - I. Khémisset
+      - IZK
+      - Khémisset
+
+  # JS El Massira played in Ben Slimane until it moved to Laâyoune in 1995. It is not the Laayoune team of 1986/87.
+  - canonical: Jeunesse Sportive El Massira
+    slug: js-el-massira
+    aliases:
+      - Jeunesse S. de la Massira
+      - JS Massira
+      - Jeunesse de la Massira
+      - JS El Massira
+      - Jeunesse Massira
+      - Massira
+      - JSM
+      - J. El Ayoun
+      - Jeunesse El Ayoun
+      - JSM El Ayoun
+      - Jeunesse
+      - El Ayoun
+
+  - canonical: JS Soualem
+    slug: js-soualem
+    aliases:
+      - JS Soualem
+
+  - canonical: Kawkab Athletic Club Marrakech
+    slug: kac-marrakech
+    aliases:
+      - KAC Marrakech
+      - KACM Marrakech
+      - Kawkab AC de Marrakech
+      - Kawkab de Marrakech
+      - KAC Marrakesh
+      - Marrakesh
+      - Kawkab Athletic Club de Marrakech
+      - Kawkab Athlétique Club de Marrakech
+      - Kawkab Marrakech
+      - KAC
+      - Marrakech
+
+  - canonical: Kénitra Athletic Club
+    slug: kac-kenitra
+    aliases:
+      - KAC de Kénitra
+      - Kénitra AC
+      - KAC Kénitra
+      - KAC Kenitra
+      - Kènitra AC
+      - Kénitra Athlétic Club
+
+  # Laayoune (1986/87) is separate from JS El Massira. JS El Massira played in Ben Slimane until it moved to Laâyoune in 1995.
+  - canonical: Laayoune
+    slug: laayoune
+    aliases:
+      - Laayoune
+
+  - canonical: Maghreb Association Sportive de Fès
+    slug: mas-fes
+    aliases:
+      - Maghrib AS Fès
+      - MAS Fès
+      - MAS Fes
+      - MAS
+      - MAS Fés
+      - Moghreb de Fès
+      - Moghreb Fes
+      - Moghreb Fès
+
+  - canonical: Meknès Sports
+    slug: meknes-sports
+    aliases:
+      - Meknès Sports
+
+  - canonical: Moghreb Athlétic de Tétouan
+    slug: ma-tetouan
+    aliases:
+      - MAT Tétouan
+      - Moghreb Atlético Tétouan
+      - Moghreb Tetouan
+      - Tetouan
+      - Mohgreb Tetouan
+      - Maghrib Association Tétouan
+      - MA Tétouan
+
+  - canonical: Moghreb Tanger
+    slug: moghreb-tanger
+    aliases:
+      - Moghreb Tanger
+
+  - canonical: Mouloudia Club Oujda
+    slug: mc-oujda
+    aliases:
+      - MC Oujda
+      - Oujda
+      - MCO Oujda
+
+  - canonical: Olympique Club de Khouribga
+    slug: oc-khouribga
+    aliases:
+      - OC Khouribga
+      - Khouribga
+      - OCK Khouribga
+      - O. Khouribga
+      - Olympic Khouribga
+      - Olympique C. Khouribga
+      - Olympique de Khouribga
+      - Olympique Khouribga
+      - Khourigba
+
+  - canonical: Olympique Club de Safi
+    slug: oc-safi
+    aliases:
+      - OC Safi
+      - OCS Safi
+      - Olympique C. Safi
+
+  - canonical: Olympique Dcheira
+    slug: olympique-dcheira
+    aliases:
+      - Olympique Dcheira
+
+  - canonical: Olympique Marocain
+    slug: olympique-marocain
+    aliases:
+      - Olympique Marocain
+
+  - canonical: Rabat FC
+    slug: rabat-fc
+    aliases:
+      - Rabat FC
+
+  # Racing Athlétic de Casablanca (1917), ADM (1969), Racing again (1980s)
+  # RC Marocain (1915): the club was founded in 1915 under this name.
+  - canonical: Racing de Casablanca
+    slug: racing-casablanca
+    aliases:
+      - Racing Casablanca
+      - RAC
+      - RAC Casablanca
+      - Racing CM Casablanca
+      - RC Marocain
+      - RC Maroquin
+
+  - canonical: Raja Béni Mellal
+    slug: raja-beni-mellal
+    aliases:
+      - Raja Beni Mellal
+      - Raja Béni-Mellal
+      - Raja de Béni Mellal
+      - Raja BM
+      - Beni Mellal
+      - Béni Mellal
+      - Béni-Mellal
+      - R. Béni-Mellal
+
+  - canonical: Raja de Casablanca
+    slug: raja-de-casablanca
+    aliases:
+      - Raja C
+      - Raja Casablanca
+      - Raja
+      - RCA Casablanca
+      - Raja Club Athletic (Casablanca)
+
+  - canonical: Rapide Oued Zem
+    slug: rapide-oued-zem
+    aliases:
+      - Rapide Oued Zem
+
+  - canonical: RCA Zemamra
+    slug: rca-zemamra
+    aliases:
+      - RCA Zemamra
+
+  # Nehdat is the Arabic word for Renaissance. Nehdat Settat is the same club.
+  - canonical: Renaissance Sportive de Settat
+    slug: renaissance-settat
+    aliases:
+      - Renaissance de Settat
+      - RS Settat
+      - Settat
+      - Renaissance Settat
+      - RSS Settat
+      - Nehdat Settat
+
+  - canonical: Roches Noires
+    slug: roches-noires
+    aliases:
+      - Roches Noires
+
+  - canonical: RS Berkane
+    slug: rs-berkane
+    aliases:
+      - RSB Berkane
+
+  - canonical: RS Kenitra
+    slug: rs-kenitra
+    aliases:
+      - RS Kenitra
+
+  - canonical: SA Marrakech
+    slug: sa-marrakech
+    aliases:
+      - SA Marrakech
+
+  - canonical: SCC Roches Noires
+    slug: scc-roches-noires
+    aliases:
+      - SCC Roches Noires
+
+  - canonical: Sporting Club Chabab Mohammedia
+    slug: chabab-mohammedia
+    aliases:
+      - Chabab Mohammedia
+      - Sporting Club Chabab Mohammédia
+      - SCC Mohammédia
+      - SCC MOhammédia
+      - Mohammedia
+      - Mohammédia
+      - SC Chabab Mohammedia
+      - SCC Mohammedia
+      - SC Chabab Mohammédia
+      - SCCM
+
+  - canonical: Sporting Club de Rabat
+    slug: sporting-club-de-rabat
+    aliases:
+      - Sporting Club de Rabat
+
+  # Sporting de Salé is a separate club from AS Salé. It merged into AS Salé in 2002.
+  - canonical: Sporting de Salé
+    slug: sporting-sale
+    aliases:
+      - Sporting Sale
+      - Sporting Salé
+      - SA Sale
+      - Sale
+      - SA Salé
+
+  - canonical: Sporting Mazagan
+    slug: sporting-mazagan
+    aliases:
+      - Sporting Mazagan
+
+  - canonical: Stade Marocain
+    slug: stade-marocain
+    aliases:
+      - Stade Marocain de Rabat
+
+  - canonical: Stade Meknes
+    slug: stade-meknes
+    aliases:
+      - Stade Meknes
+
+  - canonical: Tihad Sportif Casablanca
+    slug: tihad-sportif-casablanca
+    aliases:
+      - TS Casablanca
+      - Tihad de Casablanca
+      - TSC de Casablanca
+      - Tihad Sportif
+
+  - canonical: Union Athlétique Kénitra
+    slug: union-athletique-kenitra
+    aliases:
+      - Union Athlétique Kénitra
+
+  - canonical: Union Kentitra
+    slug: union-kentitra
+    aliases:
+      - Union Kentitra
+
+  - canonical: Union Sidi Kacem
+    slug: union-sidi-kacem
+    aliases:
+      - US Sidi Kacem
+      - Sidi Kacem
+
+  - canonical: Union Sportive de Fès
+    slug: us-fes
+    aliases:
+      - US Fes
+      - US Fès
+      - US Fes-USA
+
+  - canonical: Union Sportive de Mohammédia
+    slug: union-sportive-de-mohammedia
+    aliases:
+      - US Mohammedia
+
+  - canonical: Union Touarga Sport
+    slug: union-touarga
+    aliases:
+      - Union Sportive Touarga (Rabat)
+      - US Touarga
+      - Union Touarga
+      - Union de Touarga
+      - Touarga
+      - US Touarga de Rabat
+
+  - canonical: US Oujda
+    slug: us-oujda
+    aliases:
+      - US Oujda
+
+  - canonical: US Petitjean
+    slug: us-petitjean
+    aliases:
+      - US Petitjean
+
+  - canonical: US Safi
+    slug: us-safi
+    aliases:
+      - US Safi
+
+  - canonical: USA Casablanca
+    slug: usa-casablanca
+    aliases:
+      - US Casablanca
+
+  - canonical: USD Meknes
+    slug: usd-meknes
+    aliases:
+      - USD Meknes
+
+  - canonical: USM Casablanca
+    slug: usm-casablanca
+    aliases:
+      - USM Casabanca
+      - US Marocaine Casablanca
+
+  - canonical: WAC Casablanca
+    slug: wac-casablanca
+    aliases:
+      - WA Casablanca
+      - WAC
+      - WAS Casablanca
+      - Wydad Casablanca
+      - Wydad de Casablanca
+      - WAC Casablanca ´
+      - Widad Casablanca
+      - Widad de Casablanca
+      - Wydad Athletic Club (Casablanca)
+
+  - canonical: Wydad Athletic de Fès
+    slug: wydad-fes
+    aliases:
+      - Wydad A. Fès
+      - WA Fes
+      - WAF
+      - WAF Fès
+      - WA Fès
+      - WAF Fes
+      - Wydad Fes
+      - Wydad  Fes

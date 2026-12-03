@@ -1,0 +1,556 @@
+# config/canonical_teams/algeria_dz_l1.yaml
+# Canonical team names for the Algerian Ligue Professionnelle 1.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: "AS Aïn M'lila"
+    slug: as-ain-mlila
+    aliases:
+      - "A.Aïn M'lila"
+      - A.Aïn M’Lila
+      - "AM Ain M'lila"
+      - "AM Ain-M'lila"
+      - "AM Aïn M'lila"
+      - "AS Ain M'Lila"
+      - "AS Ain m'lila"
+      - "AS Ain M'lila"
+      - "AS Ain-M'lila"
+      - "AS Ain-M'Lila"
+      - AS Ain-Mlila
+      - "AS Aïn m'lila"
+      - "AS Aïn M'Lila"
+      - AS Aïn Mlila
+      - "AS Aïn-M'lila"
+      - "AS Aïn-M'Lila"
+      - "AS in-M'Lila"
+
+  - canonical: AS El Khroub
+    slug: as-khroub
+    aliases:
+      - AS Khroub
+      - Association Sportive Khroub
+
+  # ASM Oran was ASC Oran from 1977 to 1989
+  - canonical: ASM Oran
+    slug: asm-oran
+    aliases:
+      - a oran
+      - Association Sportive Madinet d'Oran
+      - ASC Oran
+      - ASC Oranran
+
+  # AS Orléansville (1947), ASO El Asnam (1962), ASTO El Asnam (1977), DNC Asnam (1979), Chlef SO (1981), ASO Chlef
+  - canonical: ASO Chlef
+    slug: aso-chlef
+    aliases:
+      - A. Chlef
+      - A.Chlef
+      - AS Orléansville
+      - Association Sportive Olympique de Chlef
+      - Asnam STO
+      - ASTO El Asnam
+      - ASTO El-Asbam
+      - ASTO El-Asnam
+      - Chlef s O
+      - Chlef SO
+      - CSO Chlef
+      - DNC Asnam
+      - El Asnam SO
+      - El Asnam TO
+      - El-Asnam SO
+
+  - canonical: ASPTT Alger
+    slug: asptt-alger
+    aliases:
+      - ASPTT Alger Alger
+
+  # CA Batna was CN Batna from 1977 to 1981
+  - canonical: CA Batna
+    slug: ca-batna
+    aliases:
+      - CA Batana
+      - Chaba Aurés de Batna
+      - CN Batna
+
+  - canonical: CA Bordj Bou Arréridj
+    slug: ca-bordj-bou-arreridj
+    aliases:
+      - AS Bordj Bou Arreridj
+      - CA B. Bou Arreridj
+      - CA BB Arréridj
+      - CA Bordj Bou Arr.
+      - CA Bordj Bou Arreridj
+      - CAB B.Arreridj
+      - CAB Bordj
+      - CAB Bou Arr.
+      - CAB Bou Arréridj
+      - CABB Arreridj
+      - CABB Arrédidj
+      - CABB Arréridj
+      - Chabab Ahly de Bordj Bou Arréridj
+
+  - canonical: CA Planteurs
+    slug: ca-planteurs
+
+  - canonical: CC Sig
+    slug: cc-sig
+    aliases:
+      - C.S.S
+      - CS Sig
+
+  # CR Belcourt (1962), CM Belcourt (1977), CR Belcourt (1989), CR Belouizdad (1992)
+  - canonical: CR Belouizdad
+    slug: cr-belouizdad
+    aliases:
+      - Chabab Belcourt
+      - Chabab Riadhi de Bélouizdad (Alger)
+      - CM Belcourt
+      - CM Belcourt (Algiers)
+      - CMBelcourt
+      - cmbelcourt
+      - CR Belcourt
+      - CR Belouizded
+      - CR Bélouizdad
+      - CR Béouizdad
+
+  - canonical: CR Témouchent
+    slug: cr-temouchent
+
+  - canonical: CRB Aïn Fakroun
+    slug: crb-ain-fakroun
+
+  - canonical: CS Constantine
+    slug: cs-constantine
+    aliases:
+      - Club Sportif de Constantine
+      - CM Constantine
+      - CM Constatine
+      - CS Constantin
+
+  - canonical: DRB Tadjenant
+    slug: drb-tadjenant
+
+  - canonical: EM Oran
+    slug: em-oran
+
+  # Entente Collo, WKF Collo (1980s)
+  - canonical: Entente Collo
+    slug: entente-collo
+    aliases:
+      - Collo
+      - WFK Collo
+      - WK Collo
+      - WKF Collo
+
+  - canonical: ES Ben Aknoun
+    slug: es-ben-aknoun
+    aliases:
+      - AC Ben Aknoun
+      - Ben Aknoun
+      - US Ben Aknoun
+
+  # ES Guelma was ESM Guelma from 1977 to 1987
+  - canonical: ES Guelma
+    slug: es-guelma
+    aliases:
+      - ESM Guelma
+      - ESM Guelmauelma
+
+  - canonical: ES Mostaganem
+    slug: es-mostaganem
+
+  - canonical: ES Sour El Ghozlane
+    slug: es-sour-el-ghozlane
+    aliases:
+      - ES Sour Ghozlane
+
+  # ES Sétif was EP Sétif from 1977 to 1989
+  - canonical: ES Sétif
+    slug: es-setif
+    aliases:
+      - Entente Sétif
+      - Entente Sportive de Sétif
+      - EP Setif
+      - EP Sétif
+      - EP Sétif `
+      - ES Setif
+      - WR Sétif
+
+  # GC Mascara was GCR Mascara from 1977 to 1987
+  - canonical: GC Mascara
+    slug: gc-mascara
+    aliases:
+      - GC Mascra
+      - GCR Mascara
+      - Ghali Club de Mascara
+
+  - canonical: Guyotville
+    slug: guyotville
+    aliases:
+      - S Guyotville
+      - S.Guyotville
+
+  - canonical: HAMR Annaba
+    slug: hamr-annaba
+    aliases:
+      - HAMRA Annaba
+
+  - canonical: HB Chelghoum Laïd
+    slug: hb-chelghoum-laid
+
+  - canonical: IR Saha
+    slug: ir-saha
+
+  - canonical: IRB Hadjout
+    slug: irb-hadjout
+
+  # CS DNC Alger (1968), DNC Alger (1977), JH Djazaïr (1985)
+  - canonical: JH Djazaïr
+    slug: jh-djazair
+    aliases:
+      - CS DNC Alger
+      - DNC Alger
+      - DNC Algers
+      - JH Djazaïr (Algiers)
+      - jhdjazair
+      - JHDjazaïr
+      - OC Alger
+
+  - canonical: JS Bordj Menaïel
+    slug: js-bordj-menaiel
+    aliases:
+      - J. Bordj Menaïel
+      - J.Bordj Menaeil
+      - J.Bordj Menaïel
+      - JS Bordj Menaeil
+      - JS Bordj menaiel
+      - JS Bordj Menaiel
+      - JS Bordj menail
+      - JS Bordj Menail
+      - JS Bordj Menaïela
+      - JS Bordj-Menaiel
+      - JS Bordj-Menaïel
+
+  - canonical: JS El Biar
+    slug: js-el-biar
+    aliases:
+      - JS El-Biar
+
+  - canonical: JS Jijel
+    slug: js-jijel
+    aliases:
+      - Jijel SD
+      - JS Djidjel
+      - JS Djidjeli
+      - JS Djidjelli
+      - JS Djijel
+
+  # JS Kabylie was JS Kawkabi (1970s) and JE Tizi-Ouzou (1977-1989)
+  - canonical: JS Kabylie
+    slug: js-kabylie
+    aliases:
+      - JE Tizi Ouzou
+      - JE Tizi-Ouzou
+      - JET Tizi Ouzou
+      - JS Kawkabi
+      - Jeunesse Sportive de Kabylie (Tizi-Ouzou)
+      - JS Kaylie
+      - JS Tizi-Ouzou
+      - S Kabylie
+
+  - canonical: JS Saoura
+    slug: js-saoura
+
+  - canonical: JSM Béjaïa
+    slug: jsm-bejaia
+    aliases:
+      - JSM Bejaia
+      - JSM Bejaïa
+      - JSM Béjaia
+      - JSM Béjaïa -
+      - Jeunesse Sportive Madinet de Béjaïa
+      - USM Béjaia
+
+  - canonical: JSM Skikda
+    slug: jsm-skikda
+
+  - canonical: JSM Tiaret
+    slug: jsm-tiaret
+    aliases:
+      - JCM Tiaret
+
+  - canonical: JSM Tébessa
+    slug: jsm-tebessa
+    aliases:
+      - JSM Tebessa
+
+  - canonical: MB Rouissat
+    slug: mb-rouissat
+    aliases:
+      - Olympique Rouissat
+
+  # MP Alger from 1977 to 1989
+  - canonical: MC Alger
+    slug: mc-alger
+    aliases:
+      - MC Alager
+      - Mouloudia Chaabia d'Alger
+      - MP Alger
+
+  - canonical: MC El Bayadh
+    slug: mc-el-bayadh
+
+  - canonical: MC El Eulma
+    slug: mc-el-eulma
+
+  # MP Oran from 1977 to 1987
+  - canonical: MC Oran
+    slug: mc-oran
+    aliases:
+      - M.Oran
+      - MC Oran 1
+      - Mouloudia Club d'Oran
+      - MP Oran
+      - MP Oranran
+
+  - canonical: MC Saïda
+    slug: mc-saida
+    aliases:
+      - MB Saida
+      - MB Saïda
+      - MC Saida
+      - MC Saïdaaida
+      - Mouloudia Club Saïda
+
+  - canonical: MO Béjaïa
+    slug: mo-bejaia
+
+  - canonical: MO Constantine
+    slug: mo-constantine
+    aliases:
+      - MO Cosntantine
+      - MO Costantine
+
+  - canonical: MSP Batna
+    slug: msp-batna
+
+  # NA Hussein Dey was MA Hussein Dey from 1977 to 1989
+  - canonical: NA Hussein Dey
+    slug: na-hussein-dey
+    aliases:
+      - MA Hussein Dey
+      - MA Hussein-Dey
+      - MA Hussein-Dey (Algiers)
+      - NA Husein Dey
+      - NA Hussein dey
+      - NA Hussein-Dey
+      - NA Husseïn-Dey
+      - NAA Hussein Dey
+      - NAA Hussein-Dey
+      - NAHD
+      - Nasr Athlétic de Hussein Dey (Alger)
+
+  - canonical: NC Magra
+    slug: nc-magra
+
+  - canonical: Olympique Akbou
+    slug: olympique-akbou
+    aliases:
+      - O Akbou
+      - O. Akbou
+      - O.Akbou
+
+  - canonical: Olympique Médéa
+    slug: olympique-medea
+    aliases:
+      - O Médéa
+
+  - canonical: OM Arzew
+    slug: om-arzew
+
+  - canonical: OM Saint-Eugène
+    slug: om-saint-eugene
+
+  - canonical: OMR El Annasser
+    slug: omr-el-annasser
+    aliases:
+      - OM Rouiseau
+      - OM Ruisseau
+      - OMR El Anasser
+      - Olympic Mostakbel Ruisseau de El Annasser
+
+  - canonical: Paradou AC
+    slug: paradou-ac
+    aliases:
+      - Paradou Athétic Club (Hydra)
+
+  - canonical: Perrégaux SC
+    slug: perregaux
+    aliases:
+      - Perrégauloise GS
+      - Perrégault GS
+
+  - canonical: RC Arbaâ
+    slug: rc-arbaa
+    aliases:
+      - RC Arba
+      - RC Arbaa
+      - RC Arbâa
+
+  - canonical: RC Cité Petit
+    slug: rc-cite-petit
+
+  # RC Kouba was RS Kouba from 1977 to 1990
+  - canonical: RC Kouba
+    slug: rc-kouba
+    aliases:
+      - CCS Kouba
+      - CSS Kouba
+      - NAR Alger
+      - RS Kouba
+
+  - canonical: RC Oran
+    slug: rc-oran
+    aliases:
+      - R.S.O
+
+  - canonical: RC Relizane
+    slug: rc-relizane
+    aliases:
+      - IRB Relizane
+      - R. Relizane
+      - R.Relizane
+      - RC RC Relizane
+      - RCM Relizane
+
+  - canonical: RCG Oran
+    slug: rcg-oran
+
+  - canonical: SA Mohammadia
+    slug: sa-mohammadia
+    aliases:
+      - SA Mohamadia
+
+  - canonical: SCM Oran
+    slug: scm-oran
+
+  - canonical: US Biskra
+    slug: us-biskra
+    aliases:
+      - Union Sportive de Biskra
+
+  - canonical: US Chaouia
+    slug: us-chaouia
+    aliases:
+      - ASO Chouia
+      - US Chouia
+      - Union Sportive des Chaouia (Oum El Bouaghi)
+
+  - canonical: US Constantine
+    slug: us-constantine
+
+  - canonical: USH Constantine
+    slug: ush-constantine
+
+  - canonical: US Souf
+    slug: us-souf
+
+  # USM Alger was USK Alger from 1977 to 1989
+  - canonical: USM Alger
+    slug: usm-alger
+    aliases:
+      - USK Alger
+      - Union Sportive Madinet d'Alger
+      - USM Algér
+
+  - canonical: USM Annaba
+    slug: usm-annaba
+    aliases:
+      - U.Annaba
+      - Union Sportive Madinet de Annaba
+      - USM Annab
+      - USM Annnaba
+
+  - canonical: USM Aïn Beïda
+    slug: usm-ain-beida
+    aliases:
+      - ISM Ain Beida
+      - ISM Aïn Beida
+      - ISM Aïn Béida
+      - ISM Aïn-Beida
+      - ISM Aïn-Béida
+      - ISMBA
+      - U. Aïn Beida
+      - U.Aïn Beida
+      - USM Ain Beida
+      - USM Ain Beïda
+      - USM Ain-Beida
+      - USM Aïn Beida
+      - USM Aïn Béïda
+      - USM Aïn-Beida
+
+  # USM Bel Abbès was ESM Bel-Abbès from 1980 to 1986
+  - canonical: USM Bel Abbès
+    slug: usm-bel-abbes
+    aliases:
+      - ESM Bel Abbés
+      - ESM Bel-Abbès
+      - ESM Sidi Bel Abbes
+      - ESM Sidi Bel Abbés
+      - ESM Sidi Bel-Abbes
+      - ESM Sidi Bel-Abbès
+      - u belabbes
+      - U.Bel Abbès
+      - USM Bel Abbes
+      - USM Bel abbès
+      - USM Bel-Abbès
+      - USM Belabbès
+      - USM Bélabbès
+      - USM Sidi Bel Abbès
+      - USM Sidi Bel abbès
+
+  - canonical: USM Blida
+    slug: usm-blida
+    aliases:
+      - Union Sportive Madinet de Blida
+
+  - canonical: USM El Harrach
+    slug: usm-el-harrach
+    aliases:
+      - USM E Harrach
+      - USM El Harrach (Algiers)
+      - USM El Harrah
+      - USM El-Harrach
+      - USM Harrach
+      - USM Maison Carrée
+      - USM Maison-Carrée
+      - USMH
+
+  - canonical: USM Khenchela
+    slug: usm-khenchela
+
+  - canonical: USM Marengo
+    slug: usm-marengo
+
+  - canonical: USM Sétif
+    slug: usm-setif
+    aliases:
+      - USM Setif
+
+  # WA Boufarik was WO Boufarik from 1977 to 1989
+  - canonical: WA Boufarik
+    slug: wa-boufarik
+    aliases:
+      - WO Boufarik
+
+  - canonical: WA Mostaganem
+    slug: wa-mostaganem
+
+  # WA Tlemcen was WM Tlemcen from 1977 to 1989
+  - canonical: WA Tlemcen
+    slug: wa-tlemcen
+    aliases:
+      - WA Tlemcem
+      - Widad Athlétic de Tlemcen
+      - WM Tlemcen
+      - WM Tlemcenlemcen

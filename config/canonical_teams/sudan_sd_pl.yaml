@@ -1,0 +1,378 @@
+# config/canonical_teams/sudan_sd_pl.yaml
+# Canonical team names for the Sudan Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Al-Ahli (Atbara)
+    slug: al-ahli-atbara
+    aliases:
+      - Ahli
+      - Ahli A
+      - Ahli At
+      - Ahli (Atbara)
+      - Al-Ahli
+
+  - canonical: Al-Ahli (Khartoum)
+    slug: al-ahli-khartoum
+    aliases:
+      - Al-Ahli (K)
+      - Ahli Kh
+      - Ahli Khartoum
+      - Ahli K
+      - Ahli (Khartoum)
+      - Al-Ahli Khartoum
+
+  - canonical: Al-Ahli (Merowe)
+    slug: al-ahli-merowe
+    aliases:
+      - Ahli Mw
+      - Ahli M
+
+  - canonical: Al-Ahli (Shandi)
+    slug: al-ahli-shandi
+    aliases:
+      - Ahli S
+      - Ahli Sh
+
+  - canonical: Al-Ahli (Wad Medani)
+    slug: al-ahli-wad-medani
+    aliases:
+      - Al-Ahli (W)
+      - Ahli Wad Medani
+      - Ahli W. Medani
+      - Ahli WM
+      - Ahli (Wad Medani)
+      - Al-Ahli Wad Medani
+
+  - canonical: Al-Amal (Atbara)
+    slug: al-amal-atbara
+    aliases:
+      - Amal
+      - Amal (Atbara)
+
+  - canonical: Al-Amir (Atbara)
+    slug: al-amir-atbara
+    aliases: []
+
+  - canonical: Al-Amir (Khartoum)
+    slug: al-amir-khartoum
+    aliases:
+      - Amir
+
+  - canonical: Al-Fajr (Obayed)
+    slug: al-fajr-obayed
+    aliases:
+      - Fajr
+
+  - canonical: Al-Falah (Atbara)
+    slug: al-falah-atbara
+    aliases:
+      - Falah
+
+  - canonical: Al-Hilal (Al-Fasher)
+    slug: al-hilal-al-fasher
+    aliases:
+      - Hilal F
+      - Hilal Fa
+      - Hilal Al-Fasher
+      - Hilal Fasher
+
+  - canonical: Al-Hilal (Al-Manaqil)
+    slug: al-hilal-al-manaqil
+    aliases:
+      - Hilal Mq
+
+  - canonical: Al-Hilal (Hasahisa)
+    slug: al-hilal-hasahisa
+    aliases:
+      - Hilal H
+      - Al-Hilal (H)
+      - Al-Hilal Hasahisa
+
+  - canonical: Al-Hilal (Kaduqli)
+    slug: al-hilal-kaduqli
+    aliases:
+      - Hilal Kaduqli
+      - Hilal Kd
+
+  - canonical: Al-Hilal (Karima)
+    slug: al-hilal-karima
+    aliases:
+      - Hilal Ka
+      - Hilal K
+
+  - canonical: Al-Hilal (Obayed)
+    slug: al-hilal-obayed
+    aliases:
+      - Hilal Ob
+
+  - canonical: Al-Hilal (Omdurman)
+    slug: al-hilal-omdurman
+    aliases:
+      - Hilal O
+      - Hilal Om
+      - Al-Hilal Omdurman
+      - Hilal (Omdurman)
+      - Al-Hilal (O)
+
+  # Al-Hilal (Port Sudan), Al-Hilal Al-Sahel (2025)
+  - canonical: Al-Hilal (Port Sudan)
+    slug: al-hilal-port-sudan
+    aliases:
+      - Hilal PS
+      - Hilal
+      - Al-Hilal
+      - Al-Hilal Port Sudan
+      - Hilal (Port Sudan)
+      - Al-Hilal (P)
+      - Al-Hilal Al-Sahel (Port Sudan)
+
+  # Al-Hilal II is a reserve squad. It played at home while the first team played in Rwanda. It is a separate team.
+  - canonical: Al-Hilal II (Omdurman)
+    slug: al-hilal-ii-omdurman
+    aliases:
+      - Hilal Om II
+
+  - canonical: Al-Ittihad (Wad Medani)
+    slug: al-ittihad-wad-medani
+    aliases:
+      - Ittihad WM
+      - Ittihad
+      - Al-Ittihad
+      - Ittihad (Wad Medani)
+
+  # Khartoum-3 (1950), Al-Khartoum SC
+  - canonical: Al-Khartoum SC
+    slug: khartoum
+    aliases:
+      - Al-Khartoum SC (Khartoum)
+      - Khartoum 3
+      - Khartoum-3
+      - Karthoum-3
+      - Khartoum.3
+      - Khartoum (Khartoum)
+      - Khartoum
+      - Khartoum-3 (Khartoum)
+
+  - canonical: Al-Mawrada (Omdurman)
+    slug: al-mawrada-omdurman
+    aliases:
+      - Mawrada
+      - Mawrada (Omdurman)
+      - Mawrada Omdurman
+
+  - canonical: Al-Merreikh (Al-Fasher)
+    slug: al-merreikh-al-fasher
+    aliases:
+      - Merreikh F
+      - Merreikh Fa
+
+  - canonical: Al-Merreikh (Hasahisa)
+    slug: al-merreikh-hasahisa
+    aliases:
+      - Merreikh H
+      - Merriekh H
+      - Al-Merreikh Hasahisa
+
+  - canonical: Al-Merreikh (Kosti)
+    slug: al-merreikh-kosti
+    aliases:
+      - Merreikh Ko
+      - Merreikh K
+
+  - canonical: Al-Merreikh (Nyala)
+    slug: al-merreikh-nyala
+    aliases:
+      - Merreikh Ny
+      - Merreikh N
+
+  - canonical: Al-Merreikh (Obayed)
+    slug: al-merreikh-obayed
+    aliases:
+      - Merreikh Ob
+      - Merreikh A
+      - Al-Merreikh Abyadh
+
+  # Al-Masalma SC (1908), Al-Merreikh SC (1927)
+  - canonical: Al-Merreikh (Omdurman)
+    slug: al-merreikh-omdurman
+    aliases:
+      - Merreikh O
+      - Merreikh Om
+      - Merreikh
+      - Al-Merreikh Omdurman
+      - Merreikh (Omdurman)
+      - Al-Masalma SC
+      - Al-Mirreekh (O)
+      - Al-Merrikh
+      - Al-Merreikh SC (Omdurman)
+
+  # Al-Thagher is the official Arabic title of Al-Merreikh (Port Sudan).
+  - canonical: Al-Merreikh (Port Sudan)
+    slug: al-merreikh-port-sudan
+    aliases:
+      - Merreikh PS
+      - Merreikh (Port Sudan)
+      - Al-Mirreekh (P)
+      - Al-Merreikh Port Sudan
+      - Merreikh Al-Thagher
+      - Merreikh T
+
+  # Al-Merreikh II is a reserve squad. It played at home while the first team played in Rwanda. It is a separate team.
+  - canonical: Al-Merreikh II (Omdurman)
+    slug: al-merreikh-ii-omdurman
+    aliases:
+      - Merreikh Om II
+
+  - canonical: Al-Mirghani (Kassala)
+    slug: al-mirghani-kassala
+    aliases:
+      - Al-Mirghani Kassala
+      - Merghani
+      - Al-Mirghani
+      - Mirghani
+      - Al-Merghani (Kassala)
+      - Merghani (Kassala)
+
+  # Al-Nil (Hasahisa) is a separate club from Al-Nil (Wad Medani).
+  - canonical: Al-Nil (Hasahisa)
+    slug: al-nil-hasahisa
+    aliases:
+      - Nil
+
+  - canonical: Al-Nil (Shandi)
+    slug: al-nil-shandi
+    aliases:
+      - Nil Shandi
+
+  - canonical: Al-Nsor (Khartoum)
+    slug: al-nsor-khartoum
+    aliases:
+      - Nsor
+
+  - canonical: Al-Rabta (Kosti)
+    slug: al-rabta-kosti
+    aliases:
+      - Rabta
+
+  - canonical: Al-Saham (Ad-Damir)
+    slug: al-saham-ad-damir
+    aliases:
+      - Saham
+
+  - canonical: Al-Shimali (Atbara)
+    slug: al-shimali-atbara
+    aliases:
+      - Shimali
+
+  - canonical: Al-Shorta (Al-Qadarif)
+    slug: al-shorta-al-qadarif
+    aliases:
+      - Al-Shorta Al-Qadarif (Kassala)
+      - Shorta Qadarif
+
+  - canonical: Al-Taqadom (Port Sudan)
+    slug: al-taqadom-port-sudan
+    aliases:
+      - Taqadom
+
+  - canonical: Al-Zamala (Umm Rawaba)
+    slug: al-zamala-umm-rawaba
+    aliases:
+      - Zamala
+
+  - canonical: Burri
+    slug: burri
+    aliases: []
+
+  - canonical: Haidub (En-Nahud)
+    slug: haidub-en-nahud
+    aliases:
+      - Haidub
+      - Haidob EnNahud
+
+  # Hay Al-Arab was founded in 1928 in Port Sudan. The label Omdurman was a venue or a typo.
+  - canonical: Hay Al-Arab (Port Sudan)
+    slug: hay-al-arab-port-sudan
+    aliases:
+      - Hay al-Arab
+      - Hay Al-Arab
+      - Hai al-Arab
+      - Hay al Arab
+      - Hai Al-Arab
+      - Hai al-Arab Port Sudan
+      - Hay al Arab (Port Sudan)
+      - Hay al-Arab (Omdurman)
+
+  - canonical: Hay Al-Wadi (Nyala)
+    slug: hay-al-wadi-nyala
+    aliases:
+      - Hay Al-Wadi
+
+  - canonical: Jazeerat Al-Feel
+    slug: jazeerat-al-feel
+    aliases:
+      - Jazeerat
+      - Jazeerat (Al-Feel)
+
+  - canonical: Kober (Khartoum)
+    slug: kober-khartoum
+    aliases:
+      - Kober
+
+  - canonical: Nahda Rabak
+    slug: nahda-rabak
+    aliases: []
+
+  - canonical: Nidal Nahud
+    slug: nidal-nahud
+    aliases: []
+
+  # Al-Nil (Wad Medani) was founded in 1928. It is a separate club from Al-Nil (Hasahisa).
+  - canonical: Nil (Wad Medani)
+    slug: nil-wad-medani
+    aliases: []
+
+  - canonical: Sbdo Al-Daeen
+    slug: sbdo-al-daeen
+    aliases: []
+
+  - canonical: Shambat Khartoum Bahri
+    slug: shambat-khartoum-bahri
+    aliases:
+      - Shambat
+      - Shambat (Khartoum Bahri)
+
+  - canonical: Taka (Kassala)
+    slug: taka-kassala
+    aliases:
+      - Taka
+
+  - canonical: Triea Al-Biga
+    slug: triea-al-biga
+    aliases:
+      - Triea
+
+  - canonical: Tuti (Khartoum)
+    slug: tuti-khartoum
+    aliases:
+      - Tuti
+
+  - canonical: Umm Mughad Al-Kamlin
+    slug: umm-mughad-al-kamlin
+    aliases:
+      - Umm Mughad
+
+  - canonical: Wad Hashim (Sannar)
+    slug: wad-hashim-sannar
+    aliases:
+      - Wad Hashim
+
+  - canonical: Wad Nobawi
+    slug: wad-nobawi
+    aliases:
+      - Wad Nobawi (Nobawi)
+
+  - canonical: Zuma
+    slug: zuma
+    aliases: []
