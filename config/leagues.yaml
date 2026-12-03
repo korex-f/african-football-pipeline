@@ -5,7 +5,9 @@
 # Optional flags default to false if omitted.
 # rsssf_index: the RSSSF list of champions (relative to https://www.rsssf.org/).
 # rsssf_section: the heading of this league's list on that page, if the page
-#   has lists of different competitions. Omit both if RSSSF has no data.
+#   has lists of different competitions; a list of headings if the league is
+#   in more than one list. Omit both if RSSSF has no data.
+# slug: "" if Soccerway has no page for the league (Soccerway runs stop).
 # rsssf_league: optional; a regular expression for the league's name on the
 #   RSSSF season pages, only if the rules choose the wrong competition.
 
@@ -46,3 +48,428 @@ leagues:
     submission_code: eg1
     rsssf_index: tablese/egychamp.html
     rsssf_section: National League
+
+  - code: dz_l1
+    name: Algerian Ligue Professionnelle 1
+    country: algeria
+    slug: "ligue-1"
+    fetch_halftime: false
+    timezone: Africa/Algiers
+    submission_code: dz1
+    rsssf_index: tablesa/algchamp.html
+    rsssf_section: "since independence"
+
+  - code: ao_girabola
+    name: Girabola
+    country: angola
+    slug: "girabola"
+    fetch_halftime: false
+    timezone: Africa/Luanda
+    submission_code: ao1
+    rsssf_index: tablesa/angochamp.html
+
+  - code: bj_l1
+    name: Benin Ligue 1
+    country: benin
+    slug: "ligue-1"
+    fetch_halftime: false
+    timezone: Africa/Porto-Novo
+    submission_code: bj1
+    rsssf_index: tablesb/beninchamp.html
+
+  - code: bw_pl
+    name: Botswana Premier League
+    country: botswana
+    slug: "premier-league"
+    fetch_halftime: false
+    timezone: Africa/Gaborone
+    submission_code: bw1
+    rsssf_index: tablesb/botschamp.html
+
+  - code: bf_pl
+    name: Burkina Faso Premier League
+    country: burkina-faso
+    slug: "premier-league"
+    fetch_halftime: false
+    timezone: Africa/Ouagadougou
+    submission_code: bf1
+    rsssf_index: tablesb/burkfchamp.html
+
+  - code: bi_pl
+    name: Burundi Primus League
+    country: burundi
+    slug: "primus-league"
+    fetch_halftime: false
+    timezone: Africa/Bujumbura
+    submission_code: bi1
+    rsssf_index: tablesb/buruchamp.html
+
+  - code: cm_e1
+    name: Cameroon Elite One
+    country: cameroon
+    slug: "elite-one"
+    fetch_halftime: false
+    timezone: Africa/Douala
+    submission_code: cm1
+    rsssf_index: tablesk/kamchamp.html
+
+  - code: cv_cn
+    name: Cape Verde Campeonato Nacional
+    country: cape-verde
+    slug: "campeonato-nacional"
+    fetch_halftime: false
+    timezone: Atlantic/Cape_Verde
+    submission_code: cv1
+    rsssf_index: tablesk/kaapvchamp.html
+
+  - code: cg_l1
+    name: Congo Ligue 1
+    country: congo
+    slug: ""  # no Soccerway league
+    fetch_halftime: false
+    timezone: Africa/Brazzaville
+    submission_code: cg1
+    rsssf_index: tablesk/kongchamp.html
+
+  - code: dj_pl
+    name: Djibouti Premier League
+    country: djibouti
+    slug: ""  # no Soccerway league
+    fetch_halftime: false
+    timezone: Africa/Djibouti
+    submission_code: dj1
+    rsssf_index: tablesd/djichamp.html
+
+  - code: sz_pl
+    name: Premier League of Eswatini
+    country: eswatini
+    slug: "swazi-mtn-premier-league"
+    fetch_halftime: false
+    timezone: Africa/Mbabane
+    submission_code: sz1
+    rsssf_index: tabless/swazchamp.html
+
+  - code: et_pl
+    name: Ethiopian Premier League
+    country: ethiopia
+    slug: "premier-league"
+    fetch_halftime: false
+    timezone: Africa/Addis_Ababa
+    submission_code: et1
+    rsssf_index: tablese/ethichamp.html
+
+  - code: ga_d1
+    name: Gabon Championnat National D1
+    country: gabon
+    slug: "championnat-d1"
+    fetch_halftime: false
+    timezone: Africa/Libreville
+    submission_code: ga1
+    rsssf_index: tablesg/gabchamp.html
+    rsssf_section: "Championnat National"
+
+  - code: gm_gfa
+    name: GFA League First Division
+    country: gambia
+    slug: "gfa-league"
+    fetch_halftime: false
+    timezone: Africa/Banjul
+    submission_code: gm1
+    rsssf_index: tablesg/gambchamp.html
+
+  - code: gn_l1
+    name: Guinea Ligue 1
+    country: guinea
+    slug: "ligue-1"
+    fetch_halftime: false
+    timezone: Africa/Conakry
+    submission_code: gn1
+    rsssf_index: tablesg/guineachamp.html
+
+  - code: gw_cn
+    name: Guinea-Bissau Campeonato Nacional
+    country: guinea-bissau
+    slug: ""  # no Soccerway league
+    fetch_halftime: false
+    timezone: Africa/Bissau
+    submission_code: gw1
+    rsssf_index: tablesg/gbischamp.html
+
+  - code: ci_l1
+    name: Ivory Coast Ligue 1
+    country: ivory-coast
+    slug: "ligue-1"
+    fetch_halftime: false
+    timezone: Africa/Abidjan
+    submission_code: ci1
+    rsssf_index: tablesi/ivochamp.html
+
+  - code: ke_pl
+    name: Kenyan Premier League
+    country: kenya
+    slug: "premier-league"
+    fetch_halftime: false
+    timezone: Africa/Nairobi
+    submission_code: ke1
+    rsssf_index: tablesk/kenyachamp.html
+
+  - code: ls_pl
+    name: Lesotho Premier League
+    country: lesotho
+    slug: "premier-league"
+    fetch_halftime: false
+    timezone: Africa/Maseru
+    submission_code: ls1
+    rsssf_index: tablesl/lesochamp.html
+
+  - code: lr_fd
+    name: Liberia First Division
+    country: liberia
+    slug: "lfa-first-division"
+    fetch_halftime: false
+    timezone: Africa/Monrovia
+    submission_code: lr1
+    rsssf_index: tablesl/liberchamp.html
+
+  - code: ly_pl
+    name: Libyan Premier League
+    country: libya
+    slug: "premier-league"
+    fetch_halftime: false
+    timezone: Africa/Tripoli
+    submission_code: ly1
+    rsssf_index: tablesl/libchamp.html
+
+  - code: mw_sl
+    name: Super League of Malawi
+    country: malawi
+    slug: "super-league"
+    fetch_halftime: false
+    timezone: Africa/Blantyre
+    submission_code: mw1
+    rsssf_index: tablesm/malawchamp.html
+    rsssf_section:
+      - "National Champions"
+      - "National Playoff Winners"
+      - "Super League Champions"
+
+  - code: ml_pd
+    name: Mali Première Division
+    country: mali
+    slug: "premiere-division"
+    fetch_halftime: false
+    timezone: Africa/Bamako
+    submission_code: ml1
+    rsssf_index: tablesm/malichamp.html
+
+  - code: mr_l1
+    name: Mauritania Ligue 1
+    country: mauritania
+    slug: "ligue-1"
+    fetch_halftime: false
+    timezone: Africa/Nouakchott
+    submission_code: mr1
+    rsssf_index: tablesm/maurchamp.html
+
+  - code: mu_sl
+    name: Mauritian Super League
+    country: mauritius
+    slug: "super-league"
+    fetch_halftime: false
+    timezone: Indian/Mauritius
+    submission_code: mu1
+    rsssf_index: tablesm/maurichamp.html
+
+  - code: ma_botola
+    name: Botola Pro
+    country: morocco
+    slug: "botola-pro"
+    fetch_halftime: false
+    timezone: Africa/Casablanca
+    submission_code: ma1
+    rsssf_index: tablesm/marochamp.html
+
+  - code: mz_mocambola
+    name: Moçambola
+    country: mozambique
+    slug: "mocambola"
+    fetch_halftime: false
+    timezone: Africa/Maputo
+    submission_code: mz1
+    rsssf_index: tablesm/mozchamp.html
+    rsssf_section: "After Independence"
+
+  - code: na_pl
+    name: Namibia Premiership
+    country: namibia
+    slug: ""  # no Soccerway league
+    fetch_halftime: false
+    timezone: Africa/Windhoek
+    submission_code: na1
+    rsssf_index: tablesn/namichamp.html
+    rsssf_section:
+      - "Namibia National Soccer League"
+      - "Since independence"
+
+  - code: ne_sl
+    name: Niger Super Ligue
+    country: niger
+    slug: "super-ligue"
+    fetch_halftime: false
+    timezone: Africa/Niamey
+    submission_code: ne1
+    rsssf_index: tablesn/nigerchamp.html
+
+  - code: rw_pl
+    name: Rwanda Premier League
+    country: rwanda
+    slug: "premier-league"
+    fetch_halftime: false
+    timezone: Africa/Kigali
+    submission_code: rw1
+    rsssf_index: tablesr/rwanchamp.html
+
+  - code: sn_l1
+    name: Senegal Ligue 1
+    country: senegal
+    slug: "ligue-1"
+    fetch_halftime: false
+    timezone: Africa/Dakar
+    submission_code: sn1
+    rsssf_index: tabless/senechamp.html
+
+  - code: sc_pl
+    name: Seychelles Premier League
+    country: seychelles
+    slug: "premier-league"
+    fetch_halftime: false
+    timezone: Indian/Mahe
+    submission_code: sc1
+    rsssf_index: tabless/seychamp.html
+
+  - code: sl_pl
+    name: Sierra Leone Premier League
+    country: sierra-leone
+    slug: "premier-league"
+    fetch_halftime: false
+    timezone: Africa/Freetown
+    submission_code: sl1
+    rsssf_index: tabless/sierchamp.html
+    rsssf_section:
+      - "National Club Championship"
+      - "National League"
+
+  - code: so_nl
+    name: Somalia National League
+    country: somalia
+    slug: "national-league"
+    fetch_halftime: false
+    timezone: Africa/Mogadishu
+    submission_code: so1
+    rsssf_index: tabless/somachamp.html
+    rsssf_section:  # not the Inter-State Championship
+      - "as Italian colony"
+      - "as UN trust area"
+      - "since independence"
+
+  - code: za_psl
+    name: South African Premiership
+    country: south-africa
+    slug: "betway-premiership"
+    fetch_halftime: false
+    timezone: Africa/Johannesburg
+    submission_code: za1
+    rsssf_index: tablesz/zafchamp.html
+    rsssf_section:
+      - "National Champions"
+      - "NPSL Castle League Mainstay League"
+      - "Datsun League"
+      - "NPSL Castle League FPL Castle League"
+      - "Seven Seas League"
+      - "NSL Castle League NPSL League Quindrink League"
+      - "La Mercy Beach League"
+      - "Coca Cola Challenge"
+      - "PSL"
+
+  - code: sd_pl
+    name: Sudan Premier League
+    country: sudan
+    slug: "premier-league"
+    fetch_halftime: false
+    timezone: Africa/Khartoum
+    submission_code: sd1
+    rsssf_index: tabless/soedchamp.html
+
+  - code: tz_pl
+    name: Tanzanian Premier League
+    country: tanzania
+    slug: "ligi-kuu-bara"
+    fetch_halftime: false
+    timezone: Africa/Dar_es_Salaam
+    submission_code: tz1
+    rsssf_index: tablest/tanzchamp.html
+    rsssf_section:
+      - "national (mainland) league"
+      - "Tanzania Mainland (Tanzania Bara)"
+
+  - code: tg_cn
+    name: Togo Championnat National
+    country: togo
+    slug: "championnat-national"
+    fetch_halftime: false
+    timezone: Africa/Lome
+    submission_code: tg1
+    rsssf_index: tablest/togochamp.html
+
+  - code: tn_l1
+    name: Tunisian Ligue Professionnelle 1
+    country: tunisia
+    slug: "ligue-professionnelle-1"
+    fetch_halftime: false
+    timezone: Africa/Tunis
+    submission_code: tn1
+    rsssf_index: tablest/tunchamp.html
+
+  - code: ug_pl
+    name: Uganda Premier League
+    country: uganda
+    slug: "premier-league"
+    fetch_halftime: false
+    timezone: Africa/Kampala
+    submission_code: ug1
+    rsssf_index: tableso/oegchamp.html
+    rsssf_section: "official championships"
+
+  - code: zm_sl
+    name: Zambia Super League
+    country: zambia
+    slug: "super-league"
+    fetch_halftime: false
+    timezone: Africa/Lusaka
+    submission_code: zm1
+    rsssf_index: tablesz/zambchamp.html
+
+  - code: zw_psl
+    name: Zimbabwe Premier Soccer League
+    country: zimbabwe
+    slug: "premier-soccer-league"
+    fetch_halftime: false
+    timezone: Africa/Harare
+    submission_code: zw1
+    rsssf_index: tablesz/zimbchamp.html
+
+  - code: znz_pl
+    name: Zanzibar Premier League
+    country: zanzibar
+    slug: ""  # no Soccerway league
+    fetch_halftime: false
+    timezone: Africa/Dar_es_Salaam
+    rsssf_index: tablesz/zanzchamp.html
+
+  - code: re_r1
+    name: Réunion Régionale 1
+    country: reunion
+    slug: ""  # no Soccerway league
+    fetch_halftime: false
+    timezone: Indian/Reunion
+    rsssf_index: tablesr/reunionchamp.html
