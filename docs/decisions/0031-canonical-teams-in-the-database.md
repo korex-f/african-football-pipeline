@@ -8,7 +8,7 @@
 
 ## The debate
 
-**Where the canonical team lives.** In the database (the decision), or only when the pipeline reads the matches. The user chose the database: the coverage, the comparison of the sources and the status rules then use the same ids.
+**Where the canonical team lives.** In the database (the decision), or only when the pipeline reads the matches. The project chose the database: the coverage, the comparison of the sources and the status rules then use the same ids.
 
 **How a name gets its team.** Two options:
 
@@ -17,7 +17,7 @@
 
 The NPFL review showed why option 1 is necessary. The most similar alias of `Jigawa` is `Giwa`, of `Jasper United` is `Kwara United`, and of `Udoji United` is `Doma United`: three different clubs. With option 2, their matches go to the wrong club in the database, and no person sees it.
 
-**One id for each club, or one for each league.** The user chose one id for all leagues: a club that goes down from the NPFL to the NNL keeps its id. Thus a slug must have the same canonical name in all files.
+**One id for each club, or one for each league.** The project chose one id for all leagues: a club that goes down from the NPFL to the NNL keeps its id. Thus a slug must have the same canonical name in all files.
 
 ## The tables
 

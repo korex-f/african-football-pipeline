@@ -8,9 +8,9 @@
 
 ## The debate
 
-**How to choose the source.** Three options: a command-line option (`--source rsssf`), a question in the menus, or a second script. The user chose the option: a small change, and step 6 (the Source Manager) will choose the sources automatically.
+**How to choose the source.** Three options: a command-line option (`--source rsssf`), a question in the menus, or a second script. The project chose the option: a small change, and step 6 (the Source Manager) will choose the sources automatically.
 
-**Where the files of RSSSF go.** The paths `data/raw/{country}/{league}/{season}.json` and `data/exports/...` have no source. An RSSSF run of a season replaced the Soccerway file of the same season. Three options: a subfolder for RSSSF only, a subfolder for each source, or no files for RSSSF until step 5. The user chose the subfolder for RSSSF only: the Soccerway paths and the programs that read them do not change.
+**Where the files of RSSSF go.** The paths `data/raw/{country}/{league}/{season}.json` and `data/exports/...` have no source. An RSSSF run of a season replaced the Soccerway file of the same season. Three options: a subfolder for RSSSF only, a subfolder for each source, or no files for RSSSF until step 5. The project chose the subfolder for RSSSF only: the Soccerway paths and the programs that read them do not change.
 
 | Source | JSON | TXT |
 |---|---|---|
