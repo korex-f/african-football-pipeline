@@ -42,6 +42,7 @@ from african_football.db.reader import read_season_matches
 from african_football.exports.legacy import to_legacy_stages
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord
+from african_football.models.source_match import MatchStatus, SourceMatch
 from african_football.models.source_table import SourceTableRow
 from african_football.sources.base import SourceAdapter
 from african_football.sources.raw_store import RawStore
@@ -56,6 +57,16 @@ DEFAULT_RAW_ROOT = Path("data/sources")
 
 # The sources that FootballScraper can use. The first is the default.
 SOURCES = ("soccerway", "rsssf")
+
+# The statuses of a match that has no final score: the match was not played
+# (POSTPONED, CANCELLED), or it did not finish (ABANDONED). validate_data()
+# does not report a missing score for these matches. UNKNOWN is not in the
+# group: the match occurred, and the source does not give its result.
+_NO_SCORE_EXPECTED = {
+    MatchStatus.ABANDONED,
+    MatchStatus.CANCELLED,
+    MatchStatus.POSTPONED,
+}
 
 
 def _is_missing(value: Any) -> bool:
@@ -229,7 +240,7 @@ class FootballScraper:
         if self.halftime:
             self._halftime_statistics(stages_data, len(all_matches))
 
-        self.validate_data(all_matches)
+        self.validate_data(source_matches)
         self.stats["total_matches"] = len(all_matches)
         self.stats["stages"] = [
             {"name": s["stage_name"], "matches": len(s["matches"])} for s in stages_data
@@ -331,37 +342,47 @@ class FootballScraper:
             "statistics": self.stats,
         }
 
-    def validate_data(self, matches: list[dict[str, Any]]) -> None:
+    def validate_data(self, matches: list[SourceMatch]) -> None:
         """
-        Validate all matches for required fields and log any issues.
+        Find the matches that have a required field without a value.
 
-        Checks each match for the presence of required fields and
-        records any missing data in self.stats for reporting.
+        Each match with a missing value goes into self.stats["missing_data"]
+        and into the log. A value is missing if _is_missing() gives True.
+
+        The model SourceMatch makes sure that each match has its two teams,
+        and that a PLAYED match has a score. Thus this method checks only the
+        fields that can be empty: the scores, the date, the round and the
+        stage. A match whose status is in _NO_SCORE_EXPECTED has no final
+        score, thus its scores are not checked.
 
         Args:
-            matches: Flat list of all match dictionaries to validate.
+            matches: The SourceMatch records of the season.
         """
         self.logger.log_section("DATA VALIDATION")
         required_fields = [
-            "home_team",
-            "away_team",
-            "home_score",
-            "away_score",
-            "date",
-            "round",
+            "home_goals",
+            "away_goals",
+            "match_date",
+            "round_name",
             "stage",
         ]
 
         for i, m in enumerate(matches, 1):
-            issues = [f for f in required_fields if _is_missing(m.get(f))]
+            # Two different groups: _NO_SCORE_EXPECTED has statuses (does this
+            # match need a score?); the tuple below has field names (is this
+            # field a score?).
+            checklist = required_fields
+            if m.status in _NO_SCORE_EXPECTED:
+                checklist = [
+                    f for f in required_fields if f not in ("home_goals", "away_goals")
+                ]
+            issues = [f for f in checklist if _is_missing(getattr(m, f))]
             if issues:
                 info = {
                     "match_index": i,
-                    "stage": m.get("stage"),
-                    "round": m.get("round"),
-                    "teams": (
-                        f"{m.get('home_team', '?')} vs {m.get('away_team', '?')}"
-                    ),
+                    "stage": m.stage,
+                    "round": m.round_name,
+                    "teams": (f"{m.home_team_raw} vs {m.away_team_raw}"),
                     "issues": issues,
                 }
                 self.stats["missing_data"].append(info)

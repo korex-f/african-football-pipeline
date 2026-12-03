@@ -2,6 +2,25 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: A match without a final score is not missing data
+
+**What happened:** `FootballScraper.validate_data()` checks the `SourceMatch` records of the season, not the export dictionaries. It does not report a missing score for a match that was postponed, cancelled or abandoned.
+
+**Why it was necessary:** On the NPFL pages, `validate_data()` reported 105 matches. 53 of them were matches without a final score by their nature: 31 abandoned, 13 postponed and 10 cancelled (one of them also has no date). These reports were noise, and noise hides the real problems. The export dictionaries have no status, thus `validate_data()` could not know why a score was missing.
+
+**How the project did it:**
+
+- `validate_data()` gets the `SourceMatch` records of `scrape()` (the user chose this, not a status in the export: the exported files do not change).
+- `_NO_SCORE_EXPECTED`: the statuses POSTPONED, CANCELLED and ABANDONED. For these matches, the scores are not checked; the date, the round and the stage are still checked.
+- The checked fields are the `SourceMatch` fields: `home_goals`, `away_goals`, `match_date`, `round_name`, `stage`. The model already makes sure that each match has its two teams, thus the teams are not checked. The reports use these names (`home_goals`, not `home_score`).
+
+**Verification:**
+
+1. NPFL pages: 52 reports (105 before): 12 matches with an UNKNOWN result, 32 without a date, 9 without a round.
+2. Seven tests in `tests/unit/test_validate_data.py`, written before the change. The tests of a postponed, a cancelled and an abandoned match failed before it; the test of an UNKNOWN result makes sure that a lost score is still reported. A wrong version (the statuses in place of the score field names) failed the three tests.
+
+**Trade-offs:** An UNKNOWN result is reported each time, also when the source can never give the score. An AWARDED match without a score (a walkover) is reported.
+
 ## November 2026: A score of 0 is not a missing value
 
 **What happened:** `FootballScraper.validate_data()` does not report a score of 0 as a missing value. A new helper, `_is_missing()`, decides if a field has no value.
