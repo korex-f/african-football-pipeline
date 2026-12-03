@@ -2,6 +2,28 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: The canonical teams of the Egypt Premier League
+
+**What happened:** A new file, `config/canonical_teams/egypt_eg_pl.yaml`, has 58 teams of the Egypt Premier League with their aliases. The 69 RSSSF seasons of Egypt are in the pipeline database (31 seasons with matches; 6,396 matches).
+
+**Why it was necessary:** Egypt had no file of canonical teams. Thus the 92 names of the Egypt matches had no team, and the seasons counted each spelling as a team.
+
+**How the project did it:**
+
+- The names were put in groups by club with the final table of the same RSSSF season, then with sources for the changes of name.
+- Two names of one team must never play each other: FC Masr played Misr Lel Makkasa, Suez played Ghazl El Suez, and Ittihad (Alexandria) played Ittihad El Shorta. Thus each pair is two clubs.
+- A club with a new name keeps its id: Farouk Club is Zamalek SC (1952); Al Ittihad Othman is Dina Farms SC (1997/98); El Maaden is Goldi SC (2001); Al Assiouty Sport was bought in 2018 and renamed Pyramids FC; Future FC (2021) and Modern Future FC (2023) are Modern Sport FC (2024).
+- `Mehalla F` (2000/01, `Al Mehalla Fillery` in the table) is Ghazl El Mahalla: "ghazl" means spinning, and the club was in the league in 2000/01 only under this name.
+
+**Verification:**
+
+1. 69 of 69 RSSSF seasons loaded.
+2. Names without a team: 12,792 name slots → 7. The 7 are not clubs: on the pages of 1965/66 and 1990/91, a list of the results of one club has no opponent (`Sekka 2-1 and 1-0`), and the parser reads `and 1-0` as the away team.
+3. No match has the same team on both sides.
+4. Seasons with a final table where the teams of the matches are the table rows: 15 of 30 → 24 of 30. The other 6 have a known cause: 1948/49 to 1991/92 have only some results; the table of 2008/09 has no row for Ismaily, because the row ends with the word `Playoff`.
+
+**Trade-offs:** The 7 rows of the result lists stay in the database. A later fix of the parser removes them, and reads table rows with a note at the end.
+
 ## December 2026: The national leagues of 44 more African countries
 
 **What happened:** `config/leagues.yaml` has 44 more national leagues (48 in total): each African country with 1,000 matches or more in the RSSSF survey. `rsssf_section` can be a list of headings. A Soccerway run of a league without a Soccerway page stops in discovery. Decision 32.
