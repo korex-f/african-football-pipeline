@@ -1,0 +1,346 @@
+# config/canonical_teams/reunion_re_r1.yaml
+# Canonical team names for the Réunion Régionale 1.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  # JS Piton Saint-Leu (2016), ACF Piton Saint-Leu (2020). See the review file.
+  - canonical: ACF Piton Saint-Leu
+    slug: piton-saint-leu
+    aliases:
+      - Piton Saint-Leu
+      - JS Piton Saint-Leu
+
+  # AF Saint-Louis and AS Saint-Louisienne played in the same season, so they are two clubs.
+  - canonical: AF Saint-Louis
+    slug: af-saint-louis
+
+  - canonical: AJ Petite-Ile
+    slug: aj-petite-ile
+    aliases:
+      - Petite-Ile
+
+  - canonical: ARC Bras Fusil
+    slug: arc-bras-fusil
+    aliases:
+      - Bras Fusil
+
+  - canonical: AS Bretagne
+    slug: as-bretagne-reunion
+    aliases:
+      - Bretagne
+
+  - canonical: AS Domenjod
+    slug: as-domenjod
+    aliases:
+      - Domenjod
+
+  # SS Excelsior (to 2004), AS Excelsior (from 2005)
+  - canonical: AS Excelsior
+    slug: excelsior-saint-joseph
+    aliases:
+      - Excelsior
+      - SS Excelsior
+      - AS Excelsior (Saint-Joseph)
+      - SS Excelsior (Saint Joseph)
+      - SS Excelsior (Saint-Joseph)
+
+  # SS Jeanne d'Arc (to 2024), AS Jeanne d'Arc (2025)
+  - canonical: "AS Jeanne d'Arc"
+    slug: jeanne-d-arc-le-port
+    aliases:
+      - "Jeanne d'Arc"
+      - "Jeane d'Arc"
+      - "Jeanne D'Arc"
+      - Jeanne d’Arc
+      - "Jeannne d'Arc"
+      - "SS Jeanne d'Arc"
+      - "SS Jeanne d'Arc (Le Port)"
+
+  - canonical: AS Marsouins
+    slug: as-marsouins
+    aliases:
+      - Marsouins
+      - Marsouin
+      - AS Marsouins (Saint-Leu)
+
+  # US Possession (to 2010), AS Possession (from 2011)
+  - canonical: AS Possession
+    slug: possession-reunion
+    aliases:
+      - Possession
+      - US Possession
+      - US Possession (Possession)
+      - AS Possession (Possession)
+
+  # SS Saint-Louisienne (to 2010), AS Saint-Louisienne (from 2011). See the review file.
+  - canonical: AS Saint-Louisienne
+    slug: saint-louisienne
+    aliases:
+      - Saint-Louis
+      - Saint-Louisienne
+      - Sainte Louisienne
+      - Sainte Lousienne
+      - Sainte-Louisienne
+      - Sainte-Lousienne
+      - St-Louis
+      - St-Louisienne
+      - St-Luisienne
+      - St. Louisienne
+      - St.-Louisienne
+      - St.-Lousienne
+      - Ste-Louisienne
+      - Ste.-Louisienne
+      - SS Saint-Louisienne
+      - SS St-Louisienne
+      - SS St. Louisienne
+      - SS St Louisienne
+
+  - canonical: AS Sainte-Suzanne
+    slug: as-sainte-suzanne
+    aliases:
+      - Sainte-Suzanne
+      - AS MJC Sainte-Suzanne
+
+  - canonical: ASC Grands Bois
+    slug: asc-grands-bois
+    aliases:
+      - Grands Bois
+      - ASC Grand Bois
+      - ASC Grands Bois (Saint-Pierre)
+
+  - canonical: ASC Makes
+    slug: asc-makes
+    aliases:
+      - Makes
+
+  - canonical: CO Terre-Sainte
+    slug: co-terre-sainte
+
+  - canonical: FC Les Avirons
+    slug: fc-les-avirons
+    aliases:
+      - Avirons
+      - FC Avirons
+      - FC Les Avirons (Les Avirons)
+
+  - canonical: FC Parfin
+    slug: fc-parfin
+    aliases:
+      - Parfin
+
+  - canonical: "FC Pont-d'Yves"
+    slug: fc-pont-d-yves
+    aliases:
+      - "Pont d'Yves"
+      - Pont d’Yves
+      - "Pont-d'Yves"
+      - Pont-d’Yves
+      - "FC Pont-d'Yves (Le Tampon)"
+
+  - canonical: JS Cressonnière
+    slug: js-cressonniere
+    aliases:
+      - JS Cressonnière (Saint-André)
+
+  # SS Gauloise (to 2010), JS Gauloise (2024)
+  - canonical: JS Gauloise
+    slug: js-gauloise
+    aliases:
+      - Gauloise
+      - SS Gauloise
+      - SS Gauloise (Bras-Panon)
+
+  - canonical: JS Saint-Pierroise
+    slug: js-saint-pierroise
+    aliases:
+      - Saint-Pierroise
+      - Sainte-Pierroise
+      - St-Pierroise
+      - St. Pierroise
+      - St.-Pierroise
+      - St.-Pierrose
+      - Ste-Pierroise
+      - Saint-Pierre
+      - St-Pierre
+      - St.-Pierre
+      - JS Saint Pierroise
+      - JS St Pierroise
+      - JS St. Pierroise
+      - JS St-Pierroise
+
+  # SS Sainte-Rosienne (to 2001), Sainte-Rose FC (2022), JS Sainte-Rosienne (2024). See the review file.
+  - canonical: JS Sainte-Rosienne
+    slug: js-sainte-rosienne
+    aliases:
+      - Saint-Rosienne
+      - Sainte Rosienne
+      - Sainte-Rosienne
+      - Ste Rosienne
+      - Ste-Rosienne
+      - Ste.-Rosienne
+      - St. Rosienne
+      - St.-Rosienne
+      - Sainte-Rose
+      - Ste-Rose
+      - Ste.-Rose
+      - Sainte-Rose FC
+      - SS Ste Rosienne
+      - SS Ste. Rosiénne
+      - SS Sainte-Rosiénne
+
+  - canonical: La Tamponnaise
+    slug: la-tamponnaise
+
+  # USSA Léopards (to 2000), US Saint-André Léopards (2000), OCSA Léopards (2017)
+  - canonical: OCSA Léopards
+    slug: leopards-saint-andre
+    aliases:
+      - Léopards
+      - Leopards
+      - USSA
+      - USSA Leopards
+      - USSA Léopards
+      - US Saint-André Léopards
+      - OCSA Léopards (Saint-André)
+      - St-Andre
+
+  - canonical: Ravine Blanche Club
+    slug: ravine-blanche
+    aliases:
+      - Ravine Blanche
+
+  # Merger of US Bénédictins and ARC Bras Fusil (2016)
+  - canonical: RC Saint-Benoît
+    slug: rc-saint-benoit
+    aliases:
+      - Saint-Benoît
+
+  # RS Sainte-Suzanne (2001) and AS Sainte-Suzanne are two clubs.
+  - canonical: RS Sainte-Suzanne
+    slug: rs-sainte-suzanne
+    aliases:
+      - Ste-Suzanne
+      - Ste.-Suzanne
+
+  # CS Saint-Denis (to 1997), Saint-Denis FC (from 2003). See the review file.
+  - canonical: Saint-Denis FC
+    slug: saint-denis-fc
+    aliases:
+      - Saint-Denis
+      - St-Denis
+      - St-Denis FC
+      - St.-Denis
+      - St.-Denis AC
+      - St.-Denis FC
+      - St.Denis
+      - Denis
+      - CS Saint-Denis
+      - CS St Denis
+      - CSSD
+
+  # SS Saint-Pauloise (1996), OFC Saint-Paul (1999 to 2004), Saint-Pauloise FC (2005)
+  - canonical: Saint-Pauloise FC
+    slug: saint-pauloise
+    aliases:
+      - Saint-Pauloise
+      - St-Pauloise
+      - St-Pauloise FC
+      - St.-Pauloise
+      - Saint-Paul
+      - St.-Paul
+      - OFC Saint-Paul
+      - OFC Saint Paul
+      - OFC St. Paul
+      - OFC St.-Paul
+      - SS St Pauloise
+
+  # AS Chaudron, US Chaudron and SC Chaudron are one name set. See the review file.
+  - canonical: SC Chaudron
+    slug: sc-chaudron
+    aliases:
+      - Chaudron
+      - AS Chaudron
+      - AS Chaudron (Chaudron)
+      - US Chaudron (Chaudron)
+
+  # SDEFA and Saint-Denis FC played in the same season, so they are two clubs.
+  - canonical: SDEFA
+    slug: sdefa
+    aliases:
+      - SDEFA (Saint-Denis)
+
+  - canonical: SS Capricorne
+    slug: capricorne-saint-pierre
+    aliases:
+      - Capricorne
+      - SS Capricorne (Saint-Pierre)
+
+  - canonical: SS Dynamo
+    slug: dynamo-sainte-marie
+    aliases:
+      - Dynamo
+      - Dynamos
+      - SS Dynamo (Sainte-Marie)
+
+  - canonical: SS Rivière Sports
+    slug: riviere-sports
+    aliases:
+      - Rivière Sport
+      - Rivière Sports
+      - Rivière-Sport
+      - Riviére Sports
+      - SS Rivière Sport
+      - SS Rivière Sports (Saint Louis)
+      - SS Rivière Sports (Saint-Louis)
+
+  - canonical: Trois-Bassins FC
+    slug: trois-bassins
+    aliases:
+      - Trois Bassins
+      - Trois-Bassins
+      - Trois Bassins FC
+
+  - canonical: US Bénédictins
+    slug: us-benedictin
+    aliases:
+      - Benedictine
+      - Binidictine
+      - Bénédictine
+      - Bénédictin
+      - Bénédictins
+      - US Benedictine
+      - US Bénédictine
+      - US Bénédictin
+      - US Bénédictine (Saint-Benoît)
+
+  - canonical: US Cambuston
+    slug: us-cambuston
+    aliases:
+      - Cambuston
+      - US Cambuston (Cambuston)
+
+  # CS Sainte-Marie (to 1997), US Sainte-Marienne (from 2005). See the review file.
+  - canonical: US Sainte-Marienne
+    slug: us-sainte-marienne
+    aliases:
+      - Sainte-Marienne
+      - Ste-Marienne
+      - Ste.-Marienne
+      - US Ste-Marienne
+      - US Ste-Marie
+      - Ste-Marie
+      - Ste Marie
+      - Sainte Marie
+      - Sainte-Marie
+      - Saint-Marie
+      - CS Ste Marie
+
+  - canonical: US Stade Tamponnaise
+    slug: stade-tamponnaise
+    aliases:
+      - Stade Tamponnaise
+      - Tamponnaise
+      - Tampon
+      - US Tampon
+      - USS Tamponnaise
+      - USST

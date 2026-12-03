@@ -1,0 +1,249 @@
+# config/canonical_teams/seychelles_sc_pl.yaml
+# Canonical team names for the Seychelles Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Anse Royale FC
+    slug: anse-royale
+    aliases:
+      - Anse Royale
+
+  - canonical: Anse Réunion FC
+    slug: anse-reunion
+    aliases:
+      - Anse Reunion
+      - Anse Rèunion
+      - Anse Réunion
+      - Anse Réunion FC (Anse Réunion)
+
+  - canonical: Ascot United FC
+    slug: ascot-united
+    aliases:
+      - Ascot
+      - Ascot United FC (Victoria)
+
+  - canonical: Au Cap FC
+    slug: au-cap
+    aliases:
+      - Au Cap
+
+  - canonical: Baie Sainte Anne 96ers
+    slug: baie-sainte-anne-96ers
+    aliases:
+      - Baie Ste Anne
+      - Baie Ste Anne 96
+      - Baie Ste Anne 96ers
+      - Ste Anne 96ers
+
+  - canonical: Bel Air FC
+    slug: bel-air-seychelles
+    aliases:
+      - Bel Air
+
+  # Saint John Bosco FC, Bosco FC (2020/21)
+  - canonical: Bosco FC
+    slug: bosco-pointe-la-rue
+    aliases:
+      - Bosco
+      - Bosco FC (Pointe La Rue)
+      - St John Bosco
+      - Saint John Bosco
+      - Saint John Bosco (Pointe La Rue)
+
+  - canonical: "Côte d'Or FC"
+    slug: cote-d-or-praslin
+    aliases:
+      - "Côte d'Or"
+      - "Côte d'Or (Praslin)"
+
+  # Red Star Defence Forces FC (2017, merger of Red Star FC and SPDF), Defence Forces FC (2022/23)
+  - canonical: Defence Forces FC
+    slug: red-star-defence-forces
+    aliases:
+      - Defence Forces
+      - Red Star Defence Forces
+      - Red Star DF
+
+  - canonical: Falcons
+    slug: falcons-seychelles
+
+  # Foresters and Mont Fleuri played in the same season, so they are two clubs.
+  - canonical: Foresters FC
+    slug: foresters-mont-fleuri
+    aliases:
+      - Foresters
+      - Foresters (Mont Fleuri)
+
+  - canonical: La Passe FC
+    slug: la-passe
+    aliases:
+      - La Passe
+      - La Passe FC (La Passe)
+
+  - canonical: Lightstars FC
+    slug: lightstars
+    aliases:
+      - Light Star
+      - Light Stars
+      - Lightstars
+      - Light Stars FC (Grand Anse)
+      - Light Stars FC (Grande Anse)
+      - Lightstars FC (Grande Anse)
+
+  - canonical: LMS United FC
+    slug: lms-united
+    aliases:
+      - LMS United
+      - LMS United FC (Cascade)
+
+  - canonical: Mont Fleuri FC
+    slug: mont-fleuri
+    aliases:
+      - Mont Fleuri
+
+  - canonical: Northern Dynamo FC
+    slug: northern-dynamo
+    aliases:
+      - Northern Dynamo
+      - Northern Dynamos
+      - Northern Dynamo (Glacis)
+      - Northern Dynamos (Glacis)
+      - Glacis
+
+  - canonical: Plaisance FC
+    slug: plaisance-seychelles
+    aliases:
+      - Plaisance
+      - Plaisance FC (Plaisance)
+
+  - canonical: PTL Bazar Brothers
+    slug: ptl-bazar-brothers
+    aliases:
+      - PTL Bazar Brothers (Pointe La Rue)
+
+  - canonical: Quincy FC
+    slug: quincy-seychelles
+    aliases:
+      - Quincy
+
+  - canonical: Real Maldives FC
+    slug: real-maldives
+    aliases:
+      - Real Maldives
+      - Real Maldives (Anse Etoile)
+
+  # Red Star FC and Foresters played each other. Red Star FC is a separate team from Red Star Defence Forces (merger).
+  - canonical: Red Star FC
+    slug: red-star-anse-aux-pins
+    aliases:
+      - Red Star
+      - Red Star FC (Anse-aux-Pins)
+
+  - canonical: Revengers FC
+    slug: revengers-praslin
+    aliases:
+      - Revengers
+      - Revengers FC (Praslin)
+
+  - canonical: Rivière Anglaise
+    slug: riviere-anglaise
+    aliases:
+      - Riviere Anglaise
+
+  - canonical: Rovers FC
+    slug: rovers-seychelles
+    aliases:
+      - Rovers
+
+  - canonical: Saint Francis FC
+    slug: saint-francis-baie-lazare
+    aliases:
+      - St Francis
+      - Saint Francis (Baie Lazare)
+
+  # St Louis FC and Sunshine SC merged in 2007 (Wikipedia). Saint Louis Suns United is a new team.
+  # The name St Louis is used for both clubs. It is here, because this club has more matches under it.
+  - canonical: Saint Louis Suns United FC
+    slug: saint-louis-suns-united
+    aliases:
+      - St Louis
+      - St Louis Suns
+      - St Louis Suns U.
+      - St Louis Suns United (Victoria)
+      - Saint Louis Suns United (Victoria)
+      - Saint Louis
+
+  # St Michel (to 2009), St Michel United (2010 to 2016), St Michel (from 2017)
+  - canonical: Saint Michel United FC
+    slug: saint-michel-united
+    aliases:
+      - St Michel
+      - St. Michel
+      - St.Michel
+      - St Michel United
+      - St Michel United FC (Anse-aux-Pins)
+      - Saint Michel United FC (Anse-aux-Pins)
+      - Saint Michel FC (Anse-aux-Pins)
+      - Saint Michel United
+
+  - canonical: Saint Roch United
+    slug: saint-roch-united
+    aliases:
+      - St Roch United
+      - Saint Roch United (Bel Ombre)
+
+  - canonical: Santos FC
+    slug: santos-baie-sainte-anne
+    aliases:
+      - Santos
+      - Santos FC (Baie Sainte Anne)
+
+  # Seychelles People's Defence Force FC (SPDF) merged with Red Star FC in 2017.
+  - canonical: "Seychelles People's Defence Force FC"
+    slug: spdf-seychelles
+    aliases:
+      - SPDF
+
+  # St Louis FC (to 2006) merged with Sunshine SC in 2007 to form Saint Louis Suns United.
+  - canonical: St Louis FC
+    slug: st-louis-victoria
+    aliases:
+      - St. Louis
+      - St.Louis
+      - St Louis FC (Victoria)
+
+  # Sunshine SC merged with St Louis FC in 2007. Saint Louis Suns United is a separate team in this file.
+  - canonical: Sunshine SC
+    slug: sunshine-victoria
+    aliases:
+      - Sunshine
+      - Sunshine SC (Victoria)
+
+  # Seychelles Marketing Board (to 2008), Super Magic Brothers (from 2009)
+  - canonical: Super Magic Brothers
+    slug: super-magic-brothers
+    aliases:
+      - SMB
+      - Seychelles Marketing Board
+      - Seychelles Marketing Board (Victoria)
+      - Super Magic Brothers (Victoria)
+
+  - canonical: Survivors
+    slug: survivors-praslin
+    aliases:
+      - Survivors (Praslin island)
+
+  - canonical: The Lions
+    slug: the-lions-cascade
+    aliases:
+      - The Lions (Cascade)
+
+  # Tigers and Western Tigers are two clubs.
+  - canonical: Tigers
+    slug: tigers-seychelles
+
+  - canonical: Victoria City
+    slug: victoria-city
+
+  - canonical: Western Tigers
+    slug: western-tigers

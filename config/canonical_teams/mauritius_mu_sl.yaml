@@ -1,0 +1,236 @@
+# config/canonical_teams/mauritius_mu_sl.yaml
+# Canonical team names for the Mauritian Super League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Arsenal Wanderers
+    slug: arsenal-wanderers
+    aliases:
+      - Arsenal W.
+
+  # AS Port-Louis 2000 was formed in 2000 by a merger of RBBS/St.Martin and Century Welfare.
+  - canonical: AS Port-Louis 2000
+    slug: as-port-louis-2000
+    aliases:
+      - ASPL 2000
+
+  - canonical: AS Quatre-Bornes
+    slug: as-quatre-bornes
+    aliases:
+      - AS Quatre Bornes
+      - Quatre Bornes
+      - Quatre-Bornes
+
+  - canonical: AS Rivière du Rempart
+    slug: as-riviere-du-rempart
+    aliases:
+      - AS R du Rempart
+      - AS R. du Rempart
+      - AS Riv-du-Rempart
+      - AS Riv.-du-Rempart
+      - AS Rivière-du-Rempart
+      - R. du Rempart
+      - Rivière du R.
+      - Rivière du Rempart
+
+  - canonical: AS Vacoas-Phoenix
+    slug: as-vacoas-phoenix
+    aliases:
+      - AS de Vacoas-Phoenix
+      - AS Vac-Ph.
+      - AS Vac-Phœnix
+      - AS Vacoas Phœnix
+      - AS Vacoas-Phœnix
+      - AS Vacoas/Phoenix
+      - ASV Phœnix
+      - ASVP
+      - Vacoas-Phoenix
+      - Vacoas/Phoenix
+
+  - canonical: Black River FC
+    slug: black-river-fc
+    aliases:
+      - Black River
+
+  - canonical: Cadets Club
+    slug: cadets-club-quatre-bornes
+    aliases:
+      - Cadets
+      - Cadets Club (Quatre Bornes)
+      - Cadets Club Trianon Quartre Bornes
+
+  - canonical: Cercle de Joachim SC
+    slug: cercle-de-joachim
+    aliases:
+      - Cercle de Joachim
+
+  - canonical: Chamarel SC
+    slug: chamarel
+    aliases:
+      - Chamarel
+
+  - canonical: Chebel Citizens SC
+    slug: chebel-citizens
+    aliases:
+      - Chebel Citizens
+
+  # Curepipe (2000), Curepipe Starlight (2002), CSSC (2007)
+  - canonical: Curepipe Starlight SC
+    slug: curepipe-starlight
+    aliases:
+      - Curepipe
+      - Curepipe Starlight
+      - Starlight
+      - Cpe Starlight
+      - CSSC
+
+  - canonical: Entente Boulet Rouge-Riche Mare Rovers
+    slug: entente-boulet-rouge-riche-mare
+    aliases:
+      - EBRRMR
+      - Ent. Boulet Rouge-Riche Mare
+
+  # Faucon (1997), Faucon Flacq (2002), Flacq (2000)
+  - canonical: Faucon Flacq SC
+    slug: faucon-flacq
+    aliases:
+      - Faucon
+      - Flacq
+      - Faucon Flacq
+      - Faucon Flacq S
+      - Faucon Flacq SC (Curepipe)
+      - Faucon Flacq United
+
+  # Fire Brigade SC merged into Pamplemousses SC in 2001.
+  # Fire Brigade SC and US Beau-Bassin/Rose Hill are two clubs.
+  - canonical: Fire Brigade SC
+    slug: fire-brigade-rose-hill
+    aliases:
+      - Fire Brigade
+      - Fire Brigade SC (Beau Bassin-Rose Hill)
+      - Fire Brigade Rose Hill
+
+  - canonical: Grand Port United Mahébourg
+    slug: grand-port-united
+    aliases:
+      - Grand Port
+      - Grand Port U.
+      - Grand Port United
+      - Grand Port Utd
+      - Grand Port Utd.
+      - Grand-Port
+      - Grand-Port United
+
+  - canonical: Grande Rivière Sud Est Wanderers SC
+    slug: grse-wanderers
+    aliases:
+      - GRSE Wanderers
+
+  # La Cure Sylvester and La Cure Waves are two clubs.
+  - canonical: La Cure Sylvester SC
+    slug: la-cure-sylvester
+    aliases:
+      - La Cure Sylvester
+
+  - canonical: La Cure Waves SC
+    slug: la-cure-waves
+    aliases:
+      - La Cure Waves
+
+  - canonical: Maurice Espoir
+    slug: maurice-espoir
+    aliases:
+      - Maurice Espoir (Moka?)
+
+  # Sunrise Flacq United (to 1999), Olympique de Moka (from 2000)
+  # RSSSF: the club moved from Flacq to Moka in 2000 and took the new name.
+  - canonical: Olympique de Moka
+    slug: olympique-de-moka
+    aliases:
+      - Moka
+      - Olympique Moka
+      - OM
+      - Sunrise
+      - Sunrise FU
+      - Sunrise Flacq United
+      - Sunrise Flacq United (Flacq)
+      - Sunrise SC Flacq United
+
+  - canonical: Pamplemousses SC
+    slug: pamplemousses
+    aliases:
+      - Pamplemousses
+      - Pamplemousses S.C
+
+  - canonical: Petite Rivière Noire FC
+    slug: petite-riviere-noire
+    aliases:
+      - Petite Rivière Noire
+      - Petite Rivière Noire SC
+      - Petite Rivière-Noire FC
+      - P.R. Noire
+
+  - canonical: Pointe-aux-Sables Mates
+    slug: pointe-aux-sables-mates
+    aliases:
+      - PAS Mates
+      - Pointe-aux-Sables Mates SC
+
+  - canonical: Police Club
+    slug: police-club-port-louis
+    aliases:
+      - Police
+      - Police Club (Port Louis)
+      - Police FC Port Louis
+
+  # Roche Bois Boy Scouts and St Martin United merged. This club merged with Century Welfare in 2000 to form AS Port-Louis 2000.
+  - canonical: RBBS/St.Martin
+    slug: rbbs-st-martin
+    aliases:
+      - RBBS/St.Martin (Roche Bois)
+
+  - canonical: Roche-Bois Bolton City
+    slug: bolton-city
+    aliases:
+      - Bolton City
+      - Bolton City (Roche-Bois)
+
+  - canonical: Savanne SC
+    slug: savanne
+    aliases:
+      - Savanne
+
+  - canonical: Scouts Club
+    slug: scouts-club-port-louis
+    aliases:
+      - Scouts Club (Port Louis)
+      - Scouts Club Port Louis
+
+  - canonical: Sodnac Quatre-Bornes United
+    slug: sodnac-quatre-bornes-united
+    aliases:
+      - Sodnac
+      - Sodnac (Quatre-Bornes)
+      - Sodnac Q.-Bornes
+      - Sodnac Q.B. Utd
+      - Sodnac QB United
+      - Sodnac QB Utd
+      - Sodnac QB. Utd
+      - Sodnac Quatre-Bornes
+      - Sodnac Quatre-Bornes Utd
+
+  - canonical: US Beau-Bassin/Rose Hill
+    slug: us-beau-bassin-rose-hill
+    aliases:
+      - US BB-RH
+      - US BBRH
+      - US Beau Bassin
+      - US Beau Bassin - Rose Hill
+      - USBB/RH
+      - USBBRH
+
+  - canonical: "Étoile de l'Ouest"
+    slug: etoile-de-louest-bambous
+    aliases:
+      - "Etoile de l'Ouest"
+      - "Étoile de l'Ouest (Bambous)"
