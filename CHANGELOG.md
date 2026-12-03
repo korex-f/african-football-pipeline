@@ -2,6 +2,26 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: The national leagues of 44 more African countries
+
+**What happened:** `config/leagues.yaml` has 44 more national leagues (48 in total): each African country with 1,000 matches or more in the RSSSF survey. `rsssf_section` can be a list of headings. A Soccerway run of a league without a Soccerway page stops in discovery. Decision 32.
+
+**Why it was necessary:** The project writes canonical teams for each of these leagues. `db/teams.py` reads the file of a league only if the league is in `leagues.yaml`.
+
+**How the project did it:**
+
+- The RSSSF list of champions and its headings come from the survey (`data/survey/rsssf_africa_report.md`, section 4).
+- The Soccerway slugs come from the country pages of Soccerway. Six leagues have no Soccerway page (`slug: ""`).
+- `select_section()` accepts a tuple of headings, for leagues that are in more than one list of a page that also has other lists (Malawi, Namibia, Sierra Leone, Somalia, South Africa, Tanzania).
+- `test_real_config_has_valid_timezones` accepts the `Indian/` and `Atlantic/` zones of the island countries.
+
+**Verification:**
+
+1. 585 tests pass, with the database tests. New tests: a YAML list of headings loads as a tuple; a tuple of headings gives the entries of each list; an empty tuple gives all entries; a Soccerway discovery without a slug stops.
+2. `discover_seasons()` on the live index of each new league gives the number of seasons of the survey, less the season without a champion. Congo, South Africa and Somalia were different because the index parser changed after the survey; South Africa and Somalia now have their correct headings.
+
+**Trade-offs:** No Soccerway run was done for the new leagues. `rsssf_league` is not set: the survey found some pages where `choose_league()` chooses the wrong competition, and a later fix can set it.
+
 ## December 2026: The canonical teams of the Ghana Premier League
 
 **What happened:** A new file, `config/canonical_teams/ghana_gh_pl.yaml`, has 68 teams of the Ghana Premier League with their aliases. The 65 RSSSF seasons of Ghana are in the pipeline database. Each name of the Ghana matches has a team.
