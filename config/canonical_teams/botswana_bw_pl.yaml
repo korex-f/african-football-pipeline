@@ -1,0 +1,334 @@
+# config/canonical_teams/botswana_bw_pl.yaml
+# Canonical team names for the Botswana Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Black Forest
+    slug: black-forest-mmankgodi
+    aliases:
+      - Black Forest (Mmankgodi)
+
+  - canonical: Black Lions
+    slug: black-lions-gaborone
+    aliases:
+      - Black Lions (Gaborone)
+
+  - canonical: Black Peril
+    slug: black-peril-tlokweng
+    aliases:
+      - Black Peril (Tlokweng)
+
+  - canonical: Boteti Young Fighters
+    slug: boteti-young-fighters
+    aliases:
+      - Boteti Young Fighters (Orapa)
+      - Young Fighters
+
+  - canonical: Botswana Defence Force XI
+    slug: bdf-xi
+    aliases:
+      - BDF
+      - BDF XI
+      - Botswana Defence Force XI (Mogoditshane)
+
+  - canonical: Botswana Meat Commission
+    slug: bmc-lobatse
+    aliases:
+      - BMC
+      - Botswana Meat Commission (Lobatse)
+
+  - canonical: BR Highlanders
+    slug: br-highlanders
+    aliases:
+      - BR Highlanders (Mahalapye)
+      - MR Highlanders
+      - MR Highlanders (Mahalapye)
+
+  - canonical: Calendar Stars
+    slug: calendar-stars
+    aliases:
+      - Calendar Stars (Francistown)
+
+  - canonical: Centre Chiefs
+    slug: centre-chiefs
+    aliases:
+      - Center Chiefs
+      - Centre Chiefs (Mochudi)
+      - Chiefs
+      - Mochudi Centre Chiefs
+      - Pitse Centre Chiefs
+
+  - canonical: Chadibe FC
+    slug: chadibe
+    aliases:
+      - Chadibe
+
+  # Jwaneng Comets is separate from Jwaneng Galaxy, formed by a merger in 2014/2015.
+  - canonical: Comets FC
+    slug: jwaneng-comets
+    aliases:
+      - Comets
+      - Comets FC (Jwaneng)
+      - Jwaneng Comets
+      - Jwaneng Comets (Jwaneng)
+
+  - canonical: Cosmos Blizzards
+    slug: cosmos-blizzards
+    aliases:
+      - Cosmos Blizz.
+
+  - canonical: ECCO City Greens
+    slug: ecco-city-greens
+    aliases:
+      - ECCO City
+      - ECCO City Gr.
+      - ECCO City Green (Francistown)
+      - ECCO City (Francistown)
+      - ECCO City Greens (Francistown)
+
+  - canonical: Eleven Angels
+    slug: eleven-angels
+    aliases:
+      - Eleven Angels (Francistown)
+
+  - canonical: Enesia
+    slug: enesia
+    aliases:
+      - Enesia
+
+  # Lobtrans Gunners was the sponsor name from mid-2008; keep the slug with more matches.
+  - canonical: Extension Gunners
+    slug: extension-gunners
+    aliases:
+      - Extension Gunners (Lobatse)
+      - Gunners
+      - Lobatse Gunners
+      - Lobtrans Gunners
+      - Lobtrans Gunners (Lobatse)
+
+  - canonical: Gaborone United
+    slug: gaborone-united
+    aliases:
+      - Gaborone United (Gaborone)
+      - Gaborone U.
+      - Gaborone Utd.
+      - GU
+
+  - canonical: Gilport Lions
+    slug: gilport-lions
+    aliases:
+      - Gilport Lions (Lobatse)
+
+  - canonical: Great North Tigers
+    slug: great-north-tigers
+    aliases:
+      - Great North Tigers (Francistown)
+
+  - canonical: Green Lovers
+    slug: green-lovers
+    aliases:
+      - Green Lovers (Serowe)
+
+  - canonical: Holy Ghost FC
+    slug: holy-ghost-gaborone
+    aliases:
+      - Holy Ghost
+      - Holy Ghost FC (Gaborone)
+
+  # Jwaneng Galaxy formed by a merger in 2014/2015; it is separate from Jwaneng Comets.
+  - canonical: Jwaneng Galaxy
+    slug: jwaneng-galaxy
+    aliases:
+      - Jwaneng Galaxy (Jwaneng)
+
+  - canonical: Killer Giants
+    slug: killer-giants
+    aliases:
+      - Killer Giants (Ramotswa)
+
+  - canonical: Letlapeng FC
+    slug: letlapeng
+    aliases:
+      - Letlapeng
+      - Letlapeng (Ramotswa)
+      - Letlapeng FC (Ramotswa)
+
+  - canonical: Mahalapye Hotspurs United
+    slug: mahalapye-hotspurs
+    aliases:
+      - Mahalapye Hotspurs
+      - Mahalapye Hotspurs United (Mahalapye)
+
+  - canonical: Masitaoka FC
+    slug: masitaoka
+    aliases:
+      - Masitaoka
+      - Masitaoka FC (Molepolole)
+
+  - canonical: Matebele FC
+    slug: matebele
+    aliases:
+      - Matebele
+      - Matebele FC (Matebeleng)
+
+  - canonical: Miscellaneous
+    slug: miscellaneous-serowe
+    aliases:
+      - Miscellaneous (Serowe)
+
+  - canonical: Mogoditshane Fighters
+    slug: mogoditshane-fighters
+    aliases:
+      - Fighters
+      - Mogoditshane Fighters ´
+      - Mogoditshane Fighters (Gaborone)
+      - Mogoditshane Fighters (Mogoditshane)
+
+  - canonical: Molepolole City Stars
+    slug: molepolole-city-stars
+    aliases:
+      - Molepolole City Stars (Molepolole)
+
+  - canonical: Morupule Wanderers
+    slug: morupule-wanderers
+    aliases:
+      - Morupule Wanderers (Palapye)
+
+  # Played Satmos in 2006; a separate club
+  - canonical: Mosquito
+    slug: mosquito-selebi-phikwe
+    aliases:
+      - Mosquito (Selebi Phikwe)
+
+  - canonical: Motlakase Power Dynamos
+    slug: motlakase-power-dynamos
+    aliases:
+      - Motlakase
+      - Motlakase (Palapye)
+      - Motlakase Power Dynamos (Palapye)
+
+  - canonical: Naughty Boys
+    slug: naughty-boys-tlokweng
+    aliases:
+      - Naughty Boys (Tlokweng)
+
+  - canonical: Nico United
+    slug: nico-united
+    aliases:
+      - Nico
+      - Nico U.
+      - Nico United (Selebi Phikwe)
+
+  - canonical: Notwane FC
+    slug: notwane
+    aliases:
+      - Notwane
+      - Notwane (Gaborone)
+      - Notwane FC (Gaborone)
+
+  # Orapa United formed in 2012 by a merger of five clubs; Orapa Wanderers is separate.
+  - canonical: Orapa United
+    slug: orapa-united
+    aliases:
+      - Orapa United (Orapa)
+
+  # Orapa Wanderers is separate from Orapa United.
+  - canonical: Orapa Wanderers
+    slug: orapa-wanderers
+    aliases:
+      - Orapa
+      - Orapa W.
+      - Wanderers
+
+  - canonical: Police XI
+    slug: police-xi-otse
+    aliases:
+      - Police
+      - Police XI (Gaborone)
+      - Police XI (Otse)
+
+  - canonical: Prisons XI
+    slug: prisons-xi-gaborone
+    aliases:
+      - Prisons
+      - Prisons (Gaborone)
+      - Prisons XI (Gaborone)
+
+  - canonical: Sankoyo Bush Bucks
+    slug: sankoyo-bush-bucks
+    aliases:
+      - Sankoyo Bush Bucks (Maun)
+
+  - canonical: Santa Green FC
+    slug: santa-green
+    aliases:
+      - Santa Green
+      - Santa Green FC (Mahalapye)
+
+  - canonical: Satmos
+    slug: satmos
+    aliases:
+      - FC Satmos
+      - FC Satmos (Selebi Phikwe)
+      - FC Satmos (Selibe Phikwe)
+      - Satmos (Selebi Phikwe)
+
+  - canonical: Security Systems XI
+    slug: security-systems-otse
+    aliases:
+      - Security Systems
+      - Security Systems (Otse)
+      - Security Systems XI (Otse)
+
+  - canonical: Sharps Shooting Stars
+    slug: sharps-shooting-stars
+    aliases:
+      - Sharps Shooting Stars (Gaborone)
+
+  - canonical: Sua Flamingoes
+    slug: sua-flamingoes
+    aliases:
+      - Sua Flamingoes (Sowa)
+
+  - canonical: TAFIC
+    slug: tafic-francistown
+    aliases:
+      - Tafic GF (Francistown)
+      - TAFIC (Francistown)
+      - TAFIC FC (Francistown)
+
+  - canonical: TASC
+    slug: tasc-francistown
+    aliases:
+      - TASC (Francistown)
+
+  - canonical: Tonota
+    slug: tonota
+    aliases:
+      - Tonota
+
+  - canonical: Township Rollers
+    slug: township-rollers
+    aliases:
+      - Rollers
+      - Township Rollers (Gaborone)
+
+  # Uniao Flamengo Santos (2008), Union Flamengo Santos (2025)
+  - canonical: Uniao Flamengo Santos
+    slug: uniao-flamengo-santos
+    aliases:
+      - Santos
+      - Uniao Flamengo Santos (Gaborone)
+      - Uniao Flamingo Santos
+      - Union Flamengo Santos
+      - Union Flamengo Santos (Gabane)
+
+  - canonical: VTM FC
+    slug: vtm
+    aliases:
+      - VTM
+
+  - canonical: Wonder Sporting
+    slug: wonder-sporting
+    aliases:
+      - Wonder Sporting
