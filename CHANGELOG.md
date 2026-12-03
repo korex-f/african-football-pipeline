@@ -2,6 +2,26 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Canonical teams in the database (roadmap step 5, part 1)
+
+**What happened:** Migration 003 adds the tables `teams` and `team_aliases`, and the team ids of each match. `db/teams.py` writes the files of `config/canonical_teams/` to the database and gives a review list of the names without a team. The loader gives each match its team ids, and the coverage counts teams by their id.
+
+**Why it was necessary:** The coverage counted each name of a source as a team. RSSSF writes one club in different forms, thus NPFL 1998 had 31 "teams". The comparison of two sources (step 5, part 3) needs one id for one club.
+
+**How the project did it** ([decision 31](docs/decisions/0031-canonical-teams-in-the-database.md)):
+
+- The user chose the database, exact aliases only, and one id for each club in all leagues.
+- The key of a name is a generated column: one rule for the aliases and the matches ([db README](src/african_football/db/README.md) section 17).
+- `sync_teams()` refuses a slug with two canonical names and an alias of two teams, and then writes nothing (section 18).
+- The scraper writes the file of its league before each run.
+
+**Verification:**
+
+1. **The NPFL database:** 48 teams; 43 of 122 names have a team (73 % of the names in the matches). The review list gives the other 79, with suggestions. Three suggestions are wrong clubs (`Jigawa` → Giwa, `Jasper United` → Kwara United, `Udoji United` → Doma United): an automatic match would have put them in the database.
+2. 18 new tests (8 without the database, 10 with it). 10 deliberate breaks, each caught; the break "a canonical name is not an alias" needed a new test.
+
+**Trade-offs:** A name without an alias has no team until a person adds it. The exported files still use `TeamNormalizer`, with similar names.
+
 ## December 2026: A match without a final score is not missing data
 
 **What happened:** `FootballScraper.validate_data()` checks the `SourceMatch` records of the season, not the export dictionaries. It does not report a missing score for a match that was postponed, cancelled or abandoned.
