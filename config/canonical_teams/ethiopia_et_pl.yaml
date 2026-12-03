@@ -1,0 +1,272 @@
+# config/canonical_teams/ethiopia_et_pl.yaml
+# Canonical team names for the Ethiopian Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Adama City
+    slug: adama-city
+    aliases:
+      - Adama
+      - Adama C.
+      - Adama City (Oromiya)
+      - Adama City (Adama)
+  - canonical: Addis Ababa City
+    slug: addis-ababa-city
+    aliases:
+      - Addis Abeba City
+  - canonical: Addis Abeba Police
+    slug: addis-ababa-police
+  - canonical: Air Force
+    slug: air-force-ethiopia
+  - canonical: Amhara Development Association
+    slug: amhara-development-association
+  # Owner decision: the textile team became the city club. They are one club.
+  - canonical: Arba Minch City
+    slug: arba-minch-city
+    aliases:
+      - Arba Minch
+      - Arba Minch T.
+      - Arba Minch Textile
+      - Arba Minch Textile (S. People)
+  - canonical: Army (Addis Abeba)
+    slug: army-addis-ababa
+  - canonical: Awassa City
+    slug: awassa-city
+    aliases:
+      - Awassa
+      - Awassa C.
+      - Awassa City (S. People)
+      - Awassa City (Awassa)
+  - canonical: Baher Dar Univ.
+    slug: bahir-dar-university
+  - canonical: Bahir Dar City
+    slug: bahir-dar-city
+  - canonical: Berhanena Selam
+    slug: berhanena-selam
+  - canonical: BMME
+    slug: bmme-ethiopia
+  # Banks (1982), CBE SA (2010)
+  - canonical: Commercial Bank of Ethiopia
+    slug: commercial-bank-of-ethiopia
+    aliases:
+      - Banks
+      - Banks FC
+      - Bank
+      - Banks (Addis Abeba)
+      - Banks SC (Addis Abeba)
+      - CBE
+      - CBE SA
+      - CBE SA (Addis Abeba)
+      - Commercial Banks of Ethiopia
+  - canonical: Dashen Beer
+    slug: dashen-beer
+  - canonical: Dedebit
+    slug: dedebit
+    aliases:
+      - Dedebit (Addis Abeba)
+  - canonical: Defence
+    slug: defence-addis-ababa
+    aliases:
+      - Defence (Addis Abeba)
+  - canonical: Dire Dawa City
+    slug: dire-dawa-city
+    aliases:
+      - Dire Dawa City (Dire Dawa)
+  - canonical: Dire Dawa Railway
+    slug: dire-dawa-railway
+    aliases:
+      - DD Railway
+      - Dire Dawa Railways
+  - canonical: Dire Dawa Textiles
+    slug: dire-dawa-textiles
+    aliases:
+      - DD Textiles
+  - canonical: EELPA
+    slug: eelpa
+    aliases:
+      - EELPA (Addis Abeba)
+  - canonical: EEPCO
+    slug: eepco
+    aliases:
+      - EEPCO (Addis Abeba)
+  - canonical: Ethiopia Medhin
+    slug: ethiopia-medhin
+    aliases:
+      - Ethiopia Medhin FC
+      - Medhin (Addis Abeba)
+  # Bunna Gebeya (1988), Ethiopian Bunna (1997), Ethiopian Coffee
+  - canonical: Ethiopian Coffee
+    slug: ethiopian-coffee
+    aliases:
+      - Coffee
+      - Coffee (Addis Abeba)
+      - Eth. Coffee
+      - Ethiopian Bunna
+      - Ethiopian Bunna (Coffee)
+      - Ethiopian Bunna (Addis Abeba)
+      - Bunna Gebeya ("Coffee")
+      - Ethiopian Coffee (Addis Abeba)
+  - canonical: Ethiopian Water Works
+    slug: ethiopian-water-works
+    aliases:
+      - Eth. Water Works
+  - canonical: Fasil City
+    slug: fasil-city
+  - canonical: Finchaa Sugar
+    slug: finchaa-sugar
+  - canonical: Fortitudo
+    slug: fortitudo-ethiopia
+  - canonical: Gamo Chencha
+    slug: gamo-chencha
+  - canonical: Guna Trading
+    slug: guna-trading
+    aliases:
+      - Guna
+      - Guna T.
+      - Guna Tigray
+      - Guna Trading FC (Mekele)
+      - Guna Trading FC (Tigray)
+      - Guna Trading (Tigray)
+  - canonical: Hadiya Hossana
+    slug: hadiya-hossana
+    aliases:
+      - Hosana
+      - Hadiya Hosana (Hosana)
+  - canonical: Halaba City
+    slug: halaba-city
+  - canonical: Hamassien (Eritrea)
+    slug: hamassien-eritrea
+  - canonical: Hambericho Durame
+    slug: hambericho-durame
+    aliases:
+      - Hambericho D.
+  - canonical: Harar Beer
+    slug: harar-beer
+    aliases:
+      - Harar Beer Bottling FC (Harar)
+      - Harar Beer Bottling FC (Harari)
+  - canonical: Harar City
+    slug: harar-city
+    aliases:
+      - Harrar
+      - Harrar City (Harari)
+  - canonical: Insurance
+    slug: insurance-addis-ababa
+    aliases:
+      - Insurance (Addis Abeba)
+  - canonical: Jimma Aba Coffee
+    slug: jimma-aba-coffee
+  - canonical: Jimma Aba Jifar
+    slug: jimma-aba-jifar
+  - canonical: Kolfe Keranio
+    slug: kolfe-keranio
+  - canonical: Kombolcha Textiles
+    slug: kombolcha-textiles
+    aliases:
+      - K Textile
+      - Kombolcha Textile (Amhara)
+      - Kombolcha Textiles (Dessie)
+  - canonical: Legetafo Legedadi
+    slug: legetafo-legedadi
+  - canonical: Mebrat Hail
+    slug: mebrat-hail
+    aliases:
+      - Mebrat Hail (Addis Abeba)
+  - canonical: Mekelle 70 Enderta
+    slug: mekelle-70-enderta
+    aliases:
+      - Mekelle 70
+  - canonical: Meta Abo Brewery
+    slug: meta-abo-brewery
+    aliases:
+      - Meta Abo Brewery (Sebeta)
+  - canonical: Metehara Sugar
+    slug: metehara-sugar
+    aliases:
+      - Metahara Sugar
+      - Metehara Sugar (Metehara)
+      - Metehara Sugar (Oromiya)
+  - canonical: Mider Tor ("Armed Force")
+    slug: mider-tor
+  - canonical: Midre Genet Shire
+    slug: midre-genet-shire
+  - canonical: Muger Cement
+    slug: muger-cement
+    aliases:
+      - Muger
+      - Muger C.
+      - Muger Cements
+      - Mugher Cement
+      - Muger Cement (Ambo)
+      - Muger Cement (Oromiya)
+      - Muger Cements (Nazareth)
+      - Muger Cements (Oromiya)
+  - canonical: Negele Arsii
+    slug: negele-arsii
+  - canonical: Nyala
+    slug: nyala-addis-ababa
+    aliases:
+      - Nyala (Addis Abeba)
+  - canonical: Omedla
+    slug: omedla
+  - canonical: Saint George
+    slug: saint-george
+    aliases:
+      - St George
+      - St. George
+      - St.George
+      - St. George FA (Addis Abeba)
+      - St. George SA (Addis Abeba)
+      - Saint George SA (Addis Abeba)
+  - canonical: Sebeta City
+    slug: sebeta-city
+    aliases:
+      - Sebeta City (Sebeta)
+  - canonical: Shashemene City
+    slug: shashemene-city
+  - canonical: Sheger City
+    slug: sheger-city
+  - canonical: Sidama Coffee
+    slug: sidama-coffee
+    aliases:
+      - Sidama Coffee (Awassa)
+  - canonical: Southern Police
+    slug: southern-police-awassa
+    aliases:
+      - Southern Police (Awassa)
+  - canonical: Suhul Shire
+    slug: suhul-shire
+  - canonical: Tikur Abay
+    slug: tikur-abay
+  - canonical: Trans Ethiopia
+    slug: trans-ethiopia
+    aliases:
+      - Trans
+      - Trans E.
+      - Trans Eth.
+      - Trans Ethiopia (Mekelle)
+      - Trans Ethiopia (Tigray)
+  - canonical: Welayta Dicha
+    slug: welayta-dicha
+    aliases:
+      - Wolayta Dicha
+  - canonical: Welwalo Adigrat University
+    slug: welwalo-adigrat-university
+    aliases:
+      - Welwalo A. Univ.
+  - canonical: Wolayta Toussa
+    slug: wolayta-toussa
+  - canonical: Woldia SC
+    slug: woldia
+    aliases:
+      - Woldia
+      - Woldya City
+  - canonical: Wolkite City
+    slug: wolkite-city
+  - canonical: Wonji Sugar
+    slug: wonji-sugar
+    aliases:
+      - Wonji
+      - Wonji S
+      - Wonji S.
+      - Wonji Sugar (Oromiya)

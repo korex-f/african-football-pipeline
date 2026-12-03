@@ -1,0 +1,216 @@
+# config/canonical_teams/somalia_so_nl.yaml
+# Canonical team names for the Somalia National League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: 4° Battaglione Motoblindato
+    slug: battaglione-motoblindato-mogadiscio
+    aliases:
+      - 4° Batt. Motoblindato
+  - canonical: AC Esercito
+    slug: ac-esercito-mogadiscio
+    aliases:
+      - Esercito
+  - canonical: Alba
+    slug: alba-mogadishu
+  - canonical: Antonio Cecchi
+    slug: antonio-cecchi-mogadiscio
+    aliases:
+      - AC Antonio Cecchi
+  - canonical: Armot
+    slug: armot-mogadiscio
+  - canonical: AS Juventus
+    slug: as-juventus-mogadiscio
+  # Owner decision: AC Mogadiscio was renamed AS Mogadiscio in 1952.
+  - canonical: AS Mogadiscio
+    slug: as-mogadiscio
+    aliases:
+      - AC Mogadiscio
+  - canonical: Autoparco
+    slug: autoparco-mogadiscio
+    aliases:
+      - Autoparco Civile
+      - ASIS Autoparco
+  - canonical: Aviazione
+    slug: aviazione-mogadiscio
+  # Owner decision: Benaadir Dhaxe and Bariga Dhexe stay separate.
+  - canonical: Bariga Dhexe
+    slug: bariga-dhexe
+    aliases:
+      - Barige Dhexe FC
+  - canonical: Batroolka FC
+    slug: batroolka-fc
+    aliases:
+      - Batroolka
+  - canonical: Benaadir Dhaxe
+    slug: benaadir-dhaxe
+  - canonical: Carabinieri
+    slug: carabinieri-mogadiscio
+  - canonical: Centro Sportivo
+    slug: centro-sportivo-mogadiscio
+  - canonical: Croce del Sud
+    slug: croce-del-sud-mogadiscio
+    aliases:
+      - AS Croce del Sud
+  - canonical: Dekedda SC
+    slug: dekedda-sc
+    aliases:
+      - Dekedda
+      - Dekedaha
+      - Dekadaha
+  - canonical: El Gab
+    slug: el-gab-mogadiscio
+    aliases:
+      - AC El Gab
+      - AS El Gab
+  - canonical: Elman FC
+    slug: elman-fc
+    aliases:
+      - Elman
+  - canonical: Feynuus
+    slug: feynuus
+  - canonical: Fortitudo
+    slug: fortitudo-mogadiscio
+    aliases:
+      - AS Fortitudo
+  - canonical: Gaadiidka FC
+    slug: gaadiidka-fc
+    aliases:
+      - Gaadiidka
+  - canonical: Gantaalaha Afgooye
+    slug: gantaalaha-afgooye
+  - canonical: Gasko
+    slug: gasko-mogadishu
+    aliases:
+      - Gasco
+  - canonical: Geeska Afrika
+    slug: geeska-afrika
+  - canonical: Heegan FC
+    slug: heegan-fc
+    aliases:
+      - Heegan
+  - canonical: Horseed SC
+    slug: horseed-sc
+    aliases:
+      - Horseed
+  - canonical: Jazeera SC
+    slug: jazeera-sc-mogadishu
+    aliases:
+      - Jazeera
+  # Owner decision: Jeenyo is the Somali name of Genio (founded 1948). Genio,
+  # Genio Officina and Jeenyo are one club.
+  # Lavori Pubblici (LLPP) (1948), LLPP Jeenyo (2012), Jeenyo United (2014), Jeenyo FC (2016)
+  - canonical: Jeenyo FC
+    slug: jeenyo
+    aliases:
+      - Jeenyo
+      - AC Genio
+      - Genio
+      - Genio Officina
+      - LLPP
+      - LLPP Jeenyo
+      - Jeenyo United
+  - canonical: Jubba FC
+    slug: jubba-fc-somalia
+    aliases:
+      - Jubba
+  - canonical: Kesco
+    slug: kesco-mogadishu
+  - canonical: KIGS SC
+    slug: kigs-sc
+    aliases:
+      - KIGS
+  - canonical: Madbacada FC
+    slug: madbacada-fc
+    aliases:
+      - Madbacada
+      - Madbacadda
+      - Madbacadda FC
+  - canonical: Marina
+    slug: marina-mogadiscio
+  - canonical: Midnimo FC
+    slug: midnimo-fc
+    aliases:
+      - Midnimo
+  - canonical: Mogadishu United
+    slug: mogadishu-united
+  # Owner decision: Banaadir Telecom was renamed Mogadishu City Club in 2019.
+  # Banaadir Telecom and Muqdisho City Club are one club.
+  # Banaadir Sports Club (2012), Mogadishu City Club (2019), Muqdisho City Club
+  - canonical: Muqdisho City Club
+    slug: muqdisho-city-club
+    aliases:
+      - Muqdisho City
+      - Mogadishu City
+      - Mogadishu City Club
+      - Banaadir Sports Club
+      - Banaadir
+      - Banaadir SC
+      - Banaadir Telecom
+      - Benaadir Telecom
+  # Badbaado, renamed Muqdisho FC (owner research, 2026-12-03)
+  # Muqdisho FC is a separate club from Muqdisho City Club.
+  - canonical: Muqdisho FC
+    slug: badbaado-fc
+    aliases:
+      - Badbaado FC
+      - Badbaado
+      - FC Badbaado
+  - canonical: Polizia
+    slug: polizia-mogadiscio
+    aliases:
+      - SC Polizia
+      - AS Corpo Polizia
+  - canonical: Ports FC
+    slug: ports-fc-mogadishu
+    aliases:
+      - Ports
+  - canonical: Quartier Generale
+    slug: quartier-generale-mogadiscio
+  - canonical: Raadsan SC
+    slug: raadsan-sc
+    aliases:
+      - Raadsan
+  - canonical: Rajo FC
+    slug: rajo-fc
+    aliases:
+      - Rajo
+  - canonical: Sahafi FC
+    slug: sahafi-fc
+    aliases:
+      - Sahafi
+      - Sahafi Hotel
+  - canonical: Sanità
+    slug: sanita-mogadiscio
+    aliases:
+      - AS Sanità
+  - canonical: Savaana
+    slug: savaana
+    aliases:
+      - Savana
+  - canonical: Scuraran
+    slug: scuraran-mogadiscio
+    aliases:
+      - AC Scuraran
+  - canonical: Sicurezza
+    slug: sicurezza-mogadiscio
+    aliases:
+      - SC Corpo Sicurezza
+  - canonical: Signjet
+    slug: signjet
+  - canonical: Sinclair
+    slug: sinclair-mogadiscio
+  - canonical: SITT
+    slug: sitt-mogadishu
+    aliases:
+      - SITT Daallo
+  - canonical: SomaliFruit
+    slug: somalifruit
+  - canonical: Super Shell
+    slug: super-shell-mogadishu
+  - canonical: Uardiglei
+    slug: uardiglei-mogadiscio
+  - canonical: Waxool FC
+    slug: waxool-fc
+    aliases:
+      - Waxool

@@ -1,0 +1,410 @@
+# config/canonical_teams/zanzibar_znz_pl.yaml
+# Canonical team names for the Zanzibar Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: 977 KJ
+    slug: 977-kj-arusha
+    aliases:
+      - 977 KJ Arusha
+      - 977KJ Meru Warriors
+      - Meru Warriors
+      - Meru W.
+  - canonical: African Stars
+    slug: african-stars-zanzibar
+  - canonical: Al-Jazira
+    slug: al-jazira-zanzibar
+  - canonical: Arusha FC
+    slug: arusha-fc
+    aliases:
+      - AFC
+  - canonical: Bandari
+    slug: bandari-tanzania
+  - canonical: Beach Boys
+    slug: beach-boys-zanzibar
+  - canonical: Biashara Mwanza
+    slug: biashara-mwanza
+    aliases:
+      - Biashara
+  - canonical: Black Sailors
+    slug: black-sailors
+    aliases:
+      - Black Sailor
+      - Black Sailor FC
+      - Black Sailors FC
+  - canonical: CDA
+    slug: cda-dodoma
+    aliases:
+      - CDA Dodoma
+  - canonical: Chipukizi
+    slug: chipukizi
+    aliases:
+      - Chipikuzi
+      - Chipukizi SC
+  - canonical: Chuoni
+    slug: chuoni
+    aliases:
+      - Chuoni FC
+      - Chuoni FT
+  - canonical: Chwaka Stars
+    slug: chwaka-stars
+    aliases:
+      - Chwanga Stars
+      - Chwaka Stars FC
+  - canonical: Coastal Union
+    slug: coastal-union
+    aliases:
+      - Coastal U.
+      - coast Coastal Union
+      - Coastal Union FC
+  - canonical: Danger Boys
+    slug: danger-boys
+  - canonical: Dogomoro
+    slug: dogomoro
+  - canonical: Dulla Boys
+    slug: dulla-boys
+  - canonical: Duma
+    slug: duma-zanzibar
+  - canonical: FSC
+    slug: fsc-zanzibar
+  - canonical: Fufuni
+    slug: fufuni
+    aliases:
+      - Fufuni FC
+  - canonical: Hard Rock
+    slug: hard-rock-zanzibar
+    aliases:
+      - Hard Rock SC
+  - canonical: Inter Zanzibar
+    slug: inter-zanzibar
+  - canonical: Jamhuri
+    slug: jamhuri-zanzibar
+    aliases:
+      - Jamhuri SC
+  - canonical: Jamhuri or JKU
+    slug: jamhuri-or-jku
+  - canonical: Jang'ombe Boys
+    slug: jangombe-boys
+    aliases:
+      - Jang'ombe Boys FC
+  # JKT Kabambe, Ruvu JKT (2002), Ruvu Stars (2003), JKT Ruvu (2005), JKT Ruvu Stars, JKT Tanzania (2017)
+  - canonical: JKT Tanzania
+    slug: jkt-tanzania
+    aliases:
+      - JKT Tanzania FC
+      - Ruvu JKT
+      - Ruvu Stars
+      - JKT Ruvu
+      - JKT Ruvu (Ruvu S?)
+      - JKT Ruvu Stars
+  - canonical: JKU
+    slug: jku
+    aliases:
+      - JKU SC
+      - JKU SCZ
+  - canonical: Junguni United
+    slug: junguni-united
+    aliases:
+      - Junguni United FC
+  - canonical: Kagera Stars
+    slug: kagera-stars
+  # 82 Rangers (2001), Kahama 82 Rangers (2003), Kahama United (2004)
+  - canonical: Kahama United
+    slug: kahama-united
+    aliases:
+      - 82 KJ
+      - 82 Rangers
+      - Kahama
+      - Kahama Rangers
+      - Kahama 82 Rangers
+      - Kahama U.
+      - Kahama U. (Kagera?)
+  - canonical: Kajumulo
+    slug: kajumulo
+  - canonical: Kariakoo
+    slug: kariakoo
+  - canonical: Karume Rangers
+    slug: karume-rangers
+    aliases:
+      - 44 KJ
+      - 44KJ
+      - 44KJ Karume Rangers
+  - canonical: Kijichi
+    slug: kijichi
+    aliases:
+      - Kijichi FC
+  - canonical: Kikwajuni
+    slug: kikwajuni
+  - canonical: Kilimani City
+    slug: kilimani-city
+    aliases:
+      - Kilimani City FC
+  - canonical: Kilimani City/Malindi
+    slug: kilimani-city-malindi
+    aliases:
+      - Malindi/Kilimani City
+  - canonical: Kimbunga
+    slug: kimbunga
+    aliases:
+      - Kimbunga FC
+  - canonical: Kipanga
+    slug: kipanga
+    aliases:
+      - Kipanga SC
+  - canonical: Kisiwani
+    slug: kisiwani
+    aliases:
+      - Kisiwani FC
+  - canonical: Kizimbani
+    slug: kizimbani
+  - canonical: Kizimkazi
+    slug: kizimkazi
+  - canonical: KMKM
+    slug: kmkm
+    aliases:
+      - KM KM
+      - KMKM SC
+  - canonical: Konde Stars
+    slug: konde-stars
+    aliases:
+      - Konde Star
+  - canonical: Kundemba
+    slug: kundemba
+    aliases:
+      - Kundemba FC
+  - canonical: KVZ
+    slug: kvz
+    aliases:
+      - KVZ FC
+      - KVZ SC
+  - canonical: Lipuli
+    slug: lipuli
+  - canonical: Machomane United
+    slug: machomane-united
+    aliases:
+      - Machomane
+  - canonical: Maendeleo
+    slug: maendeleo-manta
+    aliases:
+      - Maendeleo Manta
+  - canonical: Mafunzo
+    slug: mafunzo
+    aliases:
+      - Mafunzo SC
+  - canonical: Majimaji
+    slug: majimaji
+    aliases:
+      - Maji Maji
+  - canonical: Malindi
+    slug: malindi
+    aliases:
+      - Malindi SC
+  - canonical: Mbuyuni
+    slug: mbuyuni-zanzibar
+  - canonical: Miembeni
+    slug: miembeni
+    aliases:
+      - Miembeni SC
+  - canonical: Milambo
+    slug: milambo
+  - canonical: Mji Mpwapwa
+    slug: mji-mpwapwa
+    aliases:
+      - Mji
+      - Mji Mpapwa
+  - canonical: Mlandege
+    slug: mlandege
+    aliases:
+      - Mlandege FC
+  - canonical: Mmbanga
+    slug: mmbanga
+  - canonical: Moro United
+    slug: moro-united
+    aliases:
+      - Moro
+      - Moro U.
+  - canonical: Msimbazi Rovers
+    slug: msimbazi-rovers
+    aliases:
+      - Msimbazi
+      - Msimbazi R.
+      - Mismbazi R.
+  - canonical: Mtende Rangers
+    slug: mtende-rangers
+    aliases:
+      - Mtende
+  - canonical: Mtibwa Sugar
+    slug: mtibwa-sugar
+    aliases:
+      - Mtibwa
+      - Mtibwa S.
+      - Mtiwba Sugar
+      - Mtibwa Sugar FC
+  - canonical: Muembe Makumbi City
+    slug: muembe-makumbi-city
+  - canonical: Mundu
+    slug: mundu
+    aliases:
+      - Madungu
+      - Mundu FC
+  - canonical: Mwenge
+    slug: mwenge-wete
+    aliases:
+      - Mwenge SC
+      - Mwenge (Wete)
+  - canonical: Nazareth
+    slug: nazareth-tanzania
+  - canonical: New City
+    slug: new-city-zanzibar
+    aliases:
+      - New City FC
+  - canonical: New King
+    slug: new-king-zanzibar
+    aliases:
+      - New King FC
+  - canonical: New Stars
+    slug: new-stars-zanzibar
+  - canonical: New Stone Town
+    slug: new-stone-town
+  - canonical: Ngome
+    slug: ngome-zanzibar
+    aliases:
+      - Ngome FC
+  - canonical: Nyota Nyekundu
+    slug: nyota-nyekundu
+  - canonical: Ocean View
+    slug: ocean-view-zanzibar
+  - canonical: Okapi
+    slug: okapi-msuka
+    aliases:
+      - Okapi (Msuka)
+  - canonical: Opec
+    slug: opec-zanzibar
+  - canonical: Pallsons
+    slug: pallsons
+  - canonical: Pamba Jiji
+    slug: pamba-jiji
+    aliases:
+      - Pamba
+      - Pamba Lira
+      - Pamba Jiji FC
+  - canonical: Police Kagera
+    slug: police-kagera
+  - canonical: Police Mara
+    slug: police-mara
+  # Police Morogoro (2002), Polisi Morogoro (2006), Polisi Tanzania (2018)
+  - canonical: Polisi Tanzania
+    slug: polisi-morogoro
+    aliases:
+      - Police Moro
+      - Police Morogoro
+      - Polisi Moro
+      - Polisi Morogoro
+      - Polisi Tanzania FC
+  - canonical: Polisi Zanzibar
+    slug: polisi-zanzibar
+    aliases:
+      - Polisi
+      - Police
+      - Police FC
+      - Polisi FC
+      - Polisi SC
+  - canonical: Prisons Mbeya
+    slug: prisons-mbeya
+    aliases:
+      - Prisons
+      - Prisons SC
+      - Mbeya Prisons
+      - Tanzania Prisons
+      - Tanzania Prisons FC
+  - canonical: Railways
+    slug: railways-tanzania
+  - canonical: Reli
+    slug: reli-kigoma
+    aliases:
+      - Reli Kigoma
+      - Reli (Railways)
+  - canonical: RTC Kigoma
+    slug: rtc-kigoma
+  - canonical: Sebuleni
+    slug: sebuleni
+    aliases:
+      - Seblen
+      - Sebuleni (Seblen?)
+  - canonical: Selem View
+    slug: selem-view
+    aliases:
+      - Selem View FC
+  - canonical: Shaba
+    slug: shaba-zanzibar
+  - canonical: Sharp Boys
+    slug: sharp-boys-zanzibar
+  - canonical: Simba SC
+    slug: simba-sc
+    aliases:
+      - Simba
+      - Simaba
+  - canonical: Singida United
+    slug: singida-united
+    aliases:
+      - Singida
+      - Singida U.
+  - canonical: Small Simba
+    slug: small-simba
+  - canonical: Super Falcon
+    slug: super-falcon-zanzibar
+  - canonical: Taifa ya Jang'ombe
+    slug: taifa-ya-jangombe
+    aliases:
+      - Taifa Jang'ombe
+  - canonical: Tekeleza
+    slug: tekeleza
+    aliases:
+      - Tekeleza FC
+  - canonical: Tembo
+    slug: tembo-zanzibar
+  - canonical: Toto Africans
+    slug: toto-africans
+    aliases:
+      - Toto Africa
+      - Toto African
+  - canonical: Tukuyu Stars
+    slug: tukuyu-stars
+    aliases:
+      - Tukuya Stars
+      - Tukuyu
+  - canonical: Twiga Sports
+    slug: twiga-sports
+    aliases:
+      - Twiga
+      - Twiga Sport
+      - Twiga Stars
+  - canonical: Uhamiaji
+    slug: uhamiaji-zanzibar
+    aliases:
+      - Uhamiaji FC
+  - canonical: Umeme
+    slug: umeme-zanzibar
+  - canonical: Urafiki
+    slug: urafiki-zanzibar
+  - canonical: Vijana
+    slug: vijana-tanzania
+  - canonical: Wawi Stars
+    slug: wawi-stars
+  - canonical: Yosso Boys
+    slug: yosso-boys
+    aliases:
+      - Yosso Boys FC
+  - canonical: Young Africans
+    slug: young-africans
+    aliases:
+      - Yanga
+      - Young Africa
+      - Young African
+      - Young Africans SC
+  - canonical: Young Islanders
+    slug: young-islanders-zanzibar
+  - canonical: Zimamoto
+    slug: zimamoto
+    aliases:
+      - Zimamoto SC

@@ -1,0 +1,451 @@
+# config/canonical_teams/uganda_ug_pl.yaml
+# Canonical team names for the Ugandan Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Akol FC (Lira)
+    slug: akol-fc-lira
+    aliases:
+      - Akol
+  - canonical: Arua Central FC
+    slug: arua-central-fc
+  - canonical: Arua Garage (Mbale)
+    slug: arua-garage-mbale
+    aliases:
+      - Arua Garage
+  - canonical: Arua Hill SC
+    slug: arua-hill-sc
+    aliases:
+      - Arua Hill
+  - canonical: Arua Municipal Council FC
+    slug: arua-municipal-council-fc
+    aliases:
+      - Arua
+  - canonical: Aurum Roses
+    slug: aurum-roses
+  - canonical: Biharwe FC
+    slug: biharwe-fc
+    aliases:
+      - Biharwe
+  - canonical: Black Rhino (Lira)
+    slug: black-rhino-lira
+    aliases:
+      - Black Rhino
+  - canonical: Blacks Power FC
+    slug: blacks-power-fc
+    aliases:
+      - Blacks Power
+  - canonical: Boroboro Tigers FC (Lira)
+    slug: boroboro-tigers
+    aliases:
+      - Boroboro
+      - Boroboro Tigers FC
+      - Boroboro Holy Hill FC
+  - canonical: Bright Stars FC
+    slug: bright-stars-fc
+    aliases:
+      - Bright Stars
+  - canonical: Bugerere FC
+    slug: bugerere-fc
+    aliases:
+      - Bugerere
+  - canonical: Buhimba United Saints
+    slug: buhimba-united-saints
+    aliases:
+      - Buhimba
+  - canonical: Buikwe Red Stars (Mukono)
+    slug: buikwe-red-stars-mukono
+    aliases:
+      - Buikwe
+  - canonical: BUL FC
+    slug: bul-fc
+    aliases:
+      - BUL
+  - canonical: Busoga United FC
+    slug: busoga-united-fc
+    aliases:
+      - Busoga United
+  - canonical: Calvary FC (Yumbe)
+    slug: calvary-fc-yumbe
+    aliases:
+      - Calvary
+  - canonical: Chicago FC (Kampala)
+    slug: chicago-fc-kampala
+    aliases:
+      - Chicago
+  - canonical: Children Restoration Outreach FC (Mbale)
+    slug: children-restoration-outreach-fc-mbale
+  - canonical: City Lads (Kampala)
+    slug: city-lads-kampala
+    aliases:
+      - City Lads
+  - canonical: CRO FC (Mbale)
+    slug: cro-fc-mbale
+    aliases:
+      - CRO
+      - CRO FC
+  - canonical: Ediofe Hills FC (Arua)
+    slug: ediofe-hills-fc-arua
+    aliases:
+      - Ediofe
+  - canonical: Entebbe FC
+    slug: entebbe-fc
+    aliases:
+      - Entebbe
+  - canonical: Entebbe UPPC FC
+    slug: entebbe-uppc-fc
+    aliases:
+      - Entebbe UPPC
+  # Express Red Eagles (1995), Express FC (2012)
+  - canonical: Express FC
+    slug: express-fc
+    aliases:
+      - Express
+      - Express Red Eagles
+      - Express Red Eagles (Kampala)
+      - Express SC (Kampala)
+  - canonical: Fire Masters (Kampala)
+    slug: fire-masters-kampala
+    aliases:
+      - Fire Masters
+  - canonical: Gaddafi Modern FC
+    slug: gaddafi-modern-fc
+    aliases:
+      - Gaddafi
+  - canonical: Game Boys FC (Tororo)
+    slug: game-boys-fc-tororo
+    aliases:
+      - Game Boys
+  - canonical: Ggaba United FC
+    slug: ggaba-united-fc
+    aliases:
+      - Ggaba
+  - canonical: Gulu United FC (Gulu)
+    slug: gulu-united-fc-gulu
+    aliases:
+      - Gulu
+  - canonical: Health (Entebbe)
+    slug: health-entebbe
+    aliases:
+      - Health
+  - canonical: Hoima
+    slug: hoima
+  - canonical: Horizon FC (Kabale)
+    slug: horizon-fc-kabale
+    aliases:
+      - Horizon
+  - canonical: Iganga Town Council FC
+    slug: iganga-town-council-fc
+    aliases:
+      - Iganga
+      - Iganga Town Council
+  - canonical: JMC Hippos FC
+    slug: jmc-hippos
+    aliases:
+      - JMC FC
+      - JMC
+  - canonical: Kakira Sugar Works FC
+    slug: kakira-sugar-works-fc
+    aliases:
+      - Kakira
+      - Kakira FC
+  - canonical: Kampala United
+    slug: kampala-united
+    aliases:
+      - Kampala U.
+  - canonical: Kanoni Mukono United FC
+    slug: kanoni-mukono-united-fc
+    aliases:
+      - Mukono
+  - canonical: Kasese Town Council
+    slug: kasese-town-council
+    aliases:
+      - Kasese
+  - canonical: Kataka
+    slug: kataka
+  - canonical: KB Lions
+    slug: kb-lions
+  # Kampala City Council (to 2011), KCCA (2013)
+  - canonical: KCCA FC
+    slug: kcca-fc
+    aliases:
+      - Kampala City Council
+      - Kampala City Council FC
+      - KCC
+      - KCCA
+  - canonical: Kigezi Homeboyz
+    slug: kigezi-homeboyz
+  - canonical: Kiira Young FC
+    slug: kiira-young-fc
+    aliases:
+      - Kiira Young
+      - Kira Young
+      - Kira Young FC
+  - canonical: Kinyara Sugar Works FC (Masindi)
+    slug: kinyara-sugar-works-fc-masindi
+    aliases:
+      - Kinyara
+  - canonical: Kirinya-Jinja SS
+    slug: kirinya-jinja-ss
+  - canonical: Kitara FC
+    slug: kitara-fc
+    aliases:
+      - Kitara
+  - canonical: KJT Rwenshama
+    slug: kjt-rwenshama
+    aliases:
+      - Rwenshama
+  - canonical: Kyetume FC
+    slug: kyetume-fc
+    aliases:
+      - Kyetume
+  # Owner decision: Lugazi United (2005) and Lugazi FC (2025 on) are two clubs.
+  - canonical: Lugazi FC
+    slug: lugazi-fc
+    aliases:
+      - Lugazi
+  - canonical: Lugazi United
+    slug: lugazi-united
+  - canonical: Lweza FC
+    slug: lweza-fc
+    aliases:
+      - Lweza
+  - canonical: Maji FC (Kampala)
+    slug: maji-fc-kampala
+    aliases:
+      - Maji
+  # Prisons (1968), Maroons FC
+  - canonical: Maroons FC
+    slug: maroons-fc
+    aliases:
+      - Maroons
+      - Maroons FC (Kampala)
+  - canonical: Masaka Local Council FC
+    slug: masaka-local-council-fc
+    aliases:
+      - Masaka
+      - Masaka LC
+      - Masaka Local Council
+  - canonical: Masavu FC
+    slug: masavu-fc
+    aliases:
+      - Masavu
+  - canonical: Masindi Town Council
+    slug: masindi-town-council
+    aliases:
+      - Masindi
+  # Dairy Heroes (Mbale) (2000), Mbale Heroes (2002)
+  - canonical: Mbale Heroes FC
+    slug: mbale-heroes
+    aliases:
+      - Heroes
+      - Mbale
+      - Mbale Heroes
+      - Mbale Heroes (Mbale)
+      - Dairy Heroes (Mbale)
+      - Mbale Dairy-Heroes
+  - canonical: Mbarara City
+    slug: mbarara-city
+  - canonical: Mbarara United FC
+    slug: mbarara-united
+    aliases:
+      - Mbarara
+      - Mbarara U.
+      - Mbarara United
+      - Mbarara LC
+  - canonical: Mbarare
+    slug: mbarare
+  - canonical: Military Police (Kampala)
+    slug: military-police
+    aliases:
+      - Military Pol.
+      - Military Police
+      - Miltary Police
+      - Mil. Police
+      - Milit. Police
+  - canonical: Moyo Town Council
+    slug: moyo-town-council
+    aliases:
+      - Moyo
+  - canonical: MYDA
+    slug: myda
+  - canonical: Nalubaale FC (Buikwe)
+    slug: nalubaale-fc-buikwe
+    aliases:
+      - Nalubaale
+      - Nalubaale (Buikwe)
+  - canonical: Natete
+    slug: natete
+  - canonical: Ndejje University
+    slug: ndejje-university
+  - canonical: NEC FC
+    slug: nec-fc
+    aliases:
+      - NEC
+  # Nile Breweries FC (Jinja), Nile FC
+  - canonical: Nile Breweries FC (Jinja)
+    slug: nile-breweries
+    aliases:
+      - Nile
+      - Nile FC
+      - Nile Breweries
+      - Nile Breweries (Jinja)
+      - Nile Omuliro
+  - canonical: Nile FC/Military Police (Jinja)
+    slug: nile-military-police
+    aliases:
+      - Nile/Mil.P
+      - Nile/Mil.P.
+      - Nile-Military
+  - canonical: Ntugasaze
+    slug: ntugasaze
+  - canonical: Nyamityobora
+    slug: nyamityobora
+  - canonical: Old Timers FC (Bugiri)
+    slug: old-timers-fc-bugiri
+    aliases:
+      - Old Timers
+  - canonical: Old Timers of Mbarara FC
+    slug: old-timers-of-mbarara-fc
+  - canonical: Onduparaka FC
+    slug: onduparaka-fc
+    aliases:
+      - Onduparaka
+  - canonical: Paidha Black Angels
+    slug: paidha-black-angels
+  # Owner decision: Uganda Police (Jinja) and Uganda Police FC are one club.
+  # The club had a temporary home in Jinja in the mid-2000s.
+  # Police (Jinja) (to 2007), Uganda Police FC (Kampala) (2008-2011), Police FC
+  - canonical: Police FC
+    slug: police-kampala
+    aliases:
+      - Police
+      - Police (Jinja)
+      - Uganda Police FC (Kampala)
+      - Uganda Police FC
+  - canonical: Posta
+    slug: posta
+  - canonical: Proline SC
+    slug: proline-sc
+    aliases:
+      - Proline
+      - Proline FC
+  - canonical: Rock Star FC (Tororo)
+    slug: rock-star-fc-tororo
+    aliases:
+      - Rock Star
+  - canonical: Ruhinda FC
+    slug: ruhinda-fc
+    aliases:
+      - Ruhinda
+  - canonical: Sadolin Paints FC
+    slug: sadolin-paints-fc
+    aliases:
+      - Sadolin Paints
+  - canonical: SC Victoria University
+    slug: sc-victoria-university
+    aliases:
+      - SCVU
+  - canonical: SC Villa (Kampala)
+    slug: sc-villa-kampala
+    aliases:
+      - SC Villa
+      - Villa
+  - canonical: SCOUL (Lugazi)
+    slug: scoul-lugazi
+    aliases:
+      - SCOUL
+  - canonical: Sharing FC (Kampala)
+    slug: sharing-fc-kampala
+    aliases:
+      - Sharing
+  # Army (1971), Simba FC (1975)
+  - canonical: Simba SC
+    slug: simba-sc-uganda
+    aliases:
+      - SC Simba (Lugazi)
+      - Simba
+      - Simba FC
+      - Simba FC (Bombo)
+      - Simba FC (Lugazi)
+  - canonical: Soana FC
+    slug: soana-fc
+    aliases:
+      - Soana
+  - canonical: State House
+    slug: state-house
+    aliases:
+      - State H
+      - State House FC
+  - canonical: Super Cubs (Kampala)
+    slug: super-cubs-kampala
+    aliases:
+      - Super Cubs
+  - canonical: Telestars
+    slug: telestars
+  - canonical: The Saints FC
+    slug: the-saints-fc
+    aliases:
+      - The Saints
+  - canonical: Tooro United FC
+    slug: tooro-united-fc
+    aliases:
+      - Tooro United
+  - canonical: TOP TV
+    slug: top-tv-uganda
+  - canonical: Uganda Electricity Board
+    slug: uganda-electricity-board
+    aliases:
+      - UEB
+  - canonical: UPDF FC (Bombo)
+    slug: updf-fc-bombo
+    aliases:
+      - UPDF
+      - UPDF FC
+  # Owner decision: Lyantonde/URA and URA are one club. The two clubs merged in
+  # 2001. The prefix was dropped after 2002.
+  - canonical: URA SC (Kampala)
+    slug: ura
+    aliases:
+      - URA
+      - URA FC
+      - URA FC (Kampala)
+      - Lyantonde/URA (Kampala)
+      - Lyantonde/URA
+  # UTODA (Kampala) (2000), Mityana UTODA (2004)
+  - canonical: UTODA FC (Kampala)
+    slug: utoda
+    aliases:
+      - UTODA
+      - UTODA (Kampala)
+      - UTODA FC
+      - Mityana UTODA
+      - Mityana
+  - canonical: Victors FC (Kampala)
+    slug: victors
+    aliases:
+      - Victors
+      - Victors FC
+      - Victor FC (Kampala)
+      - Victor
+      - Victor FC
+  # Bunamwaya (2006), Vipers SC (2013)
+  - canonical: Vipers SC
+    slug: vipers-sc
+    aliases:
+      - Bunamwaya
+      - Bunamwaya FC (Wakiso)
+      - Bunamwaya SC (Wakiso)
+      - Vipers
+  - canonical: Wakiso Giants FC
+    slug: wakiso-giants-fc
+    aliases:
+      - Wakiso Giants
+  - canonical: Water FC
+    slug: water-fc
+    aliases:
+      - Water
+  - canonical: Youfra FC (Lira)
+    slug: youfra-fc-lira
+    aliases:
+      - Youfra
