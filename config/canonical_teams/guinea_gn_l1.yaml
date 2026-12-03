@@ -1,0 +1,268 @@
+# config/canonical_teams/guinea_gn_l1.yaml
+# Canonical team names for the Guinea Ligue 1.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Académie SOAR
+    slug: academie-soar-coyah
+    aliases: []
+
+  # Merger of Baraka SSG and Djoma (2008)
+  - canonical: AS Baraka Djoma
+    slug: as-baraka-djoma-conakry
+    aliases:
+      - Baraka Djoma
+      - AS Baraka
+      - Baraka
+      - Baroka
+
+  - canonical: AS Baté Nafadji
+    slug: as-bate-nafadji
+    aliases:
+      - AS Batè Nafadji
+      - AS Baté
+      - AS Batè
+      - Baté Nafadji
+      - Batè Nafadji
+      - Baté
+      - Batè
+
+  - canonical: AS Kaloum Star
+    slug: as-kaloum-star-conakry
+    aliases:
+      - AS Kaloum
+      - Kaloum
+      - AS Kaloum Star
+      - AS Kaloum (?!)
+      - ASK
+      - ASK (?!)
+
+  - canonical: ASFAG
+    slug: asfag-conakry
+    aliases: []
+
+  - canonical: Ashanti Golden Boys
+    slug: ashanti-golden-boys-siguiri
+    aliases:
+      - Ashanti GB
+      - Ashanti Boys
+      - Ashanti
+      - Ashanti Siguiri
+      - Ashanti KB
+
+  - canonical: Association Sportive des Mineurs de Sangarédi
+    slug: asm-sangaredi
+    aliases:
+      - ASM Sangarédi
+      - AS Mineurs Sangarédi
+      - Mineurs
+      - Sangaredi
+      - Sangarédi
+      - Association Sportive des Mineurs (Sangareni)
+
+  - canonical: Atlético Coléah
+    slug: atletico-coleah-conakry
+    aliases:
+      - Atletico Coléah
+      - Athlético Coléah
+      - Athlético
+      - Athletico Coléah
+      - Athletico
+      - Atlético
+      - Atletico
+      - Coléah
+
+  # Club before the 2008 merger. Its short name "Baraka" is used for AS Baraka Djoma.
+  - canonical: Baraka SSG
+    slug: baraka-ssg-conakry
+    aliases:
+      - Baraka (Conakry)
+
+  - canonical: CI Kamsar
+    slug: ci-kamsar
+    aliases:
+      - CIK
+      - Kamsar
+
+  - canonical: Club Olympique de Kankande
+    slug: club-olympique-kankande-boke
+    aliases:
+      - COK
+      - COK Boké
+      - COK de Boké
+      - Club Olympique de Kankande (Boke)
+
+  - canonical: CO Coyah
+    slug: co-coyah
+    aliases: []
+
+  - canonical: Conakry II
+    slug: conakry-ii
+    aliases: []
+
+  - canonical: Eléphant Coléah
+    slug: elephant-coleah
+    aliases: []
+
+  - canonical: Espoir de Labé
+    slug: espoir-labe
+    aliases:
+      - Espoir
+      - Espoir Labé
+      - Espoir de Labé
+
+  - canonical: Faranah
+    slug: faranah
+    aliases: []
+
+  - canonical: FC Renaissance
+    slug: fc-renaissance-conakry
+    aliases:
+      - Renaissance FC
+
+  - canonical: FC Séquence
+    slug: fc-sequence-dixinn
+    aliases:
+      - Séquence
+
+  - canonical: Fello Star
+    slug: fello-star-labe
+    aliases:
+      - Fello-Star
+      - Fello Star (Labe)
+
+  - canonical: Flamme Olympique
+    slug: flamme-olympique-conakry
+    aliases: []
+
+  - canonical: FRAG
+    slug: frag
+    aliases: []
+
+  - canonical: Friguiabé FC
+    slug: friguiabe-fc
+    aliases:
+      - Friguiabé
+      - Friguiagbé
+
+  - canonical: Gangan FC
+    slug: gangan-fc-kindia
+    aliases:
+      - Gangan
+
+  - canonical: Gayan Football Club
+    slug: gayan-fc-kindia
+    aliases:
+      - Gayan Football Club (Kindia)
+
+  - canonical: Guinée Foot Elite
+    slug: guinee-foot-elite
+    aliases: []
+
+  - canonical: Hafia FC
+    slug: hafia-fc-conakry
+    aliases:
+      - Hafia
+      - Hafia (Conakry)
+
+  - canonical: Horoya AC
+    slug: horoya-ac-conakry
+    aliases:
+      - Horoya
+      - Horoya Football Club (Conakry)
+
+  - canonical: Jeanne d'Arc
+    slug: jeanne-darc-conakry
+    aliases: []
+
+  - canonical: Karfamoriah FC
+    slug: karfamoriah-fc-kankan
+    aliases: []
+
+  - canonical: Kissidougou
+    slug: kissidougou
+    aliases: []
+
+  - canonical: Loubha FC
+    slug: loubha-fc-telimele
+    aliases: []
+
+  - canonical: Makona
+    slug: makona
+    aliases: []
+
+  - canonical: Milo FC
+    slug: milo-fc-kankan
+    aliases:
+      - Milo
+      - Milo Kankan
+      - Milo Football Club (Kankan)
+
+  - canonical: Niandan FC
+    slug: niandan-fc
+    aliases:
+      - Niandan
+
+  - canonical: Racing Club
+    slug: racing-club-conakry
+    aliases: []
+
+  - canonical: RCC Kamsar
+    slug: rcc-kamsar
+    aliases: []
+
+  - canonical: Sankaran
+    slug: sankaran
+    aliases: []
+
+  - canonical: Santoba FC
+    slug: santoba-fc-conakry
+    aliases:
+      - Santoba
+
+  - canonical: Satellite FC
+    slug: satellite-fc-conakry
+    aliases:
+      - Satellite
+
+  - canonical: Sifo FC
+    slug: sifo-fc
+    aliases:
+      - Sifo
+
+  - canonical: Simandou
+    slug: simandou
+    aliases: []
+
+  - canonical: Soumba FC
+    slug: soumba-fc-dubreka
+    aliases:
+      - Soumba
+
+  - canonical: Tabounsou FC
+    slug: tabounsou-fc
+    aliases:
+      - Tabounsou
+
+  - canonical: Uni-Club Kankan
+    slug: uni-club-kankan
+    aliases:
+      - Uni Club
+      - Uni Club Kankan
+      - UC Kankan
+      - UCK
+      - Université Club
+      - Université Kankan
+      - Kankan
+      - Université Club de Kankan
+
+  - canonical: Wakriya AC
+    slug: wakriya-ac-boke
+    aliases: []
+
+  - canonical: Étoile de Guinée
+    slug: etoile-de-guinee-conakry
+    aliases:
+      - Etoile
+      - Etoile de Guinée
+      - Etoile (Conakry)

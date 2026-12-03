@@ -1,0 +1,360 @@
+# config/canonical_teams/mali_ml_pd.yaml
+# Canonical team names for the Mali Première Division.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Afrique Football Élite
+    slug: afrique-football-elite-bamako
+    aliases:
+      - AFE
+
+  - canonical: Al-Farouk
+    slug: al-farouk-timbuktu
+    aliases:
+      - Al Farouk
+
+  - canonical: Arsenal de Talents Sportif Koro
+    slug: arsenal-talents-sportif-koro
+    aliases:
+      - ATS Koro
+
+  - canonical: AS Avenir de Tombouctou
+    slug: as-avenir-tombouctou
+    aliases:
+      - AS Avenir
+      - Avenir
+      - AS Avenir (Tombouctou)
+
+  - canonical: AS Bakaridjan de Barouéli
+    slug: as-bakaridjan-baroueli
+    aliases:
+      - AS Bakaridjan
+      - Bakaridjan
+      - AS Bakaraidjan
+      - AS Bakaridian
+      - AS Bakaridjan de Barouéli (Ségou)
+
+  - canonical: AS Bamako
+    slug: as-bamako
+    aliases: []
+
+  - canonical: AS Biton de Ségou
+    slug: as-biton-segou
+    aliases:
+      - AS Biton
+      - Biton
+      - AS Biton (Ségou)
+      - Biton (Ségou)
+
+  - canonical: AS Black Stars de Badalabougou
+    slug: black-stars-badalabougou
+    aliases:
+      - Black Stars
+      - AS Black Stars de Badalabougou (Bamako)
+
+  - canonical: AS Bougouni
+    slug: us-bougouni
+    aliases:
+      - US Bougouni
+      - Bougouni
+
+  - canonical: AS Commune II
+    slug: as-commune-ii-bamako
+    aliases:
+      - Commune II
+      - Commune II (Bamako)
+      - AS Commune II (Bamako)
+      - Commune
+
+  - canonical: AS de Korofina
+    slug: as-korofina-bamako
+    aliases:
+      - AS Korofina
+      - AS de Korofina (Bamako)
+      - ASKO
+
+  - canonical: AS Douanes de Sikasso
+    slug: as-douanes-sikasso
+    aliases:
+      - AS Douanes (Sikasso)
+      - Douanes
+
+  # AS Kayes is a separate club from AS Sigui de Kayes. Both clubs are in Kayes.
+  - canonical: AS Kayes
+    slug: as-kayes
+    aliases: []
+
+  - canonical: AS Mandé
+    slug: as-mande-bamako
+    aliases:
+      - Mandé
+      - AS Mandé (Bamako)
+
+  - canonical: AS Moribabougou
+    slug: as-moribabougou-koulikoro
+    aliases:
+      - Moribabougou
+      - AS Moribabougou (Koulikoro)
+
+  - canonical: AS Nianan de Koulikoro
+    slug: as-nianan-koulikoro
+    aliases:
+      - AS Nianan
+      - Nianan
+      - AS Nianan (Koulikoro)
+
+  - canonical: AS Olympique de Messira
+    slug: as-olympique-messira-bamako
+    aliases:
+      - AS Olympique de Messira (Bamako)
+      - ASO Messira
+
+  - canonical: AS Performance de Kabala
+    slug: as-performance-kabala
+    aliases:
+      - Performance
+      - AS Performance (Kabala)
+
+  - canonical: AS Police de Bamako
+    slug: as-police-bamako
+    aliases:
+      - AS Police
+      - Police
+      - AS Police (Bamako)
+
+  - canonical: AS Réal de Bamako
+    slug: as-real-bamako
+    aliases:
+      - AS Réal
+      - AS Real
+      - AS Real Bamako
+      - Real
+      - Réal
+      - AS Réal (Bamako)
+
+  - canonical: AS Sabana de Mopti
+    slug: as-sabana-mopti
+    aliases:
+      - AS Sabana
+      - Sabana
+      - AS Sabana (Mopti)
+
+  # AS Sigui de Kayes is a separate club from AS Kayes. Both clubs are in Kayes.
+  - canonical: AS Sigui de Kayes
+    slug: as-sigui-kayes
+    aliases:
+      - Sigui
+      - Sigui (Kayes)
+      - Sigui de Kayes
+      - AS Sigui (Kayes)
+      - AS Sigui (Kayès)
+
+  - canonical: Atar Club
+    slug: atar-club-kidal
+    aliases:
+      - Atar Club (Kidal)
+
+  - canonical: Baoulé
+    slug: baoule-bamako
+    aliases:
+      - Baoule
+
+  - canonical: Binga FC
+    slug: binga-fc-bamako
+    aliases:
+      - Binga
+
+  - canonical: Centre d'Animation Sportif de Sévaré
+    slug: centre-animation-sportif-sevare
+    aliases:
+      - CASS
+
+  - canonical: Cercle Olympique de Bamako
+    slug: cercle-olympique-bamako
+    aliases:
+      - Cercle Olympique Bamako
+      - Cercle Olympique (Bamako)
+      - Cercle Olympique
+      - CO Bamako
+      - COB
+      - Olympique
+      - Cercle
+
+  - canonical: CS Duguwolofila de Banamba
+    slug: cs-duguwolofila-banamba
+    aliases:
+      - CS Duguwolofila
+      - Duguwolofila
+      - CS Duguwolofila (Koulikoro)
+      - CS Duguwolofila de Banamba (Koulikoro)
+
+  - canonical: CSB
+    slug: csb-bamako
+    aliases: []
+
+  - canonical: CSK Bamako
+    slug: csk-bamako
+    aliases:
+      - CSK
+      - CSK Bamako
+      - JS CSK
+
+  - canonical: Derby Académie
+    slug: derby-academie-bamako
+    aliases:
+      - Derby Académie
+      - Derby Académie (Bamako)
+
+  - canonical: Djoliba AC
+    slug: djoliba-ac-bamako
+    aliases:
+      - Djoliba
+      - Djoliba AC
+      - Djoliba (Bamako)
+      - Djoliba AC (Bamako)
+      - Djoliba Athlétic Club (Bamako)
+
+  - canonical: Débo Club de Mopti
+    slug: debo-club-mopti
+    aliases:
+      - Débo
+      - Debo
+      - Débo Club
+      - Débo (Mopti)
+      - Débo Club (Mopti)
+
+  - canonical: Elwidj
+    slug: elwidj-aguel-hoc
+    aliases:
+      - Elwidj (Aguel Hoc)
+
+  - canonical: FC Diarra de la Commune IV
+    slug: fc-diarra-commune-iv
+    aliases:
+      - Diarra
+      - FC Diarra de la Commune 4 (Bamako)
+
+  - canonical: FC Mali Coura
+    slug: fc-coura-samanyana
+    aliases:
+      - Mali Coura
+      - FC Mali Coura (Samanyana)
+
+  - canonical: FC Mamahira AC de Kati
+    slug: mamahira-ac-kati
+    aliases:
+      - Mamahira
+      - Mamahira de Kati
+      - Mamahira AC (Kati)
+      - Mamahira AC de Kati (Koulikoro)
+
+  - canonical: FC Renaissance de Ségou
+    slug: renaissance-segou
+    aliases:
+      - Renaissance
+      - Renaissance (Ségou)
+
+  - canonical: FC Sonni AC de Gao
+    slug: sonni-ac-gao
+    aliases:
+      - Sonni
+      - Sonni AC (Gao)
+
+  - canonical: FC Tata National de Sikasso
+    slug: tata-national-sikasso
+    aliases:
+      - Tata
+      - Tata National
+      - Tata (Sikasso)
+      - Tata National (Sikasso)
+
+  - canonical: FC Yeelen Olympique
+    slug: yeelen-olympique-bamako
+    aliases:
+      - Yeelen
+      - Yeelen Olympique (Bamako)
+
+  - canonical: Jeanne d'Arc FC
+    slug: jeanne-darc-fc-bamako
+    aliases:
+      - Jeanne d'Arc
+      - Jeanne d'Arc FC (Bamako)
+
+  - canonical: JS Centre Salif Kéïta
+    slug: centre-salif-keita-bamako
+    aliases:
+      - Centre Salif Kéïta
+      - JS Centre Salif Kéïta (Bamako)
+
+  - canonical: Lafia Club de Bamako
+    slug: lafia-club-bamako
+    aliases:
+      - Lafia Club
+
+  - canonical: Office du Niger Sports
+    slug: office-du-niger-sports-segou
+    aliases:
+      - Office du Niger Sports (Ségou)
+
+  - canonical: Onze Créateurs de Niaréla
+    slug: onze-createurs-niarela
+    aliases:
+      - Onze Créateurs
+      - Onze Créateurs de Niaréla (Bamako)
+
+  - canonical: Stade Malien de Bamako
+    slug: stadeen-bamako
+    aliases:
+      - Stade Malien
+      - Stade
+      - Stade Malien (Bamako)
+      - SM Bamako
+      - AS Stade Malien
+
+  - canonical: Stade Malien de Sikasso
+    slug: stadeen-sikasso
+    aliases:
+      - SM Sikasso
+      - Stade Sikasso
+      - Stade Malien (Sikasso)
+      - AS Stade Malien (Sikasso)
+
+  - canonical: US Bougouba
+    slug: us-bougouba-koulikoro
+    aliases:
+      - Bougouba
+      - US Bougouba
+      - US Bougouba (Koulikoro)
+
+  - canonical: US du Cercle de Kita
+    slug: usc-kita
+    aliases:
+      - USC Kita
+
+  # CESFA (2000/01) is a typing error for USFAS in the RSSSF data.
+  - canonical: USFAS Bamako
+    slug: usfas-bamako
+    aliases:
+      - USFAS
+      - USFAS (Bamako)
+      - CESFA
+
+  - canonical: Étoile Filante
+    slug: etoile-filante-bamako
+    aliases:
+      - Etoile Filante
+      - Etoile  Filante
+
+  - canonical: Étoile Sportive de Darsalam
+    slug: etoile-sportive-darsalam-bamako
+    aliases:
+      - Darsalam
+      - Etoile Sportive Darsalam (Bamako)
+      - ES Darsalam
+      - ESD
+
+  - canonical: Étoiles du Mandé
+    slug: etoiles-du-mande-kolokani
+    aliases:
+      - Etoiles du Mandé (Kolokani)
+      - Etoiles du Mandé

@@ -1,0 +1,298 @@
+# config/canonical_teams/niger_ne_sl.yaml
+# Canonical team names for the Niger Super Ligue.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Abzin
+    slug: abzin
+    aliases:
+      - Abzin
+
+  - canonical: Aigles d'Agadez
+    slug: aigles-agadez
+    aliases:
+      - Aigles
+      - Aigles [Agadez]
+
+  - canonical: Akokana FC
+    slug: akokana-fc
+    aliases:
+      - Akokana
+      - Akokana FC (Arlit)
+      - Akokana FC d'Arlit [Agadez]
+      - Akokana d'Arlit
+
+  - canonical: Alkali Nassara Club
+    slug: alkali-nassara-club-zinder
+    aliases:
+      - Alkali Nassara
+      - Alkali Nassara Club (Zinder)
+      - Alkali Nassara Club [Zinder]
+      - Alkali NC
+      - Nassara
+      - Nassara AC
+      - Nassara Alkali Club (Zinder)
+
+  - canonical: AS CBK de Birni'n Konni
+    slug: as-cbk-birni-n-konni
+    aliases:
+      - AS CBK
+      - AS-CBK
+      - CBK
+
+  - canonical: AS Douanes
+    slug: as-douanes-niamey
+    aliases:
+      - AS Douane
+      - AS Douanes (Niamey)
+      - AS Douanes [Niamey]
+      - AS Douanes [Tillabéry]
+      - Douane
+      - Douanes
+
+  - canonical: AS FAN
+    slug: as-fan-niamey
+    aliases:
+      - AS FAN (Niamey)
+      - AS-FAN
+      - AS-FAN [Niamey]
+      - ASFAN
+      - ASFAN (Niamey)
+
+  # AS FNIS (before 2010), AS GNN (2010).
+  - canonical: AS GNN
+    slug: as-gnn-niamey
+    aliases:
+      - AS GNN (Niamey)
+      - ASGNN
+      - ASGNN (Niamey)
+      - AS FNIS
+      - AS-FNIS
+      - AS-FNIS [Niamey]
+      - AS-FINIS
+      - ASFNIS
+
+  - canonical: AS Madaoua FC
+    slug: as-madaoua-tahoua
+    aliases:
+      - AS Madaoua
+      - AS Madaoua (Tahoua)
+      - AS Madaoua FC
+      - Madaoua
+
+  - canonical: AS NIGELEC
+    slug: as-nigelec-niamey
+    aliases:
+      - NIGELEC
+      - ASN NIGELEC
+      - ASN NIGELEC (Niamey)
+
+  - canonical: AS Police
+    slug: as-police-niamey
+    aliases:
+      - AS Police (Niamey)
+      - AS Police [Niamey]
+      - Police
+
+  - canonical: AS Racing FC de Boukoki
+    slug: racing-fc-boukoki-niamey
+    aliases:
+      - AS Racing FC de Boukoki (Niamey)
+      - Racing
+      - Racing FC
+
+  - canonical: AS Renaissance
+    slug: as-renaissance-niamey
+    aliases:
+      - AS Renaissance (Niamey)
+
+  - canonical: AS SONIDEP
+    slug: as-sonidep-niamey
+    aliases:
+      - AS SONIDEP (Niamey)
+
+  - canonical: AS Sonintcha
+    slug: as-sonintcha-niamey
+    aliases:
+      - AS Sonintcha
+
+  - canonical: AS UAM
+    slug: as-uam-niamey
+    aliases:
+      - AS UAM (Niamey)
+
+  - canonical: AS ZAM de Goudel
+    slug: as-zam-goudel-niamey
+    aliases:
+      - AS ZAM
+      - AS ZAM de Goudel (Niamey)
+
+  - canonical: ASAF Zinder
+    slug: asaf-zinder
+    aliases:
+      - ASAF
+      - ASAF Zinder
+
+  - canonical: Askia
+    slug: askia-niamey
+    aliases:
+      - Askia
+
+  - canonical: Dan Baskoré FC
+    slug: dan-baskore-fc-maradi
+    aliases:
+      - Dan Baskoré
+      - Dan Baskoré [Maradi]
+      - Dan Baskoré FC
+      - Danbaskoré
+
+  - canonical: Dan Gourmou FC
+    slug: dan-gourmou-fc-tahoua
+    aliases:
+      - Dan Gourmou
+      - Dan Gourmou FC [Tahoua]
+      - Dangourmou
+
+  - canonical: Dan Kassawa FC
+    slug: dan-kassawa-fc-maradi
+    aliases:
+      - Dan Kassawa
+      - Dan Kassawa FC (Maradi)
+      - Dankassawa
+      - Dankassawa FC
+
+  - canonical: Entente FC
+    slug: entente-fc-dosso
+    aliases:
+      - Entente
+      - Entente FC (Dosso)
+
+  - canonical: Espoir FC
+    slug: espoir-fc-zinder
+    aliases:
+      - Espoir
+      - Espoir FC (Zinder)
+      - Espoir FC [Zinder]
+
+  - canonical: Gourama FC de Birni'n Konni
+    slug: gourama-fc-birni-n-konni
+    aliases:
+      - Gourama
+
+  - canonical: Jangorzo FC
+    slug: jangorzo-fc-maradi
+    aliases:
+      - Jangorzo
+      - Jangorzo FC (Maradi)
+      - Jangorzo FC [Maradi]
+
+  - canonical: Jeunesse Sportive du Ténéré
+    slug: jeunesse-sportive-du-tenere-niamey
+    aliases:
+      - JS Ténéré
+      - JS Ténéré (Niamey)
+      - JST
+      - Ténéré
+
+  # Ader FC (Tahoua), JS Ader. The club changed its name.
+  - canonical: JS Ader
+    slug: js-ader
+    aliases:
+      - Ader
+      - Ader FC
+      - Ader FC (Tahoua)
+      - JS Ader (Ader)
+
+  - canonical: JS Tahoua FC
+    slug: js-tahoua-fc
+    aliases:
+      - JS Tahoua
+      - JS Tahoua FC (Tahoua)
+
+  - canonical: Kandadji Sport
+    slug: kandadji-sport-niamey
+    aliases:
+      - Kandadji
+      - Kandadji Sport (Niamey)
+
+  - canonical: Liberté FC
+    slug: liberte-fc-niamey
+    aliases:
+      - Liberté
+      - Liberté FC (Niamey)
+
+  - canonical: Malbaza FC
+    slug: malbaza-fc
+    aliases:
+      - Malbaza
+      - Malbaza FC (Malbaza)
+
+  - canonical: National Dendi de Gaya
+    slug: national-dendi-gaya
+    aliases:
+      - National Dendi
+
+  - canonical: Niima
+    slug: niima
+    aliases:
+      - Niima
+      - Ni'ima FC
+
+  - canonical: Olympic FC
+    slug: olympic-fc-niamey
+    aliases:
+      - Olympic
+      - Olympic FC (Niamey)
+      - Olympique FC
+
+  - canonical: Sahel SC
+    slug: sahel-sc-niamey
+    aliases:
+      - Sahel
+      - Sahel FC
+      - Sahel SC (Niamey)
+      - Sahel Sporting Club
+      - Sahel Sporting Club [Niamey]
+
+  - canonical: Tagour PC
+    slug: tagour-pc-dosso
+    aliases:
+      - Tagour Club
+      - Tagour PC (Dosso)
+      - Tagour Provincial Club (Dosso)
+
+  - canonical: Urana FC
+    slug: urana-fc-arlit
+    aliases:
+      - Urana
+      - Urana FC (Arlit)
+      - Urana FC d'Arlit [Agadez]
+      - Urana d'Arlit
+
+  - canonical: US Gendarmerie Nationale
+    slug: us-gendarmerie-nationale-niamey
+    aliases:
+      - Gendarmerie
+      - US Gendarmerie
+      - US Gendarmerie Nationale (Niamey)
+      - USG
+      - US GN
+      - USGN
+      - USGN [Tillabéri]
+
+  - canonical: Wombèye AC
+    slug: wombee-ac-maradi
+    aliases:
+      - Wombèye AC (Maradi)
+
+  - canonical: Yadio
+    slug: yadio
+    aliases:
+      - Yadio
+
+  - canonical: Zumunta AC
+    slug: zumunta-ac-niamey
+    aliases:
+      - Zumunta
+      - Zumunta AC (Niamey)
+      - Zumunta AC [Niamey]

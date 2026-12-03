@@ -1,0 +1,316 @@
+# config/canonical_teams/burkina-faso_bf_pl.yaml
+# Canonical team names for the Burkina Faso Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  # Majestic SC de Pô (2013), Majestic SC de Saponé (2017)
+  - canonical: AJEB de Bobo-Dioulasso
+    slug: ajeb-bobo-dioulasso
+    aliases:
+      - AJEB
+      - AJEB (Bobo-Dioulasso)
+
+  - canonical: AS Douanes de Ouagadougou
+    slug: as-douanes-ouagadougou
+    aliases:
+      - Douanes
+      - AS Douanes (Ouagadougou)
+
+  - canonical: AS Faso-Yennenga
+    slug: asfa-yennenga-ouagadougou
+    aliases:
+      - ASFA Y
+      - ASFA/Y
+      - ASFA-Y
+      - ASFA Yennenga
+      - ASFA-Yennenga
+      - ASFA/Yennenga
+      - AS Faso/Yennenga (Ouagadougou)
+
+  - canonical: AS Koudougou
+    slug: asek-koudougou
+    aliases:
+      - ASEC-K
+      - ASEC/K
+      - ASECK
+      - ASECK (Koudougou)
+
+  - canonical: AS Koupèla
+    slug: as-koupela
+    aliases:
+      - AS Koupela
+      - Koupèla
+      - AS Koupèla (Koupèla)
+      - AS Koupela (Koupela)
+
+  - canonical: AS Maya de Bobo-Dioulasso
+    slug: as-maya-bobo-dioulasso
+    aliases:
+      - Maya
+      - AS Maya (Bobo-Dioulasso)
+
+  - canonical: AS Police de Ouagadougou
+    slug: as-police-ouagadougou
+    aliases:
+      - Police
+      - AS Police (Ouagadougou)
+
+  - canonical: AS SONABEL
+    slug: as-sonabel-ouagadougou
+    aliases:
+      - Sonabel
+      - SONABEL
+      - AS Sonabel (Ouagadougou)
+      - AS de la SONABEL (Ouagadougou)
+      - Association Sportive SONABEL
+
+  - canonical: ASFB de Bobo-Dioulasso
+    slug: asfb-bobo-dioulasso
+    aliases:
+      - ASFB
+      - ASFB (Bobo-Dioulasso)
+      - ASF Bobo-Dioulasso
+
+  - canonical: Bankuy Sport de Dédougou
+    slug: bankuy-sport-dedougou
+    aliases:
+      - Bankuy Sport
+
+  - canonical: Bobo Sport
+    slug: bobo-sport-bobo-dioulasso
+    aliases:
+      - Bobo S
+      - Bobo S.
+      - Bobo Sports
+      - Bobo Sport (Bobo-Dioulasso)
+
+  # Bongo FC is a separate club.
+  - canonical: Bongo FC
+    slug: bongo-fc
+    aliases:
+      - Bongo
+
+  - canonical: Boulgou FC de Tenkodogo
+    slug: boulgou-fc-tenkodogo
+    aliases:
+      - Boulgou
+      - FC Boulgou (Tenkodogo)
+      - Boulgou FC (Tenkodogo)
+
+  - canonical: Bouloumpoukou FC de Koudougou
+    slug: bouloumpoukou-fc-koudougou
+    aliases:
+      - Bouloumpoukou
+      - Bouloumpoukou FC
+      - Bouloumpoukou FC (Koudougou)
+      - Bouloumpoukou Sport FC (Koudougou)
+      - BPFC
+      - BPS
+
+  - canonical: Canon du Sud
+    slug: canon-du-sud-ouagadougou
+    aliases:
+      - Canon du Sud (Ouagadougou)
+
+  # Regional select team of the Ouagadougou region (2017).
+  - canonical: Centre
+    slug: centre
+    aliases: []
+
+  # Centre de Formation de Football Espoir du Burkina. Not Commune FC.
+  - canonical: CFFEB Ouagadougou
+    slug: cffeb-ouagadougou
+    aliases:
+      - CFFEB
+
+  - canonical: Commune FC
+    slug: commune-fc-ouagadougou
+    aliases:
+      - CF Ouagadougou
+      - CFO
+      - Commune FC (Ouagadougou)
+
+  # FC Nalambou is a club of Fada N'Gourma.
+  - canonical: FC Nalambou
+    slug: fc-nalambou
+    aliases:
+      - Nalambou
+
+  # FocuSport is an active club of Burkina Faso (2027).
+  - canonical: FocuSport
+    slug: focusport
+    aliases: []
+
+  # Regional select team of the Bobo-Dioulasso region (2017).
+  - canonical: Hauts-Bassins
+    slug: hauts-bassins
+    aliases: []
+
+  - canonical: Jeunesse Club Bobo-Dioulasso
+    slug: jeunesse-club-bobo-dioulasso
+    aliases:
+      - JCB
+      - Jeunesse Club (JCB)
+
+  - canonical: Kiko FC
+    slug: kiko-fc-bobo-dioulasso
+    aliases:
+      - Kiko
+      - Kiko FC (Bobo-Dioulasso)
+
+  - canonical: KOZAF
+    slug: kozaf-ouagadougou
+    aliases:
+      - KOZAF (Ouagadougou)
+
+  - canonical: Léopards Saint-Camille
+    slug: leopards-saint-camille-ouagadougou
+    aliases:
+      - Léopards
+      - Léopards Saint-Camille (Ouagadougou)
+
+  - canonical: Majestic Sporting Club
+    slug: majestic-sc-sapone
+    aliases:
+      - Majestic
+      - Majestic SC (Saponé)
+      - Majestic SC de Pô
+
+  - canonical: Olympique du Nahouri
+    slug: olympique-nahouri-po
+    aliases:
+      - Olympic
+      - Olympic Nahouri
+      - Olympique
+      - Olympique du Nahouri
+      - Olympic Nahouri (Pô)
+
+  - canonical: Racing Club Bobo-Dioulasso
+    slug: racing-club-bobo-dioulasso
+    aliases:
+      - Racing Club Bobo
+      - Racing Club Bobo (Bobo-Dioulasso)
+      - Racing Club Bobo (Bobo-Dioulas
+      - RCB
+      - Racing Club (RCB)
+      - Racing Club (Bobo-Dioulasso)
+      - RC Bobo
+
+  - canonical: Rahimo FC
+    slug: rahimo-fc-bobo-dioulasso
+    aliases:
+      - Rahimo
+      - Rahimo FC (Bobo-Dioulasso)
+
+  - canonical: Rail Club du Kadiogo
+    slug: rail-club-kadiogo-ouagadougou
+    aliases:
+      - RC Kadiogo
+      - RCK
+      - Rail Club Kadiogo
+      - Rail Club Kadiogo (Ouagadougou)
+      - Rail Club du Kadiogo (Ouagadougou)
+
+  - canonical: Royal FC de Bobo-Dioulasso
+    slug: royal-fc-bobo-dioulasso
+    aliases:
+      - Royal
+      - Royal FC (Bobo-Dioulasso)
+
+  - canonical: Réal du Faso
+    slug: real-du-faso-ouagadougou
+    aliases:
+      - Réal du Faso (Ouagadougou)
+
+  - canonical: Salitas FC
+    slug: salitas-fc-ouagadougou
+    aliases:
+      - Salitas
+      - Salitas FC (Ouagadougou)
+
+  - canonical: Sama Sport de Boromo
+    slug: sama-sport-boromo
+    aliases:
+      - Sama Sport
+      - Sama Sport (Boromo)
+
+  - canonical: Sanmatenga FC
+    slug: sanmatenga-fc-kaya
+    aliases: []
+
+  - canonical: Santos FC de Ouagadougou
+    slug: santos-fc-ouagadougou
+    aliases:
+      - Santos
+      - Santos FC
+      - Santos FC (Ouagadougou)
+      - FC Santos (Ouagadougou)
+
+  - canonical: Sourou Sport de Tougan
+    slug: sourou-sport-tougan
+    aliases:
+      - Sourou Sport
+      - Sourou Sport (Tougan)
+
+  - canonical: Sporting Football des Cascades
+    slug: sporting-football-cascades-niangoloko
+    aliases:
+      - Sp. Cascades
+
+  - canonical: Union Sportive de la Comoé
+    slug: us-comoe-banfora
+    aliases:
+      - US Comoé
+      - US Comoé (Banfora)
+      - US de la Comoé (Banfora)
+      - USCO
+
+  - canonical: Union Sportive de Ouagadougou
+    slug: us-ouagadougou
+    aliases:
+      - USO
+      - US Ouagadougou
+      - Union Sportive (USO)
+
+  # US Cheminots is a club of Bobo-Dioulasso.
+  - canonical: US Cheminots
+    slug: us-cheminots-bobo-dioulasso
+    aliases:
+      - USCB
+
+  # UFSA (1998) is a typing error for USFA in the RSSSF data.
+  - canonical: US Forces Armées
+    slug: usfa-ouagadougou
+    aliases:
+      - USFA
+      - USFA Ouagadougou
+      - US Forces Armées (Ouagadougou)
+      - UFSA
+
+  - canonical: US Yatenga
+    slug: us-yatenga-ouahigouya
+    aliases:
+      - US Yatenga (Ouahigouya)
+      - USY
+
+  - canonical: USFRAN de Bobo-Dioulasso
+    slug: usfran-bobo-dioulasso
+    aliases:
+      - USFRAN
+      - USFRAN (Bobo-Dioulasso)
+      - USFRAN Bobo-Dioulasso
+      - USFRAN  (Bobo-Dioulasso)
+
+  - canonical: Vitesse FC de Bobo-Dioulasso
+    slug: vitesse-fc-bobo-dioulasso
+    aliases:
+      - Vitesse
+      - Vitesse FC (Bobo-Dioulasso)
+
+  - canonical: Étoile Filante de Ouagadougou
+    slug: etoile-filante-ouagadougou
+    aliases:
+      - EFO
+      - Etoile Filante
+      - Etoile Filante de Ouagadougou
+      - Etoile Filante (Ouagadougou)
