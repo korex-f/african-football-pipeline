@@ -1,0 +1,459 @@
+# config/canonical_teams/libya_ly_pl.yaml
+# Canonical team names for the Libyan Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Abe Al-Ashhar
+    slug: abe-al-ashhar
+    aliases: []
+
+  - canonical: Abu Salim SC (Tripoli)
+    slug: abu-salim-tripoli
+    aliases:
+      - Abu Salim
+
+  - canonical: Ahli Sabha
+    slug: ahli-sabha
+    aliases: []
+
+  - canonical: Al-Africy (Derna)
+    slug: al-africy-derna
+    aliases:
+      - Al-Africy
+      - Al-Afriqi (Derna)
+      - Al-Afriqi
+      - Afriki
+      - Afriqi
+
+  - canonical: Al-Ahli SC (Benghazi)
+    slug: al-ahli-benghazi
+    aliases:
+      - Al-Ahli B.
+      - Al-Ahli (Benghazi)
+      - Al-Ahly (Benghazi)
+      - Al-Ahli Bengh.
+      - Al-Ahli Benghazi
+      - Al-Ahly B.
+      - Al Ahli
+      - Ahly B
+      - Ahly Benghazi
+
+  - canonical: Al-Ahli Tripoli
+    slug: al-ahli-tripoli
+    aliases:
+      - Al-Ahli (Tripoli)
+      - Al-Ahli T.
+      - Al-Ahli Tr.
+      - Ahly T
+      - Ahly Tripoli
+      - Al-Ahly T.
+      - Al-Ahly (Tripoli)
+      - Al-Ahli
+
+  # Al-Akhdar (Al-Bayda) is a separate club from Al-Akhdara (Benghazi).
+  - canonical: Al-Akhdar SC (Al-Bayda)
+    slug: al-akhdar-bayda
+    aliases:
+      - Al-Akdhar
+      - Al-Akhdar
+      - Al-Akhdar (Al-Bayda)
+      - Agdar
+      - Akhdar
+
+  # Al-Akhdara (Benghazi) is a separate club from Al-Akhdar (Al-Bayda).
+  - canonical: Al-Akhdara (Benghazi)
+    slug: al-akhdara-benghazi
+    aliases:
+      - Al-Akhdara
+
+  - canonical: 'Al-Amen Al-''Aam'
+    slug: al-amen-al-aam-tripoli
+    aliases:
+      - Al-Amen
+
+  - canonical: Al-Andalus
+    slug: al-andalus-tobruk
+    aliases: []
+
+  - canonical: Al-Ansar Al-Bayda
+    slug: al-ansar-al-bayda
+    aliases: []
+
+  - canonical: Al-Anwar SC (Abyar)
+    slug: al-anwar-abyar
+    aliases:
+      - Al-Anwar
+      - Anwar
+      - Al-Anwar (Al-Abyar)
+
+  - canonical: Al-Bashayer (Misrata)
+    slug: al-bashayer-misrata
+    aliases:
+      - Al-Bashayer
+      - Al-Bashaer
+
+  - canonical: Al-Borouq
+    slug: al-borouq-abraq
+    aliases: []
+
+  - canonical: Al-Charara
+    slug: al-charara-sabha
+    aliases:
+      - Sharrara
+
+  # Al-Dahra (Tripoli) is a separate club from Al-Thahra (Bani Walid).
+  - canonical: Al-Dahra SC (Tripoli)
+    slug: al-dahra-tripoli
+    aliases:
+      - Al Dahra
+      - Al-Dahra Tripoli
+      - Al-Dhahra (Tripoli)
+      - Al Dhahra
+      - Al-Dhahra
+      - Dahra
+      - Al-Dahra
+      - Al-Tahra
+      - Dhahra Tripoli
+
+  - canonical: Al-Hilal SC (Benghazi)
+    slug: al-hilal-benghazi
+    aliases:
+      - Al Hilal
+      - Al-Hillal
+      - Al-Hilal (Benghazi)
+      - Al-Hilal
+      - Hilal
+      - Al Hillal
+
+  - canonical: Al-Hyad
+    slug: al-hyad-yafran
+    aliases: []
+
+  - canonical: Al-Intilak
+    slug: al-intilak-ajelat
+    aliases:
+      - Intilaaq
+
+  - canonical: Al-Ittihad Al-Askari
+    slug: al-ittihad-al-askari-tripoli
+    aliases:
+      - Ittihad al-Askari
+
+  - canonical: Al-Ittihad SC (Misrata)
+    slug: al-ittihad-misrata
+    aliases:
+      - Al-Ittihad Misrata
+      - Al-Ittihad (Misrata)
+
+  - canonical: Al-Ittihad SC (Tripoli)
+    slug: al-ittihad-tripoli
+    aliases:
+      - Al Ittihad
+      - Al-Ittihad (Tripoli)
+      - Al-Ittihad
+      - Al-Ittihad Tripoli
+      - Ittihad
+      - Ittihad Tripoli
+
+  - canonical: Al-Jadida
+    slug: al-jadida-benghazi
+    aliases: []
+
+  - canonical: Al-Jazeera
+    slug: al-jazeera-zuwara
+    aliases: []
+
+  - canonical: Al-Khums SC
+    slug: al-khums
+    aliases:
+      - Al-Khums
+
+  - canonical: Al-Korthabea
+    slug: al-korthabea-benghazi
+    aliases:
+      - Qurthabia
+
+  - canonical: Al-Kudos
+    slug: al-kudos-tripoli
+    aliases: []
+
+  - canonical: Al-Madina SC (Tripoli)
+    slug: al-madina-tripoli
+    aliases:
+      - Al-Medina (Tripoli)
+      - Al-Medina
+      - Al Madina
+      - Al-Madina
+      - Al-Madina (Tripoli)
+      - Madina
+
+  - canonical: Al-Mahala SC (Tripoli)
+    slug: al-mahala-tripoli
+    aliases:
+      - Al-Mahala
+      - Al-Mahalah
+      - Al-Mahalah (Tripoli)
+      - Al-Mahalla (Tripoli)
+      - Al-Mahalla
+      - Mahalla
+      - Mahalia
+
+  - canonical: Al-Mahdia
+    slug: al-mahdia-sabha
+    aliases: []
+
+  - canonical: Al-Majd Tripoli
+    slug: al-majd-tripoli
+    aliases:
+      - Al-Magd
+      - Majd
+
+  - canonical: Al-Malaab Al-Libby
+    slug: al-malaab-al-libby-tripoli
+    aliases: []
+
+  - canonical: Al-Murooj SC (Al-Marj)
+    slug: al-murooj-marj
+    aliases:
+      - Al-Mourouj
+      - Al-Mourouje
+      - Al-Murooj (Al-Marj)
+      - Al-Murooj
+      - Moroug
+      - Murooj
+
+  - canonical: Al-Mustaqbal
+    slug: al-mustaqbal-jmeil
+    aliases: []
+
+  - canonical: Al-Nahda Sabha
+    slug: al-nahda-sabha
+    aliases:
+      - Al-Nahtha
+
+  - canonical: Al-Najma
+    slug: al-najma-benghazi
+    aliases:
+      - Najma
+
+  - canonical: Al-Nasr (Benghazi)
+    slug: al-nasr-benghazi
+    aliases:
+      - Al-Nasr
+      - Al-Nasr Al-
+      - Al Nasr
+      - Al-Nasr Benghazi
+      - Al-Nasr Derna
+      - Nasr
+
+  # Al-Olympique (Azzaweya) is a separate club from Olympic (Tripoli).
+  - canonical: Al-Olympique SC (Azzaweya)
+    slug: al-olympique-azzaweya
+    aliases:
+      - Al-Olympique
+      - Olympique
+      - Al Olympique
+      - Olomby
+
+  - canonical: Al-Sadaqa SC (Shahat)
+    slug: al-sadaqa-shahat
+    aliases:
+      - Al-Sadaqa
+      - Saddaqa
+
+  - canonical: Al-Sawaed
+    slug: al-sawaed-bani-walid
+    aliases: []
+
+  - canonical: Al-Shabab Al-Arabe
+    slug: al-shabab-al-arabe-tripoli
+    aliases:
+      - Al-Shabab
+
+  - canonical: Al-Shabab Al-Ghar
+    slug: al-shabab-al-ghar-tripoli
+    aliases: []
+
+  - canonical: Al-Shat SC (Tripoli)
+    slug: al-shat-tripoli
+    aliases:
+      - Al-Shat
+      - Al-Shaat (Tripoli)
+      - Al-Shaat
+      - Shat
+
+  # Ittihad Al-Shurta (1970s), Al-Shorta (Tripoli)
+  - canonical: Al-Shorta (Tripoli)
+    slug: ittihad-al-shurta
+    aliases:
+      - Al-Shorta
+      - Al-Shurta
+      - Ittihad Al-Shurta
+
+  - canonical: Al-Soahel
+    slug: al-soahel-zliten
+    aliases: []
+
+  - canonical: Al-Soukour SC (Tobruk)
+    slug: al-soukour-tobruk
+    aliases:
+      - Al Sokour
+      - Al-Soukour (Tobruk)
+      - Al-Soukour
+      - Al-Suqoor (Tobruk)
+      - Al-Suqoor
+      - Socour
+      - Al-Sokour
+      - Suqoor
+
+  - canonical: 'Al-Ta''awon SC (Ajdabiya)'
+    slug: al-taawon-ajdabiya
+    aliases:
+      - 'Al-Ta''awon'
+      - 'Ta''awon'
+
+  - canonical: Al-Tahaddi SC (Benghazi)
+    slug: al-tahaddi-benghazi
+    aliases:
+      - Al Tahaddi
+      - Al-Tahaddi
+      - Al-Tahaddi(Benghazi)
+      - Al-Tahaddy (Benghazi)
+      - Al-Tahaddy
+      - Tahaddy
+      - Al-Tahadi
+
+  - canonical: Al-Tayaran
+    slug: al-tayaran-benina
+    aliases: []
+
+  - canonical: Al-Tersana Tripoli
+    slug: al-tersana-tripoli
+    aliases:
+      - Al-Tersanah(Tripoli)
+      - Al-Tersanah
+      - Al-Tirsana
+      - Tersana
+      - Al Tirsana
+      - Tersanah
+
+  # Al-Thahra (Bani Walid) is a separate club from Al-Dahra (Tripoli).
+  - canonical: Al-Thahra
+    slug: al-thahra-bani-walid
+    aliases: []
+
+  - canonical: Al-Uruba
+    slug: al-uruba-ajelat
+    aliases: []
+
+  - canonical: Al-Wahda SC (Tripoli)
+    slug: al-wahda-tripoli
+    aliases:
+      - Al-Wahda
+      - Al-Wahda (Tripoli)
+      - Al Wahda
+      - Wehda
+      - Wahda
+
+  - canonical: Al-Watan
+    slug: al-watan-zawiya
+    aliases: []
+
+  - canonical: Al-Wefaq Ajdabiya
+    slug: al-wefaq-ajdabiya
+    aliases:
+      - Wefaq Ajdabiya
+
+  - canonical: Al-Wifak
+    slug: al-wifak-sabrata
+    aliases:
+      - Wifak
+      - Wifak Sabrata
+
+  - canonical: Al-Wiffak (Benghazi)
+    slug: al-wiffak-benghazi
+    aliases:
+      - Al-Wiffak
+
+  - canonical: Al-Yarmouk
+    slug: al-yarmouk-janzour
+    aliases:
+      - Yarmouk
+
+  - canonical: Asarya SC
+    slug: asarya
+    aliases:
+      - Asarya
+
+  - canonical: Asswehly SC (Misrata)
+    slug: asswehly-misrata
+    aliases:
+      - Al-Shawehly
+      - Al-Shawehly (Misurata)
+      - Al-Shawely
+      - Al-Swihli SC (Misrata)
+      - Al-Sweahly (Misrata)
+      - Al-Sweahly
+      - Al-Swihli
+      - Al Swihli
+      - Swehly
+      - Sweahly
+
+  - canonical: Branes
+    slug: branes
+    aliases: []
+
+  - canonical: Darnes SC (Derna)
+    slug: darnes-derna
+    aliases:
+      - Darnes
+      - Darnes (Derna)
+
+  - canonical: Hilal Sabha
+    slug: hilal-sabha
+    aliases: []
+
+  - canonical: Ittihad Tawergha
+    slug: ittihad-tawergha
+    aliases: []
+
+  - canonical: Khaleej Surt SC
+    slug: khaleej-surt
+    aliases:
+      - Khaleej Surt
+      - Khaleej Sart
+
+  - canonical: Ngom Ajdabiya SC
+    slug: ngom-ajdabiya
+    aliases:
+      - Ngom Ajdabiya
+
+  # Olympic (Tripoli) is a separate club from Al-Olympique (Azzaweya).
+  - canonical: Olympic (Tripoli)
+    slug: olympic-tripoli
+    aliases:
+      - Olympic
+
+  - canonical: Polic
+    slug: polic
+    aliases: []
+
+  - canonical: Rafik SC (Sorman)
+    slug: rafik-sorman
+    aliases:
+      - Al-Rafik
+      - Rafik (Sorman)
+      - Rafik
+      - Rafik ( Sorman)
+      - VPG Rafik (Sorman)
+      - Rafiq Sorman
+
+  - canonical: Shabab Al-Jabal FC
+    slug: shabab-al-jabal
+    aliases:
+      - Shabab Al-Jabal
+
+  - canonical: That Al-Remal
+    slug: that-al-remal
+    aliases:
+      - Al-Remal

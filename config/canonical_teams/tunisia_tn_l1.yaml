@@ -1,0 +1,363 @@
+# config/canonical_teams/tunisia_tn_l1.yaml
+# Canonical team names for the Tunisian Ligue Professionnelle 1.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Agricolos
+    slug: agricolos
+    aliases: []
+
+  - canonical: Aquila
+    slug: aquila
+    aliases: []
+
+  - canonical: AS Djerba
+    slug: as-djerba
+    aliases:
+      - Djerba
+
+  - canonical: AS Gabès
+    slug: as-gabes
+    aliases: []
+
+  - canonical: AS Rejiche
+    slug: as-rejiche
+    aliases: []
+
+  - canonical: AS Solimane
+    slug: as-solimane
+    aliases: []
+
+  - canonical: Athlétic Club de Sousse
+    slug: athletic-club-de-sousse
+    aliases: []
+
+  - canonical: Avenir de Kasserine
+    slug: avenir-de-kasserine
+    aliases:
+      - AS Kasserine
+      - Avenir S Kasserine
+
+  - canonical: Avenir Sportif de La Marsa
+    slug: as-marsa
+    aliases:
+      - AS Marsa(1)
+      - Avenir de La Marsa
+      - AS La Marsa
+      - AS Marsa
+      - Marsa
+
+  - canonical: Club Africain
+    slug: club-africain-tunis
+    aliases:
+      - Club Africain (Tunis)
+      - Club Africian
+      - C Africain
+
+  - canonical: Club Athlétique Bizertin
+    slug: club-athletic-bizertin
+    aliases:
+      - Club Athletic Bizertin
+      - CA Bizertin
+      - Bizerte
+      - Bizertin
+      - CA Bizerte
+
+  - canonical: Club Olympique de Médenine
+    slug: co-medenine
+    aliases:
+      - CO Médenine
+      - Medenine
+      - CO Medenine
+
+  # CS Hammam-Lif is a separate club from Vaillante-Jeunesse de Hammam-Lif.
+  - canonical: Club Sportif de Hammam-Lif
+    slug: cs-hammam-lif
+    aliases:
+      - CS Hammam-Lif
+      - CS Hammam Lif
+      - CS Hamam Lif
+      - Hamam Lif
+      - CS Hamam-Lif
+      - CS Hamman-Lif
+      - Hammam-Lif
+      - Hamman-Lif
+
+  - canonical: Club Sportif Sfaxien
+    slug: club-sportif-sfaxien
+    aliases:
+      - CS Sfaxien
+      - Sfaxien
+      - CS Sfaxien Sfax(1)
+
+  - canonical: CO Transports
+    slug: co-transports
+    aliases:
+      - Transports
+      - Club Olympique des Transports
+
+  - canonical: Collège Alaoui
+    slug: college-alaoui
+    aliases: []
+
+  - canonical: CS Chebba
+    slug: cs-chebba
+    aliases: []
+
+  - canonical: CS Gabésien
+    slug: cs-gabesien
+    aliases:
+      - Club Sportif Gabésien
+
+  - canonical: El-Gawafel de Gafsa
+    slug: el-gawafel-de-gafsa
+    aliases:
+      - EGS Gafsa
+      - El-Gawafel Sportives de Gafsa
+
+  - canonical: EOG Kram
+    slug: eog-kram
+    aliases:
+      - Etoile Olympique de la Goulette et Kram
+
+  - canonical: ES Hammam-Sousse
+    slug: es-hammam-sousse
+    aliases:
+      - ES Hamam-Sousse
+
+  - canonical: ES Metlaoui
+    slug: es-metlaoui
+    aliases:
+      - ES Métlaoui
+
+  - canonical: Espérance Sportive de Tunis
+    slug: esperance-tunis
+    aliases:
+      - Espérance Sportive
+      - ES
+      - ES Tunis
+      - Esperance Tunis(1)
+      - Espérance ST
+      - Espérance Sportive (Tunis)
+      - Esperance ST
+      - Esperance
+      - Espérance
+      - Espérance S.Tunis
+      - Espérance Tunis
+      - Espérance de Tunis
+      - Esperance Tunis
+      - Espérance Sportive Tunis
+
+  - canonical: Espérance Sportive de Zarzis
+    slug: esperance-sportive-de-zarzis
+    aliases:
+      - ES Zarzis
+      - Zarzis
+      - Espérance de Zarzis
+
+  - canonical: FC Jérissa
+    slug: fc-jerissa
+    aliases: []
+
+  - canonical: Grombalia Sport
+    slug: grombalia-sport
+    aliases:
+      - Grombalia Sports
+
+  - canonical: Italia (Tunis)
+    slug: italia-tunis
+    aliases:
+      - Italia
+
+  - canonical: Jendouba Sport
+    slug: jendouba-sport
+    aliases: []
+
+  - canonical: Jeunesse Française
+    slug: jeunesse-francaise
+    aliases: []
+
+  - canonical: Jeunesse Sportive Kairouanaise
+    slug: js-kairouanaise
+    aliases:
+      - JS Kairouanaise
+      - JS Kairouan
+      - Kairouan
+      - Jeunesse Sportive de Kairouan
+
+  - canonical: JS Omrane
+    slug: js-omrane
+    aliases: []
+
+  - canonical: JSAGUGR
+    slug: jsagugr
+    aliases: []
+
+  - canonical: Juventus Mégrine
+    slug: juventus-megrine
+    aliases: []
+
+  - canonical: Khanfous Club (Redeyef)
+    slug: khanfous-club-redeyef
+    aliases: []
+
+  - canonical: KOFCK
+    slug: kofck
+    aliases: []
+
+  - canonical: LPS Tozeur
+    slug: lps-tozeur
+    aliases: []
+
+  - canonical: Lycée Carnot
+    slug: lycee-carnot
+    aliases: []
+
+  - canonical: Olympique de Béja
+    slug: olympique-beja
+    aliases:
+      - O. Beja
+      - Beja
+      - O Beja
+      - O Béja
+      - O. Béja
+      - Ol. Beja
+      - Ol. Béja
+      - Olympique Beja
+      - Olympique Beja(1)
+      - Olympique Béja
+      - Olympique de Béjà
+      - Béja
+
+  - canonical: Olympique de Kerkennah
+    slug: oc-kerkennah
+    aliases:
+      - OC Kerkenah
+      - OC Kerkennah
+      - Océan Club de Kerkenah
+
+  - canonical: Olympique de Tunis
+    slug: olympique-de-tunis
+    aliases: []
+
+  - canonical: Olympique du Kef
+    slug: olympique-kef
+    aliases:
+      - Olympique Kef
+      - Kef
+      - O Kef
+
+  - canonical: Patriote de Sousse
+    slug: patriote-de-sousse
+    aliases:
+      - PS
+
+  - canonical: Racing Club de Tunis
+    slug: racing-club-de-tunis
+    aliases:
+      - Racing Club
+      - RCT
+
+  - canonical: Railway Sports (Sfax)
+    slug: railway-sports-sfax
+    aliases:
+      - Sfax Railway Sports
+      - Sfax Railways Sports
+
+  - canonical: Sporting Club
+    slug: sporting-club
+    aliases: []
+
+  - canonical: Stade Gabésien
+    slug: stade-gabesien
+    aliases: []
+
+  - canonical: Stade Gaulois
+    slug: stade-gaulois
+    aliases: []
+
+  - canonical: Stade maritime de Bizerte
+    slug: stade-maritime-de-bizerte
+    aliases: []
+
+  - canonical: Stade Soussien
+    slug: stade-soussien
+    aliases: []
+
+  - canonical: Stade Tunisien (Tunis)
+    slug: stade-tunisien-tunis
+    aliases:
+      - Stade
+      - Stade T
+      - Stade Tunisien
+
+  - canonical: Union Sportive Monastirienne
+    slug: us-monastir
+    aliases:
+      - Union Sportive Monastir
+      - US Monastir
+      - Monastir
+      - US Monastirienne
+
+  - canonical: Union Sportive Tunisienne
+    slug: union-sportive-tunisienne
+    aliases:
+      - UST
+
+  - canonical: US Ben Guerdane
+    slug: us-ben-guerdane
+    aliases: []
+
+  - canonical: US Ferryville
+    slug: us-ferryville
+    aliases:
+      - Union Sportive Ferryville
+
+  - canonical: US Radès
+    slug: us-rades
+    aliases: []
+
+  - canonical: US Tataouine
+    slug: us-tataouine
+    aliases: []
+
+  - canonical: USBA
+    slug: usba
+    aliases: []
+
+  # Vaillante-Jeunesse de Hammam-Lif is a separate club from CS Hammam-Lif.
+  - canonical: Vaillante-Jeunesse de Hammam-Lif
+    slug: vaillante-jeunesse-de-hammam-lif
+    aliases: []
+
+  - canonical: VSCF
+    slug: vscf
+    aliases: []
+
+  - canonical: Étoile Olympique de Sidi Bouzid
+    slug: etoile-olympique-sidi-bouzid
+    aliases:
+      - EO Sidi Bouzid
+      - Etoile Olympique Sidi Bouzid
+      - O. Sidi Bouzid
+
+  - canonical: Étoile Sportive de Béni Khalled
+    slug: es-beni-khalled
+    aliases:
+      - ES Beni Khaled
+      - Beni Khaled
+      - ES Beni Khalled
+      - Etoile Sportive Béni Khalled
+      - ES Béni Khalled
+
+  - canonical: Étoile Sportive du Sahel
+    slug: etoile-du-sahel
+    aliases:
+      - Etoile du Sahel
+      - ES Sahel
+      - Etoile Sahel
+      - Etoile Sportive du Sahel
+      - Sahel
+      - Étoile Sahel
+      - Étoile du Sahel
+      - Etoile Sportive du Sahel (Sousse)

@@ -1,0 +1,410 @@
+
+teams:
+  - canonical: ACAS de Teyarett
+    slug: acas-de-teyarett
+    aliases:
+      - Acas Teyarett
+
+  - canonical: ADK Moderne (Kaédi)
+    slug: adk-moderne-kaedi
+    aliases:
+      - ADK Moderne
+      - Moderne
+
+  - canonical: Air Mauritanie
+    slug: air-mauritanie-nouakchott
+    aliases: []
+
+  - canonical: Al-Hilal (Omdurman)
+    slug: al-hilal-omdurman
+    aliases:
+      - Al-Hilal
+
+  - canonical: Al-Merreikh (Omdurman)
+    slug: al-merreikh-omdurman
+    aliases:
+      - Al-Merreikh
+      - Al-Merreikh SC (Omdurman)
+
+  - canonical: Amicale Jeunesse Riadh
+    slug: amicale-jeunesse-riadh
+    aliases:
+      - AJ Riadh
+
+  - canonical: AMSME
+    slug: amsme-nouakchott
+    aliases: []
+
+  - canonical: AS Armée Nationale (Nouakchott)
+    slug: armee-nouakchott
+    aliases:
+      - ASC Armée
+      - Armée
+      - Asc Armée
+      - AS Armée
+      - AS Armée Nationale
+      - SC Armée Nationale (Nouakchott)
+      - ASC Armée (Nouakchott)
+      - ASC Armée Nationale (Nouakchott)
+
+  - canonical: AS Douanes (Nouakchott)
+    slug: as-douanes-nouakchott
+    aliases:
+      - AS Douanes
+
+  - canonical: AS Garde Nationale (Nouakchott)
+    slug: as-garde-nationale-nouakchott
+    aliases:
+      - AS Garde
+      - AS Garde Nationale
+      - Garde Nationale (Nouakchott)
+      - Garde
+      - Garde National
+      - Garde Nationale
+      - ASC Garde Nationale (Nouakchott)
+      - ASC Garde Nationale
+      - Asc Garde Nationale
+
+  - canonical: AS Gendarmerie
+    slug: as-gendarmerie-nouakchott
+    aliases: []
+
+  - canonical: AS Pompiers (Nouakchott)
+    slug: as-pompiers-nouakchott
+    aliases:
+      - AS Pompiers
+      - As POM
+
+  - canonical: ASAC Concorde
+    slug: asac-concorde
+    aliases:
+      - AS Concorde
+      - ASA Concorde
+      - ASAC Concorde (Nouakchott)
+      - Concorde
+
+  - canonical: ASC Corpus Police (Nouakchott)
+    slug: asc-corpus-police-nouakchott
+    aliases:
+      - AS Police
+      - ASC Corpus Police
+      - ASC Police
+      - ASC Police (Nouakchott)
+      - Asc Police
+      - Police
+      - Police (Nouakchott)
+
+  - canonical: ASC Dar El Barka
+    slug: asc-dar-el-barka
+    aliases: []
+
+  - canonical: ASC Dar Naïm
+    slug: asc-dar-naim
+    aliases: []
+
+  - canonical: ASC El Ahmedi (Nouakchott)
+    slug: el-ahmedi-nouakchott
+    aliases:
+      - ASC El Ahmedi
+      - ASC El Ahmedi FC
+      - ASC El Ahmedi FC (Nouakchott)
+      - Ahmedi
+      - El Ahmedi
+
+  - canonical: ASC Entente FC (Sebkha)
+    slug: asc-entente-sebkha
+    aliases:
+      - ASC Entente FC Sabkha (Nouakchott)
+      - Entente
+      - Entente Sebkha
+      - Entente de Sebkha
+
+  - canonical: ASC Entou de Kiffa
+    slug: asc-entou-kiffa
+    aliases:
+      - ASC Entou
+
+  - canonical: ASC Gendrim (Nouakchott)
+    slug: asc-gendrim-nouakchott
+    aliases:
+      - ASC Gendrim
+      - Asc Gendrim
+      - Gendrim
+
+  - canonical: ASC Guemeul
+    slug: asc-guemeul
+    aliases:
+      - Guemeul
+      - ASC Guemeul de Satara (Rosso)
+
+  - canonical: ASC Imraguens (Nouadhibou)
+    slug: asc-imraguens-nouadhibou
+    aliases:
+      - ASC Imraguens
+      - Imraguens
+
+  - canonical: ASC Itihad (Sélibaby)
+    slug: asc-ittihad-selibaby
+    aliases:
+      - Sélibaby
+
+  - canonical: ASC Ittihad Assaba
+    slug: asc-ittihad-assaba
+    aliases:
+      - Assaba
+      - ASC Assaba
+      - Ittihad Assaba SC
+
+  - canonical: ASC Kédia (Zouérat)
+    slug: asc-kedia-zouerate
+    aliases:
+      - ASC Kédia
+      - ASC Kédia (Zouerate)
+      - ASC Kédia de Zouerate
+      - Kédia
+
+  - canonical: ASC Mauritel Mobile FC
+    slug: asc-mauritel-mobile
+    aliases:
+      - ASC Mauritel
+      - ASC Mauritel Mobile FC (Nouakchott)
+      - Asc Mauritel Mobiles
+      - Mauritel
+      - Mauritel FC
+      - ASC Mauritel Mobile (Nouakchott)
+
+  - canonical: ASC Nasr (Sebkha)
+    slug: asc-nasr-sebkha
+    aliases:
+      - ASC Nasr
+      - NASR (Sebkha)
+      - NASR Sebkha
+      - NASR de Sebkha
+      - Nasr
+      - Nasr de Sebkha
+      - NASR
+
+  - canonical: ASC Nasr Zem Zem (Nouakchott)
+    slug: asc-nasr-zem-zem-nouakchott
+    aliases:
+      - ASC Zem Zem
+      - ASC Zem-Zem
+      - NASR Zem Zem (Nouakchott)
+      - Zem Zem
+
+  - canonical: Asc Pr.Civ.
+    slug: asc-pr-civ
+    aliases: []
+
+  # CF Cansado, ASC SNIM
+  - canonical: ASC SNIM (Nouadhibou)
+    slug: asc-snim-nouadhibou
+    aliases:
+      - ASC SNIM
+      - ASC SNIM FC
+      - ASC SNIM FC (Nouadhibou)
+      - Asc SNIM
+      - CF Cansado (Nouadhibou)
+      - CF ASC SNIM Cansado (Nouadhibou)
+      - CF Cansado
+      - Cansado
+      - SNIM
+
+  - canonical: ASC Sonalec
+    slug: asc-sonalec
+    aliases: []
+
+  - canonical: ASC Tevragh-Zeïna (Nouakchott)
+    slug: asc-tevragh-zeina
+    aliases:
+      - ASC FC Tevragh-Zeïne (Nouakchott)
+      - ASC Tevragh Zeïna
+      - FC Tevragh Zeïna
+      - FC Tevragh-Zeina
+      - FC Tevragh-Zeïne
+      - Tevragh-Zeïne
+
+  - canonical: ASC Tidjikja
+    slug: asc-tidjikja
+    aliases:
+      - Tidjikja
+      - FC Tidjikja Sabkha (Nouakchott)
+      - FC Tidjikja
+
+  - canonical: ASC Touldé
+    slug: asc-toulde
+    aliases: []
+
+  # FC Trarza, FC Médine Trarza (2020), Trarza AC Médine de Rosso (2021), ASC Trarza Nadi Sporting
+  # The club was renamed Médina Trarza, then Trarza AC, in September 2021.
+  - canonical: ASC Trarza Nadi Sporting
+    slug: fc-trarza
+    aliases:
+      - Trarza
+      - FC Legwareb-Trarza (Rosso)
+      - FC Trarza
+      - Trarza AC Médine de Rosso
+      - Trarza AC
+      - FC Médine Trarza
+      - Nadi Sporting Trarza
+
+  - canonical: ASCAM
+    slug: ascam
+    aliases: []
+
+  - canonical: ASECNA
+    slug: asecna
+    aliases: []
+
+  - canonical: Bill Bati
+    slug: bill-bati
+    aliases: []
+
+  - canonical: Chemal FC
+    slug: chemal-fc
+    aliases: []
+
+  - canonical: Delta FC (Teyarett)
+    slug: delta-teyarett
+    aliases:
+      - Delta FC
+      - Delta Teyarett
+      - Delta
+
+  - canonical: Entente du Ksar
+    slug: entente-du-ksar
+    aliases: []
+
+  - canonical: FC Deuz
+    slug: fc-deuz
+    aliases: []
+
+  - canonical: FC Gourel Sangué (Kaédi)
+    slug: fc-gourel-sangue-kaedi
+    aliases:
+      - FC Gourel Sangué
+
+  - canonical: FC Inter Nouakchott
+    slug: fc-inter-nouakchott
+    aliases: []
+
+  - canonical: FC Khaïry
+    slug: fc-khairy
+    aliases:
+      - Khaïry
+
+  # ACS Ksar (1978), FC Ksar (2024). The club was renamed in 2023/24.
+  - canonical: FC Ksar
+    slug: acs-ksar
+    aliases:
+      - ACS Ksar (Nouakchott)
+      - Ksar
+      - ASC Ksar (Nouakchott)
+      - ASC Ksar
+      - ACS Ksar
+
+  - canonical: FC Nouadhibou ASJN
+    slug: fc-nouadhibou
+    aliases:
+      - FC Nouadhibou
+      - Nouadhibou
+
+  - canonical: FC Nzidane
+    slug: fc-nzidane
+    aliases: []
+
+  - canonical: FC Sahel
+    slug: fc-sahel
+    aliases: []
+
+  - canonical: FC Teïssir d’Atar
+    slug: fc-teissir-atar
+    aliases:
+      - FC Teïssir
+      - 'FC Teïssir d''Atar'
+
+  - canonical: FC Toujounine
+    slug: fc-toujounine
+    aliases:
+      - Toujounine
+
+  - canonical: Hilal SC
+    slug: hilal-sc
+    aliases: []
+
+  - canonical: Ittihad Teyarett
+    slug: ittihad-teyarett
+    aliases: []
+
+  - canonical: JAHE El Mina
+    slug: jahe-el-mina
+    aliases: []
+
+  - canonical: Kaédi FC
+    slug: kaedi-fc
+    aliases: []
+
+  - canonical: Kiffa
+    slug: kiffa
+    aliases: []
+
+  - canonical: Lasa
+    slug: lasa
+    aliases:
+      - UC Lasa (Nouadhibou)
+
+  - canonical: Nouakchott Académie
+    slug: nouakchott-academie
+    aliases: []
+
+  - canonical: 'Nouakchott King''s'
+    slug: kings-nouakchott
+    aliases:
+      - 'King''s'
+
+  - canonical: Noujoum de Ryad
+    slug: noujoum-de-ryad
+    aliases: []
+
+  - canonical: Oasis
+    slug: oasis
+    aliases: []
+
+  - canonical: Rosso
+    slug: rosso
+    aliases: []
+
+  # SDPA Trarza (Rosso) is a separate club from FC Trarza and Trarza AC.
+  - canonical: SDPA Trarza
+    slug: sdpa-trarza
+    aliases: []
+
+  - canonical: SMCP
+    slug: smcp
+    aliases:
+      - SMCP (Nouadhibou)
+
+  - canonical: SOCOGIM (Nouakchott)
+    slug: soco-gim-nouakchott
+    aliases:
+      - SOCOGIM
+
+  - canonical: Terrouzi (Rosso)
+    slug: terrouzi-rosso
+    aliases:
+      - Terrouzi
+      - Terrouzi FC
+      - Terruzi FC (Rosso)
+      - 'Terruzi FC [Rosso]'
+
+  - canonical: Teyarett
+    slug: teyarett
+    aliases: []
+
+  - canonical: Teyarett FC Amitié
+    slug: teyarett-fc-amitie
+    aliases: []
+
+  - canonical: Union de Dar Naim
+    slug: union-de-dar-naim
+    aliases: []
