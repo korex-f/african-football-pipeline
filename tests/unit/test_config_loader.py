@@ -78,6 +78,15 @@ class TestLoadLeagues:
         assert league.rsssf_league == "Girabola|Campeonato Nacional"
         assert league.rsssf_section == "National League"
 
+    def test_rsssf_section_list_loads_as_tuple(self, tmp_path, sample_league_yaml_data):
+        data = sample_league_yaml_data.copy()
+        data["leagues"][0]["rsssf_section"] = [
+            "before independence",
+            "since independence",
+        ]
+        league = load_leagues(write_yaml(tmp_path, data))[0]
+        assert league.rsssf_section == ("before independence", "since independence")
+
     def test_loads_multiple_leagues(self, tmp_path, sample_league_yaml_data):
         data = sample_league_yaml_data.copy()
         data["leagues"].append(
@@ -141,7 +150,9 @@ class TestLoadLeagues:
 
     def test_real_config_has_valid_timezones(self):
         for league in load_leagues("config/leagues.yaml"):
-            assert league.timezone.startswith("Africa/"), league.code
+            assert league.timezone.startswith(("Africa/", "Indian/", "Atlantic/")), (
+                league.code
+            )
 
     def test_empty_leagues_list(self, tmp_path):
         config_file = write_yaml(tmp_path, {"leagues": []})

@@ -454,6 +454,9 @@ async def discover(
     """
     if source == "rsssf":
         return await RsssfAdapter(logger).discover_seasons(league)
+    # Soccerway has no page for some leagues (slug empty in leagues.yaml).
+    if not league.slug:
+        raise ValueError(f"League '{league.code}' has no Soccerway page (slug)")
     async with SeasonDiscoverer(league, logger, headless=HEADLESS) as discoverer:
         return await discoverer.discover()
 
