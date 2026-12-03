@@ -2,6 +2,26 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: The NPFL names of RSSSF in the canonical teams
+
+**What happened:** `config/canonical_teams/nigeria_npfl.yaml` has the 79 NPFL names of RSSSF that had no team: 56 new aliases of 29 teams in the file, and 21 new teams (69 teams). Each name of the NPFL matches in the database now has a team.
+
+**Why it was necessary:** The file had the long names of Soccerway (`Enyimba International FC`). RSSSF writes short names (`Pillars`, `Berger`, `Nationale`) and the clubs of earlier decades. With exact aliases only (decision 31), these names had no team, and the seasons counted too many teams (NPFL 1998: 31 for 18 clubs).
+
+**How the project did it:**
+
+- The evidence for each name, the strongest first: the final table of the same RSSSF season (`Nationale` in the results, `Iwuanyanwu Nationale (Owerri)` in the table of 1998); then sources for the changes of name.
+- A club with a new name keeps its team id (decision 31), and its old names are aliases: Spartans FC and Iwuanyanwu Nationale are Heartland FC; Eagle Cement is Dolphins FC; Gabros International is Ifeanyi Ubah FC; Julius Berger FC is Bridge FC (the current name is the canonical name).
+- A merger or a purchase of a place in the league is not a change of name: Rivers United (2016) and Kwara United (the place of Delta Force, 2019) keep their own ids. Bendel United FC (earlier Flash Flamingoes) is not Bendel FC.
+- A comment in the file shows each change of name.
+
+**Verification:**
+
+1. NPFL database: names without a team 4,313 of 15,966 → 0. Seasons with a final table where the number of teams in the matches is the number of table rows: 11 of 24 → 20 of 24. The other 4 have a known cause: a club that left the season (1999: El-Kanemi has results but no table row; 2016: Giwa FC left after 20 matches), and seasons with more than one table (2019, 2023).
+2. `sync` refused no alias: no name is an alias of two teams.
+
+**Trade-offs:** `season_coverage` changes only when a run loads a season; `sync` does not compute it again. The stored coverage of the NPFL seasons uses the old team counts until their next run.
+
 ## December 2026: Canonical teams in the database (roadmap step 5, part 1)
 
 **What happened:** Migration 003 adds the tables `teams` and `team_aliases`, and the team ids of each match. `db/teams.py` writes the files of `config/canonical_teams/` to the database and gives a review list of the names without a team. The loader gives each match its team ids, and the coverage counts teams by their id.

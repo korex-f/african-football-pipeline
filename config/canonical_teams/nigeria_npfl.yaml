@@ -10,6 +10,13 @@ teams:
       - ABS Ilorin
       - ABS Football Club
 
+  # African Continental Bank
+  - canonical: ACB Lagos FC
+    slug: acb-lagos
+    aliases:
+      - ACB Lagos
+      - ACB
+
   - canonical: Abia Warriors FC
     slug: abia-warriors
     aliases:
@@ -21,18 +28,32 @@ teams:
     aliases:
       - Adamawa United
       - Adamawa United Football Club
+      - Adamawa
 
   - canonical: Akwa United FC
     slug: akwa-united
     aliases:
       - Akwa United
       - Akwa United Football Club
+      - Akwa
+
+  - canonical: BCC Lions FC
+    slug: bcc-lions
+    aliases:
+      - BCC Lions
+      - BCC Lions (Gboko)
+
+  - canonical: Barau FC
+    slug: barau
+    aliases:
+      - Barau
 
   - canonical: Bayelsa United FC
     slug: bayelsa-united
     aliases:
       - Bayelsa United
       - Bayelsa United Football Club
+      - Bayelsa
 
   - canonical: Bendel FC
     slug: bendel
@@ -40,12 +61,39 @@ teams:
       - Bendel Football Club
       - Bendel Insurance
       - Bendel Insurance FC
+      - Insurance
+      - Bendel
+
+  # Rubber Board FC, Flash Flamingoes, Bendel United (1989), Esan FC, Bendel United again; not Bendel FC
+  - canonical: Bendel United FC
+    slug: bendel-united
+    aliases:
+      - Bendel United
+      - Flash Flamingoes
+      - Flash
+      - Esan FC
+      - Rubber Board FC
+
+  # Julius Berger FC until 2010, then Bridge FC
+  - canonical: Bridge FC
+    slug: bridge
+    aliases:
+      - Julius Berger FC
+      - Julius Berger
+      - J Berger
+      - Berger
+
+  - canonical: Bukola Babes FC
+    slug: bukola-babes
+    aliases:
+      - Bukola Babes
 
   - canonical: Crown FC
     slug: crown
     aliases:
       - Crown FC Ogbomosho
       - Crown Football Club
+      - Crown
 
   - canonical: Dakkada FC
     slug: dakkada
@@ -53,18 +101,26 @@ teams:
       - Dakkada
       - Dakkada Football Club
 
+  # Delta United, then Delta Force
   - canonical: Delta Force FC
     slug: delta-force
     aliases:
       - Delta Force
       - Delta Force Football Club
+      - Delta United
+      - Delta
 
+  # Eagle Cement (1988), then Dolphin(s); merged with Sharks into Rivers United (2016)
   - canonical: Dolphins FC
     slug: dolphins
     aliases:
       - Dolphins
       - Dolphins Football Club
       - Dolphins of Port Harcourt
+      - Dolphin
+      - Dolphin FC
+      - Eagle Cement
+      - Eagle C
 
   - canonical: Doma United FC
     slug: doma-united
@@ -78,6 +134,9 @@ teams:
       - El Kanemi Warriors
       - El-Kanemi Warriors
       - El Kanemi Warriors FC
+      - El-Kanemi
+      - El Kanemi
+      - El-Kanemi W
 
   - canonical: Enyimba FC
     slug: enyimba
@@ -88,11 +147,17 @@ teams:
       - Enyimba Int'l FC
       - Enyimba FC Aba
 
+  - canonical: FC Abuja
+    slug: fc-abuja
+
+  # Also called Gateway FC
   - canonical: Gateway United FC
     slug: gateway-united
     aliases:
       - Gateway United
       - Gateway United Football Club
+      - Gateway
+      - Gateway FC
 
   - canonical: Giwa FC
     slug: giwa
@@ -112,20 +177,32 @@ teams:
     aliases:
       - Gombe United
       - Gombe United Football Club
+      - Gombe
+      - Gombe Utd
 
+  # Spartans FC (1976), Iwuanyanwu Nationale (1985), Heartland FC (2006)
   - canonical: Heartland FC
     slug: heartland
     aliases:
       - Heartland
       - Heartland Football Club
       - Heartland Owerri
+      - Iwuanyanwu Nationale
+      - Nationale
+      - Iwuanyanwu
+      - Spartans (Owerri)
 
+  # Formed out of Gabros International (also Gabros United) in 2015
   - canonical: Ifeanyi Ubah FC
     slug: ifeanyi-ubah
     aliases:
       - Ifeanyi Ubah
       - FC Ifeanyi Ubah
       - Ifeanyi Ubah Football Club
+      - Gabros International
+      - Gabros
+      - Gabros Utd
+      - Gabros United
 
   - canonical: Ikorodu City FC
     slug: ikorodu-city
@@ -133,53 +210,87 @@ teams:
       - Ikorodu City
       - Ikorodu City Football Club
 
+  # Not Ikorodu City FC
+  - canonical: Ikorodu United FC
+    slug: ikorodu-united
+    aliases:
+      - Ikorodu United
+
   - canonical: JUTH FC
     slug: juth
     aliases:
       - JUTH
       - JUTH Football Club
 
+  - canonical: Jasper United FC
+    slug: jasper-united
+    aliases:
+      - Jasper United
+      - Jasper
+      - Jasper Utd
+
   - canonical: Jigawa Golden Stars FC
     slug: jigawa-golden-stars
     aliases:
       - Jigawa Golden Stars
       - Jigawa Golden Stars FC
+      - Jigawa
+      - Jigawwa
 
   - canonical: Kada City FC
     slug: kada-city
     aliases:
       - Kada City
       - Kada City Football Club
+      - Kada City Stars
 
   - canonical: Kaduna United FC
     slug: kaduna-united
     aliases:
       - Kaduna United
       - Kaduna United Football Club
+      - Kaduna
 
   - canonical: Kano Pillars FC
     slug: kano-pillars
     aliases:
       - Kano Pillars
       - Kano Pillars Football Club
+      - Pillars
 
   - canonical: Katsina United FC
     slug: katsina-united
     aliases:
       - Katsina United
       - Katsina United Football Club
+      - Katsina
+      - Katsina Utd
+
+  - canonical: Kun Khalifat FC
+    slug: kun-khalifat
+    aliases:
+      - Kun Khalifat
+
+  # Not Kwara United FC
+  - canonical: Kwara Stars FC
+    slug: kwara-stars
+    aliases:
+      - Kwara Stars
 
   - canonical: Kwara United FC
     slug: kwara-united
     aliases:
       - Kwara United
       - Kwara United Football Club
+      - Kwara
+      - Kwara Utd
 
   - canonical: Lobi Stars FC
     slug: lobi-stars
     aliases:
       - Lobi Stars
       - Lobi Stars Football Club
+      - Lobi
 
   - canonical: MFM FC
     slug: mfm
@@ -188,11 +299,40 @@ teams:
       - MFM Football Club
       - Mountain of Fire FC
 
+  - canonical: Mighty Jets FC
+    slug: mighty-jets
+    aliases:
+      - Mighty Jets
+      - Jets
+
+  # National Electric Power Authority
+  - canonical: NEPA FC
+    slug: nepa
+    aliases:
+      - NEPA
+
+  - canonical: NITEL FC
+    slug: nitel
+    aliases:
+      - NITEL
+
+  - canonical: NNPC FC
+    slug: nnpc
+    aliases:
+      - NNPC
+
+  # Nigerian Ports Authority
+  - canonical: NPA FC
+    slug: npa
+    aliases:
+      - NPA
+
   - canonical: Nasarawa United FC
     slug: nasarawa-united
     aliases:
       - Nasarawa United
       - Nasarawa United Football Club
+      - Nasarawa
 
   - canonical: Nembe City FC
     slug: nembe-city
@@ -200,23 +340,45 @@ teams:
       - Nembe City
       - Nembe City Football Club
 
+  - canonical: New Nigerian Bank FC
+    slug: new-nigerian-bank
+    aliases:
+      - New Nigerian Bank
+      - NNB
+
   - canonical: Niger Tornadoes FC
     slug: niger-tornadoes
     aliases:
       - Niger Tornadoes
       - Niger Tornadoes Football Club
+      - Tornadoes
+      - Niger Tornadoe
 
   - canonical: Ocean Boys FC
     slug: ocean-boys
     aliases:
       - Ocean Boys
       - Ocean Boys Football Club
+      - Ocean
 
   - canonical: Plateau United FC
     slug: plateau-united
     aliases:
       - Plateau United
       - Plateau United Football Club
+      - Plateau
+      - Plateau Utd
+      - Plateau Utd. (Jos)
+
+  - canonical: Prime FC
+    slug: prime
+    aliases:
+      - Prime
+
+  - canonical: Racca Rovers FC
+    slug: racca-rovers
+    aliases:
+      - Racca Rovers
 
   - canonical: Ranchers Bees FC
     slug: ranchers-bees
@@ -231,6 +393,8 @@ teams:
       - Rangers Int'l FC
       - Enugu Rangers
       - Rangers FC
+      - Rangers
+      - Rangers Int'l
 
   - canonical: Remo Stars FC
     slug: remo-stars
@@ -257,6 +421,7 @@ teams:
       - Sharks Football Club
       - Sharks of Port Harcourt
 
+  # WNDC, IICC Shooting Stars (1973), 3SC (1990)
   - canonical: Shooting Stars SC
     slug: shooting-stars
     aliases:
@@ -264,6 +429,9 @@ teams:
       - Shooting Stars FC
       - 3SC
       - 3SC Ibadan
+      - Shooting
+      - Shooting S
+      - IICC Shooting Stars
 
   - canonical: Sporting Lagos FC
     slug: sporting-lagos
@@ -271,17 +439,30 @@ teams:
       - Sporting Lagos
       - Sporting Lagos Football Club
 
+  - canonical: Stationery Stores FC
+    slug: stationery-stores
+    aliases:
+      - Stationery Stores
+
   - canonical: Sunshine Stars FC
     slug: sunshine-stars
     aliases:
       - Sunshine Stars
       - Sunshine Stars Football Club
+      - Sunshine
 
   - canonical: Taraba FC
     slug: taraba
     aliases:
       - Taraba
       - Taraba Football Club
+
+  - canonical: Udoji United FC
+    slug: udoji-united
+    aliases:
+      - Udoji United
+      - Udoji
+      - Udoji Utd
 
   - canonical: Warri Wolves FC
     slug: warri-wolves
@@ -294,15 +475,21 @@ teams:
     aliases:
       - Wikki Tourists
       - Wikki Tourists Football Club
+      - Wikki
+      - Wikki Tourist
 
   - canonical: Yobe Stars FC
     slug: yobe-stars
     aliases:
       - Yobe Stars
       - Yobe Stars Football Club
+      - Yobe Desert Stars
+      - Yobe Desert Stars FC
+      - Yobe
 
   - canonical: Zamfara United FC
     slug: zamfara-united
     aliases:
       - Zamfara United
       - Zamfara United Football Club
+      - Zamfara
