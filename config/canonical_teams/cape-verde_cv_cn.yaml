@@ -1,0 +1,340 @@
+# config/canonical_teams/cape-verde_cv_cn.yaml
+# Canonical team names for the Cape Verde Campeonato Nacional.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: "Académica (Brava)"
+    slug: "academica-brava"
+    aliases: []
+
+  - canonical: "Académica da Calheta"
+    slug: "academica-da-calheta"
+    aliases:
+      - "Acad. Calheta"
+      - "Associação Académica da Calheta"
+
+  - canonical: "Académica da Praia"
+    slug: "academica-da-praia"
+    aliases:
+      - "Académica Praia"
+
+  - canonical: "Académica do Fogo"
+    slug: "academica-do-fogo"
+    aliases:
+      - "Acad. Fogo"
+      - "Académica (Fogo)"
+      - "Académica [Fogo]"
+      - "Associação Académica do Fogo"
+      - "Associação Académica do Fogo [Fogo]"
+
+  - canonical: "Académica do Mindelo"
+    slug: "academica-do-mindelo"
+    aliases:
+      - "Académica (Mindelo)"
+      - "Académica (Mindelo) [São Vicente]"
+      - "Académica Mindelo"
+      - "Académica Mindelo [São Vicente]"
+
+  - canonical: "Académica do Porto Novo"
+    slug: "academica-porto-novo"
+    aliases:
+      - "Académica Porto Novo"
+
+  # Académica do Sal is not the same club as Académico do Sal. They are two rival clubs of Espargos. Source: owner research, 2026-12-03.
+  - canonical: "Académica do Sal"
+    slug: "academica-do-sal"
+    aliases:
+      - "Académica"
+      - "Académica (Espargos)"
+      - "Académica (Espargos) [Sal]"
+      - "Académica (Sal)"
+      - "Académica [Sal]"
+      - "Associação Académica do Sal"
+      - "Associação Académica do Sal [Sal]"
+
+  - canonical: "Académica Operária da Boa Vista"
+    slug: "academica-operaria-boa-vista"
+    aliases:
+      - "Académica (Boa Vista)"
+      - "Académica (Sal-Rei)"
+      - "Académica (Sal-Rei) [Boa Vista]"
+      - "Académica da Boa Vista"
+      - "Académica Operária"
+      - "Académica Operária [Boavista]"
+
+  # Académico do Sal is not the same club as Académica do Sal. They are two rival clubs of Espargos. Source: owner research, 2026-12-03.
+  - canonical: "Académico do Sal"
+    slug: "academico-sal"
+    aliases:
+      - "Acad. Sal"
+      - "Académico"
+      - "Académico (Sal)"
+      - "Académico [Sal]"
+      - "Académico Sal"
+
+  - canonical: "Académico/83 FC"
+    slug: "academico-83"
+    aliases:
+      - "Académico/83"
+      - "Académico/83 [Maio]"
+
+  - canonical: "AD Relâmpago"
+    slug: "ad-relampago"
+    aliases: []
+
+  - canonical: "AJAC da Calheta"
+    slug: "ajac-da-calheta"
+    aliases: []
+
+  - canonical: "Amarante"
+    slug: "amarante"
+    aliases: []
+
+  - canonical: "Assomada"
+    slug: "assomada"
+    aliases: []
+
+  - canonical: "Bairro"
+    slug: "bairro"
+    aliases: []
+
+  - canonical: "Barcelona"
+    slug: "barcelona"
+    aliases: []
+
+  - canonical: "Barreirense"
+    slug: "barreirense"
+    aliases:
+      - "Barreirense FC"
+
+  - canonical: "Batuque FC"
+    slug: "batuque"
+    aliases:
+      - "Batuque (São Vicente)"
+
+  - canonical: "Beira Mar"
+    slug: "beira-mar"
+    aliases:
+      - "Beira-Mar"
+
+  - canonical: "Botafogo FC de São Filipe"
+    slug: "botafogo-sao-filipe"
+    aliases:
+      - "Botafogo"
+      - "Botafogo (São Filipe)"
+      - "Botafogo (São Filipe) [Fogo]"
+      - "Botafogo [Fogo]"
+      - "Botafogo Futebol Clube (São Filipe)"
+
+  - canonical: "CD Travadores"
+    slug: "travadores"
+    aliases:
+      - "CD Travadores (Praia)"
+      - "CD Travadores (Praia) [Santiago]"
+      - "CD Travadores [Santiago]"
+      - "Travadores"
+
+  - canonical: "CD Vila Nova"
+    slug: "cd-vila-nova"
+    aliases: []
+
+  - canonical: "Corôa"
+    slug: "coroa"
+    aliases: []
+
+  - canonical: "CS Mindelense"
+    slug: "cs-mindelense"
+    aliases:
+      - "--- CS Mindelense"
+      - "CS Mindelense (Mindelo)"
+      - "CS Mindelense (Mindelo) [São Vicente]"
+      - "CS Mindelense [São Vicente]"
+      - "Mindelense"
+
+  - canonical: "Cutelinho FC"
+    slug: "cutelinho-fc"
+    aliases: []
+
+  - canonical: "Delta FC"
+    slug: "delta-fc"
+    aliases: []
+
+  - canonical: "Derby FC"
+    slug: "derby"
+    aliases:
+      - "Derby"
+      - "Derby (São Vicente)"
+      - "Derby FC (Mindelo)"
+      - "Derby FC (Mindelo) [São Vicente]"
+      - "FC Derby"
+      - "Futebol Clube Derby"
+
+  - canonical: "Desportivo"
+    slug: "desportivo"
+    aliases: []
+
+  - canonical: "Desportivo da Praia"
+    slug: "desportivo-da-praia"
+    aliases:
+      - "Grupo Desportivo e Cultural da Praia"
+      - "Grupo Desportivo e Cultural da Praia [Santiago]"
+
+  - canonical: "Estrela dos Amadores"
+    slug: "estrela-amadores"
+    aliases:
+      - "Estrela Amadores"
+      - "Estrelas dos Amadores"
+
+  - canonical: "FC Boavista da Praia"
+    slug: "boavista-praia"
+    aliases:
+      - "Boavista"
+      - "Boavista da Praia [Santiago]"
+      - "FC Boavista"
+      - "FC Boavista (Praia)"
+      - "FC Boavista (Praia) [Santiago]"
+      - "FC Boavista [Santiago]"
+
+  - canonical: "Fiorentina"
+    slug: "fiorentina"
+    aliases:
+      - "GD Fiorentina"
+
+  - canonical: "Flor Jovem"
+    slug: "flor-jovem"
+    aliases:
+      - "AD Flor Jovem"
+
+  - canonical: "Foguetões"
+    slug: "foguetoes"
+    aliases: []
+
+  - canonical: "Grémio de Nhagar"
+    slug: "gremio-de-nhagar"
+    aliases: []
+
+  - canonical: "Juventude"
+    slug: "juventude"
+    aliases: []
+
+  - canonical: "Nô Pintcha"
+    slug: "no-pintcha"
+    aliases:
+      - "Nô Pintcha (Brava)"
+      - "Nô Pintcha [Brava]"
+
+  - canonical: "Onze Unidos"
+    slug: "onze-unidos"
+    aliases:
+      - "Onze Unidos (Maio)"
+
+  - canonical: "Paulense"
+    slug: "paulense"
+    aliases:
+      - "Paulense DC"
+
+  - canonical: "Ribeira Brava"
+    slug: "ribeira-brava"
+    aliases:
+      - "CD Ribeira Brava"
+
+  - canonical: "Rosariense"
+    slug: "rosariense"
+    aliases:
+      - "Rosariense [Santo Antão]"
+
+  - canonical: "Sanjoanense (Santo Antão)"
+    slug: "sanjoanense-santo-antao"
+    aliases: []
+
+  - canonical: "Santa Cruz"
+    slug: "santa-cruz"
+    aliases: []
+
+  - canonical: "SC Atlético"
+    slug: "atletico-sao-nicolau"
+    aliases:
+      - "Atlético (São Nicolau)"
+      - "SC Atlético [São Nicolau]"
+
+  - canonical: "SC Santa Maria"
+    slug: "sc-santa-maria"
+    aliases:
+      - "Santa Maria"
+
+  - canonical: "Scorpions"
+    slug: "scorpions"
+    aliases: []
+
+  - canonical: "Solpontense FC"
+    slug: "solpontense"
+    aliases:
+      - "Solpontense"
+      - "Solpontense (Santo Antão)"
+      - "Solpontense [Santo Antão]"
+      - "Solpotense"
+      - "Solpotense FC"
+
+  - canonical: "Sport Club Morabeza"
+    slug: "morabeza"
+    aliases:
+      - "Morabeza"
+      - "SC Morabeza"
+      - "Sport Clube Morabeza"
+      - "Sport Clube Morabeza [Brava]"
+
+  - canonical: "Sport Club Sal-Rei"
+    slug: "sal-rei"
+    aliases:
+      - "Sal Rei"
+      - "Sal- Rei"
+      - "Sal-Rei"
+      - "Sal-Rei [Boavista]"
+      - "SC Sal-Rei"
+      - "Sport Clube Sal-Rei"
+      - "Sport Sal-Rei Clube"
+      - "Sport Sal-Rei Clube [Boa Vista]"
+
+  - canonical: "Sporting"
+    slug: "sporting"
+    aliases: []
+
+  - canonical: "Sporting Clube"
+    slug: "sporting-clube"
+    aliases: []
+
+  - canonical: "Sporting Clube da Praia"
+    slug: "sporting-clube-da-praia"
+    aliases:
+      - "--- Sporting Clube da Praia"
+      - "Sporting Clube da Praia [Santiago]"
+      - "Sporting da Praia"
+      - "Sporting da Praia (Santiago)"
+      - "Sporting Praia"
+
+  - canonical: "Sporting Clube do Porto Novo"
+    slug: "sporting-clube-do-porto-novo"
+    aliases:
+      - "Sporting Clube do Porto Novo [Santo Antão]"
+      - "Sporting PN"
+      - "Sporting Porto Novo"
+
+  - canonical: "Ultramarina FC"
+    slug: "ultramarina"
+    aliases:
+      - "FC Ultramarina"
+      - "Futebol Club Ultramarina"
+      - "Ultramarina"
+      - "Ultramarina (São Nicolau)"
+      - "Ultramarina [São Nicolau]"
+
+  - canonical: "Vitória"
+    slug: "vitoria"
+    aliases: []
+
+  - canonical: "Vulcânicos FC"
+    slug: "vulcanicos"
+    aliases:
+      - "Vulcânico FC"
+      - "Vulcânicos"
+      - "Vulcânicos [Fogo]"

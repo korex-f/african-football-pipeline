@@ -1,0 +1,268 @@
+# config/canonical_teams/togo_tg_cn.yaml
+# Canonical team names for the Togo Championnat National de Première Division.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: "Abou Ossé FC"
+    slug: "abou-osse-anie"
+    aliases:
+      - "Abou 0ssé"
+      - "Abou Osse"
+      - "Abou Ossé"
+      - "Abou Ossé FC (Anié)"
+      - "Abou-Ossé"
+
+  # AS Togo-Port (1969), AC Barracuda (2023)
+  - canonical: "AC Barracuda"
+    slug: "barracuda"
+    aliases:
+      - "AC Barracuda (Lomé)"
+      - "AS Togo Port"
+      - "AS Togo-Port"
+      - "AS Togo-Port (Lomé)"
+      - "Association Sportive Togo Port"
+      - "Association Sportive Togo-Port"
+      - "Barracuda"
+      - "Togo Port"
+      - "Togo-Port"
+
+  - canonical: "AC Merlan"
+    slug: "ac-merlan"
+    aliases:
+      - "Merlan"
+
+  - canonical: "AC Sèmassi FC"
+    slug: "semassi-sokode"
+    aliases:
+      - "AC Sèmassi de Sokodé"
+      - "AC Sèmassi FC (Sokodé)"
+      - "Semassi"
+      - "Sèmassi"
+      - "Sémassi"
+
+  - canonical: "Accra XI"
+    slug: "accra-xi"
+    aliases: []
+
+  - canonical: "Aiglons (Lomé)"
+    slug: "aiglons-lome"
+    aliases: []
+
+  - canonical: "Anges FC de Notsè"
+    slug: "anges"
+    aliases:
+      - "Anges"
+
+  - canonical: "ASC Kara"
+    slug: "asc-kara"
+    aliases: []
+
+  - canonical: "Association Sportive de Cotonou"
+    slug: "association-sportive-de-cotonou"
+    aliases: []
+
+  - canonical: "Association Sportive de la Kozah"
+    slug: "asko-kara"
+    aliases:
+      - "ASKO"
+      - "ASKO de Kara"
+      - "ASKO FC"
+      - "ASKO FC (Kara)"
+      - "Asko Kara"
+
+  - canonical: "Association Sportive Douanes de Lomé"
+    slug: "douanes"
+    aliases:
+      - "AS Douanes"
+      - "AS Douanes Lome"
+      - "Association Sportive Douanes (Lomé)"
+      - "Douanes"
+
+  - canonical: "Binah"
+    slug: "binah"
+    aliases: []
+
+  - canonical: "CDF Haknour"
+    slug: "cdf-haknour"
+    aliases: []
+
+  - canonical: "Doumbé"
+    slug: "doumbe"
+    aliases:
+      - "Doumbe"
+      - "Doumbé FC"
+
+  - canonical: "Dumas"
+    slug: "dumas"
+    aliases: []
+
+  - canonical: "Dynamic Togolais FC"
+    slug: "dynamic-togolais-lome"
+    aliases:
+      - "Dynamic Togolais"
+      - "Dyto"
+      - "Dyto FC"
+
+  - canonical: "Dzahini"
+    slug: "dzahini"
+    aliases:
+      - "Dzahini FC"
+
+  - canonical: "Entente II"
+    slug: "entente-ii"
+    aliases:
+      - "Entente II (Lomé)"
+
+  - canonical: "Espoir"
+    slug: "espoir"
+    aliases: []
+
+  - canonical: "Essor (Lomé)"
+    slug: "essor-lome"
+    aliases: []
+
+  - canonical: "Etoile du Lac"
+    slug: "etoile-du-lac"
+    aliases: []
+
+  - canonical: "Etoile Filante de Lomé"
+    slug: "etoile-filante-lome"
+    aliases:
+      - "Etoile"
+      - "Etoile Filante"
+      - "Etoile Filante (Lomé)"
+      - "Étoile Filante"
+
+  - canonical: "Excelsior de Kpalimé"
+    slug: "excelsior-de-kpalime"
+    aliases: []
+
+  - canonical: "Foadan FC de Dapaong"
+    slug: "foadan-dapaong"
+    aliases:
+      - "Foadan"
+      - "Foadan Dapang"
+
+  - canonical: "Gbikinti FC"
+    slug: "gbikinti"
+    aliases:
+      - "Gbikinti"
+      - "Gbikinti (Bassar)"
+      - "Gbikinti de Bassar"
+      - "Gbitinki"
+
+  - canonical: "Gbohloé-su des Lacs"
+    slug: "gbohloe"
+    aliases:
+      - "Gbohloe"
+      - "Gbohloe Su"
+      - "Gbohloessou"
+      - "Gbohloé Su"
+      - "Gbohloé-su"
+      - "Gbohloé-su des Lacs (Aného)"
+      - "Gbohloéssou"
+
+  - canonical: "Gomido FC de Kpalimé"
+    slug: "gomido-kpalime"
+    aliases:
+      - "Gomido"
+      - "Gomido (Kpalimé)"
+      - "Gomido FC"
+
+  - canonical: "Ifodjè"
+    slug: "ifodje"
+    aliases: []
+
+  - canonical: "Jeunesport des P.T.T. de Lomé"
+    slug: "jeunesport-des-p-t-t-de-lome"
+    aliases:
+      - "Jeunesport des P.T.T. (Lomé)"
+
+  - canonical: "Kakadlé"
+    slug: "kakadle"
+    aliases:
+      - "Kakadl"
+      - "Kakadle"
+
+  - canonical: "Kotoko"
+    slug: "kotoko-lome"
+    aliases: []
+
+  - canonical: "Lomé XI"
+    slug: "lome-xi"
+    aliases: []
+
+  - canonical: "Maranatha FC de Fiokpo"
+    slug: "maranatha"
+    aliases:
+      - "Maranatha"
+      - "Maranatha FC"
+      - "Maranatha FC (Fiokpo)"
+      - "Maranatha FC de Fiokpo (Womé)"
+      - "Maranatha Football Club (Fiokpo)"
+
+  - canonical: "Modèle"
+    slug: "modele"
+    aliases:
+      - "Modele"
+      - "Modèle (Lomé)"
+
+  - canonical: "OC Agaza de Lomé"
+    slug: "agaza-lome"
+    aliases:
+      - "Agaza"
+      - "OC Omnisports Agaza (Lomé)"
+
+  - canonical: "OTR"
+    slug: "otr"
+    aliases: []
+
+  - canonical: "Sara Sport FC (Bafilo)"
+    slug: "sara-sport-bafilo"
+    aliases:
+      - "Sara"
+      - "Sara FC"
+      - "Sara Sport"
+      - "Sara Sports"
+
+  - canonical: "Semeuse"
+    slug: "semeuse"
+    aliases:
+      - "FC La Semeuse"
+      - "FC Semeuse"
+      - "La Semeuse"
+
+  - canonical: "Tambo"
+    slug: "tambo"
+    aliases: []
+
+  - canonical: "Tchaoudjo"
+    slug: "tchaoudjo"
+    aliases: []
+
+  - canonical: "Togo Télécom FC"
+    slug: "telecom-lome"
+    aliases:
+      - "Telecom"
+      - "Togo Telecom"
+      - "Togo Telecom FC (Lomé)"
+      - "Togo Télécom"
+      - "Togo Télécom FC (Lomé)"
+      - "Togotelecom"
+
+  - canonical: "Unisport"
+    slug: "unisport-sokode"
+    aliases: []
+
+  - canonical: "US Koroki Métété de Tchamba"
+    slug: "koroki"
+    aliases:
+      - "Koroki"
+      - "US Koroki"
+      - "US Koroki de Tchamba"
+
+  - canonical: "US Masséda"
+    slug: "masseda"
+    aliases:
+      - "Masséda"
+      - "Union Sportive de Masséda"

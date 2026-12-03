@@ -1,0 +1,300 @@
+# config/canonical_teams/guinea-bissau_gw_cn.yaml
+# Canonical team names for the Guinea-Bissau Campeonato Nacional.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  # Ingoré (1995-1997), Académica Ingoré (2012-2013). One club. Source: owner research, 2026-12-03.
+  - canonical: "Académica Ingoré"
+    slug: "ingore"
+    aliases:
+      - "Ingoré"
+
+  - canonical: "Agril"
+    slug: "agril"
+    aliases: []
+
+  - canonical: "Ajuda SC"
+    slug: "ajuda-sc"
+    aliases:
+      - "14 Ajuda Sport\t00   0   0   0"
+      - "Ajuda"
+      - "Ajuda Sport"
+
+  - canonical: "Atlético Clube de Bissorã"
+    slug: "atletico-bissora"
+    aliases:
+      - "Atlético"
+      - "Atlético Bissorá"
+      - "Atlético Bissorã"
+      - "Atlético Clube Bissorã"
+      - "Atlético de Bissorã"
+      - "Bissorã"
+
+  - canonical: "Balantas de Mansôa"
+    slug: "balantas-de-mansoa"
+    aliases:
+      - "Balantas"
+      - "Balantas de Mansoa"
+      - "Balantas Mansoa"
+      - "Balantas Mansôa"
+      - "CF Os Balantas de Mansôa"
+      - "CF Os Balantas Mansôa"
+      - "Os Balantas"
+      - "Os Balantas de Mansôa"
+      - "Os Balantas Mansôa"
+
+  - canonical: "Binar FC"
+    slug: "binar"
+    aliases:
+      - "Binar"
+
+  - canonical: "Blofib"
+    slug: "blofib"
+    aliases: []
+
+  - canonical: "Bombeiros"
+    slug: "bombeiros"
+    aliases: []
+
+  - canonical: "Buba"
+    slug: "buba"
+    aliases: []
+
+  # Desportivo de Gabú and CDR Gabú are short forms of Clube Desportivo e Recreativo de Gabú. Source: owner research, 2026-12-03.
+  - canonical: "Clube Desportivo e Recreativo de Gabú"
+    slug: "desportivo-de-gabu"
+    aliases:
+      - "CDR Gabú"
+      - "Desp. Gabú"
+      - "Desportivo de Gabú"
+      - "Desportivo Gabú"
+      - "Gabú"
+
+  - canonical: "Contuboel"
+    slug: "contuboel"
+    aliases: []
+
+  - canonical: "Cupelum"
+    slug: "cupelum"
+    aliases:
+      - "Cupelum FC"
+
+  - canonical: "Desportivo de Farim"
+    slug: "desportivo-de-farim"
+    aliases:
+      - "Desp. Farim"
+      - "Desportivo Farim"
+      - "Desportivo Recreativo Cultural de Farim"
+      - "Farim"
+
+  - canonical: "Estrela Cantanhéz"
+    slug: "estrela-cantanhez"
+    aliases:
+      - "Estrela de Cantanhez"
+      - "Estrela de Cantanhéz"
+
+  - canonical: "Estrela Negra de Bissau"
+    slug: "estrela-negra-bissau"
+    aliases:
+      - "EN Bissau"
+      - "Estrela Negra"
+      - "Estrela Negra Bissau"
+
+  - canonical: "Estrela Negra de Bolama"
+    slug: "estrela-negra-bolama"
+    aliases:
+      - "Bolama"
+      - "EN Bolama"
+      - "Estrela Negra Bolama"
+
+  - canonical: "FARP"
+    slug: "farp"
+    aliases: []
+
+  - canonical: "FC Bijagós"
+    slug: "bijagos"
+    aliases:
+      - "Bijagòs"
+      - "Bijagós"
+
+  - canonical: "FC Biombo"
+    slug: "fc-biombo"
+    aliases: []
+
+  - canonical: "FC Canchungo"
+    slug: "canchungo"
+    aliases:
+      - "Canchungo"
+      - "Cantchungo"
+      - "FC Cantchungo"
+      - "Futebol Clube Cantchungo"
+      - "Futebol Clube de Cantchungo"
+
+  - canonical: "FC Cumura"
+    slug: "fc-cumura"
+    aliases: []
+
+  - canonical: "FC Cuntum"
+    slug: "cuntum"
+    aliases:
+      - "Cuntum"
+      - "Cuntum FC"
+      - "Cuntum Futebol Clube"
+
+  - canonical: "FC Mavegro"
+    slug: "fc-mavegro"
+    aliases:
+      - "Futebol Clube Mavegro (Bissau)"
+      - "Mavegro"
+      - "Mavegro FC"
+      - "Mavegro FC Bissau"
+      - "Mavegro Futebol Clube (Bissau)"
+
+  - canonical: "FC Pelundo"
+    slug: "fc-pelundo"
+    aliases:
+      - "Pelundo"
+
+  - canonical: "FC Quínara"
+    slug: "fc-quinara"
+    aliases: []
+
+  - canonical: "FC Sonaco"
+    slug: "fc-sonaco"
+    aliases:
+      - "Sonaco"
+
+  - canonical: "FC Tigre de Fronteira"
+    slug: "fc-tigre-de-fronteira"
+    aliases: []
+
+  - canonical: "FC Tombali"
+    slug: "fc-tombali"
+    aliases:
+      - "Tombali"
+
+  - canonical: "Flamengo de Pefine FC"
+    slug: "flamengo-pefine"
+    aliases:
+      - "Flamengo"
+      - "Flamengo de Pefine"
+      - "Flamengo Futebol Clube (Pefine)"
+      - "Flamengo Pefine"
+      - "Flamengo Pefine FC"
+
+  - canonical: "Háfia FC"
+    slug: "hafia-fc"
+    aliases: []
+
+  - canonical: "Jagudis"
+    slug: "jagudis"
+    aliases: []
+
+  - canonical: "Lagartos de Bambadinca"
+    slug: "bambadinca"
+    aliases:
+      - "Bambadinca"
+      - "Lagartos Bambadinca"
+
+  - canonical: "Mansabá"
+    slug: "mansaba"
+    aliases:
+      - "ADR Mansabá"
+      - "Desp. Mansabá"
+      - "Desportivo de Mansabá"
+      - "Desportivo Mansabá"
+
+  - canonical: "Massaf SC"
+    slug: "massaf-sc"
+    aliases:
+      - "Massaf"
+
+  - canonical: "Nuno Tristão FC de Bula"
+    slug: "bula"
+    aliases:
+      - "Bula"
+      - "Bula FC"
+      - "Bula Futebol Clube"
+      - "NT Bula"
+      - "Nuno Tristão"
+      - "Nuno Tristão Bula"
+      - "Nuno Tristão de Bula"
+      - "Nuno Tristão FC"
+
+  # Nhacra (2005), Os Arados (2022-2025), Os Arados de Nhacra (2026). One club. Source: owner research, 2026-12-03.
+  - canonical: "Os Arados de Nhacra"
+    slug: "os-arados"
+    aliases:
+      - "Arado de Nhacra"
+      - "Nhacra"
+      - "Os Arados"
+
+  - canonical: "Pendai"
+    slug: "pendai"
+    aliases: []
+
+  - canonical: "Portos de Bissau"
+    slug: "portos-de-bissau"
+    aliases:
+      - "Porto"
+      - "Porto Bissau"
+      - "Porto de Bissau"
+      - "Portos"
+      - "Portos Bissau"
+      - "SC Portos Bissau"
+
+  - canonical: "Prabis"
+    slug: "prabis"
+    aliases: []
+
+  - canonical: "Sport Bissau e Benfica"
+    slug: "benfica"
+    aliases:
+      - "Benfica"
+      - "Benfica Bissau"
+      - "Benfica de Bissau"
+
+  - canonical: "Sporting Clube de Bafatá"
+    slug: "sporting-bafata"
+    aliases:
+      - "13 Sp. Bafatá\t24   2  10  12"
+      - "Bafatá"
+      - "Sp. Bafatá"
+      - "Sporting Bafatá"
+      - "Sporting de Bafatá"
+
+  - canonical: "Sporting da Guiné-Bissau"
+    slug: "sporting-bissau"
+    aliases:
+      - "Sporting"
+      - "Sporting Bissau"
+      - "Sporting Clube Bissau"
+      - "Sporting Clube de Bissau"
+      - "Sporting GB"
+      - "Sporting Guiné-Bissau"
+
+  - canonical: "Tigres São Domingos"
+    slug: "tigres-sao-domingos"
+    aliases:
+      - "Tigres"
+      - "Tigres de São Domingos"
+
+  - canonical: "Tite"
+    slug: "tite"
+    aliases: []
+
+  - canonical: "Ténis Clube de Bissau"
+    slug: "tenis-clube"
+    aliases:
+      - "Ténis Clube"
+
+  - canonical: "UDIB"
+    slug: "udib"
+    aliases:
+      - "UDIB Bissau"
+
+  # Vitória FC Cacheu (1990), Cacheu (1996). One club. Source: owner research, 2026-12-03.
+  - canonical: "Vitória FC Cacheu"
+    slug: "cacheu"
+    aliases:
+      - "Cacheu"
