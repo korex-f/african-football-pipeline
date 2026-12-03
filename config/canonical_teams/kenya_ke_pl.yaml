@@ -1,0 +1,572 @@
+# config/canonical_teams/kenya_ke_pl.yaml
+# Canonical team names for the Kenyan Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: 3K
+    slug: 3k
+  - canonical: Abeingo Nakuru
+    slug: abeingo-nakuru
+    aliases:
+      - Abeingo
+  - canonical: AC Nakuru
+    slug: ac-nakuru
+    aliases:
+      - Nakuru AC
+  # Adm. Police (2004), AP (2005), Administration Police
+  - canonical: Administration Police
+    slug: administration-police
+    aliases:
+      - Adm. Police
+      - AP
+  # Abaluhya United (1964), Abaluhya FC (1973), AFC Leopards (1980)
+  - canonical: AFC Leopards SC
+    slug: afc-leopards
+    aliases:
+      - Abaluhya
+      - Abaluhya FC
+      - Abaluhya FC Nairobi
+      - Abaluhya United
+      - AFC Leopards
+      - AFC Leopards (Nairobi)
+      - AFC Leopards Nairobi
+      - Leopards
+  - canonical: Agro-Chemicals (Nyando)
+    slug: agro-chemicals-nyando
+    aliases:
+      - Agro
+      - Agro-Chem
+      - Agro Chemical
+      - Agro-Chemical
+      - Agro-Chemical (Nyando)
+      - Agro-Chemicals
+      - Agrochemicals
+      - Agrochemicals (Nyando)
+  - canonical: Alaskan FC
+    slug: alaskan-fc
+  - canonical: APS Bomet FC
+    slug: aps-bomet-fc
+    aliases:
+      - APS Bomet
+  - canonical: Bandari FC (Mombasa)
+    slug: bandari-fc-mombasa
+    aliases:
+      - Bandari
+      - Bandari (Mombasa)
+      - Bandari FC
+  - canonical: Bata Bullets Limuru
+    slug: bata-bullets-limuru
+    aliases:
+      - Bata Bullets
+      - Bata Bullets FC
+  - canonical: Benham Nairobi
+    slug: benham-nairobi
+    aliases:
+      - Benham
+  - canonical: Bidco United (Thika)
+    slug: bidco-united-thika
+    aliases:
+      - Bidco United
+  - canonical: Blackstars
+    slug: blackstars
+  - canonical: Blue Triangle Athi R.
+    slug: blue-triangle-athi-river
+    aliases:
+      - Blue Triangle
+  - canonical: Brooke Bond (Kericho)
+    slug: brooke-bond-kericho
+    aliases:
+      - Brooke B.
+      - Brooke Bond
+      - Brooke Bond Kericho
+  - canonical: Busia Simba
+    slug: busia-simba
+  - canonical: Cargo Mombasa
+    slug: cargo-mombasa
+    aliases:
+      - Cargo
+  - canonical: Chelsea FC
+    slug: chelsea-fc
+  - canonical: Chemelil Sugar (Nyando)
+    slug: chemelil-sugar-nyando
+    aliases:
+      - Chemelil
+      - Chemelil Sugar
+  - canonical: Coast Stars (Mombasa)
+    slug: coast-stars-mombasa
+    aliases:
+      - Coast Stars
+  - canonical: Coca Cola FC
+    slug: coca-cola-fc
+  - canonical: Congo United FC (Mombasa)
+    slug: congo-united-fc-mombasa
+    aliases:
+      - Congo United
+  - canonical: Cook'N Lite
+    slug: cook-n-lite
+    aliases:
+      - Cook 'n Lite
+  - canonical: Dubai Bank Limited Club (Mombasa)
+    slug: dubai-bank-limited-club-mombasa
+    aliases:
+      - Dubai Bank
+  # Eldoret FC played Eldoret KCC in 1999. They are two clubs.
+  - canonical: Eldoret FC
+    slug: eldoret-fc
+  - canonical: Eldoret KCC
+    slug: eldoret-kcc
+    aliases:
+      - Eldoret
+      - KCC Eldoret
+      - KCC
+      - Eldorect KCC
+  - canonical: FC Talanta (Nairobi)
+    slug: fc-talanta-nairobi
+    aliases:
+      - Talanta
+  - canonical: Feisal
+    slug: feisal
+  - canonical: GEMA Nakuru
+    slug: gema-nakuru
+    aliases:
+      - Gema
+  - canonical: Gor Mahia (Nairobi)
+    slug: gor-mahia-nairobi
+    aliases:
+      - Gor
+      - Gor Mahia
+      - Gor Mahia (?)
+      - GOR Mahia Nairobi
+  - canonical: Green Berets
+    slug: green-berets
+  - canonical: Hakati Sport
+    slug: hakati-sport
+    aliases:
+      - Hakati Nairobi
+      - Hakati
+  # Owner decision: Maseno is the short form of Harambee Maseno.
+  - canonical: Harambee Maseno Kisumu
+    slug: harambee-maseno
+    aliases:
+      - Maseno
+  - canonical: Homa Bay Silver Stars
+    slug: homa-bay-silver-stars
+  - canonical: Homegrown
+    slug: homegrown
+  - canonical: Imara
+    slug: imara
+    aliases:
+      - Imara FC
+      - Imara FC Nairobi
+  # Owner decision: Kahawa, Kahawa Cannons and Kahawa United stay separate.
+  # Two battalion teams merged into Kahawa United. Kahawa United is a new club
+  # (merger rule).
+  - canonical: Kahawa Cannons
+    slug: kahawa-cannons
+  - canonical: Kahawa Nairobi
+    slug: kahawa-nairobi
+    aliases:
+      - Kahawa
+  - canonical: Kahawa United
+    slug: kahawa-united
+  # Homeboyz (2013), Kakamega Homeboyz (2016)
+  - canonical: Kakamega Homeboyz (Kakamega)
+    slug: kakamega-homeboyz
+    aliases:
+      - Kakamega Homeboyz
+      - Homeboyz (Kakamega)
+      - Homeboyz
+  - canonical: Kangemi United
+    slug: kangemi-united
+    aliases:
+      - Kangemi
+      - Kangemi U.
+  - canonical: Kariobangi Sharks (Nairobi)
+    slug: kariobangi-sharks-nairobi
+    aliases:
+      - Kariobangi Sharks
+  - canonical: Karuturi Sports (Naivasha)
+    slug: karuturi-sports-naivasha
+    aliases:
+      - Karuturi Sports
+  - canonical: Kawangware
+    slug: kawangware
+  - canonical: Kenatco Mombasa
+    slug: kenatco-mombasa
+    aliases:
+      - Kenatco
+  - canonical: Kenya Air Force
+    slug: kenya-air-force
+  - canonical: Kenya Commercial Bank (Nairobi)
+    slug: kenya-commercial-bank-nairobi
+    aliases:
+      - KCB
+      - KCB (Nairobi)
+      - Kenya Commercial Bank
+  - canonical: Kenya Farmers Association
+    slug: kenya-farmers-association
+    aliases:
+      - KFA
+  - canonical: Kenya Grain Growers
+    slug: kenya-grain-growers
+  - canonical: Kenya Pipeline (Nairobi)
+    slug: kenya-pipeline
+    aliases:
+      - Kenya Pipeline
+      - Kenya Pipelne
+      - Pipeline
+  - canonical: Kenya Police FC (Nairobi)
+    slug: kenya-police-fc-nairobi
+    aliases:
+      - Kenya Police
+  - canonical: Kenya Prisons
+    slug: kenya-prisons
+    aliases:
+      - Prisons
+  - canonical: Kenya Revenue Authority (Nairobi)
+    slug: kenya-revenue-authority-nairobi
+    aliases:
+      - KRA
+  - canonical: Kenya Textile Mills
+    slug: kenya-textile-mills
+    aliases:
+      - KTM
+      - KTM Thika
+  - canonical: Kimbo
+    slug: kimbo
+  - canonical: Kisima Bombers (Meru)
+    slug: kisima-bombers-meru
+    aliases:
+      - Kisima
+      - Kisima B.
+      - Kisima Bombers
+  - canonical: Kisumu
+    slug: kisumu
+  - canonical: Kisumu All Stars
+    slug: kisumu-all-stars
+    aliases:
+      - Kisumu All St.
+      - Kisumu Allstars
+      - All Stars
+  - canonical: Kisumu Black Mamba
+    slug: kisumu-black-mamba
+    aliases:
+      - Black Mamba
+  - canonical: Kisumu Breweries
+    slug: kisumu-breweries
+  - canonical: Kisumu Hot Stars
+    slug: kisumu-hot-stars
+    aliases:
+      - Kisumu Hotstars
+  - canonical: Kisumu Posta
+    slug: kisumu-posta
+  # Owner decision: Telkom is the short form of Kisumu Telkom (1973 to 2006).
+  # Kisumu Telecom (1998), Telecoms (1999), Telkom (2000), Kisumu Telkom (2004)
+  - canonical: Kisumu Telkom
+    slug: kisumu-telkom
+    aliases:
+      - Kisumu Telecom
+      - Kisumu Telekomms
+      - Telecom
+      - Telecoms
+      - Telekom
+      - Telekoms
+      - Telkom
+  - canonical: Kisumu Telkom or Re-Union
+    slug: kisumu-telkom-or-re-union
+  - canonical: Korosho FC
+    slug: korosho-fc
+  - canonical: Lake Warriors
+    slug: lake-warriors
+  - canonical: LASCO Mombasa
+    slug: lasco-mombasa
+  - canonical: Lenana Warriors
+    slug: lenana-warriors
+  - canonical: Liverpool
+    slug: liverpool
+  - canonical: Luo Stars
+    slug: luo-stars
+  - canonical: Luo Union
+    slug: luo-union
+  - canonical: Luo United
+    slug: luo-united
+  - canonical: Mafuko Bombers
+    slug: mafuko-bombers
+    aliases:
+      - Mafuko
+      - Mafuko B.
+  - canonical: Mahakama (Nairobi)
+    slug: mahakama-nairobi
+    aliases:
+      - Mahakama
+  - canonical: Makahama FC
+    slug: makahama-fc
+  - canonical: Mara Sugar FC (Narok)
+    slug: mara-sugar-fc-narok
+    aliases:
+      - Mara Sugar
+  - canonical: Maragoli United FC
+    slug: maragoli-united-fc
+    aliases:
+      - Maragoli
+      - Maragoli United
+  - canonical: Mathare United (Nairobi)
+    slug: mathare-united-nairobi
+    aliases:
+      - Mathare
+      - Mathare U.
+      - Mathare United
+  - canonical: Mathare Youth (Nairobi)
+    slug: mathare-youth-nairobi
+    aliases:
+      - Mathare Youth
+  - canonical: Maziwa
+    slug: maziwa
+  # Owner decision: Meru 4 Stars and Meru Bombers stay separate. Both played in
+  # the 1987 top flight.
+  - canonical: Meru 4 Stars
+    slug: meru-4-stars
+  - canonical: Meru Bombers
+    slug: meru-bombers
+    aliases:
+      - Meru B.
+      - Meru B
+      - Meru
+  - canonical: Migori Youth
+    slug: migori-youth
+  - canonical: Mombasa Heroes
+    slug: mombasa-heroes
+    aliases:
+      - Heroes
+  - canonical: Mombasa United
+    slug: mombasa-united
+  - canonical: Motcom Kakamega
+    slug: motcom-kakamega
+    aliases:
+      - Motcom
+  - canonical: Mount Kenya United (Nairobi)
+    slug: mount-kenya-united-nairobi
+    aliases:
+      - Mount Kenya United
+  - canonical: MoW
+    slug: mow
+    aliases:
+      - MoW Kakamega
+  - canonical: Muhoroni Youth (Muhoroni)
+    slug: muhoroni-youth-muhoroni
+    aliases:
+      - Muhoroni Youth
+  - canonical: Mumias Sugar
+    slug: mumias-sugar
+    aliases:
+      - Mumias
+      - Mumias  S.
+  - canonical: Muranga SEA
+    slug: muranga-sea
+  - canonical: Mwenge
+    slug: mwenge
+    aliases:
+      - Mwenge FC Mombasa
+  - canonical: Nairobi City Stars (Nairobi)
+    slug: nairobi-city-stars-nairobi
+    aliases:
+      - Nairobi City Stars
+  - canonical: Nairobi Stima
+    slug: nairobi-stima
+  - canonical: Nairobi United
+    slug: nairobi-united
+  - canonical: Naivas
+    slug: naivas
+  - canonical: Nakumatt (Nairobi)
+    slug: nakumatt-nairobi
+    aliases:
+      - Nakumatt
+  - canonical: Nakuru All Stars
+    slug: nakuru-all-stars-kenya
+    aliases:
+      - Nakuru All-Stars
+      - Nakuru Allstars
+  - canonical: Nakuru Police
+    slug: nakuru-police
+    aliases:
+      - Nakuru P.
+  - canonical: Nakuru Wanderers
+    slug: nakuru-wanderers
+    aliases:
+      - Nakuru Wanderes
+  - canonical: National Bank of Kenya (Nairobi)
+    slug: national-bank-of-kenya-nairobi
+    aliases:
+      - National Bank
+  - canonical: NBK
+    slug: nbk
+  - canonical: Nyundo FC
+    slug: nyundo-fc
+  - canonical: Nzoia Sugar (Bungoma)
+    slug: nzoia-sugar-bungoma
+    aliases:
+      - Nzoia S.
+      - Nzoia
+      - Nzoia Sugar
+      - Nzoia Sugar Bungoma
+  - canonical: Oserian Fastac (Naivasha)
+    slug: oserian-naivasha
+    aliases:
+      - Oserian
+      - Oserian Fastac
+  - canonical: Pan Paper
+    slug: pan-paper
+    aliases:
+      - Pan Paper (Webuye)
+      - Pan-Paper
+      - Panpaper
+      - Panpaper (Webuye)
+      - Panpaper Webuye
+  - canonical: Posta Rangers (Nairobi)
+    slug: posta-rangers-nairobi
+    aliases:
+      - Posta Rangers
+  - canonical: Ramogi FC
+    slug: ramogi-fc
+    aliases:
+      - Ramogi
+  - canonical: Re-Union Nairobi
+    slug: re-union-nairobi
+    aliases:
+      - Re-Union
+      - Re-Union (Nairobi)
+      - Reunion
+  - canonical: Re-Union or Kisumu Telkom
+    slug: re-union-or-kisumu-telkom
+  - canonical: Red Berets (Nakuru)
+    slug: red-berets-nakuru
+    aliases:
+      - Red Berets
+      - Red Berets (Nairobi)
+  - canonical: Reli
+    slug: reli
+    aliases:
+      - Reli FC
+  - canonical: Rivatex Eldoret
+    slug: rivatex-eldoret
+    aliases:
+      - Rivatex
+  - canonical: Scarlet Nakuru
+    slug: scarlet-nakuru
+    aliases:
+      - Scarlet
+      - Lanet Scarlet
+  - canonical: Securicor
+    slug: securicor
+  - canonical: Shabana FC (Kisii)
+    slug: shabana-fc-kisii
+    aliases:
+      - Shabana
+      - Shabana (Kisii)
+      - Shabana Kisii
+  - canonical: Shamako Babes
+    slug: shamako-babes
+  - canonical: Sher Agencies (Naivasha)
+    slug: sher-agencies
+    aliases:
+      - Sher
+      - Sher A.
+      - Sher FC
+      - Sher Agencies
+      - Sher Karutari
+      - Sher Karuturi
+      - Sher Karuturi (Naivasha)
+  - canonical: Sofapaka (Nairobi)
+    slug: sofapaka-nairobi
+    aliases:
+      - Sofapaka
+  - canonical: Sony Sugar
+    slug: sony-sugar
+    aliases:
+      - Sony
+      - Sony FC
+      - Sony S.
+      - SoNy Sugar (Awendo)
+      - SonySugar
+  # Medisca Thika United (2002), Thika United (2003)
+  - canonical: Thika United
+    slug: thika-united
+    aliases:
+      - Medisca
+      - Medisca Thika
+      - Thika U.
+      - Thika United (Thika)
+      - Thika
+      - Thika Utd
+      - Medisca Thika United
+  - canonical: Top Fry AllStars (Nakuru)
+    slug: top-fry-allstars-nakuru
+    aliases:
+      - Top Fry AllStars
+  - canonical: Transcom Nakuru
+    slug: transcom-nakuru
+    aliases:
+      - Transcom
+      - Transcom (Nakuru)
+  # Kenya Breweries (to 1998), Tusker FC (1999)
+  - canonical: Tusker FC
+    slug: tusker
+    aliases:
+      - Kenya Breweries
+      - Kenya Breweries Nairobi
+      - Breweries
+      - Kenya Br.
+      - Kenya Brew.
+      - Kenya Brewery/HV
+      - Tusker
+      - Tusker FC (Nairobi)
+  - canonical: Ulinzi Stars (Thika)
+    slug: ulinzi-stars-thika
+    aliases:
+      - Ulinzi
+      - Ulinzi Stars
+      - Ulinzi Stars (Nakuru)
+  - canonical: Umeme SC Nairobi
+    slug: umeme-sc-nairobi
+  - canonical: Ushuru FC (Nairobi)
+    slug: ushuru-fc-nairobi
+    aliases:
+      - Ushuru
+  - canonical: Utalii (Ruaraka)
+    slug: utalii-ruaraka
+    aliases:
+      - Utalii
+  - canonical: Utawala
+    slug: utawala
+  - canonical: Vihiga Bullets (Mbale)
+    slug: vihiga-bullets-mbale
+    aliases:
+      - Vihiga Bullets
+  - canonical: Vihiga United (Mbale)
+    slug: vihiga-united-mbale
+    aliases:
+      - Vihiga United
+  - canonical: Volcano
+    slug: volcano
+  - canonical: Wazito FC (Nairobi)
+    slug: wazito-fc-nairobi
+    aliases:
+      - Wazito
+  - canonical: Western Stars
+    slug: western-stars
+    aliases:
+      - Western Stars FC
+  - canonical: Western Stima (Kakamega)
+    slug: western-stima-kakamega
+    aliases:
+      - Western Stima
+  - canonical: World Hope FC (Nairobi)
+    slug: world-hope-fc-nairobi
+    aliases:
+      - World Hope
+  - canonical: Zoo FC (Kericho)
+    slug: zoo-fc-kericho
+    aliases:
+      - Zoo
+      - Zoo Kericho
+      - Zoo Kericho (Kericho)

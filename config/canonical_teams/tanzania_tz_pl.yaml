@@ -1,0 +1,328 @@
+# config/canonical_teams/tanzania_tz_pl.yaml
+# Canonical team names for the Tanzanian Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: 977 KJ
+    slug: 977-kj-arusha
+    aliases:
+      - 977 KJ Arusha
+      - 977KJ Meru Warriors
+      - Meru Warriors
+      - Meru W.
+  - canonical: African Lyon
+    slug: african-lyon
+    aliases:
+      - African Lyon FC
+  - canonical: African Sports
+    slug: african-sports
+  - canonical: Alliance FC
+    slug: alliance-fc-mwanza
+    aliases:
+      - Alliance
+      - Alliance Schools
+  - canonical: Arusha FC
+    slug: arusha-fc
+    aliases:
+      - AFC
+  - canonical: Ashanti United
+    slug: ashanti-united
+    aliases:
+      - Ashanti
+      - Ashanti U.
+      - Ashanti FC
+      - Ashanti United SC
+  - canonical: Azam FC
+    slug: azam-fc
+    aliases:
+      - Azam
+  - canonical: Azzam United
+    slug: azzam-united
+  - canonical: Bandari
+    slug: bandari-tanzania
+  - canonical: Biashara Mwanza
+    slug: biashara-mwanza
+    aliases:
+      - Biashara
+  - canonical: Biashara United
+    slug: biashara-united-mara
+    aliases:
+      - Biashara United FC
+  - canonical: CDA
+    slug: cda-dodoma
+    aliases:
+      - CDA Dodoma
+  - canonical: Coastal Union
+    slug: coastal-union
+    aliases:
+      - Coastal U.
+      - coast Coastal Union
+      - Coastal Union FC
+  - canonical: Dodoma Jiji
+    slug: dodoma-jiji
+    aliases:
+      - Dodoma
+      - Dodoma Jiji FC
+  - canonical: Geita Gold
+    slug: geita-gold
+    aliases:
+      - Geita Gold FC
+  - canonical: Gwambina
+    slug: gwambina
+    aliases:
+      - Gwambina FC
+  - canonical: JKT Oljoro
+    slug: jkt-oljoro
+  # JKT Kabambe, Ruvu JKT (2002), Ruvu Stars (2003), JKT Ruvu (2005), JKT Ruvu Stars, JKT Tanzania (2017)
+  - canonical: JKT Tanzania
+    slug: jkt-tanzania
+    aliases:
+      - JKT Tanzania FC
+      - Ruvu JKT
+      - Ruvu Stars
+      - JKT Ruvu
+      - JKT Ruvu (Ruvu S?)
+      - JKT Ruvu Stars
+  - canonical: Kagera Stars
+    slug: kagera-stars
+  - canonical: Kagera Sugar
+    slug: kagera-sugar
+    aliases:
+      - Kagera Sugar FC
+  # Owner decision: Kahama Rangers was renamed Kahama United in 2003.
+  # 82 Rangers (2001), Kahama 82 Rangers (2003), Kahama United (2004)
+  - canonical: Kahama United
+    slug: kahama-united
+    aliases:
+      - 82 KJ
+      - 82 Rangers
+      - Kahama
+      - Kahama Rangers
+      - Kahama 82 Rangers
+      - Kahama U.
+      - Kahama U. (Kagera?)
+  - canonical: Kajumulo
+    slug: kajumulo
+  - canonical: Kariakoo
+    slug: kariakoo
+  - canonical: Karume Rangers
+    slug: karume-rangers
+    aliases:
+      - 44 KJ
+      - 44KJ
+      - 44KJ Karume Rangers
+  - canonical: KenGold
+    slug: kengold
+    aliases:
+      - KenGold FC
+  - canonical: Kipanga
+    slug: kipanga
+  - canonical: KMC
+    slug: kmc
+    aliases:
+      - KMC FC
+  - canonical: KMKM
+    slug: kmkm
+    aliases:
+      - KM KM
+  - canonical: Lipuli
+    slug: lipuli
+  - canonical: Mafunzo
+    slug: mafunzo
+  - canonical: Majimaji
+    slug: majimaji
+    aliases:
+      - Maji Maji
+  - canonical: Manyema Rangers
+    slug: manyema-rangers
+    aliases:
+      - Manyema Rangers FC
+  - canonical: Mashujaa
+    slug: mashujaa
+    aliases:
+      - Mashujaa FC
+  - canonical: Mbao
+    slug: mbao
+  - canonical: Mbeya City
+    slug: mbeya-city
+    aliases:
+      - Mbeya City FC
+  - canonical: Mbeya Kwanza
+    slug: mbeya-kwanza
+    aliases:
+      - Mbeya Kwanza FC
+  - canonical: Mgambo JKT
+    slug: mgambo-jkt
+  - canonical: Miembeni
+    slug: miembeni
+  - canonical: Milambo
+    slug: milambo
+  - canonical: Mji Mpwapwa
+    slug: mji-mpwapwa
+    aliases:
+      - Mji
+      - Mji Mpapwa
+  - canonical: Mmbanga
+    slug: mmbanga
+  - canonical: Moro United
+    slug: moro-united
+    aliases:
+      - Moro
+      - Moro U.
+  - canonical: Msimbazi Rovers
+    slug: msimbazi-rovers
+    aliases:
+      - Msimbazi
+      - Msimbazi R.
+      - Mismbazi R.
+  - canonical: Mtibwa Sugar
+    slug: mtibwa-sugar
+    aliases:
+      - Mtibwa
+      - Mtibwa S.
+      - Mtiwba Sugar
+      - Mtibwa Sugar FC
+  - canonical: Mwadui
+    slug: mwadui
+    aliases:
+      - Mwadui FC
+  - canonical: Namungo
+    slug: namungo
+    aliases:
+      - Namungo FC
+  - canonical: Nazareth
+    slug: nazareth-tanzania
+  - canonical: Ndanda
+    slug: ndanda
+  - canonical: Njombe Mji
+    slug: njombe-mji
+  - canonical: Nyota Nyekundu
+    slug: nyota-nyekundu
+  - canonical: Pallsons
+    slug: pallsons
+  - canonical: Pamba Jiji
+    slug: pamba-jiji
+    aliases:
+      - Pamba
+      - Pamba Lira
+      - Pamba Jiji FC
+  - canonical: Pan African
+    slug: pan-african
+  - canonical: Pilsner
+    slug: pilsner-tanzania
+  - canonical: Police Kagera
+    slug: police-kagera
+  - canonical: Police Mara
+    slug: police-mara
+  - canonical: Polisi Dodoma
+    slug: polisi-dodoma
+    aliases:
+      - Police Dodoma
+  # Police Morogoro (2002), Polisi Morogoro (2006), Polisi Tanzania (2018)
+  - canonical: Polisi Tanzania
+    slug: polisi-morogoro
+    aliases:
+      - Police
+      - Police Moro
+      - Police Morogoro
+      - Polisi Moro
+      - Polisi Morogoro
+      - Polisi Tanzania FC
+  - canonical: Polisi Zanzibar
+    slug: polisi-zanzibar
+    aliases:
+      - Polisi
+  - canonical: Prisons Mbeya
+    slug: prisons-mbeya
+    aliases:
+      - Prisons
+      - Prisons SC
+      - Mbeya Prisons
+      - Tanzania Prisons
+      - Tanzania Prisons FC
+  - canonical: Railways
+    slug: railways-tanzania
+  - canonical: Reli
+    slug: reli-kigoma
+    aliases:
+      - Reli Kigoma
+      - Reli (Railways)
+  - canonical: Rhino Rangers
+    slug: rhino-rangers
+  - canonical: RTC Kigoma
+    slug: rtc-kigoma
+  - canonical: Ruvu Shooting
+    slug: ruvu-shooting
+    aliases:
+      - Ruvu Shooting Stars
+      - Ruvu Shooting FC
+  - canonical: Simba SC
+    slug: simba-sc
+    aliases:
+      - Simba
+      - Simaba
+  # Ihefu (2016), Singida Black Stars (2024)
+  - canonical: Singida Black Stars
+    slug: singida-black-stars
+    aliases:
+      - Ihefu
+      - Ihefu FC
+  # DTB, Singida Big Stars (2022), Singida Fountain Gate (2023)
+  - canonical: Singida Fountain Gate
+    slug: singida-fountain-gate
+    aliases:
+      - Singida BS
+      - Singida Big Stars
+  - canonical: Singida United
+    slug: singida-united
+    aliases:
+      - Singida
+      - Singida U.
+  - canonical: Small Simba
+    slug: small-simba
+  - canonical: Stand United
+    slug: stand-united
+  - canonical: Tabora United
+    slug: tabora-united
+    aliases:
+      - Tabora United FC
+  - canonical: TCC Sigara
+    slug: tcc-sigara
+    aliases:
+      - Sigara
+  - canonical: Toto Africans
+    slug: toto-africans
+    aliases:
+      - Toto Africa
+      - Toto African
+  - canonical: TRA United
+    slug: tra-united
+    aliases:
+      - TRA United SC
+  - canonical: Transit Camp
+    slug: transit-camp
+    aliases:
+      - Trans Camp
+      - Transit Camp FC
+  - canonical: Tukuyu Stars
+    slug: tukuyu-stars
+    aliases:
+      - Tukuya Stars
+      - Tukuyu
+  - canonical: Twiga Sports
+    slug: twiga-sports
+    aliases:
+      - Twiga
+      - Twiga Sport
+      - Twiga Stars
+  - canonical: Vijana
+    slug: vijana-tanzania
+  - canonical: Villa Squad
+    slug: villa-squad
+  - canonical: Young Africans
+    slug: young-africans
+    aliases:
+      - Yanga
+      - Young Africa
+      - Young African
+      - Young Africans SC

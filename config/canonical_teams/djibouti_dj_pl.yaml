@@ -1,0 +1,211 @@
+# config/canonical_teams/djibouti_dj_pl.yaml
+# Canonical team names for the Djibouti Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  # Owner decision: Hayableh and Académie CS are one club (ACS Hayableh).
+  - canonical: ACS Hayableh
+    slug: hayableh
+    aliases:
+      - Académie CS
+      - Académie CS/CNSS
+      - Hayableh
+      - ACS Hayableh/CNSS
+  # Owner decision: Bahache/UD and Université/AES are one club. It is the
+  # Université de Djibouti team under successive sponsors.
+  - canonical: AES Djibouti
+    slug: bahache-djibouti
+    aliases:
+      - Bahache/Université de Djibouti
+      - Bahache
+      - Bahache/UD
+      - ESD
+      - AS Espérance Sportive Djibouti
+      - Université de Djibouti
+      - Université
+      - AES Djib./Université de Djibouti
+  - canonical: Al-Gamil
+    slug: al-gamil-djibouti
+    aliases:
+      - Al Gamil (?)
+  - canonical: APEJAS
+    slug: apejas
+  - canonical: Arhiba
+    slug: arhiba
+  # The name Ali Sabieh comes from the town. Djibouti Télécom is a sponsor.
+  - canonical: AS Ali Sabieh/Djibouti Télécom
+    slug: as-ali-sabieh
+    aliases:
+      - Ali Sabieh
+      - Ali-Sabieh
+      - AS Ali-Sabieh
+      - Ali-Sabieh (Assajog)
+      - Djibouti Télécom
+      - ASAS
+      - ASAS Djib-Télécom
+  # AS Compagnie Djibouti-Ethiopie (1980), AS CDE-Colas (2007), CDE/Arta (2015), Arta/SIHD (2016), Arta/Solar7 (2017)
+  - canonical: AS Arta/Solar7
+    slug: as-arta-solar7
+    aliases:
+      - AS Arta
+      - Arta
+      - Arta/Solar7
+      - Arta/SIHD
+      - CDE
+      - Chemin de Fer (CDE)
+      - CDE-Colas
+      - AS CDE-Colas
+      - AS CDE-Colas/OILIBYA
+      - CDE/Arta
+      - AS CDE/Arta
+  - canonical: AS Boreh
+    slug: as-boreh-djibouti
+    aliases:
+      - AS Borreh
+      - Boreh
+      - Borreh
+  - canonical: AS Jeunes Jago
+    slug: as-jeunes-jago
+    aliases:
+      - Jeunes Jago
+      - AS Jeunes Jago/Mairie Djibouti
+      - AS Jeunes Jago/Sapeurs Pompiers
+  # Owner decision: Kartileh 2 is a reserve side. It stays separate from Kartileh.
+  - canonical: AS Kartileh 2/UCIG
+    slug: as-kartileh-2
+    aliases:
+      - Kartileh 2
+  - canonical: AS Kartileh/UCIG
+    slug: as-kartileh
+    aliases:
+      - Kartileh
+      - FC Kartileh
+      - FC Khartileh
+  # The name AS Port/TACO has a sponsor.
+  - canonical: AS Port
+    slug: as-port-djibouti
+    aliases:
+      - Port
+      - AS Port Djibouti
+      - AS Port/TACO
+  - canonical: AS Tadjourah
+    slug: as-tadjourah
+    aliases:
+      - Tadjourah
+  - canonical: Aéroport Djibouti
+    slug: aeroport-djibouti
+  - canonical: Barwaqo
+    slug: barwaqo-djibouti
+    aliases:
+      - Barwako
+      - AS Barwaqo/CCO
+  - canonical: CAB
+    slug: cab-djibouti
+  - canonical: CDC/Q7
+    slug: cdc-q7
+  # Guelleh Batal (2005), Guelleh Batal/Garde Républicaine (2012), Garde Républicaine (2018)
+  - canonical: CF Garde Républicaine/SIAF
+    slug: garde-republicaine-djibouti
+    aliases:
+      - Garde Républicaine
+      - CF Garde Républicaine/SID
+      - Guelleh Batal
+      - Guelleh Batal/Garde Républicaine
+      - Guelleh Batal/SID
+  - canonical: Cité Stade
+    slug: cite-stade-djibouti
+  - canonical: Colas-Office National du Tourisme
+    slug: colas-office-national-du-tourisme
+  # Owner decision: EAD, FC Balbala, ONEAD and Hôpital de Balbala stay separate.
+  # EAD partnered FC Balbala in 2012/13.
+  - canonical: EAD
+    slug: ead-djibouti
+    aliases:
+      - EAD/PK 12
+  - canonical: ETP
+    slug: etp-djibouti
+    aliases:
+      - Institut/ETP
+  - canonical: ETS Abdi
+    slug: ets-abdi
+  - canonical: ETS Bilal
+    slug: ets-bilal
+  - canonical: FC Arta
+    slug: fc-arta-djibouti
+    aliases:
+      - FC Arta/SIHD
+  - canonical: FC Balbala
+    slug: fc-balbala-djibouti
+    aliases:
+      - EAD/FC Balbala
+  - canonical: FC Dikhil
+    slug: fc-dikhil
+    aliases:
+      - Dikhil
+      - FC Dikhil/SGDT
+  - canonical: FC Obock
+    slug: fc-obock
+    aliases:
+      - Obock
+  - canonical: Fratacci
+    slug: fratacci-djibouti
+    aliases:
+      - Fratacci (Balbala)
+  - canonical: Garde Côtes
+    slug: garde-cotes-djibouti
+  - canonical: Gendarmerie Nationale
+    slug: gendarmerie-nationale-djibouti
+    aliases:
+      - Gendarmerie
+      - CF Gendarmerie Nationale
+  - canonical: Horizon Djibouti
+    slug: horizon-djibouti
+  - canonical: Jeunesse Espoir
+    slug: jeunesse-espoir-djibouti
+  - canonical: M2I Bilal
+    slug: m2i-bilal
+  - canonical: ONEAD
+    slug: onead-djibouti
+    aliases:
+      - ONEAD/G4 SECURITY
+  - canonical: Osman Darar
+    slug: osman-darar-djibouti
+    aliases:
+      - Entreprise Osman Darar
+      - Osman Darar (Arta)
+  - canonical: Police Nationale
+    slug: police-nationale-djibouti
+    aliases:
+      - Police
+      - FNP
+      - Force Nationale Police
+      - Force National de Police
+      - Force Nationale de Police
+  - canonical: Poste de Djibouti
+    slug: poste-djibouti
+    aliases:
+      - Poste
+      - Poste Djibouti
+  - canonical: Q5/Nourie Transit
+    slug: q5-djibouti
+    aliases:
+      - Q5
+  # Hôpital Balbala (2014), SDC Group (2022)
+  - canonical: SDC Group
+    slug: sdc-group-djibouti
+    aliases:
+      - Hôpital Balbala
+      - SDC Group/Hôpital de Balbala
+  - canonical: SDVK
+    slug: sdvk-djibouti
+    aliases:
+      - SDVK I
+  - canonical: Sheraton Hôtel
+    slug: sheraton-hotel-djibouti
+  - canonical: Société Immobilière Djibouti
+    slug: sid-djibouti
+    aliases:
+      - SID
+      - FC Société Immobilière de Djibouti
+  - canonical: Total
+    slug: total-djibouti
