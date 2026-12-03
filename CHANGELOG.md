@@ -2,6 +2,28 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: The canonical teams of the Ghana Premier League
+
+**What happened:** A new file, `config/canonical_teams/ghana_gh_pl.yaml`, has 68 teams of the Ghana Premier League with their aliases. The 65 RSSSF seasons of Ghana are in the pipeline database. Each name of the Ghana matches has a team.
+
+**Why it was necessary:** Ghana had no file of canonical teams. Thus the 139 names of the Ghana matches (RSSSF and Soccerway) had no team, and the seasons counted each spelling as a team.
+
+**How the project did it:**
+
+- The names were put in groups by club with the final table of the same RSSSF season, then with sources for the changes of name.
+- The matches checked the groups: two names of one team must never play each other. `Hearts` played `Heart of Lions` (2005), thus `Hearts` is Hearts of Oak; Soccerway's `Ashanti` played Asante Kotoko (2017), thus it is Ashanti Gold; `WAFA` played `Wa All Stars`, thus they are two clubs.
+- A club with a new name keeps its id: Goldfields is Ashanti Gold SC (2004); Wa All Stars is Legon Cities FC (2019); Feyenoord Academy is the West African Football Academy (2014); Mysterious Dwarfs is Cape Coast Ebusua Dwarfs; Gamba All Blacks is Swedru All Blacks; Kessben FC was bought in 2010 and renamed Medeama SC. `Adona Swedru Professionals` is a spelling error for Agona Swedru Professionals: Swedru Professionals FC, a club of a lower level, not Swedru All Blacks.
+- Slugs are unique in all files: the Accra club is `mighty-jets-accra`, because `mighty-jets` is the Jos club of the NPFL.
+
+**Verification:**
+
+1. 65 of 65 RSSSF seasons loaded; 6,136 matches.
+2. Names without a team: 13,364 of 13,364 → 0.
+3. No match has the same team on both sides.
+4. Seasons with a final table where the teams of the matches are the table rows: 15 of 34 → 23 of 34. The other 11 have a known cause: the seasons from 1958 to 1974 have only some results; the tables of 2008/09 (AshantiGold) and 2024/25 (Nsoatreman) have no row for one club; 2004/05 has one match of Prestea Mine Stars; 2017 has one match of Swedru Professionals FC (a club of a lower level) and Venomous Vipers: neither club is in the table of that season, thus it is probably not a league match.
+
+**Trade-offs:** The match of Swedru Professionals FC and Venomous Vipers (2017) stays in the season; the parser can find later why the line is in the league part of the page.
+
 ## December 2026: The NPFL names of RSSSF in the canonical teams
 
 **What happened:** `config/canonical_teams/nigeria_npfl.yaml` has the 79 NPFL names of RSSSF that had no team: 56 new aliases of 29 teams in the file, and 21 new teams (69 teams). Each name of the NPFL matches in the database now has a team.
