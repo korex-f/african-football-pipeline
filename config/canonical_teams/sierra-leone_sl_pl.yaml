@@ -1,0 +1,276 @@
+# config/canonical_teams/sierra-leone_sl_pl.yaml
+# Canonical team names for the Sierra Leone Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: "Abacha City"
+    slug: "abacha-city"
+    aliases: []
+
+  - canonical: "Academicals"
+    slug: "academicals"
+    aliases: []
+
+  - canonical: "Anti Drugs Strikers"
+    slug: "anti-drugs-strikers"
+    aliases: []
+
+  - canonical: "Area Best"
+    slug: "area-best"
+    aliases: []
+
+  - canonical: "Bai Bureh Warriors"
+    slug: "bai-bureh-warriors"
+    aliases: []
+
+  - canonical: "Bhantal"
+    slug: "bhantal"
+    aliases: []
+
+  - canonical: "Blackhall Road Strikers"
+    slug: "blackhall-road-strikers"
+    aliases: []
+
+  - canonical: "Bo District"
+    slug: "bo-district"
+    aliases: []
+
+  - canonical: "Bo Rangers FC"
+    slug: "bo-rangers"
+    aliases:
+      - "Bo  Rangers"
+
+  - canonical: "Brookfields United"
+    slug: "brookfields-united"
+    aliases: []
+
+  - canonical: "Bullom Stars"
+    slug: "bullom-stars"
+    aliases: []
+
+  - canonical: "Cenegal"
+    slug: "cenegal"
+    aliases: []
+
+  - canonical: "Central Parade FC"
+    slug: "central-parade"
+    aliases:
+      - "Central Parade"
+
+  - canonical: "Congo Constructors (Freetown)"
+    slug: "congo-constructors-freetown"
+    aliases: []
+
+  - canonical: "Diamond Stars FC"
+    slug: "diamond-stars"
+    aliases:
+      - "10-10-92 Diamond Stars"
+      - "Diamond Stars"
+
+  - canonical: "East End Lions FC"
+    slug: "east-end-lions"
+    aliases:
+      - "10-10-92 East End Lions"
+      - "11-10-92 East End Lions"
+      - "East End Lions"
+
+  - canonical: "East End Tigers FC"
+    slug: "east-end-tigers"
+    aliases:
+      - "East End Tigers"
+
+  - canonical: "Eastern Juniors"
+    slug: "eastern-juniors"
+    aliases: []
+
+  - canonical: "FC Johansen"
+    slug: "fc-johansen"
+    aliases: []
+
+  - canonical: "FC Kallon"
+    slug: "fc-kallon"
+    aliases:
+      - "Kallon"
+      - "Kallon FC"
+
+  - canonical: "Freetonians SLIFA"
+    slug: "freetonians-slifa"
+    aliases: []
+
+  - canonical: "Freetown City"
+    slug: "freetown-city"
+    aliases: []
+
+  - canonical: "Freetown United"
+    slug: "freetown-united"
+    aliases:
+      - "11-10-92 Freetown United"
+
+  - canonical: "Gem Stars"
+    slug: "gem-stars"
+    aliases:
+      - "Gem Stars (Kono)"
+
+  - canonical: "Giants"
+    slug: "giants"
+    aliases: []
+
+  - canonical: "Goderich U."
+    slug: "goderich-u"
+    aliases: []
+
+  - canonical: "Golden Dragons FC"
+    slug: "golden-dragon"
+    aliases:
+      - "Golden Dragon"
+      - "Golden Dragons"
+
+  - canonical: "Golf Leopards FC"
+    slug: "gold-leopards"
+    aliases:
+      - "Gold Leopards"
+      - "Golf Leopards"
+
+  - canonical: "Held"
+    slug: "held"
+    aliases: []
+
+  - canonical: "Kahunla Rangers"
+    slug: "kahunla-rangers"
+    aliases: []
+
+  - canonical: "Kakua Rangers"
+    slug: "kakua-rangers"
+    aliases: []
+
+  - canonical: "Kamboi Eagles"
+    slug: "kamboi-eagles"
+    aliases:
+      - "10-10-92 Kamboi Eagles"
+
+  - canonical: "Kenema District"
+    slug: "kenema-district"
+    aliases: []
+
+  - canonical: "Kholifa Stars"
+    slug: "kholifa-stars"
+    aliases: []
+
+  - canonical: "Kissy All Stars"
+    slug: "kissy-all-stars"
+    aliases: []
+
+  - canonical: "Kono"
+    slug: "kono"
+    aliases: []
+
+  - canonical: "Lamboi"
+    slug: "lamboi"
+    aliases: []
+
+  - canonical: "Liverpool"
+    slug: "liverpool-freetown"
+    aliases: []
+
+  - canonical: "Luawa"
+    slug: "luawa"
+    aliases: []
+
+  - canonical: "Maes"
+    slug: "maes"
+    aliases: []
+
+  - canonical: "Mighty Blackpool FC"
+    slug: "blackpool"
+    aliases:
+      - "10-10-92 Mighty Blackpool"
+      - "11-10-92 Mighty Blackpool"
+      - "Blackpool"
+      - "Mighty Blackpool"
+
+  - canonical: "Moscovites"
+    slug: "23-12-67-moscovites"
+    aliases:
+      - "23-12-67 Moscovites"
+
+  - canonical: "Mount Aureol"
+    slug: "mount-aureol"
+    aliases:
+      - "Mount Aureol Galaxy"
+      - "Mount Aureol Strikers"
+
+  - canonical: "Mount Aureol SLIFA"
+    slug: "mount-aureol-slifa"
+    aliases: []
+
+  - canonical: "Nepean Stars FC"
+    slug: "nepean-stars"
+    aliases:
+      - "Napean Stars"
+      - "Nepean Stars"
+
+  - canonical: "Old Edwardians"
+    slug: "old-edwardians"
+    aliases: []
+
+  - canonical: "Port Loko District"
+    slug: "17-10-82-port-loko-district"
+    aliases:
+      - "17-10-82 Port Loko District"
+
+  - canonical: "Ports Authority FC"
+    slug: "ports-authority-freetown"
+    aliases:
+      - "Ports Authority"
+      - "Ports Authroity"
+
+  - canonical: "Real Republicans"
+    slug: "real-republicans-freetown"
+    aliases:
+      - "11-10-92 Real Republicans"
+      - "16-10-82 Real Republicans"
+
+  - canonical: "RSLAF"
+    slug: "rslaf"
+    aliases: []
+
+  - canonical: "Shadows"
+    slug: "23-12-67-shadows"
+    aliases:
+      - "23-12-67 Shadows"
+
+  - canonical: "Sierra Fisheries"
+    slug: "sierra-fisheries"
+    aliases:
+      - "23-10-82 Sierra Fisheries"
+      - "30-10-82 Sierra Fisheries"
+
+  - canonical: "Sierra Leone Police"
+    slug: "police-freetown"
+    aliases: []
+
+  - canonical: "Star Sport Academy"
+    slug: "star-sport-academy"
+    aliases: []
+
+  - canonical: "Waterloo"
+    slug: "waterloo"
+    aliases: []
+
+  - canonical: "Wellington People"
+    slug: "wellington-people"
+    aliases:
+      - "Wellington"
+
+  - canonical: "Western United"
+    slug: "western-united"
+    aliases: []
+
+  - canonical: "Wilberforce Strikers"
+    slug: "wilberforce-strikers"
+    aliases: []
+
+  - canonical: "Wusum Stars FC"
+    slug: "wusum-stars"
+    aliases:
+      - "Wusum Stars"

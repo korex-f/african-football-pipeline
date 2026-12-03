@@ -1,0 +1,220 @@
+# config/canonical_teams/gambia_gm_gfa.yaml
+# Canonical team names for the Gambia GFA League First Division.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: "Africell FC"
+    slug: "africell"
+    aliases:
+      - "Africell"
+
+  - canonical: "Bakau United FC"
+    slug: "bakau-united"
+    aliases:
+      - "Bakau U."
+      - "Bakau United"
+
+  - canonical: "Banjul United"
+    slug: "banjul-united"
+    aliases: []
+
+  - canonical: "BK Milan"
+    slug: "bk-milan"
+    aliases: []
+
+  - canonical: "Bombada FC"
+    slug: "bombada"
+    aliases:
+      - "Bombada"
+
+  - canonical: "Brikama United"
+    slug: "brikama-united"
+    aliases: []
+
+  - canonical: "BST Galaxy"
+    slug: "bst-galaxy"
+    aliases: []
+
+  - canonical: "Colley Stars"
+    slug: "colley-stars"
+    aliases: []
+
+  - canonical: "Dibba Oil"
+    slug: "dibba-oil"
+    aliases: []
+
+  # Sporting Real (2016), Elite United (2019)
+  - canonical: "Elite United FC"
+    slug: "elite-united"
+    aliases:
+      - "Elite United"
+      - "Sporting Real"
+
+  - canonical: "Falcons"
+    slug: "falcons"
+    aliases: []
+
+  - canonical: "Flamenins FC (Banjul)"
+    slug: "flamenins-banjul"
+    aliases:
+      - "Flamemins"
+      - "Flamenins"
+
+  - canonical: "Fortune"
+    slug: "fortune"
+    aliases: []
+
+  - canonical: "Gambia Armed Forces FC"
+    slug: "armed-forces-banjul"
+    aliases:
+      - "Armed Forces"
+      - "Armed Forces FC"
+      - "GAF"
+
+  - canonical: "Gambia Ports Authority FC"
+    slug: "ports-authority-banjul"
+    aliases:
+      - "Gambia Ports Authority"
+      - "GPA"
+      - "Port"
+      - "Ports"
+      - "Ports Authority"
+      - "Ports Authority (Banjul)"
+
+  - canonical: "Gambian Dutch Lions"
+    slug: "gambian-dutch-lions"
+    aliases: []
+
+  - canonical: "GAMTEL FC"
+    slug: "gamtel"
+    aliases:
+      - "GAMTEL"
+
+  - canonical: "Greater Tomorrow"
+    slug: "greater-tomorrow"
+    aliases: []
+
+  - canonical: "Hart Academy"
+    slug: "hart-academy"
+    aliases: []
+
+  - canonical: "Hawks FC"
+    slug: "hawks"
+    aliases:
+      - "Banjul Hawks FC"
+      - "Hawks"
+      - "Hawks FC (Banjul)"
+
+  - canonical: "Interior"
+    slug: "interior"
+    aliases: []
+
+  - canonical: "Jam City"
+    slug: "jam-city"
+    aliases: []
+
+  - canonical: "Kaira Silo"
+    slug: "kaira-silo"
+    aliases: []
+
+  - canonical: "Latdior"
+    slug: "latdior"
+    aliases: []
+
+  - canonical: "Marimoo"
+    slug: "marimoo"
+    aliases: []
+
+  - canonical: "Mass Sosseh"
+    slug: "mass-sosseh"
+    aliases: []
+
+  - canonical: "Medina United"
+    slug: "medina-united"
+    aliases: []
+
+  - canonical: "NPE"
+    slug: "npe"
+    aliases: []
+
+  - canonical: "PSV Wellingara"
+    slug: "psv-wellingara"
+    aliases: []
+
+  # Benson and Hedges FC (1966/67), Real de Banjul (1970)
+  - canonical: "Real de Banjul FC"
+    slug: "real-banjul"
+    aliases:
+      - "Benson & Hedges FC"
+      - "Benson and Hedges FC Bathurst"
+      - "Real"
+      - "Real (Banjul)"
+      - "Real Banjul"
+      - "Real de Banjul"
+      - "Real de Bathurst FC"
+
+  # Tallinding United (to 2021), RS Tallinding (2024). The owner confirmed the rename. Source: owner research, 2026-12-03.
+  - canonical: "RS Tallinding"
+    slug: "tallinding"
+    aliases:
+      - "Tallinding"
+      - "Tallinding United"
+      - "Tallinding United FC"
+
+  - canonical: "Sait Matty FC"
+    slug: "sait-matty"
+    aliases:
+      - "Sait Matty"
+      - "Sait Matty (Bakau)"
+
+  - canonical: "Samger FC"
+    slug: "samger"
+    aliases:
+      - "Samger"
+
+  - canonical: "Sea View"
+    slug: "sea-view"
+    aliases:
+      - "Seaview"
+
+  - canonical: "Serekunda United"
+    slug: "serekunda-united"
+    aliases: []
+
+  # SL Gunners (2000-2002) and Starlight (1997-2004) are one club, Starlight Gunners FC of Banjul (founded 1967). Source: owner research, 2026-12-03.
+  - canonical: "Starlight Gunners FC"
+    slug: "starlight"
+    aliases:
+      - "SL Gunners"
+      - "Starlight"
+      - "Starlight (Banjul)"
+      - "Starlight Gunners"
+
+  - canonical: "Steve Biko FC"
+    slug: "steve-biko"
+    aliases:
+      - "Biko"
+      - "Steve Biko"
+      - "Steve Biko (Bakau)"
+
+  - canonical: "Team Rhino"
+    slug: "team-rhino"
+    aliases: []
+
+  - canonical: "TMT"
+    slug: "tmt"
+    aliases: []
+
+  - canonical: "Waa Banjul"
+    slug: "waa-banjul"
+    aliases: []
+
+  - canonical: "Wallidan FC"
+    slug: "wallidan"
+    aliases:
+      - "Wallidan"
+      - "Wallidan (Banjul)"
+
+  - canonical: "Young Africans"
+    slug: "young-africans-banjul"
+    aliases: []

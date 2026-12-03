@@ -1,0 +1,399 @@
+# config/canonical_teams/liberia_lr_fd.yaml
+# Canonical team names for the Liberia First Division.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: "72nd FC"
+    slug: "72nd-fc"
+    aliases: []
+
+  - canonical: "Adorence FC"
+    slug: "adorence"
+    aliases:
+      - "Adorence"
+
+  - canonical: "Al pro"
+    slug: "al-pro"
+    aliases: []
+
+  - canonical: "Alliance FC"
+    slug: "alliance-fc"
+    aliases:
+      - "Aliance FC"
+      - "Alliance"
+
+  - canonical: "Aries"
+    slug: "aries"
+    aliases: []
+
+  - canonical: "Bame"
+    slug: "bame"
+    aliases: []
+
+  - canonical: "Barrack Young Controllers"
+    slug: "barrack-young-controllers"
+    aliases:
+      - "Barack Young Controllers (BYC)"
+      - "Barracks Young Controllers"
+      - "BYC"
+
+  - canonical: "Bassa Defenders"
+    slug: "bassa-defenders"
+    aliases: []
+
+  - canonical: "Bea Mountain"
+    slug: "bea-mountain"
+    aliases: []
+
+  - canonical: "Black Man Warrior"
+    slug: "black-man-warrior"
+    aliases: []
+
+  - canonical: "Borough"
+    slug: "borough"
+    aliases: []
+
+  - canonical: "BUSA"
+    slug: "busa"
+    aliases:
+      - "BUSA FC"
+
+  - canonical: "Cece United"
+    slug: "cece-united"
+    aliases: []
+
+  - canonical: "D-17 Academy"
+    slug: "d-17-academy"
+    aliases: []
+
+  - canonical: "Defense Invaders"
+    slug: "defense-invaders"
+    aliases: []
+
+  - canonical: "Devereux FC"
+    slug: "devereaux-fc"
+    aliases:
+      - "Devereaux FC"
+      - "Devereux"
+
+  - canonical: "Discoveries"
+    slug: "discoveries"
+    aliases: []
+
+  - canonical: "Down Town"
+    slug: "down-town"
+    aliases: []
+
+  - canonical: "ELWA United"
+    slug: "elwa-united"
+    aliases: []
+
+  - canonical: "Exodus"
+    slug: "exodus"
+    aliases: []
+
+  - canonical: "Fatu"
+    slug: "fatu"
+    aliases:
+      - "Fatu FC"
+
+  - canonical: "FC AK Liberia"
+    slug: "fc-ak"
+    aliases:
+      - "FC AK"
+      - "FC AK-Liberia"
+
+  - canonical: "FC Fassell"
+    slug: "fassell"
+    aliases:
+      - "Fassell"
+
+  - canonical: "FC Kallon-Liberia"
+    slug: "fc-kallon-liberia"
+    aliases: []
+
+  - canonical: "Freeport"
+    slug: "freeport"
+    aliases: []
+
+  - canonical: "Ganta Black Stars"
+    slug: "ganta-black-stars"
+    aliases: []
+
+  - canonical: "Gardnersville"
+    slug: "gardnersville"
+    aliases: []
+
+  - canonical: "Gedi & Sons FC"
+    slug: "gedi-son"
+    aliases:
+      - "Gedi & Son"
+      - "Gedi & Sons"
+      - "Gedi and Son"
+      - "Gedi and Sons"
+
+  - canonical: "Georgian FC"
+    slug: "georgian-fc"
+    aliases: []
+
+  - canonical: "Global Pharma"
+    slug: "global-pharma"
+    aliases: []
+
+  - canonical: "Golden Dream"
+    slug: "golden-dream"
+    aliases: []
+
+  - canonical: "Green Pastures"
+    slug: "green-pastures"
+    aliases: []
+
+  - canonical: "Heaven Eleven"
+    slug: "heaven-eleven"
+    aliases: []
+
+  - canonical: "Holder"
+    slug: "holder"
+    aliases: []
+
+  - canonical: "International Black Star"
+    slug: "international-black-star"
+    aliases: []
+
+  - canonical: "Invincible Eleven"
+    slug: "inv-eleven"
+    aliases:
+      - "I Eleven"
+      - "Inv. Eleven"
+      - "Invincible XI"
+
+  - canonical: "Jasmine Rangers"
+    slug: "jasmie-ranger"
+    aliases:
+      - "Jasmie Ranger"
+      - "Jasmie Rangers"
+
+  - canonical: "Johnson Conquerors"
+    slug: "johnson-conquerors"
+    aliases: []
+
+  # Paynesville Young Controllers (2007), PYC Jubilee (2009), Jubilee FC (2010 on). One club. Paynesville FC is a different club. Source: owner research, 2026-12-03.
+  - canonical: "Jubilee FC"
+    slug: "jubilee"
+    aliases:
+      - "Jubilee"
+      - "Paynesville Young Controllers"
+      - "PYC Jubilee"
+
+  - canonical: "Karn United"
+    slug: "karn-united"
+    aliases: []
+
+  - canonical: "Keitrace"
+    slug: "keitrace"
+    aliases: []
+
+  - canonical: "LISCR FC"
+    slug: "liscr"
+    aliases:
+      - "LISCR"
+
+  - canonical: "LPRC Oilers"
+    slug: "lprc"
+    aliases:
+      - "LPRC"
+      - "LPRC-Oiler"
+      - "LPRC-Oilers"
+      - "Oilers"
+
+  - canonical: "LTC Satellite"
+    slug: "ltc-satellite"
+    aliases:
+      - "LTC Satellites"
+
+  - canonical: "Manding Jallah"
+    slug: "manding-jallah"
+    aliases: []
+
+  - canonical: "Mark Professionals"
+    slug: "mark-professionals"
+    aliases:
+      - "Mark Pro"
+      - "Mark Professional"
+      - "Mark Pros"
+      - "Professionals"
+
+  - canonical: "MC Breweries"
+    slug: "mc-breweries"
+    aliases:
+      - "Monrovia Breweries"
+      - "Monrovia Club Breweries"
+      - "Monrovoia Breweries"
+
+  - canonical: "Mighty Barrolle"
+    slug: "barrolle"
+    aliases:
+      - "Barrolle"
+      - "Mighty Barolle"
+      - "Mighty Barrole"
+
+  - canonical: "Mighty Blue Angels"
+    slug: "m-blue-angels"
+    aliases:
+      - "M Blue Angels"
+      - "M. Blue Angels"
+      - "MB Angels"
+      - "Mighty Blue Angel"
+
+  - canonical: "Mighty Blue Diamonds FC"
+    slug: "mighty-blue-diamond"
+    aliases:
+      - "Diamond FC"
+      - "Mighty Blue Diamond"
+      - "Mighty Blue Diamonds"
+
+  - canonical: "Mighty Dragons"
+    slug: "mighty-dragons"
+    aliases: []
+
+  - canonical: "Mighty Electrons"
+    slug: "mighty-electrons"
+    aliases: []
+
+  - canonical: "Millenium"
+    slug: "millenium"
+    aliases:
+      - "Millennium"
+
+  - canonical: "Monrovia Black Star"
+    slug: "monrovia-black-star"
+    aliases:
+      - "Black Star"
+      - "Black Star FC"
+      - "Black Stars"
+      - "Black Stars FC"
+
+  - canonical: "Muscat"
+    slug: "muscat"
+    aliases: []
+
+  - canonical: "New Georgia Pirates"
+    slug: "new-georgia-pirates"
+    aliases: []
+
+  - canonical: "Nimba FC"
+    slug: "nimba-fc"
+    aliases: []
+
+  - canonical: "Nimba Kwado"
+    slug: "nimba-kwado"
+    aliases: []
+
+  - canonical: "Nimba United"
+    slug: "nimba-united"
+    aliases: []
+
+  - canonical: "NPA Anchors FC"
+    slug: "national-port-authority-anchors"
+    aliases:
+      - "National Port Authority Anchors"
+      - "NPA Anchors"
+      - "NPA-Anchors"
+
+  # Olympic FC (2002) is not the same club as Olympics (1956). Source: owner research, 2026-12-03.
+  - canonical: "Olympic FC"
+    slug: "olympic-fc"
+    aliases: []
+
+  # Olympics (1956) is not the same club as Olympic FC (2002). Source: owner research, 2026-12-03.
+  - canonical: "Olympics"
+    slug: "olympics-monrovia"
+    aliases: []
+
+  # Paynesville FC is not the same club as Jubilee FC (PYC Jubilee). Source: owner research, 2026-12-03.
+  - canonical: "Paynesville FC"
+    slug: "paynesville"
+    aliases:
+      - "Paynesville"
+
+  - canonical: "Police Blue Angel"
+    slug: "police-blue-angel"
+    aliases: []
+
+  - canonical: "Red Lions"
+    slug: "red-lions"
+    aliases: []
+
+  - canonical: "Roza FC"
+    slug: "roza-fc"
+    aliases: []
+
+  - canonical: "Sandi"
+    slug: "sandi"
+    aliases: []
+
+  - canonical: "Shaita"
+    slug: "shaita"
+    aliases: []
+
+  - canonical: "Shoes FC"
+    slug: "shoes-fc"
+    aliases: []
+
+  - canonical: "Small Town"
+    slug: "small-town"
+    aliases: []
+
+  - canonical: "St. Anthony FC"
+    slug: "st-anthony-fc"
+    aliases:
+      - "St Anthony FC"
+      - "St. Anthony"
+
+  - canonical: "St. Joseph Warriors"
+    slug: "st-joseph-warriors"
+    aliases:
+      - "St Joseph Warriors"
+
+  - canonical: "Tony"
+    slug: "tony"
+    aliases:
+      - "Tony FC"
+
+  # Roots (2005-2007), UMC Roots (2009-2011). One club, United Methodist Church Roots FC of Monrovia. Source: owner research, 2026-12-03.
+  - canonical: "United Methodist Church Roots FC"
+    slug: "roots"
+    aliases:
+      - "Roots"
+      - "Roots FC"
+      - "UMC Roots"
+
+  - canonical: "USA Invaders"
+    slug: "usa"
+    aliases:
+      - "USA"
+      - "USA FC"
+
+  - canonical: "Watanga FC"
+    slug: "watanga"
+    aliases:
+      - "Watanga"
+
+  - canonical: "Wologizi"
+    slug: "wologizi"
+    aliases: []
+
+  - canonical: "Young Pro"
+    slug: "young-pro"
+    aliases: []
+
+  # Survivors (2007-2009) and Young Survivors (2002). One club, Young Survivors FC of Clara Town. Source: owner research, 2026-12-03.
+  - canonical: "Young Survivors FC"
+    slug: "young-survivors"
+    aliases:
+      - "Survivors"
+      - "Young Survivors"
+
+  - canonical: "Zelor"
+    slug: "zelor"
+    aliases: []

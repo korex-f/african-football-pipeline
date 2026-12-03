@@ -1,0 +1,454 @@
+# config/canonical_teams/benin_bj_l1.yaml
+# Canonical team names for the Benin Ligue 1.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: "Abeilles FC (Parakou)"
+    slug: "abeilles-parakou"
+    aliases:
+      - "Abeilles"
+
+  # FAD (1969), Adjidja FC (2019)
+  - canonical: "Adjidja FC"
+    slug: "adjidja"
+    aliases:
+      - "Adjidja"
+      - "Adjidja FC (Cotonou)"
+      - "Entente des Forces Armées FC"
+      - "Entente FC des Forces Armées Béninoises"
+      - "FAD Cotonou"
+
+  - canonical: "Adjobi de Sakété"
+    slug: "adjobi-de-sakete"
+    aliases: []
+
+  - canonical: "Akanké FC"
+    slug: "akanke-fc"
+    aliases: []
+
+  - canonical: "Alliance Sportive de Cotonou"
+    slug: "alliance-sportive-de-cotonou"
+    aliases: []
+
+  - canonical: "AS Cavaliers FC"
+    slug: "cavalier"
+    aliases:
+      - "AS Cavaliers (Nikki)"
+      - "Cavalier"
+      - "Cavaliers"
+
+  - canonical: "AS Cotonoise"
+    slug: "as-cotonoise"
+    aliases: []
+
+  - canonical: "AS Cotonou"
+    slug: "as-cotonou"
+    aliases: []
+
+  - canonical: "AS de Bohicon"
+    slug: "as-de-bohicon"
+    aliases: []
+
+  - canonical: "AS Dragons FC de l’Ouémé"
+    slug: "dragons-porto-novo"
+    aliases:
+      - "Dragons"
+      - "Dragons de l’Ouémé FC"
+      - "Dragons FC"
+      - "Dragons FC de l’Ouémé"
+
+  - canonical: "AS Oussou Saka (Porto-Novo)"
+    slug: "as-oussou-saka-porto-novo"
+    aliases:
+      - "AS Oussou Saka"
+
+  - canonical: "AS Panthères FC"
+    slug: "pantheres-djougou"
+    aliases:
+      - "Panthères"
+      - "Panthères de Djougou"
+      - "Panthères FC (Djougou)"
+
+  - canonical: "AS Police FC"
+    slug: "as-police-porto-novo"
+    aliases:
+      - "AS Police"
+      - "AS Police Républicaine"
+      - "AS Police Républicaine FC"
+      - "Police"
+
+  - canonical: "AS Sobemap"
+    slug: "sobemap-porto-novo"
+    aliases:
+      - "Sobemap"
+
+  - canonical: "AS Takunnin de Kandi"
+    slug: "takunnin-kandi"
+    aliases:
+      - "Takunnin"
+
+  - canonical: "AS Tonnerre FC"
+    slug: "tonnerre-abomey"
+    aliases:
+      - "Tonnerre"
+      - "Tonnerre d’Abomey FC"
+      - "Tonnerre FC"
+
+  - canonical: "ASACO"
+    slug: "asaco"
+    aliases: []
+
+  - canonical: "ASAP"
+    slug: "asap"
+    aliases: []
+
+  - canonical: "ASJA"
+    slug: "asja"
+    aliases: []
+
+  - canonical: "ASOS FC"
+    slug: "asos"
+    aliases:
+      - "ASOS"
+
+  - canonical: "ASPAC"
+    slug: "aspac"
+    aliases: []
+
+  - canonical: "Association Amicale"
+    slug: "association-amicale"
+    aliases: []
+
+  - canonical: "ASVO FC (Adjohoun)"
+    slug: "asvo-adjohoun"
+    aliases:
+      - "ASVO"
+
+  - canonical: "Athlétic Club Cotonois"
+    slug: "athletic-club-cotonois"
+    aliases: []
+
+  - canonical: "Avrankou Omnisport FC"
+    slug: "avrankou"
+    aliases:
+      - "Avrankou"
+      - "Avrankou Omnisport"
+
+  - canonical: "Ayema FC"
+    slug: "ayema"
+    aliases:
+      - "Ayéma"
+      - "Ayéma d'Adjarra FC"
+      - "Ayéma FC"
+
+  - canonical: "Aziza FC (Cotonou)"
+    slug: "aziza-cotonou"
+    aliases:
+      - "Aziza"
+
+  - canonical: "Aïnonvi"
+    slug: "ainonvi"
+    aliases: []
+
+  - canonical: "Bani Gansè FC (Banikoara)"
+    slug: "bani-ganse-banikoara"
+    aliases:
+      - "Bani Gansè"
+
+  - canonical: "BOA"
+    slug: "boa"
+    aliases: []
+
+  - canonical: "Buffles FC du Borgou"
+    slug: "buffles-borgou-parakou"
+    aliases:
+      - "Buffles"
+      - "Buffles de Borgou"
+      - "Buffles du Borgou"
+      - "Buffles du Borgou FC (Parakou)"
+      - "Buffles FC"
+
+  - canonical: "Béké FC (Bembèrèkè)"
+    slug: "beke-bembereke"
+    aliases:
+      - "Béké"
+      - "Béké FC (Bembereke)"
+
+  - canonical: "Cheminots"
+    slug: "cheminots"
+    aliases: []
+
+  - canonical: "Colombes"
+    slug: "colombes"
+    aliases:
+      - "AS Colombes"
+
+  - canonical: "Coton Sport FC"
+    slug: "coton-sport-cotonou"
+    aliases:
+      - "Coton Sport"
+      - "Coton Sport FC (Ouidah)"
+
+  - canonical: "Croyance"
+    slug: "croyance"
+    aliases: []
+
+  - canonical: "Dadjè FC (Aplahoué)"
+    slug: "dadje-aplahoue"
+    aliases:
+      - "Dadjè"
+
+  - canonical: "Dahomey"
+    slug: "dahomey"
+    aliases: []
+
+  - canonical: "Damissa FC (Dogbo)"
+    slug: "damissa-dogbo"
+    aliases:
+      - "Damissa"
+
+  - canonical: "Djèffa"
+    slug: "djeffa"
+    aliases: []
+
+  - canonical: "Don Bosco"
+    slug: "don-bosco"
+    aliases: []
+
+  - canonical: "Donjo"
+    slug: "donjo"
+    aliases: []
+
+  - canonical: "Dynamique FC (Djougou)"
+    slug: "dynamique-djougou"
+    aliases:
+      - "Dynamique"
+
+  - canonical: "Dynamo FC Abomey"
+    slug: "dynamo-abomey"
+    aliases:
+      - "Dynamo"
+      - "Dynamo Abomey"
+      - "Dynamo d'Abomey"
+      - "Dynamo d’Abomey"
+      - "Dynamo FC (Abomey)"
+      - "Dynamo FC d'Abomey"
+
+  - canonical: "Dynamo FC Parakou"
+    slug: "dynamo-parakou"
+    aliases:
+      - "Dynamo de Parakou"
+      - "Dynamo FC (Parakou)"
+      - "Dynamo Parakou"
+
+  - canonical: "Energie FC"
+    slug: "energie"
+    aliases:
+      - "Energie"
+      - "Energie de la Sbee FC"
+      - "Energie FC (Cotonou)"
+
+  - canonical: "ESAE"
+    slug: "esae"
+    aliases: []
+
+  - canonical: "Espoir FC (Savalou)"
+    slug: "espoir-savalou"
+    aliases:
+      - "Espoir"
+      - "Espoir de Savalou"
+      - "Espoir FC"
+
+  - canonical: "Eternel FC (Cotonou)"
+    slug: "eternel-cotonou"
+    aliases:
+      - "Eternel"
+
+  - canonical: "Etoile Sportive de Porto Novo"
+    slug: "etoile-porto-novo"
+    aliases:
+      - "Etoile"
+      - "Etoile de Porto Novo"
+      - "Etoile Sportive Porto Novo"
+
+  - canonical: "Etoile Sportive de Zinvié"
+    slug: "etoile-sportive-de-zinvie"
+    aliases: []
+
+  - canonical: "Etoiles Filantes Omnisports FC"
+    slug: "etoiles-filantes"
+    aliases:
+      - "Etoiles Filantes"
+      - "Etoiles Filantes Omnisports FC (Calavi)"
+
+  - canonical: "Hodio FC (Comè)"
+    slug: "hodio-come"
+    aliases:
+      - "Hodio"
+
+  - canonical: "JA Cotonou"
+    slug: "ja-cotonou"
+    aliases: []
+
+  - canonical: "JA Kétou"
+    slug: "ja-ketou"
+    aliases: []
+
+  - canonical: "JA Missérété"
+    slug: "ja-misserete"
+    aliases: []
+
+  - canonical: "JA Plateau (Pobè)"
+    slug: "ja-plateau-pobe"
+    aliases: []
+
+  - canonical: "JAM"
+    slug: "jam"
+    aliases: []
+
+  - canonical: "Janvions FA"
+    slug: "janvions-fa"
+    aliases:
+      - "Janvion Fa"
+      - "Janvions"
+
+  - canonical: "Jeunes au Coeur Vaillant"
+    slug: "jeunes-au-coeur-vaillant"
+    aliases: []
+
+  - canonical: "Jeunesse Sportive de Pobè FC"
+    slug: "js-pobe"
+    aliases:
+      - "JS Pobè"
+
+  - canonical: "JS Ouidah"
+    slug: "js-ouidah"
+    aliases: []
+
+  - canonical: "JSA"
+    slug: "jsa"
+    aliases: []
+
+  - canonical: "JSP"
+    slug: "jsp-pobe"
+    aliases: []
+
+  - canonical: "Lions"
+    slug: "lions"
+    aliases: []
+
+  - canonical: "Loto-Popo FC (Lokossa)"
+    slug: "loto-popo-lokossa"
+    aliases:
+      - "Loto-Popo"
+
+  - canonical: "Mambas Noirs"
+    slug: "mambas-noirs"
+    aliases:
+      - "Mambas"
+
+  - canonical: "Mogas 90 FC"
+    slug: "mogas-90-cotonou"
+    aliases:
+      - "Mogas"
+      - "Mogas 90"
+      - "Mogas 90 de la Sonacop"
+
+  - canonical: "Naja"
+    slug: "naja"
+    aliases:
+      - "Naja de Dowa"
+
+  - canonical: "Naval Club"
+    slug: "naval-club"
+    aliases: []
+
+  - canonical: "OFMAS-SAD"
+    slug: "ofmas-sad"
+    aliases: []
+
+  - canonical: "Postel FC"
+    slug: "postel"
+    aliases:
+      - "Postel"
+      - "Postel de Cotonou"
+
+  - canonical: "Renaissance Sportive Cotonoise"
+    slug: "renaissance-sportive-cotonoise"
+    aliases: []
+
+  - canonical: "Requins de l’Atlantique FC"
+    slug: "requins-atlantique-cotonou"
+    aliases:
+      - "Requins"
+      - "Requins de l’Atlantique"
+      - "Requins FC"
+      - "Requins FC (Kouhounou)"
+
+  - canonical: "Réal Sport"
+    slug: "real-sport-parakou"
+    aliases: []
+
+  - canonical: "Sitatunga FC (Calavi)"
+    slug: "sitatunga-calavi"
+    aliases:
+      - "Sitatunga"
+
+  - canonical: "Soleil FC (Cotonou)"
+    slug: "soleil-cotonou"
+    aliases:
+      - "Soleil"
+      - "Soleil FC"
+
+  - canonical: "Tanéka"
+    slug: "taneka"
+    aliases: []
+
+  - canonical: "Togo"
+    slug: "togo"
+    aliases: []
+
+  - canonical: "UN Bénin"
+    slug: "un-benin"
+    aliases: []
+
+  - canonical: "UNB"
+    slug: "unb"
+    aliases: []
+
+  - canonical: "Union Sportive Aboméenne"
+    slug: "union-sportive-abomeenne"
+    aliases: []
+
+  - canonical: "Union Sportive et Récréative d’Athiémé"
+    slug: "union-sportive-athieme"
+    aliases:
+      - "Union Sportive et Récréative d'Athiémé"
+
+  - canonical: "Union Sportive Sèmè Kraké"
+    slug: "us-krake-seme"
+    aliases:
+      - "Kraké"
+      - "US Kraké"
+      - "USS Kraké"
+
+  - canonical: "UPI-ONM FC (Cotonou)"
+    slug: "upi-onm-cotonou"
+    aliases:
+      - "UPI-ONM"
+
+  - canonical: "US Baboni"
+    slug: "us-baboni"
+    aliases: []
+
+  - canonical: "USC"
+    slug: "usc"
+    aliases: []
+
+  - canonical: "Variétés"
+    slug: "varietes"
+    aliases: []
+
+  - canonical: "Vautours"
+    slug: "vautours"
+    aliases: []
