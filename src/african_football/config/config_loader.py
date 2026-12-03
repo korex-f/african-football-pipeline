@@ -111,6 +111,12 @@ def _parse_league_entry(entry: dict) -> LeagueConfig:
         fetch_scorers=entry.get("fetch_scorers", False),
         fetch_cards=entry.get("fetch_cards", False),
         rsssf_index=entry.get("rsssf_index", ""),
-        rsssf_section=entry.get("rsssf_section", ""),
+        rsssf_section=_section(entry.get("rsssf_section", "")),
         rsssf_league=entry.get("rsssf_league", ""),
     )
+
+
+def _section(value: str | list[str]) -> str | tuple[str, ...]:
+    """Give the rsssf_section of a YAML entry: one heading as text, or a list
+    of headings as a tuple (a dataclass field must not be a list)."""
+    return tuple(value) if isinstance(value, list) else value

@@ -51,7 +51,7 @@ A season line **starts** with a link. A link in a sentence is not a season line.
 
 ## 3. One heading for each list
 
-A page can have lists of different competitions. The parser keeps the last heading that it found: an `<h4>` before a block, or a `<b>` line in a block. Each entry has its heading. `select_section()` keeps the entries of one heading, and ignores upper case, lower case and extra spaces.
+A page can have lists of different competitions. The parser keeps the last heading that it found: an `<h4>` before a block, or a `<b>` line in a block. Each entry has its heading. `select_section()` keeps the entries of one heading, or of each heading of a tuple (decision 32), and ignores upper case, lower case and extra spaces.
 
 Without this step, Egypt 1948/49 has two entries, with two different champions (Cairo League and National League).
 

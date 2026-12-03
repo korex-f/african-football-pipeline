@@ -18,6 +18,7 @@ class LeagueConfig:
         name: Human-readable league name.
         country: Country slug as it appears in Soccerway URLs (e.g. 'nigeria').
         slug: League slug as it appears in Soccerway URLs (e.g. 'npfl').
+              Empty: Soccerway has no page for the league.
         fetch_halftime: Whether halftime scores are available for this league.
         timezone:       The IANA timezone of the league, for example
                         'Africa/Accra'. The scraper shows all dates and
@@ -32,7 +33,9 @@ class LeagueConfig:
         rsssf_section:   The heading of the list on rsssf_index that is this
                          league, for example 'National League'. Some pages have
                          lists of different competitions with the same seasons.
-                         Empty: use all the lists on the page.
+                         A tuple of headings: the league is in more than one
+                         list, for example 'before independence' and 'since
+                         independence'. Empty: use all the lists on the page.
         rsssf_league:    A regular expression for the name of the national
                          league on the RSSSF season pages, for example
                          'Girabola|Campeonato Nacional'. Empty: the rules of
@@ -52,5 +55,5 @@ class LeagueConfig:
     fetch_scorers: bool = False
     fetch_cards: bool = False
     rsssf_index: str = ""
-    rsssf_section: str = ""
+    rsssf_section: str | tuple[str, ...] = ""
     rsssf_league: str = ""

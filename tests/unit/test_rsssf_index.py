@@ -163,6 +163,22 @@ def test_section_comparison_ignores_case_and_spaces():
     )
 
 
+def test_tuple_of_sections_gives_the_entries_of_each_list():
+    entries = _entries("egychamp.html")
+    both = select_section(entries, ("Cairo League", "National League"))
+    assert both == [
+        e for e in entries if e.section in {"Cairo League", "National League"}
+    ]
+    assert len(both) == len(select_section(entries, "Cairo League")) + len(
+        select_section(entries, "National League")
+    )
+
+
+def test_empty_tuple_of_sections_gives_all_entries():
+    entries = _entries("egychamp.html")
+    assert select_section(entries, ()) == entries
+
+
 def test_unknown_section_gives_no_entries():
     assert _entries("egychamp.html", "Premier League") == []
 

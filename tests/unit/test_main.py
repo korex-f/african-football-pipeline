@@ -6,10 +6,13 @@ normalisation. Async orchestration and interactive menus are
 covered in integration tests.
 """
 
+import asyncio
+
 import pytest
 import yaml
 
 import main
+from african_football.models.league_model import LeagueConfig
 from african_football.utils.logger import PipelineLogger
 from main import normalise_team_names, parse_selection
 
@@ -159,3 +162,20 @@ class TestParseArgs:
     def test_unknown_source_stops(self):
         with pytest.raises(SystemExit):
             main.parse_args(["--source", "flashscore"])
+
+
+# ----------------------------- discover ----------------------------------
+
+
+def test_discover_soccerway_refuses_a_league_without_slug(tmp_path):
+    league = LeagueConfig(
+        code="na_pl",
+        name="Namibia Premiership",
+        country="namibia",
+        slug="",
+        fetch_halftime=False,
+        timezone="Africa/Windhoek",
+    )
+    logger = PipelineLogger(log_dir=tmp_path / "logs")
+    with pytest.raises(ValueError, match="no Soccerway page"):
+        asyncio.run(main.discover(league, logger, "soccerway"))

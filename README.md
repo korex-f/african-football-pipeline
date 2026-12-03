@@ -290,24 +290,71 @@ The RSSSF client also retries each page: after 5, 15, 45, 120 and 300 seconds (a
 
 ## Currently Supported Leagues
 
-| Country | League | Code | Submission Code | Timezone |
-|---------|--------|------|-----------------|----------|
-| Nigeria | Nigeria Professional Football League | npfl | ng1 | Africa/Lagos |
-| Nigeria | Nigeria National League | nnl | ng2 | Africa/Lagos |
-| Ghana | Ghana Premier League | gh_pl | gh1 | Africa/Accra |
-| Egypt | Egypt Premier League | eg_pl | eg1 | Africa/Cairo |
+| Country | League | Code | Submission Code | Timezone | Soccerway |
+|---------|--------|------|-----------------|----------|-----------|
+| Nigeria | Nigeria Professional Football League | npfl | ng1 | Africa/Lagos | yes |
+| Nigeria | Nigeria National League | nnl | ng2 | Africa/Lagos | yes |
+| Ghana | Ghana Premier League | gh_pl | gh1 | Africa/Accra | yes |
+| Egypt | Egypt Premier League | eg_pl | eg1 | Africa/Cairo | yes |
+| Algeria | Algerian Ligue Professionnelle 1 | dz_l1 | dz1 | Africa/Algiers | yes |
+| Angola | Girabola | ao_girabola | ao1 | Africa/Luanda | yes |
+| Benin | Benin Ligue 1 | bj_l1 | bj1 | Africa/Porto-Novo | yes |
+| Botswana | Botswana Premier League | bw_pl | bw1 | Africa/Gaborone | yes |
+| Burkina Faso | Burkina Faso Premier League | bf_pl | bf1 | Africa/Ouagadougou | yes |
+| Burundi | Burundi Primus League | bi_pl | bi1 | Africa/Bujumbura | yes |
+| Cameroon | Cameroon Elite One | cm_e1 | cm1 | Africa/Douala | yes |
+| Cape Verde | Cape Verde Campeonato Nacional | cv_cn | cv1 | Atlantic/Cape_Verde | yes |
+| Congo | Congo Ligue 1 | cg_l1 | cg1 | Africa/Brazzaville | no |
+| Djibouti | Djibouti Premier League | dj_pl | dj1 | Africa/Djibouti | no |
+| Eswatini | Premier League of Eswatini | sz_pl | sz1 | Africa/Mbabane | yes |
+| Ethiopia | Ethiopian Premier League | et_pl | et1 | Africa/Addis_Ababa | yes |
+| Gabon | Gabon Championnat National D1 | ga_d1 | ga1 | Africa/Libreville | yes |
+| Gambia | GFA League First Division | gm_gfa | gm1 | Africa/Banjul | yes |
+| Guinea | Guinea Ligue 1 | gn_l1 | gn1 | Africa/Conakry | yes |
+| Guinea-Bissau | Guinea-Bissau Campeonato Nacional | gw_cn | gw1 | Africa/Bissau | no |
+| Ivory Coast | Ivory Coast Ligue 1 | ci_l1 | ci1 | Africa/Abidjan | yes |
+| Kenya | Kenyan Premier League | ke_pl | ke1 | Africa/Nairobi | yes |
+| Lesotho | Lesotho Premier League | ls_pl | ls1 | Africa/Maseru | yes |
+| Liberia | Liberia First Division | lr_fd | lr1 | Africa/Monrovia | yes |
+| Libya | Libyan Premier League | ly_pl | ly1 | Africa/Tripoli | yes |
+| Malawi | Super League of Malawi | mw_sl | mw1 | Africa/Blantyre | yes |
+| Mali | Mali Première Division | ml_pd | ml1 | Africa/Bamako | yes |
+| Mauritania | Mauritania Ligue 1 | mr_l1 | mr1 | Africa/Nouakchott | yes |
+| Mauritius | Mauritian Super League | mu_sl | mu1 | Indian/Mauritius | yes |
+| Morocco | Botola Pro | ma_botola | ma1 | Africa/Casablanca | yes |
+| Mozambique | Moçambola | mz_mocambola | mz1 | Africa/Maputo | yes |
+| Namibia | Namibia Premiership | na_pl | na1 | Africa/Windhoek | no |
+| Niger | Niger Super Ligue | ne_sl | ne1 | Africa/Niamey | yes |
+| Rwanda | Rwanda Premier League | rw_pl | rw1 | Africa/Kigali | yes |
+| Senegal | Senegal Ligue 1 | sn_l1 | sn1 | Africa/Dakar | yes |
+| Seychelles | Seychelles Premier League | sc_pl | sc1 | Indian/Mahe | yes |
+| Sierra Leone | Sierra Leone Premier League | sl_pl | sl1 | Africa/Freetown | yes |
+| Somalia | Somalia National League | so_nl | so1 | Africa/Mogadishu | yes |
+| South Africa | South African Premiership | za_psl | za1 | Africa/Johannesburg | yes |
+| Sudan | Sudan Premier League | sd_pl | sd1 | Africa/Khartoum | yes |
+| Tanzania | Tanzanian Premier League | tz_pl | tz1 | Africa/Dar_es_Salaam | yes |
+| Togo | Togo Championnat National | tg_cn | tg1 | Africa/Lome | yes |
+| Tunisia | Tunisian Ligue Professionnelle 1 | tn_l1 | tn1 | Africa/Tunis | yes |
+| Uganda | Uganda Premier League | ug_pl | ug1 | Africa/Kampala | yes |
+| Zambia | Zambia Super League | zm_sl | zm1 | Africa/Lusaka | yes |
+| Zimbabwe | Zimbabwe Premier Soccer League | zw_psl | zw1 | Africa/Harare | yes |
+| Zanzibar | Zanzibar Premier League | znz_pl | — | Africa/Dar_es_Salaam | no |
+| Réunion | Réunion Régionale 1 | re_r1 | — | Indian/Reunion | no |
+
+The leagues of 44 more countries came from the RSSSF survey ([decision 32](docs/decisions/0032-african-leagues.md)). "Soccerway: no" means that Soccerway has no page for the league: only `--source rsssf` works.
 
 Adding a new league:
 
 ```yaml
 # config/leagues.yaml
-- code: sa_pl
-  name: South Africa Premier Division
-  country: south-africa
-  slug: premier-division
-  fetch_halftime: true
-  timezone: Africa/Johannesburg
-  submission_code: sa1
+- code: mg_ta
+  name: Madagascar Championnat National
+  country: madagascar
+  slug: ""                      # Soccerway has no page for the league
+  fetch_halftime: false
+  timezone: Indian/Antananarivo
+  rsssf_index: tablesm/madagchamp.html
+  rsssf_section: National Championship
 ```
 
 The `timezone` field is necessary. It must be an IANA timezone name. The scraper shows all dates and kick-off times in this timezone. If the field is missing or the name is not known, the pipeline stops when it loads the configuration.

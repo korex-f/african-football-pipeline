@@ -135,16 +135,19 @@ def parse_index(page: str) -> list[IndexEntry]:
     return entries
 
 
-def select_section(entries: list[IndexEntry], section: str) -> list[IndexEntry]:
-    """Give the entries of one list.
+def select_section(
+    entries: list[IndexEntry], section: str | tuple[str, ...]
+) -> list[IndexEntry]:
+    """Give the entries of one list, or of each list of a tuple of headings.
 
     The comparison ignores upper and lower case and extra spaces. An empty
     section gives all the entries.
     """
-    if not section:
+    headings = (section,) if isinstance(section, str) else section
+    wanted = {_normal(heading) for heading in headings if heading}
+    if not wanted:
         return list(entries)
-    wanted = _normal(section)
-    return [e for e in entries if _normal(e.section) == wanted]
+    return [e for e in entries if _normal(e.section) in wanted]
 
 
 def _season_entry(line: str, section: str) -> Optional[IndexEntry]:
