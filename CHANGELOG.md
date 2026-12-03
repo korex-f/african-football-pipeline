@@ -2,6 +2,28 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: The canonical teams of all African leagues
+
+**What happened:** Each of the 44 leagues of decision 32 has a file of canonical teams. `config/canonical_teams/` has 47 files, with 3,217 teams and 5,878 aliases. Decision 33.
+
+**Why it was necessary:** Without a file, each spelling of a club in the RSSSF matches is a separate team. The later steps need one id for each club.
+
+**How the project did it:**
+
+- Worker agents wrote the files by region (eight regions, PRs #38 to #46), from the RSSSF survey pages on disk.
+- A shared research script gave each worker the same data and checks (`names`, `met`, `suggest`, `check`, `audit`, `near`).
+- Two names that played each other are two clubs. Spellings and short forms of one club are one team. A purchase, a change of name or a move is one club; a re-founded club is one club; a merger makes a new club. Different names without a source stay two teams.
+- The owner researched each open question of club identity. Each PR records the answers as "owner decisions".
+
+**Verification:**
+
+1. For each league: no names without a team, except text that is not a club; no match with one team on both sides; no slug or alias clash.
+2. `audit` and `near` give 0, or each case is explained in the PR.
+3. One slug is one club in all files (Al-Hilal and Al-Merreikh of Omdurman have the same slug in the Sudan, Rwanda and Mauritania files).
+4. 585 tests pass, with the database tests.
+
+**Trade-offs:** An alias is for the whole league, not for one season. Thus a name of two clubs gives the matches of one club to the other ("Cape Town Spurs" after 2020; "Bouaké" in 1987/88). Some names from the parser are not clubs (Namibia, Tunisia 1994/95); a later fix of the parser removes them. No Codex draft passed the review; Sonnet agents fixed them.
+
 ## December 2026: The canonical teams of the Egypt Premier League
 
 **What happened:** A new file, `config/canonical_teams/egypt_eg_pl.yaml`, has 58 teams of the Egypt Premier League with their aliases. The 69 RSSSF seasons of Egypt are in the pipeline database (31 seasons with matches; 6,396 matches).
