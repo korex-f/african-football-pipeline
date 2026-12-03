@@ -1,0 +1,687 @@
+# config/canonical_teams/angola_ao_girabola.yaml
+# Canonical team names for the Angolan Girabola.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: 4 de Abril do Cuando Cubango
+    slug: 4-de-abril-cuando-cubango
+    aliases:
+      - 4 de Abril
+
+  - canonical: Académica do Lobito
+    slug: academica-lobito
+    aliases:
+      - Ac. Lobito
+      - Acad. Lobito
+      - Académica
+      - Académica (Lobito)
+      - Académica Lobito
+      - Académica Petróleos Clube (Lobito)
+      - Académica Petróleos do Lobito
+
+  # Académica Petróleos do Kwanda (Soyo) played Académica do Lobito, so it is a separate club
+  - canonical: Académica do Soyo
+    slug: academica-soyo
+    aliases:
+      - Ac. Soyo
+      - Acad. Soyo
+      - Académica Petróleo do Kwanda
+      - Académica Petróleo do Kwanda (Soyo)
+      - Académica Petróleos do Kwanda (Soyo)
+      - Académica Soyo
+      - Académica do Kwanda (Soyo)
+
+  - canonical: Andorinhas do Sumbe
+    slug: andorinhas-do-sumbe
+    aliases:
+      - Andorinhas do Sumbe
+
+  - canonical: Andurio
+    slug: andurio
+    aliases:
+      - Andurio
+
+  - canonical: ARA Gabela
+    slug: ara-gabela
+    aliases:
+      - ARA
+      - ARA (Gabela)
+
+  - canonical: ASA
+    slug: asa-luanda
+    aliases:
+      - ASA Luanda
+      - Atlético Sport Aviação
+      - Atlético Sport Aviação (ASA)
+      - Atlético Sport Aviação (Luanda)
+
+  - canonical: ASK Dragão
+    slug: ask-dragao
+    aliases:
+      - ASK Dragão
+
+  - canonical: Atlético
+    slug: atletico-angola
+    aliases:
+      - Atlético
+
+  # Onze Bravos do Sacomar (to 1998?), Sonangol do Namibe, Desportivo Sonangol (2004), Atlético Petróleos do Namibe
+  - canonical: Atlético Petróleos do Namibe
+    slug: petro-namibe
+    aliases:
+      - Atletico Namibe
+      - Atlético Desportivo do Namibe
+      - Atlético Namibe
+      - Petro Namibe
+      - Deportivo Sonangol (Namibe)
+      - Desportivo Sonangol
+      - Desportivo Sonangol (Namibe)
+      - Sonangol
+      - Sonangol Namibe
+      - Sonangol do Namibe
+
+  - canonical: Baixa de Cassanje
+    slug: baixa-de-cassanje
+    aliases:
+      - Baixa de Kassanje
+
+  - canonical: Bela Vista
+    slug: bela-vista-angola
+    aliases:
+      - Bela Vista
+
+  - canonical: Benfica de Cabinda
+    slug: benfica-cabinda
+    aliases:
+      - Benfica Cabinda
+
+  # Benfica Luanda played Benfica Lubango, so they are two clubs
+  - canonical: Benfica de Luanda
+    slug: benfica-luanda
+    aliases:
+      - Benfica
+      - Benfica (Luanda)
+      - Benfica Luanda
+      - Sport Luanda e Benfica
+      - Sport Luanda e Benfica (Luanda)
+
+  - canonical: Benfica do Huambo
+    slug: benfica-huambo
+    aliases:
+      - Benfica Huambo
+
+  - canonical: Benfica do Lubango
+    slug: benfica-lubango
+    aliases:
+      - Benfica (Lubango)
+      - Benfica Lubango
+      - Benfica Petróleos do Lubango
+      - Sport Lubango e Benfica (Lubango)
+
+  # Onze Bravos do Maqui (to 2008), Bravos do Maqui
+  - canonical: Bravos do Maqui
+    slug: bravos-do-maqui
+    aliases:
+      - 11 Bravos Maqui
+      - Bravos Maquis
+      - Bravos do Maquis
+      - FC Bravos do Maqui
+      - FC Bravos do Maqui (Luena)
+      - FC Bravos do Maquis
+      - FC Onze Bravos
+      - FC Onze Bravos do Maqui (Luena)
+      - Futebol Clube Onze Bravos do Maqui
+      - Onze Bravos
+      - Onze Bravos de Moxico (Luena)
+
+  - canonical: Cambondo SC
+    slug: cambondo
+    aliases:
+      - Cambondo
+
+  - canonical: Carmona SC
+    slug: carmona
+    aliases:
+      - Carmona SC
+
+  - canonical: CD São Salvador
+    slug: sao-salvador
+    aliases:
+      - CD São Salvador
+
+  - canonical: Chicoil
+    slug: chicoil
+    aliases:
+      - FC Chicoil
+
+  # 1º de Agosto (army club, Luanda)
+  - canonical: Clube Desportivo 1º de Agosto
+    slug: primeiro-de-agosto
+    aliases:
+      - 1º de Agosto
+      - 1º Agosto
+      - 1° de Agosto
+      - CD 1º de Agosto
+      - CD 1º de Agosto (Luanda)
+      - Clube Desportivo 1º de Agosto (Luanda)
+      - Primeiro Agosto
+      - Primeiro de Agosto
+
+  - canonical: Clube Recreativo do Uíge
+    slug: recreativo-uige
+    aliases:
+      - Rec. Uíge
+
+  - canonical: Construtores de Malanje
+    slug: construtores-de-malanje
+    aliases:
+      - Construtores de Malanje
+
+  - canonical: Construção e Habitação
+    slug: construcao-e-habitacao
+    aliases:
+      - Const. e Habitação
+      - Construção
+
+  - canonical: CR União de Malanje
+    slug: uniao-de-malanje
+    aliases:
+      - CR União de Malanje
+
+  - canonical: Cuando Cubango FC
+    slug: cuando-cubango
+    aliases:
+      - Cuando Cubango
+
+  - canonical: Desportivo da Chela
+    slug: desportivo-da-chela
+    aliases:
+      - Desp. Chela
+
+  - canonical: Desportivo da Cuca
+    slug: desportivo-da-cuca
+    aliases:
+      - Desp. Cuca
+
+  - canonical: Desportivo da EKA
+    slug: desportivo-da-eka
+    aliases:
+      - Desp. Eka
+      - Desportivo EKA
+
+  - canonical: Desportivo da Huíla
+    slug: desportivo-da-huila
+    aliases:
+      - C Desportivo da Huíla (Lubango)
+      - CD Huíla
+      - Clube Desportivo da Huíla
+      - Desp. Huíla
+      - Desportivo Huila
+      - Desportivo Huíla
+      - Desportivo Militar Huíla
+      - Desportivo da Huila
+
+  - canonical: Desportivo da Lunda-Sul
+    slug: desportivo-da-lunda-sul
+    aliases:
+      - Desportivo da Lunda-Sul
+
+  - canonical: Desportivo da Nocal
+    slug: desportivo-da-nocal
+    aliases:
+      - Desportivo NOCAL
+
+  - canonical: Desportivo da TAAG
+    slug: desportivo-da-taag
+    aliases:
+      - Desp. TAAG
+
+  - canonical: Desportivo de Benguela
+    slug: desportivo-de-benguela
+    aliases:
+      - Desp. Benguela
+
+  - canonical: Desportivo do Negage
+    slug: desportivo-do-negage
+    aliases:
+      - Desportivo do Negage
+
+  - canonical: Desportivo Sassamba
+    slug: desportivo-sassamba
+    aliases:
+      - Desp. Sassamba
+
+  - canonical: Diabos Verdes
+    slug: diabos-verdes
+    aliases:
+      - Diabos Verdes
+
+  - canonical: Dinizes
+    slug: dinizes
+    aliases:
+      - Dinizes (Salazar)
+
+  - canonical: Domant FC
+    slug: domant
+    aliases:
+      - Domant
+      - Domant FC (Bula Atumba)
+
+  - canonical: Dínamo do Kwanza Sul
+    slug: dinamo-do-kwanza-sul
+    aliases:
+      - Dínamo Kwanza Sul
+
+  - canonical: Escolinha Isaac
+    slug: escolinha-isaac
+    aliases:
+      - GD Escolinha Isaac
+
+  - canonical: Estrela Clube 1º de Maio
+    slug: primeiro-de-maio-benguela
+    aliases:
+      - 1º de Maio
+      - 1º Maio
+      - 1º de Maio Benguela
+      - 1º de Maio de Benguela
+      - EC 1º de Maio
+      - EC 1º de Maio (Benguela)
+      - Estrela Clube 1º de Maio (Benguela)
+      - Primeiro de Maio (Benguela)
+
+  - canonical: Fabril do Uíge
+    slug: fabril-do-uige
+    aliases:
+      - Fabril do Uíge
+
+  - canonical: FC Cabinda
+    slug: fc-cabinda
+    aliases:
+      - FC Cabinda (Cabinda)
+      - FC de Cabinda
+
+  - canonical: FC Huambo
+    slug: fc-huambo
+    aliases:
+      - FC Huambo
+
+  - canonical: FC Luanda
+    slug: fc-luanda
+    aliases:
+      - Futebol Clube de Luanda
+
+  - canonical: FC M'banza Congo
+    slug: fc-mbanza-congo
+    aliases:
+      - FC M'banza Congo
+
+  - canonical: FC Moxico
+    slug: fc-moxico
+    aliases:
+      - FC Moxico
+
+  - canonical: FC Uíge
+    slug: fc-uige
+    aliases:
+      - FC Uíge
+
+  # CD Ferrovia (Nova Lisboa) and Ferrovia do Huambo are one club; Nova Lisboa was renamed Huambo.
+  - canonical: Ferrovia do Huambo
+    slug: ferrovia-huambo
+    aliases:
+      - CD Ferrovia
+      - Clube Desportivo Ferrovia de Nova Lisboa
+      - Clube Desportivo Ferrovia de Nova Lisboa [Huambo]
+      - Ferrovia
+
+  - canonical: Ferrovia Vila Luso
+    slug: ferrovia-vila-luso
+    aliases:
+      - Ferrovia Vila Luso
+
+  - canonical: Ferroviário da Huíla
+    slug: ferroviario-huila
+    aliases:
+      - Ferr. Huíla
+      - Ferroviário Huíla
+      - Ferroviário Lubango
+
+  - canonical: Ferroviário de Luanda
+    slug: ferroviario-luanda
+    aliases:
+      - Clube Ferroviário de Luanda
+      - Clube Ferroviário de Luanda [Luanda]
+      - Ferroviário Luanda
+
+  - canonical: Futebol Clube Vila Clotilde
+    slug: vila-clotilde
+    aliases:
+      - Futebol Clube Vila Clotilde
+
+  - canonical: Gaiatos de Benguela
+    slug: gaiatos-de-benguela
+    aliases:
+      - Gaiatos de Benguela
+
+  - canonical: GD Welwitschia
+    slug: welwitschia
+    aliases:
+      - GD Welwitschia
+
+  # Interclube and Inter Luanda are one confirmed club.
+  - canonical: Grupo Desportivo Interclube
+    slug: interclube-luanda
+    aliases:
+      - CD Interclube (Luanda)
+      - GD Interclube
+      - GD Interclube (Luanda)
+      - Inter
+      - Inter (Luanda)
+      - Inter Clube Angola (Luanda)
+      - Inter Luanda
+      - Interclube
+      - Interclube de Luanda
+
+  - canonical: Independente do Tômbwa
+    slug: independente-tombwa
+    aliases:
+      - Independente
+      - Independente Tômbwa
+
+  - canonical: Independente Sport Clube (Moçamedes)
+    slug: independente-mocamedes
+    aliases:
+      - Independente Sport Clube [Moçamedes]
+
+  - canonical: Inter da Huíla
+    slug: inter-huila
+    aliases:
+      - Inter Huíla
+
+  - canonical: Inter da Lunda-Sul
+    slug: inter-lunda-sul
+    aliases:
+      - Inter da Lunda Sul
+
+  - canonical: Inter do Namibe
+    slug: inter-namibe
+    aliases:
+      - Inter Namibe
+
+  - canonical: JGM
+    slug: jgm
+    aliases:
+      - Clube Desportivo JGM
+
+  - canonical: Juventude Huilana
+    slug: juventude-huilana
+    aliases:
+      - Juventude Huilana
+
+  - canonical: Juventude Moxico
+    slug: juventude-moxico
+    aliases:
+      - Juventude Moxico
+
+  - canonical: Kabuscorp SC
+    slug: kabuscorp
+    aliases:
+      - Kabuscorp
+      - Kabuscorp SC (Luanda)
+      - Kabuscorp SC do Palanca (Luanda)
+      - Kabuscorp Palanca
+      - Kabuscorp do Palanca
+
+  - canonical: Leões de Luanda
+    slug: leoes-de-luanda
+    aliases:
+      - Leões de Luanda
+
+  - canonical: Leões do Planalto
+    slug: leoes-do-planalto
+    aliases:
+      - Leões do Planalto
+
+  - canonical: Libolo
+    slug: recreativo-libolo
+    aliases:
+      - CDR Libolo (Calulo)
+      - GD e Recreativo do Libolo (Calulo)
+      - GDR Libolo
+      - Rec. Libolo
+      - Recreativo Libolo
+      - Recreativo do Libolo
+
+  - canonical: Lobito Sport Clube
+    slug: lobito-sport-clube
+    aliases:
+      - Lobito SC
+      - Lobito Sport Clube [Benguela]
+
+  - canonical: Luanda City FC
+    slug: luanda-city
+    aliases:
+      - Luanda City FC
+
+  - canonical: Luta SC
+    slug: luta
+    aliases:
+      - Luta SC
+
+  - canonical: Mambroa do Huambo
+    slug: mambroa-huambo
+    aliases:
+      - Mambroa
+      - Mambroa Huambo
+
+  - canonical: Maxinde
+    slug: maxinde
+    aliases:
+      - Maxinde
+
+  - canonical: Nacional de Benguela
+    slug: nacional-benguela
+    aliases:
+      - Nacional
+      - Nacional Benguela
+      - Nacional Sport Clube de Benguela
+
+  - canonical: Palancas do Huambo
+    slug: palancas-huambo
+    aliases:
+      - Palancas Huambo
+
+  # Petro Atlético de Luanda
+  - canonical: Petro de Luanda
+    slug: petro-luanda
+    aliases:
+      - Atlético Petróleos Luanda
+      - Atlético Petróleos de Luanda
+      - Atlético Petróleos de Luanda (Luanda)
+      - Petro Atlético (Luanda)
+      - Petro Atlético de Luanda
+      - Petro Luanda
+
+  # Petro do Huambo played Petro de Luanda, so it is a separate club
+  - canonical: Petro do Huambo
+    slug: petro-huambo
+    aliases:
+      - Atlético Petróleos do Huambo
+      - Petro Atlético
+      - Petro Atlético (Huambo)
+      - Petro Atlético Huambo
+      - Petro Huambo
+
+  - canonical: Porcelana FC
+    slug: porcelana
+    aliases:
+      - Porcelana
+      - Porcelana FC (Ndalatando)
+
+  - canonical: Progresso da Lunda Sul
+    slug: progresso-lunda-sul
+    aliases:
+      - Progresso Associação da Lunda Sul
+      - Progresso Lunda Sul
+
+  - canonical: Progresso do Sambizanga
+    slug: progresso-sambizanga
+    aliases:
+      - Progresso
+      - Progresso Associação do Sambizanga
+      - Progresso Sambizanga
+      - Progresso Sambizanga (Luanda)
+
+  - canonical: Rangel
+    slug: rangel
+    aliases:
+      - Rangel
+
+  - canonical: Recreativo da Caála
+    slug: recreativo-caala
+    aliases:
+      - C Recreativo da Caála (Caála)
+      - CR Caála
+      - Caála
+      - Rec. Caála
+      - Recreativo Caála
+      - Recreativo da Cáala
+
+  - canonical: Recreativo da Jamba
+    slug: recreativo-jamba
+    aliases:
+      - Rec. Jamba
+
+  - canonical: Recreativo do Cubal
+    slug: recreativo-cubal
+    aliases:
+      - Rec. Cubal
+
+  - canonical: Redonda FC
+    slug: redonda
+    aliases:
+      - Redonda FC
+
+  - canonical: Ritondo Sport Clube
+    slug: ritondo
+    aliases:
+      - Ritondo
+      - Ritondo Sport Clube (Malanje)
+
+  - canonical: RSD Guelson FC
+    slug: rsd-guelson
+    aliases:
+      - RSD Guelson FC
+
+  - canonical: Sagrada Esperança
+    slug: sagrada-esperanca
+    aliases:
+      - GD Sagrada Esperança (Dundo)
+      - GD Sagrada Esperança (Lunda-Norte)
+      - Grupo Desportivo Sagrada Esperança
+      - Sag. Esperança
+      - Sag.Esperança
+      - Sagrada Esp.
+      - Sagrada Esperana
+      - Sagrada Esperanca
+
+  - canonical: Saneamentos Rangol
+    slug: rangol
+    aliases:
+      - Rangol
+
+  - canonical: Santa Rita de Cássia FC
+    slug: santa-rita-de-cassia
+    aliases:
+      - Santa Rita de Cássia
+
+  - canonical: Santos FC de Angola
+    slug: santos-fc-angola
+    aliases:
+      - Santos
+      - Santos FC
+      - Santos FC (Luanda)
+      - Santos FC de Angola (Luanda)
+
+  - canonical: Saurimo FC
+    slug: saurimo
+    aliases:
+      - Saurimo FC
+
+  - canonical: SC Portugal
+    slug: sc-portugal-angola
+    aliases:
+      - Sports Club Portugal
+      - Sports Club Portugal [Benguela]
+
+  - canonical: Sport Luanda e Angola
+    slug: sport-luanda-e-angola
+    aliases:
+      - Sport Luanda e Angola
+
+  - canonical: Sporting Clube de Cabinda
+    slug: sporting-cabinda
+    aliases:
+      - Sp. Cabinda
+      - Sporting
+      - Sporting (Cabinda)
+      - Sporting Cabinda
+      - Sporting Clube Cabinda
+      - Sporting Clube Petróleos de Cabinda
+      - Sporting Clube de Cabinda (Cabinda)
+      - Sporting de Cabinda
+
+  - canonical: Sporting Clube Petróleos do Bié
+    slug: sporting-bie
+    aliases:
+      - Sporting (Bié)
+      - Sporting Bié
+
+  # Sporting Benguela (to 1992), Sporting de Benguela (2022): same town and name, no overlap
+  - canonical: Sporting de Benguela
+    slug: sporting-benguela
+    aliases:
+      - Sporting Benguela
+
+  - canonical: Sporting de Luanda
+    slug: sporting-luanda
+    aliases:
+      - Sporting Clube de Luanda [Luanda]
+      - Sporting Luanda
+
+  - canonical: Sporting do Lubango
+    slug: sporting-lubango
+    aliases:
+      - Sporting Lubango
+      - Sporting Lubango?
+
+  - canonical: Sporting Huambo
+    slug: sporting-huambo
+    aliases:
+      - Sporting Huambo
+
+  - canonical: Sécil Marítima
+    slug: secil-maritima
+    aliases:
+      - Sécil
+
+  - canonical: União do Bié
+    slug: uniao-do-bie
+    aliases:
+      - União Bié
+
+  - canonical: União Sport Clube do Uíge
+    slug: uniao-sport-uige
+    aliases:
+      - União Sport Uíge
+
+  - canonical: Vitória Atlético Clube
+    slug: vitoria-atletico-clube
+    aliases:
+      - Vitória Atlético Clube
+
+  - canonical: Wiliete Sport Clube
+    slug: wiliete
+    aliases:
+      - Wiliete SC
+      - Wiliete de Benguela

@@ -1,0 +1,512 @@
+# config/canonical_teams/namibia_na_pl.yaml
+# Canonical team names for the Namibia Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: African Blizzards
+    slug: african-blizzards
+    aliases:
+      - African Blizzards
+
+  - canonical: African Stars
+    slug: african-stars
+    aliases:
+      - Stars
+
+  - canonical: Aranos FC
+    slug: aranos
+    aliases:
+      - Aranos
+
+  - canonical: Bee Bob Brothers
+    slug: bee-bob-brothers
+    aliases:
+      - Bee Bob Brothers
+
+  - canonical: Benfica
+    slug: benfica-windhoek
+    aliases:
+      - Benfica
+
+  - canonical: Black Africa
+    slug: black-africa-namibia
+    aliases:
+      - Black Africa
+
+  - canonical: Blue Birds
+    slug: blue-birds-namibia
+    aliases:
+      - Blue Birds
+
+  - canonical: Blue Birds (Erongo)
+    slug: blue-birds-erongo
+    aliases:
+      - Blue Birds (Erongo, Walvisbaai)
+
+  - canonical: Blue Birds (Omusati)
+    slug: blue-birds-omusati
+    aliases:
+      - Blue Birds (Omusati)
+
+  - canonical: Blue Boys FC
+    slug: blue-boys-namibia
+    aliases:
+      - Blue Boys
+
+  # Tunacor Blue Waters (1998) is a sponsor name
+  - canonical: Blue Waters
+    slug: blue-waters-walvis-bay
+    aliases:
+      - HS Blue Waters
+      - Tunacor Blue Waters
+
+  - canonical: BMC
+    slug: bmc-namibia
+    aliases:
+      - BMC
+
+  - canonical: Bucks Buccaneers
+    slug: bucks-buccaneers
+    aliases:
+      - Bucks Buccaneers
+
+  - canonical: Buffaloes
+    slug: buffaloes-namibia
+    aliases:
+      - Buffaloes XI
+
+  - canonical: Chelsea FC
+    slug: chelsea-namibia
+    aliases:
+      - Chelsea
+
+  - canonical: Chief Santos
+    slug: chief-santos
+    aliases:
+      - MS Chief Santos
+
+  - canonical: Chula Chula FC
+    slug: chula-chula
+    aliases:
+      - Chula Chula
+      - Eeshoke Chula Chula FC
+
+  - canonical: Citizens FC
+    slug: citizens-namibia
+    aliases:
+      - Citizens
+
+  - canonical: Civics FC
+    slug: civics-windhoek
+    aliases:
+      - Civics
+
+  - canonical: Cuca Tops FC
+    slug: cuca-tops
+    aliases:
+      - Cuca Tops
+
+  - canonical: Deportivo Alaves
+    slug: deportivo-alaves-namibia
+    aliases:
+      - Deportivo Alaves
+
+  - canonical: Desert Rollers
+    slug: desert-rollers
+    aliases:
+      - Rollers
+
+  - canonical: Double Action Santos
+    slug: double-action-santos
+    aliases:
+      - Double Action S.
+
+  - canonical: Dynamos
+    slug: dynamos-namibia
+    aliases:
+      - Dynamos
+
+  - canonical: Eastern Jumpers
+    slug: eastern-jumpers
+    aliases:
+      - Eastern Jumpers
+
+  - canonical: Eleven Arrows
+    slug: eleven-arrows-walvis-bay
+    aliases:
+      - Eleven Arrows
+
+  - canonical: Explorer XI
+    slug: explorer-xi
+    aliases:
+      - Explorer XI
+
+  - canonical: FC Ongos
+    slug: ongos
+    aliases:
+      - FC Ongos
+
+  - canonical: Fedics United
+    slug: fedics-united
+    aliases:
+      - Fedics United´
+
+  - canonical: Flamingoes
+    slug: flamingoes-namibia
+    aliases:
+      - Flamingoes
+
+  - canonical: Friends
+    slug: friends-namibia
+    aliases:
+      - Friends
+
+  - canonical: Gerros Uri-Khob
+    slug: gerros-uri-khob
+    aliases:
+      - Gerros Uri-Khob
+
+  - canonical: Golden Bees FC
+    slug: golden-bees-namibia
+    aliases:
+      - Golden Bees
+      - Golden Bees (Outjo)
+
+  - canonical: Golden Rivers
+    slug: golden-rivers
+    aliases:
+      - Golden Rivers
+
+  - canonical: Hot Flames
+    slug: hot-flames-namibia
+    aliases:
+      - Hotflames
+
+  - canonical: Hotspurs FC
+    slug: hotspurs-namibia
+    aliases:
+      - Hotspurs
+
+  # Julinho Sporting, Girls & Goals and Athletic Club Football Academy merged into Julinho Athletic
+  - canonical: Julinho Athletic FC
+    slug: julinho-athletic
+    aliases:
+      - Julinho Athletic
+
+  - canonical: Julinho Sporting
+    slug: julinho-sporting
+    aliases:
+      - Julinho Sporting
+
+  - canonical: Kaltes Wasser
+    slug: kaltes-wasser
+    aliases:
+      - Kaltes Wasser
+
+  - canonical: Katima Rangers
+    slug: katima-rangers
+    aliases:
+      - Katima Rangers
+
+  - canonical: Khomas NAMPOL FC
+    slug: khomas-nampol
+    aliases:
+      - Khomas NAMPOL
+
+  - canonical: Kilus XI
+    slug: kilus-xi
+    aliases:
+      - Kilus XI
+
+  - canonical: King Kauluma Palace FC
+    slug: king-kauluma-palace
+    aliases:
+      - King Kauluma Palace
+      - KK Palace
+
+  - canonical: King Pele Santos
+    slug: king-pele-santos
+    aliases:
+      - King Pele Santos
+
+  - canonical: Liberators
+    slug: liberators-namibia
+    aliases:
+      - Liberator
+
+  - canonical: Life Fighters
+    slug: life-fighters
+    aliases:
+      - Fighters
+      - Life Lighters
+
+  # Liverpool is separate from SK Windhoek and the new Liverpool/SKW team.
+  - canonical: Liverpool
+    slug: liverpool-namibia
+
+  # Liverpool/SKW was a brief merger in May 2004 that was undone; it is a new team.
+  - canonical: Liverpool/SKW
+    slug: liverpool-skw
+    aliases:
+      - Liverpool/SKW
+
+  - canonical: Mae Day Chiefs
+    slug: my-dae-chiefs
+    aliases:
+      - My Dae Chiefs
+
+  - canonical: Marco Atlanta Bucks
+    slug: marco-atlanta-bucks
+    aliases:
+      - Marco Atlanta Bucks
+
+  - canonical: Maroon Brothers
+    slug: maroon-brothers
+    aliases:
+      - Maroon Brothers
+
+  - canonical: Mighty Gunners
+    slug: mighty-gunners
+    aliases:
+      - Gunners
+
+  - canonical: Morning Stars
+    slug: morning-stars-namibia
+    aliases:
+      - Morning Stars
+
+  - canonical: Moving Arrows
+    slug: moving-arrows
+    aliases:
+      - Moving Arrows
+
+  - canonical: Namib Chiefs
+    slug: namib-chiefs
+    aliases:
+      - Namib Chiefs
+
+  - canonical: Namib Woestyn
+    slug: namib-woestyn
+    aliases:
+      - Namib Woestyn
+
+  - canonical: Nampol FC
+    slug: nampol-fc
+    aliases:
+      - Nampol FC
+
+  - canonical: Nampol Gobabis
+    slug: nampol-gobabis
+    aliases:
+      - Nampol Gobabis
+
+  - canonical: Namundjebo FC
+    slug: namundjebo
+    aliases:
+      - Namundjebo FC
+
+  - canonical: Nashua Young Ones FC
+    slug: young-ones-namibia
+    aliases:
+      - Young Ones
+      - Yong Ones
+      - Nashua Young Ones
+
+  - canonical: Newcastle United
+    slug: newcastle-united-namibia
+    aliases:
+      - Newcastle United
+
+  - canonical: Okahandja United
+    slug: okahandja-united
+    aliases:
+      - Okahandja United
+
+  - canonical: Okakarara Young Warriors
+    slug: okakarara-young-warriors
+    aliases:
+      - Okakarara Young Warriors
+
+  - canonical: Orlando Pirates
+    slug: orlando-pirates-windhoek
+    aliases:
+      - Pirates
+      - Namsea Orlando Pirates
+
+  - canonical: Oshakati City FC
+    slug: oshakati-city
+    aliases:
+      - Oshakati
+      - Oshakati C.
+      - Oshakati City
+
+  - canonical: Oshikoto Nampol
+    slug: oshikoto-nampol
+    aliases:
+      - Oshikoto Nampol
+
+  - canonical: Osire United
+    slug: osire-united
+    aliases:
+      - Osire United
+
+  - canonical: Pepsi Tigers
+    slug: pepsi-tigers
+    aliases:
+      - Pepsi Tigers
+
+  - canonical: Pubs
+    slug: pubs-namibia
+    aliases:
+      - Pubs
+
+  # Pupkewitz Unam was the sponsor name from 2001 to 2004.
+  - canonical: Unam FC
+    slug: unam-windhoek
+    aliases:
+      - Pupkewitz Unam
+      - Unam
+
+  - canonical: Ramblers
+    slug: ramblers-windhoek
+    aliases:
+      - Ramblers
+
+  - canonical: Rangers
+    slug: rangers-namibia
+    aliases:
+      - Rangers
+
+  - canonical: Real Fighters
+    slug: real-fighters
+    aliases:
+      - Real Fighters
+
+  - canonical: Rebels FC
+    slug: rebels-namibia
+    aliases:
+      - Rebels
+
+  - canonical: Robber Chanties
+    slug: robber-chanties
+    aliases:
+      - Robber Chanties
+
+  - canonical: Rundu Chiefs FC
+    slug: rundu-chiefs
+    aliases:
+      - Rundu Chiefs
+
+  - canonical: Santos
+    slug: santos-namibia
+    aliases:
+      - Santos
+
+  # SK Windhoek is separate from Liverpool and the new Liverpool/SKW team.
+  - canonical: SK Windhoek
+    slug: sk-windhoek
+    aliases:
+      - SKW
+
+  - canonical: Space Age
+    slug: space-age
+    aliases:
+      - Space Age
+
+  - canonical: Strangers
+    slug: strangers-namibia
+    aliases:
+      - Strangers
+
+  - canonical: Super Stars
+    slug: super-stars-namibia
+    aliases:
+      - Super Stars
+
+  # United Africa Tigers (original name), Mukorob Pelagic Tigers (1990s sponsor), Tigers
+  - canonical: Tigers FC
+    slug: tigers-windhoek
+    aliases:
+      - Tigers
+      - Africa Tigers
+      - UA Tigers
+      - United Africa Tigers
+      - Mukorob Pelagic Tigers
+
+  - canonical: Touch and Go
+    slug: touch-and-go
+    aliases:
+      - Touch & Go
+      - Tough & Go
+
+  - canonical: Tough Guys
+    slug: tough-guys
+    aliases:
+      - Tough Guys
+
+  - canonical: TransNamib
+    slug: transnamib
+    aliases:
+      - TransNamib
+
+  - canonical: Try Again
+    slug: try-again
+    aliases:
+      - Try Again
+
+  - canonical: Tura Magic
+    slug: tura-magic
+    aliases:
+      - Tura Magic
+
+  # SFC United Stars and United Stars are one club, United Stars FC of Rundu (founded 1984).
+  - canonical: United Stars FC
+    slug: united-stars-namibia
+    aliases:
+      - United Stars
+      - SFC United Stars
+
+  - canonical: Young African FC
+    slug: young-african-namibia
+    aliases:
+      - Young African
+
+  - canonical: Young Braves
+    slug: young-braves
+    aliases:
+      - Young Braves
+
+  - canonical: Young Brazilians
+    slug: young-brazilians
+    aliases:
+      - Young Brazilians
+
+  - canonical: Young Chiefs FC
+    slug: young-chiefs-namibia
+    aliases:
+      - Young Chiefs
+
+  - canonical: Young Eagles
+    slug: young-eagles-namibia
+    aliases:
+      - Young Eagles
+
+  - canonical: Young Rangers
+    slug: young-rangers-namibia
+    aliases:
+      - Young Rangers
+
+  - canonical: Young Tigers
+    slug: young-tigers-namibia
+    aliases:
+      - Young Tigers
+
+  - canonical: Young Tops
+    slug: young-tops
+    aliases:
+      - Young Tops
+
+  - canonical: Youngsters
+    slug: youngsters-namibia
+    aliases:
+      - Youngsters

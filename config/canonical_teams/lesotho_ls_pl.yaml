@@ -1,0 +1,334 @@
+# config/canonical_teams/lesotho_ls_pl.yaml
+# Canonical team names for the Lesotho Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: ACE Maseru
+    slug: ace-maseru
+    aliases:
+      - ACE Maseru
+
+  - canonical: Arsenal Maseru
+    slug: arsenal-maseru
+    aliases:
+      - Arsenal
+      - Arsenal (Maseru)
+
+  # Bantu (old name), Bantu United (2005 to 2010 in the data)
+  - canonical: Bantu FC
+    slug: bantu-mafeteng
+    aliases:
+      - Bantu
+      - Bantu (Mafeteng)
+      - Bantu FC (Mafeteng)
+      - Bantu United
+      - Bantu United (Mafeteng)
+
+  - canonical: Botha Bothe Roses
+    slug: botha-bothe-roses
+    aliases:
+      - BB Roses
+
+  - canonical: Butha-Buthe Warriors
+    slug: butha-buthe-warriors
+    aliases:
+      - BB Warriors
+      - BB Warriors (Butha Buthe)
+      - Botha Bothe Warriors
+      - Warriors
+
+  - canonical: CCX FC
+    slug: ccx-hlotse
+    aliases:
+      - CCX
+      - CCX (Hlotse)
+
+  # Not the Maseru club Arsenal; a separate Chelsea
+  - canonical: Chelsea
+    slug: chelsea-lesotho
+    aliases:
+      - Chelsea
+
+  - canonical: FC Kick 4 Life
+    slug: kick-4-life
+    aliases:
+      - FC Kick 4 Life (Maseru)
+
+  - canonical: Galaxy FC
+    slug: galaxy-hlotse
+    aliases:
+      - Galaxy
+      - Galaxy (Hlotse)
+
+  - canonical: Joy FC
+    slug: joy-hlotse
+    aliases:
+      - Joy
+      - Joy (Hlotse)
+      - Joy (Leribe)
+      - Joy FC (Hlotse)
+
+  - canonical: LCS FC
+    slug: lcs-maseru
+    aliases:
+      - LCS
+      - LCS (Maseru)
+      - LCS FC (Maseru)
+
+  # RLDF (1992), LDF
+  - canonical: LDF FC
+    slug: ldf-maseru
+    aliases:
+      - LDF
+      - LDF (Maseru)
+      - LDF FC (Maseru)
+      - RLDF
+
+  - canonical: Lerotholi Polytechnic FC
+    slug: lerotholi-polytechnic
+    aliases:
+      - Lerotholi
+      - Lerotholi Politechnic
+      - Lerotholi Polytechnic
+      - Lerotholi Polytechnic (Maseru)
+      - Lerotholi Polytechnic FC (Maseru)
+
+  # Lifefo and Lifofo of Maseru/Leribe are separate from Lifofane FC of Butha-Buthe.
+  - canonical: Lifefo
+    slug: lifefo-maseru
+    aliases:
+      - Lifefo
+      - Lifofo
+
+  # Lifofane FC of Butha-Buthe is separate from Lifefo/Lifofo of Maseru/Leribe.
+  - canonical: Lifofane FC
+    slug: lifofane
+    aliases:
+      - Lifofane
+      - Lifofane (Botha Bothe)
+
+  - canonical: Lijabatho
+    slug: lijabatho-morija
+    aliases:
+      - Lijabatho (Morija)
+
+  - canonical: Likhopo FC
+    slug: likhopo-maseru
+    aliases:
+      - FC Likhopo (Maseru)
+      - Likhopo
+      - Likhopo (Maseru)
+
+  - canonical: Likila United
+    slug: likila-united
+    aliases:
+      - Likila United
+
+  - canonical: Limkokwing University FC
+    slug: limkokwing-university
+    aliases:
+      - Limkokwing Univ.
+
+  - canonical: Linare FC
+    slug: linare
+    aliases:
+      - Linare
+      - Linare (Hlotse)
+      - Linare (Leribe)
+      - Linare FC (Hlotse)
+
+  - canonical: Lioli FC
+    slug: lioli-teyateyaneng
+    aliases:
+      - LIoli
+      - Lioli
+      - Lioli (Teyateyaneng)
+      - Lioli FC (Teyateyaneng)
+
+  - canonical: Liphakoe FC
+    slug: liphakoe-quthing
+    aliases:
+      - LIphakoe
+      - Liphakoe
+      - Liphakoe (Quthing)
+      - Liphakoe FC (Quthing)
+
+  # LMPS of Mafeteng; separate from LMPS of Maseru
+  - canonical: LMPS (Mafeteng)
+    slug: lmps-mafeteng
+    aliases:
+      - Mafeteng LMPS
+      - Mafeteng MPLS
+
+  - canonical: LMPS FC
+    slug: lmps-maseru
+    aliases:
+      - LMPS
+      - LMPS (Maseru)
+      - LMPS FC (Maseru)
+      - Maseru LMPS
+
+  - canonical: LPS
+    slug: lps-lesotho
+    aliases:
+      - LPS
+
+  - canonical: Mabeoana FC
+    slug: mabeoana-matsieng
+    aliases:
+      - Mabeoana
+      - Mabeoana FC (Matsieng)
+
+  - canonical: Machantja
+    slug: machantja
+    aliases:
+      - Machantja
+
+  - canonical: Machokha
+    slug: machokha
+    aliases:
+      - Machokha
+
+  - canonical: Maduma FC
+    slug: maduma
+    aliases:
+      - Maduma
+
+  - canonical: Majantja FC
+    slug: majantja
+    aliases:
+      - Majanta
+      - Majantja
+      - Majantja (Mohale's Hoek)
+      - Majantja (Quthing)
+
+  - canonical: Manonyane FC
+    slug: manonyane
+    aliases:
+      - Manonyane
+
+  - canonical: Maradona Juniors
+    slug: maradona-juniors
+    aliases:
+      - Maradona J'rs
+
+  - canonical: Maroala FC
+    slug: maroala
+    aliases:
+      - Maroala
+
+  # Maseru Naughty Boys and Naughty Boys are one club, Naughty Boys FC (founded 1999).
+  - canonical: Naughty Boys FC
+    slug: naughty-boys-lesotho
+    aliases:
+      - Maseru Naughty Boys
+      - Naughty Boys
+
+  - canonical: Matlama FC
+    slug: matlama-maseru
+    aliases:
+      - Matlama
+      - Matlama (Maseru)
+      - Matlama FC (Maseru)
+      - Matlame
+
+  - canonical: Melele
+    slug: melele
+    aliases:
+      - Melele
+
+  - canonical: Members FC
+    slug: members-lesotho
+    aliases:
+      - Members
+
+  - canonical: Mpharane Celtics
+    slug: mpharane-celtics
+    aliases:
+      - Mpharane Celtics
+
+  - canonical: Mphatlalatsane FC
+    slug: mphatlalatsane
+    aliases:
+      - Mphatlalatsane
+      - Mphatlalatsane (Leribe)
+      - Mphatlalatsane (Maseru)
+      - Mphatlalatsane FC (Leribe)
+
+  - canonical: Mzamane FC
+    slug: mzamane-mokhotlong
+    aliases:
+      - Mzamane
+      - Mzamane (Mokhotlong)
+
+  - canonical: NUL Rovers
+    slug: nul-rovers
+    aliases:
+      - NUL Rovers
+
+  # Played Rovers in 2010; a separate club from Rovers of Roma
+  - canonical: Nyenye Rovers
+    slug: nyenye-rovers
+    aliases:
+      - Nyenye Rovers
+      - Nyenye Rovers (Maputsoe)
+
+  - canonical: Qalo FC
+    slug: qalo
+    aliases:
+      - Qalo
+
+  - canonical: Qoaling Highlanders
+    slug: qoaling-highlanders
+    aliases:
+      - Qoaling Highlanders
+
+  - canonical: Roaring Lions
+    slug: roaring-lions
+    aliases:
+      - Roaring Lions
+
+  - canonical: Rovers FC
+    slug: rovers-roma
+    aliases:
+      - Roma Rovers
+      - Rovers
+      - Rovers (Roma, Maseru)
+
+  - canonical: School Boys
+    slug: school-boys-lesotho
+    aliases:
+      - School Boys
+
+  - canonical: Sefothafotha
+    slug: sefothafotha
+    aliases:
+      - Sefothafotha (Maseru)
+
+  - canonical: Sekamaneng Young Stars FC
+    slug: sekamaneng-young-stars
+    aliases:
+      - Sekamaneng Y Stars
+
+  - canonical: Sky Batallion FC
+    slug: sky-batallion
+    aliases:
+      - Sky Batallion
+
+  - canonical: Sundawana
+    slug: sundawana-mpharane
+    aliases:
+      - Sundawana (Mpharane)
+
+  - canonical: Swallows FC
+    slug: swallows-mazenod
+    aliases:
+      - Swallows
+      - Swallows (Mazenod)
+      - Swallows (Mazenod, Maseru)
+      - Swallows FC (Mazenod, Maseru)
+
+  - canonical: Villa
+    slug: villa-lesotho
+    aliases:
+      - Villa

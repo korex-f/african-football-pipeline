@@ -1,0 +1,325 @@
+# config/canonical_teams/eswatini_sz_pl.yaml
+# Canonical team names for the Eswatini Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Amawele
+    slug: amawele
+    aliases:
+      - Amawele
+
+  - canonical: Bad Boys FC
+    slug: bad-boys-fairview
+    aliases:
+      - Bad Boys
+      - Bad Boys (Fairview)
+
+  - canonical: Black Swallows
+    slug: black-swallows
+    aliases:
+      - Black Swallows
+
+  - canonical: C&M Eagles
+    slug: cm-eagles
+    aliases:
+      - Eagles
+
+  - canonical: Delta Stars
+    slug: delta-stars
+    aliases:
+      - Delta Stars (Big Bend?)
+
+  - canonical: Denver Sundowns
+    slug: denver-sundowns
+    aliases:
+      - D Sundowns
+      - Denver Sundowns (Manzini)
+      - Denver Sundowns (Mbabane)
+
+  # Eleven Men in Flight: many spellings of one name
+  - canonical: Eleven Men In Flight
+    slug: eleven-men-in-flight
+    aliases:
+      - Eleven Men
+      - Eleven Men in Flight awarded
+      - Eleven Men In Flight (Siteki)
+      - XI Men In Flight
+      - XI MIF
+      - XiI MiF
+
+  - canonical: Ezulwini United
+    slug: ezulwini-united
+    aliases:
+      - Ezulwini United
+
+  - canonical: Flyers
+    slug: flyers-eswatini
+    aliases:
+      - Flyers
+
+  - canonical: Gege Happy Stars
+    slug: gege-happy-stars
+    aliases:
+      - Happy Stars
+
+  - canonical: Green Mamba FC
+    slug: green-mamba
+    aliases:
+      - Green Mamba
+      - Green Mamba (Matsapha)
+      - Green Mamba FC (Matsapha)
+
+  - canonical: Hellenic FC
+    slug: hellenic-mangwaneni
+    aliases:
+      - Hellenic
+      - Hellenic FC (Mangwaneni)
+
+  - canonical: Hub Sundowns
+    slug: hub-sundowns
+    aliases:
+      - Hub Sundowns
+
+  - canonical: Illovo FC
+    slug: illovo-ubombo
+    aliases:
+      - Illovo
+      - Illovo FC (Ubombo)
+
+  - canonical: Lozitha Spurs
+    slug: lozitha-spurs
+    aliases:
+      - Lozitha Spurs
+
+  - canonical: Madlenya
+    slug: madlenya
+    aliases:
+      - Madlenya
+
+  - canonical: Magwanyana FC
+    slug: magwanyana
+    aliases:
+      - Magwanyana
+
+  - canonical: Malanti Chiefs
+    slug: malanti-chiefs
+    aliases:
+      - Malanti Chiefs (Pigg's Peak)
+
+  - canonical: Manchester United
+    slug: manchester-united-eswatini
+    aliases:
+      - Manchester United
+
+  - canonical: Manzini Sea Birds
+    slug: manzini-sea-birds
+    aliases:
+      - Manzini Sea Birds
+
+  - canonical: Manzini Sundowns
+    slug: manzini-sundowns
+    aliases:
+      - Manzini Sundowns
+
+  - canonical: Manzini Wanderers
+    slug: manzini-wanderers
+    aliases:
+      - Wanderers
+
+  # Matsapha United (formerly), Mhlume Peacemakers (renamed)
+  - canonical: Mhlume Peacemakers
+    slug: matsapha-united
+    aliases:
+      - Matsapha United
+      - Mhlume Peacemakers
+
+  - canonical: Mbabane C
+    slug: mbabane-c-1997
+    aliases:
+      - Mbabane C
+
+  - canonical: Mbabane Citizens
+    slug: mbabane-citizens
+    aliases:
+      - Mbabane Citizens
+
+  - canonical: Mbabane Highlanders
+    slug: mbabane-highlanders
+    aliases:
+      - Highlanders
+      - Mbanane Highlanders
+
+  # Midas City (2006), Mbabane Midas City
+  - canonical: Mbabane Midas City
+    slug: midas-city-mbabane
+    aliases:
+      - Midas City
+      - Midas City (Mbabane)
+      - Midas Mbabane City
+
+  - canonical: Mbabane Swallows
+    slug: mbabane-swallows
+    aliases:
+      - Swallows
+      - Mbanane Swallows
+
+  - canonical: MFP United
+    slug: mfp-united
+    aliases:
+      - MFP United
+
+  - canonical: Mhlambanyatsi Rovers
+    slug: mhlambanyatsi-rovers
+    aliases:
+      - Mblambanyatsi Rovers
+      - Rovers
+
+  # Mhlume United is separate from RSSC United and Mhlume Peacemakers.
+  - canonical: Mhlume United
+    slug: mhlume-united
+    aliases:
+      - Mhlume United FC
+      - Mhlume Utd
+
+  # Milling Hotspurs (1967, Manzini) and Nsingizini Hotspurs (1984, Shiselweni) are separate clubs.
+  - canonical: Milling Hotspurs
+    slug: milling-hotspurs
+    aliases:
+      - Milling Hotspurs
+
+  - canonical: Moneni Pirates
+    slug: moneni-pirates
+    aliases:
+      - Moneni Pirates (Manzini)
+      - Pirates
+
+  - canonical: Nkomazi Sundowns
+    slug: nkomazi-sundowns
+    aliases:
+      - N Sundowns
+      - Nkomanzi Sundowns
+
+  # Vovovo (2016/2017), Nsingizini Hotspurs (2022/2023). Nsingizini bought the league place of Vovovo.
+  - canonical: Nsingizini Hotspurs
+    slug: nsingizini-hotspurs
+    aliases:
+      - Vovovo
+      - Vovovo (Motshane)
+      - Vovovo FC
+      - Vovovo FC (Motshane)
+
+  - canonical: Pastor Limited FC
+    slug: pastor-limited
+    aliases:
+      - Pastor Limited
+      - Pastor Limited FC (Big Bend)
+
+  - canonical: PP Professionals
+    slug: pp-professionals
+    aliases:
+      - PP Professionals
+
+  - canonical: Rangers FC
+    slug: rangers-shiselweni
+    aliases:
+      - Rangers
+      - Rangers FC (Shiselweni)
+
+  - canonical: Red Lions
+    slug: red-lions-eswatini
+    aliases:
+      - Red Lions
+
+  - canonical: Red Rhinos
+    slug: red-rhinos
+    aliases:
+      - Red Rhinos
+
+  - canonical: Royal Leopards
+    slug: royal-leopards
+    aliases:
+      - Leopards
+      - Royal Leopards (Simunye)
+
+  # RSSC United formed in 2005 from a merger; it is a new club, separate from Mhlume United.
+  - canonical: RSSC United
+    slug: rssc-united
+    aliases:
+      - RSSC United (Mhlume)
+
+  - canonical: Seven Dreams
+    slug: seven-dreams
+    aliases:
+      - Seven Dreams
+
+  - canonical: Sidvwashini United
+    slug: sidvwashini-united
+    aliases:
+      - Sidvwashini United
+
+  - canonical: Simunye FC
+    slug: simunye
+    aliases:
+      - Simunye
+
+  - canonical: Sisonkhe
+    slug: sisonkhe
+    aliases:
+      - Sisonkhe
+
+  - canonical: Stumbo's XI
+    slug: stumbos-xi
+    aliases:
+      - Stumbo's XI
+
+  - canonical: Sundowns
+    slug: sundowns-1997
+    aliases:
+      - Sundowns
+
+  # Tabankulu Celtics (2015) is a feeder club, separate from Tambankulu Callies.
+  - canonical: Tabankulu Celtics
+    slug: tabankulu-celtics
+    aliases:
+      - Tabankulu Celtics
+
+  # Tambankulu Callies is separate from Tabankulu Celtics.
+  - canonical: Tambankulu Callies
+    slug: tambankulu-callies
+    aliases:
+      - Tambankulu Callies
+
+  - canonical: Tambuti
+    slug: tambuti
+    aliases:
+      - Tambuti
+
+  - canonical: Tinyosi
+    slug: tinyosi
+    aliases:
+      - Tinyosi
+
+  - canonical: Ubombo Sugar
+    slug: ubombo-sugar
+    aliases:
+      - Ubombo Sugar
+
+  # Umbelebele (1997), Umbelebele/Jomo Cosmos (2003/2004): the 2003/2004 table uses the new name for the club of the match name Umbelebele
+  - canonical: Umbelebele/Jomo Cosmos
+    slug: umbelebele
+    aliases:
+      - Umbelebele
+      - Umbelebele FC
+      - Umbelebele FC (Mhlume)
+      - Umbelebele/Jomo Cosmos (Mhlume)
+
+  - canonical: Usushwana Rhinos
+    slug: usushwana-rhinos
+    aliases:
+      - Rhinos
+
+  - canonical: Young Buffaloes
+    slug: young-buffaloes
+    aliases:
+      - Buffaloes
+      - Young Buffaloes (Simunye)
