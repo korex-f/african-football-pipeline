@@ -1,0 +1,444 @@
+# config/canonical_teams/malawi_mw_sl.yaml
+# Canonical team names for the Super League of Malawi.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: ACT Stars
+    slug: act-stars-blantyre
+    aliases:
+      - ACT Stars (Blantyre)
+
+  - canonical: Airborne Rangers
+    slug: airborne-rangers
+    aliases:
+      - Airborne Rangers (Salima)
+
+  - canonical: Apollo United
+    slug: apollo-united-lilongwe
+    aliases:
+      - Apollo
+      - Apollo United FC (Lilongwe)
+
+  - canonical: Baka City
+    slug: baka-city
+    aliases:
+
+  - canonical: Bangwe All Stars
+    slug: bangwe-all-stars
+    aliases:
+
+  - canonical: Blackpool FC
+    slug: blackpool-lunzu
+    aliases:
+      - Blackpool
+      - Blackpool FC (Lunzu)
+
+  - canonical: Blantyre United
+    slug: blantyre-united
+    aliases:
+      - Blantyre United (Blantyre)
+      - Blantyre United (Lilongwe)
+
+  - canonical: Blue Eagles
+    slug: blue-eagles-lilongwe
+    aliases:
+      - Blue Eagles (Lilongwe)
+
+  - canonical: Bvumbwe Research
+    slug: bvumbwe-research
+    aliases:
+
+  - canonical: Chikwawa United
+    slug: chikwawa-united
+    aliases:
+
+  - canonical: Chilomoni Rangers
+    slug: chilomoni-rangers
+    aliases:
+      - Chilomini Rangers
+      - Chilomoni R.
+      - Chilomoni Rangers (Blantyre)
+
+  - canonical: Chitipa United
+    slug: chitipa-united
+    aliases:
+
+  - canonical: Civil Service United
+    slug: civil-service-united
+    aliases:
+      - Civil Service
+      - Civil
+      - Civil Service United (Lilongwe)
+
+  - canonical: CIVO United
+    slug: civo-united
+    aliases:
+      - CIVO
+      - Civo U.
+      - Civo United
+      - CIVO United (Lilongwe)
+
+  # A different club from Moyale Barracks. The two clubs played each other.
+  - canonical: Cobbe Barracks
+    slug: cobbe-barracks
+    aliases:
+      - Cobbe Barrcaks
+      - Cobbe Barracks (Zomba)
+
+  - canonical: Creck Sporting
+    slug: creck-sporting
+    aliases:
+
+  - canonical: Dedza Dynamos
+    slug: dedza-dynamos
+    aliases:
+      - Dedza Dynamos Salima Sugar
+
+  - canonical: Dedza Young Soccer
+    slug: dedza-young-soccer
+    aliases:
+      - Dedza Young Soccer (Dedza)
+
+  # DWASCO changed its name to Dwangwa United in 2005/2006.
+  - canonical: Dwangwa United
+    slug: dwangwa-united
+    aliases:
+      - Dwanga United
+      - Dwangwa U.
+      - Dwangwa United (Dwangwa)
+      - Dwangwa United (Nkhotakota)
+      - DWASCO
+      - Dwasco
+      - DWASCO (Nkhota Kota)
+
+  - canonical: Eagle Beaks
+    slug: eagle-beaks
+    aliases:
+      - Eagle Beaks (Lilongwe)
+
+  # A different club from Silver Strikers. The two clubs played each other.
+  - canonical: Eagle Strikers
+    slug: eagle-strikers-mzuzu
+    aliases:
+      - Eagle Strikers (Mzuzu)
+
+  - canonical: Ekhaya FC
+    slug: ekhaya
+    aliases:
+      - Ekhaya
+
+  - canonical: Ekwendeni Hammers
+    slug: ekwendeni-hammers
+    aliases:
+
+  - canonical: Ekwendeni Medicals
+    slug: ekwendeni-medicals
+    aliases:
+      - Ekwendeni Medicals (Ekwendeni)
+
+  - canonical: Embangweni United
+    slug: embangweni-united
+    aliases:
+      - Embangweni United (Embangweni)
+
+  - canonical: Envirom
+    slug: envirom
+    aliases:
+      - Envirom (Zomba)
+
+  - canonical: EPAC United
+    slug: epac-united
+    aliases:
+      - EPAC United (Lilongwe)
+
+  # Super ESCOM is a name of ESCOM United.
+  # Source: Wikipedia, ESCOM United F.C.
+  - canonical: ESCOM United
+    slug: escom-united
+    aliases:
+      - Escom United
+      - Escom
+      - Super ESCOM
+      - Super ESCOM (Blantyre)
+      - ESCOM United (Blantyre)
+
+  - canonical: Extreme FC
+    slug: extreme-fc-mchinji
+    aliases:
+      - Extreme
+      - Extreme FC (Mchinja)
+
+  - canonical: FISD Wizards
+    slug: fisd-wizards
+    aliases:
+      - Wizards
+      - FISD Wizards (Chilomoni)
+      - Wizards (Chilomoni)
+
+  - canonical: FOMO FC
+    slug: fomo
+    aliases:
+      - FOMO
+      - FOMO FC (Mulanje)
+
+  - canonical: Gola United
+    slug: gola-united
+    aliases:
+      - Gola
+      - Gola U.
+      - Gola United (Gola)
+
+  - canonical: Hardware Stars
+    slug: hardware-stars-malawi
+    aliases:
+
+  - canonical: Juke Box
+    slug: juke-box
+    aliases:
+      - Juke Box (Mzuzu)
+
+  - canonical: Kabwafu United
+    slug: kabwafu-united
+    aliases:
+
+  - canonical: Kamuzu Barracks
+    slug: kamuzu-barracks
+    aliases:
+      - Kamuzu Barracks (Dedza)
+      - Kamuzu Barracks (Lilongwe)
+
+  - canonical: Karonga United
+    slug: karonga-united
+    aliases:
+
+  - canonical: KRADD Eagles
+    slug: kradd-eagles
+    aliases:
+
+  - canonical: MAFCO
+    slug: mafco
+    aliases:
+      - MAFCO (Salima)
+
+  - canonical: Master Security Rangers
+    slug: master-security
+    aliases:
+      - Master Security
+      - Masters Security
+      - "Master Security Rangers (L'ngwe)"
+
+  # A different club from Nyasa Big Bullets. The two clubs played each other in 2016.
+  - canonical: Max Bullets
+    slug: max-bullets
+    aliases:
+
+  - canonical: MDC United
+    slug: mdc-united
+    aliases:
+      - MDC Utd
+      - MDC United (Lilongwe)
+
+  - canonical: Michiru Castles
+    slug: michiru-castles
+    aliases:
+      - Michiru
+      - Michiru Castles (Blantyre)
+
+  # ADMARC Tigers (1980), Tigers FC, Mighty Tigers.
+  # Source: Wikipedia, Mighty Tigers FC.
+  - canonical: Mighty Tigers
+    slug: mighty-tigers-blantyre
+    aliases:
+      - ADMARC T.
+      - ASMARC T.
+      - Admarc Tigers
+      - ADMARC Tigers FC
+      - ADMARC Tigers (Blantyre)
+      - ADMARC Tigers FC (Blantyre)
+      - Tigers
+      - Tigers FC
+      - Tigers FC (Blantyre)
+      - Azam Tigers FC (Blantyre)
+      - Mighty Tigers FC (Blantyre)
+
+  # Limbe Leaf Wanderers, Telecom Wanderers, MTL Wanderers, Mighty Wanderers.
+  # Source: Wikipedia, Mighty Wanderers FC.
+  - canonical: Mighty Wanderers
+    slug: mighty-wanderers
+    aliases:
+      - Wanderers
+      - MTL Wanderers
+      - Be Forward Wanderers
+      - Telecom Wanderers
+      - Telecom W
+      - Telecom W.
+      - Telecom Wand.
+      - Tel. Wanderers
+      - Mighty Mukuru Wanderers (Blantyre)
+      - Mighty Wanderers (Blantyre)
+      - MTL Wanderers (Blantyre)
+      - Be Forward Wanderers (Blantyre)
+      - Telecom Wanderers (Blantyre)
+      - Wanderers (Blantyre)
+      - Limbe Leaf Wanderers
+
+  - canonical: MITCO FC
+    slug: mitco
+    aliases:
+      - MITCO FC (Lilongwe)
+
+  - canonical: Mitundu Baptist
+    slug: mitundu-baptist
+    aliases:
+
+  - canonical: Mlatho Mponela
+    slug: mlatho-mponela
+    aliases:
+      - Mlatho Mponela (Dowa)
+
+  - canonical: Moyale Barracks
+    slug: moyale-barracks
+    aliases:
+      - Moyale
+      - Moyale B.
+      - Moyale Barracks (Mzuzu)
+
+  - canonical: Mponela United
+    slug: mponela-united
+    aliases:
+
+  - canonical: MZADD Rangers
+    slug: mzadd-rangers
+    aliases:
+
+  - canonical: Mzuzu Central Hospital
+    slug: mzuzu-central-hospital
+    aliases:
+      - Mzuzu Central
+      - Mzuzu Hospital
+
+  - canonical: Mzuzu City Hammers
+    slug: mzuzu-city-hammers
+    aliases:
+
+  - canonical: Mzuzu United
+    slug: mzuzu-united
+    aliases:
+
+  - canonical: Mzuzu University
+    slug: mzuzu-university
+    aliases:
+      - Mzuni
+      - Mzuni (Mzuzu)
+      - Mzuzu University (Mzuzu)
+
+  - canonical: Mzuzu Warriors
+    slug: mzuzu-warriors
+    aliases:
+
+  # SUCOMA became Illovo FC, then Nchalo United FC in 2006.
+  - canonical: Nchalo United
+    slug: nchalo-united
+    aliases:
+      - SUCOMA
+      - Illovo
+      - Illovo FC
+      - Illovo FC (Nachalo)
+      - Nchalo U.
+      - Nchalo United (Nachalo)
+      - Nchalo United FC
+
+  - canonical: Nkhata Bay United
+    slug: nkhata-bay-united
+    aliases:
+      - Nkhata Bay United (Nkhata Bay)
+
+  - canonical: Ntopwa FC
+    slug: ntopwa
+    aliases:
+      - Ntopwa
+      - Ntopwa FC (Bangwe)
+
+  # Nyasaland Bullets (1967), Bata Bullets, Total Big Bullets, Bakili Bullets (2003), Nyasa Big Bullets.
+  # Source: Wikipedia, Nyasa Big Bullets FC.
+  - canonical: Nyasa Big Bullets
+    slug: nyasa-big-bullets
+    aliases:
+      - Bullets
+      - Bullets FC
+      - Bata Bullets
+      - Bata B.
+      - Big Bullets
+      - Total Big Bullets
+      - Bakili Bullets
+      - Bakili Bullets (Blantyre)
+      - Bata Bullets (Blantyre)
+      - Big Bullets (Blantyre)
+      - Bullets FC (Blantyre)
+      - Nyasa Big Bullets FC (Blantyre)
+      - Total Big Bullets (Blantyre)
+
+  - canonical: Pakeeza
+    slug: pakeeza
+    aliases:
+      - Pakeeza (Lilongwe)
+
+  - canonical: Red Lions
+    slug: red-lions-zomba
+    aliases:
+      - Red Lions (Zomba)
+
+  - canonical: Rumphi United
+    slug: rumphi-united
+    aliases:
+
+  - canonical: Sable Farming
+    slug: sable-farming
+    aliases:
+
+  - canonical: "Sammy's United"
+    slug: sammys-united
+    aliases:
+      - "Sammy's U."
+      - Sammy’s U.
+      - Sammy’s United
+      - "Sammy's United (Blantyre)"
+
+  - canonical: Silver Strikers
+    slug: silver-strikers
+    aliases:
+      - Strikers
+      - Silver Str
+      - Silver Strikers (Lilongwe)
+
+  - canonical: Songwe Border United
+    slug: songwe-border-united
+    aliases:
+      - Songwe Border United FC (Karonga)
+
+  - canonical: Super Eagles
+    slug: super-eagles-malawi
+    aliases:
+
+  - canonical: Surestream Academy
+    slug: surestream-academy
+    aliases:
+
+  - canonical: Thomas Nyirenda Stars
+    slug: thomas-nyirenda-stars
+    aliases:
+      - TN Stars
+      - Thomas Nyirenda Stars FC
+      - Thomas Nyirenda Stars FC (Kasungu)
+
+  - canonical: University FC
+    slug: university-fc-blantyre
+    aliases:
+      - University
+      - UFC
+      - University FC (Blantyre)
+
+  - canonical: Zomba United
+    slug: zomba-united
+    aliases:
+      - Zomba United (Zomba)

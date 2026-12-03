@@ -1,0 +1,555 @@
+# config/canonical_teams/south-africa_za_psl.yaml
+# Canonical team names for the South African Premiership.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Acornbush United
+    slug: acornbush-united
+    aliases:
+      - Acornbush Utd.
+
+  - canonical: Addington
+    slug: addington-durban
+    aliases:
+
+  - canonical: African Wanderers
+    slug: african-wanderers
+    aliases:
+      - Afr. Wanderers
+      - Wanderers
+
+  # Ajax Cape Town (1999) is a new club. It came from the merger of Cape Town Spurs and Seven Stars.
+  # It became Cape Town Spurs in 2020. The name Cape Town Spurs is an alias of the older club.
+  # Source: Wikipedia franchise list.
+  - canonical: Ajax Cape Town
+    slug: ajax-cape-town
+    aliases:
+      - Ajax
+
+  # Albany Celtic and Albany City are one club (1993 RSSSF typo).
+  - canonical: Albany City
+    slug: albany-city
+    aliases:
+      - Albany Celtic
+
+  # AmaZulu, Zulu Royals (2003), AmaZulu (later).
+  # Dynamos sold its status to AmaZulu in 2006. The file keeps Dynamos as a separate team.
+  - canonical: AmaZulu
+    slug: amazulu
+    aliases:
+      - Amazulu
+      - Ama Zulu (Durban)
+      - Zulu Royals
+
+  - canonical: Arcadia Shepherds
+    slug: arcadia-shepherds
+    aliases:
+      - Arcadia
+
+  # A different club from Arcadia Shepherds.
+  - canonical: Arcadia United
+    slug: arcadia-united-durban
+    aliases:
+
+  - canonical: Baroka FC
+    slug: baroka
+    aliases:
+      - Baroka
+
+  - canonical: Battswood
+    slug: battswood
+    aliases:
+
+  - canonical: Berea Park
+    slug: berea-park
+    aliases:
+
+  - canonical: Black Leopards
+    slug: black-leopards
+    aliases:
+
+  - canonical: Bloemfontein City
+    slug: bloemfontein-city
+    aliases:
+
+  # A small club that lost to Bloemfontein Celtic in 1995.
+  - canonical: Bloemfontein YT
+    slug: bloemfontein-yt
+    aliases:
+
+  - canonical: Boksburg
+    slug: boksburg
+    aliases:
+
+  - canonical: Bosmont Chelsea
+    slug: bosmont-chelsea
+    aliases:
+
+  - canonical: Brathoms
+    slug: brathoms
+    aliases:
+
+  # Bush Bucks (Durban), Umtata Bush Bucks (1990s). RSSSF may show two clubs before 1990.
+  # The names are one team because they share seasons after 2001.
+  - canonical: Bush Bucks
+    slug: bush-bucks
+    aliases:
+      - Bucks
+      - Umtata Bush Bucks
+      - Umtata Buch Bucks
+      - Umtata Bucks
+      - Umtata Bush Bucks (Umtata)
+      - "Bush Bucks [Durban]"
+
+  - canonical: Cape Town All Stars
+    slug: cape-town-all-stars
+    aliases:
+
+  # One name for two clubs: Cape Town City of the 1960s and Cape Town City (2016).
+  - canonical: Cape Town City
+    slug: cape-town-city
+    aliases:
+
+  # The older club of the 1980s and 1990s. It merged with Seven Stars in 1999.
+  - canonical: Cape Town Spurs
+    slug: cape-town-spurs
+    aliases:
+      - Spurs
+
+  # Qwa Qwa Stars, Free State Stars (1999), Casric Stars (2022).
+  # Casric bought the league place of Free State Stars in 2022.
+  # The Free State Stars of before 2002 ended. A new club of the same name started in Bethlehem.
+  # Source: Wikipedia franchise list.
+  - canonical: Casric Stars
+    slug: casric-stars
+    aliases:
+      - Free State Stars
+      - Qwa Qwa Stars
+      - QwaQwa Stars
+      - Free State
+      - Free St Stars
+      - Free State St
+      - Free Stars
+
+  - canonical: Chatsworth Rangers
+    slug: chatsworth-rangers
+    aliases:
+
+  - canonical: Chippa United
+    slug: chippa-united
+    aliases:
+
+  # A small club of 1994. It is not Tembisa Classic.
+  - canonical: Classic FC
+    slug: classic-fc
+    aliases:
+
+  - canonical: Corinthians
+    slug: corinthians-south-africa
+    aliases:
+
+  - canonical: Crusaders United
+    slug: crusaders-united-stanger
+    aliases:
+      - Crusaders
+      - Crusades
+      - Crusaders United (Stanger)
+
+  - canonical: Crystal Brains
+    slug: crystal-brains
+    aliases:
+
+  - canonical: "D'Alberton Callies"
+    slug: dalberton-callies
+    aliases:
+
+  - canonical: Dangerous Darkies
+    slug: dangerous-darkies
+    aliases:
+      - Dangerous Darkies (Nelspruit)
+
+  # Tembisa Classic (until 2005), Maritzburg United (2005), Durban City (2024).
+  # Maritzburg United bought the league place of Tembisa Classic. The club moved to Durban in 2024.
+  # The old Durban City (1959 to 1987) ended. The new club has the same town and name.
+  # Source: Wikipedia franchise list; Business Report, 28 July 2025.
+  - canonical: Durban City
+    slug: durban-city
+    aliases:
+      - Tembisa Classic
+      - Thembisa Classic
+      - Classic
+      - Maritzburg United
+
+  - canonical: Durban Ramblers
+    slug: durban-ramblers
+    aliases:
+
+  - canonical: Durban United
+    slug: durban-united
+    aliases:
+
+  - canonical: Dynamos
+    slug: dynamos-johannesburg
+    aliases:
+      - Halls Dynamos (Johannesburg)
+      - Stallions/Dynamos
+
+  - canonical: East London United
+    slug: east-london-united
+    aliases:
+
+  - canonical: Fairway Stars
+    slug: fairway-stars
+    aliases:
+      - Fairways Stars
+      - Fairway Stars (Witsieshoek)
+
+  - canonical: Ferrometals
+    slug: ferrometals
+    aliases:
+
+  - canonical: Germiston Callies
+    slug: germiston-callies
+    aliases:
+
+  - canonical: Giant Blackpool
+    slug: giant-blackpool
+    aliases:
+      - Blackpool
+      - Port Elizabeth Blackpool
+      - PE Blackpool
+
+  - canonical: Jomo Cosmos
+    slug: jomo-cosmos
+    aliases:
+      - Cosmos
+      - Jomo Cosmos (Johannesburg)
+
+  - canonical: Kaizer Chiefs
+    slug: kaizer-chiefs
+    aliases:
+      - Chiefs
+      - Kaizer Chiefs (Johannesburg)
+
+  - canonical: Lamontville Golden Arrows
+    slug: golden-arrows
+    aliases:
+      - Golden Arrows
+
+  - canonical: Leeds United
+    slug: leeds-united-south-africa
+    aliases:
+
+  - canonical: Leicester City
+    slug: leicester-city-south-africa
+    aliases:
+
+  - canonical: Magesi
+    slug: magesi
+    aliases:
+
+  - canonical: Mamelodi Sundowns
+    slug: mamelodi-sundowns
+    aliases:
+      - Sundowns
+      - Mamelodia Sundowns
+      - Mamelodi Sundowns (Pretoria)
+
+  # Rangers is a short name. It fits Manning Rangers in 1998-2001.
+  # An older club Rangers played in 1961-1989.
+  # Manning Rangers became Fidentia Rangers in 2006.
+  - canonical: Manning Rangers
+    slug: manning-rangers
+    aliases:
+      - Rangers
+      - Manning Rangers (Durban)
+
+  # Wits University, Bidvest Wits (2006), Tshakhuma Tsha Madzivhandila (2020), Marumo Gallants (2021).
+  # TTM bought the league place of Bidvest Wits in 2020. Gallants bought the league place of TTM in 2021.
+  # Source: Wikipedia franchise list.
+  - canonical: Marumo Gallants
+    slug: marumo-gallants
+    aliases:
+      - Bidvest Wits University
+      - Wits University
+      - Wits
+      - Wits Univesity
+      - Wits Universirty
+      - Wits University (Johannesburg)
+      - Bidvest Wits
+      - Tshakhuma Tsha Madzivhandila
+      - TTM
+      - Tshakhuma Tsha Madzivhandila FC
+
+  - canonical: Matroosfontein
+    slug: matroosfontein
+    aliases:
+
+  - canonical: Mbombela United
+    slug: mbombela-united
+    aliases:
+
+  - canonical: Michau Warriors
+    slug: michau-warriors
+    aliases:
+      - Warriors
+
+  - canonical: Mighty Chaps
+    slug: mighty-chaps
+    aliases:
+
+  - canonical: Mighty Greens
+    slug: mighty-greens
+    aliases:
+
+  - canonical: Milano United
+    slug: milano-united
+    aliases:
+      - Milano United AFC
+
+  - canonical: Mob Lions
+    slug: mob-lions
+    aliases:
+
+  # A small club of 1995. It is not Manning Rangers.
+  - canonical: Morning Stars
+    slug: morning-stars
+    aliases:
+
+  - canonical: Moroka Swallows
+    slug: moroka-swallows
+    aliases:
+      - Swallows
+      - Moroka Swallows (Johannesburg)
+
+  - canonical: Mother City
+    slug: mother-city
+    aliases:
+
+  # A different club from Witbank Aces. It was City Pillars before 2007.
+  - canonical: Mpumalanga Black Aces
+    slug: mpumalanga-black-aces
+    aliases:
+
+  - canonical: Newcastle United
+    slug: newcastle-united-south-africa
+    aliases:
+      - Newcastle Utd.
+
+  - canonical: Orbit College
+    slug: orbit-college
+    aliases:
+      - Orbit College FC
+
+  - canonical: Orlando Pirates
+    slug: orlando-pirates
+    aliases:
+      - Pirates
+      - Orlando Piarates
+      - Orlando Pirates (Johannesburg)
+
+  - canonical: Park United
+    slug: park-united-south-africa
+    aliases:
+      - Park Utd.
+
+  # Silver Stars (1998-2007), Platinum Stars (2007).
+  - canonical: Platinum Stars
+    slug: platinum-stars
+    aliases:
+      - Silver Stars
+
+  # Bay United (until 2012), Polokwane City (2012).
+  # The club moved from Port Elizabeth to Polokwane.
+  # Source: Wikipedia franchise list.
+  - canonical: Polokwane City
+    slug: polokwane-city
+    aliases:
+      - Bay United
+
+  - canonical: Port Elizabeth City
+    slug: port-elizabeth-city
+    aliases:
+
+  - canonical: Pretoria City
+    slug: pretoria-city
+    aliases:
+
+  - canonical: PUBS
+    slug: pubs
+    aliases:
+
+  - canonical: Rabali Blackpool
+    slug: rabali-blackpool
+    aliases:
+
+  - canonical: Ratanang
+    slug: ratanang
+    aliases:
+
+  - canonical: Real Rovers
+    slug: real-rovers
+    aliases:
+
+  - canonical: Real Taj
+    slug: real-taj
+    aliases:
+
+  - canonical: Rebels FC
+    slug: rebels-fc
+    aliases:
+
+  - canonical: Ria Stars
+    slug: ria-stars
+    aliases:
+
+  - canonical: "Richard's Bay FC"
+    slug: richards-bay
+    aliases:
+      - "Richard's Bay"
+
+  - canonical: Rockridge
+    slug: rockridge
+    aliases:
+
+  # Bloemfontein Celtic (until 2021), Royal AM (2021).
+  # Royal AM bought the league place of Bloemfontein Celtic in 2021.
+  # Source: Wikipedia franchise list; Daily Maverick, 17 August 2021.
+  - canonical: Royal AM
+    slug: royal-am
+    aliases:
+      - Bloemfontein Celtic
+      - Celtic
+      - Bloemfontein Celtic aet
+      - "Bloemfontein Celtic (B'fontein)"
+      - Bloemfontain Celtics
+
+  - canonical: Royal Eagles
+    slug: royal-eagles-durban
+    aliases:
+
+  - canonical: Royal Tigers
+    slug: royal-tigers
+    aliases:
+
+  # Lightbody's Santos (1980s), Cape Town Santos (2002), Santos (2006).
+  - canonical: Santos
+    slug: santos-cape-town
+    aliases:
+      - Cape Town Santos
+      - "Lightbody's Santos"
+      - Lightbody Santos
+      - "Lightbody's Santos (Cape Town)"
+
+  - canonical: Saxon Rovers
+    slug: saxon-rovers
+    aliases:
+
+  - canonical: Score Stars
+    slug: score-stars
+    aliases:
+
+  # bought the NFD place of TTM (2020)
+  - canonical: Sekhukhune United
+    slug: sekhukhune-united
+    aliases:
+
+  # Seven Stars merged with Cape Town Spurs in 1999 to form Ajax Cape Town.
+  # The file keeps Seven Stars as a separate team.
+  - canonical: Seven Stars
+    slug: seven-stars
+    aliases:
+
+  # SuperSport United (until 2025), Siwelele (2025).
+  # Siwelele bought SuperSport United in 2025.
+  # Source: Wikipedia franchise list; ESPN, 2025.
+  - canonical: Siwelele FC
+    slug: supersport-united
+    aliases:
+      - SuperSport United
+      - Supersport
+      - Super Sport United
+      - SuperSport Utd
+      - Supersport Utd.
+
+  - canonical: Southern Suburbs
+    slug: southern-suburbs
+    aliases:
+      - Southern Park/Suburbs
+
+  # Vasco da Gama (until 2016), Stellenbosch (2016).
+  # Stellenbosch bought the first-division league place of Vasco da Gama in 2016.
+  # Source: Wikipedia franchise list.
+  - canonical: Stellenbosch FC
+    slug: stellenbosch
+    aliases:
+      - Stellenbosch
+      - Vasco da Gama
+
+  - canonical: Suburbs United
+    slug: suburbs-united
+    aliases:
+
+  - canonical: Swaraj
+    slug: swaraj
+    aliases:
+
+  # Hellenic (until 2005), Benoni Premier United (2005), Thanda Royal Zulu (2007).
+  # Benoni Premier United bought the league place of Hellenic. Thanda Royal Zulu bought the league place of Benoni Premier United.
+  # Source: Wikipedia franchise list.
+  - canonical: Thanda Royal Zulu
+    slug: thanda-royal-zulu
+    aliases:
+      - Thanda Royl Zulu
+      - Hellenic
+      - Cape Town Hellenic
+      - Hellenic (Cape Town)
+      - Benoni Premier United
+
+  - canonical: Total Aces
+    slug: total-aces
+    aliases:
+
+  - canonical: Trinitarians
+    slug: trinitarians
+    aliases:
+
+  # Highlands Park (until 2020), TS Galaxy (2020).
+  # TS Galaxy bought the league place of Highlands Park in 2020.
+  # The old Highlands Park (1960s to 1990s) used the same name.
+  # Source: Wikipedia franchise list.
+  - canonical: TS Galaxy FC
+    slug: ts-galaxy
+    aliases:
+      - TS Galaxy
+      - Highlands Park
+
+  - canonical: University of Pretoria
+    slug: university-of-pretoria
+    aliases:
+
+  - canonical: Vaal Professionals
+    slug: vaal-professionals
+    aliases:
+      - Vaal Profs
+      - Vaal Pros
+
+  - canonical: Vaal Reef Stars
+    slug: vaal-reef-stars
+    aliases:
+      - Vaal Reefs Stars
+      - Vaal Reef Stars (Orkney)
+
+  - canonical: Westview Apollon
+    slug: westview-apollon
+    aliases:
+      - Apollon
+
+  - canonical: William Pescod
+    slug: william-pescod
+    aliases:
+
+  - canonical: Witbank Aces
+    slug: witbank-aces
+    aliases:
+      - Witbank Aces (KwaMhlanga)
