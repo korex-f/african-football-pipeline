@@ -1,0 +1,497 @@
+# config/canonical_teams/zimbabwe_zw_psl.yaml
+# Canonical team names for the Zimbabwe Premier Soccer League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Agama
+    slug: agama-zimbabwe
+    aliases:
+
+  - canonical: AmaZulu
+    slug: amazulu-bulawayo
+    aliases:
+      - Amazulu
+      - Amazulu (Bulawayo)
+
+  - canonical: Arcadia United
+    slug: arcadia-united-harare
+    aliases:
+      - Arcadia
+      - Arcadia United (Harare)
+
+  - canonical: Arenel Movers
+    slug: arenel-movers
+    aliases:
+
+  - canonical: Bantu Rovers
+    slug: bantu-rovers
+    aliases:
+
+  - canonical: Bikita Minerals
+    slug: bikita-minerals
+    aliases:
+
+  - canonical: Black Aces
+    slug: black-aces-harare
+    aliases:
+      - Black Aces (Harare)
+
+  - canonical: Black Mambas
+    slug: black-mambas
+    aliases:
+
+  - canonical: Black Rhinos
+    slug: black-rhinos
+    aliases:
+      - Black Rhinos (Mutare)
+
+  # A different club from Black Aces.
+  - canonical: Blackpool
+    slug: blackpool-harare
+    aliases:
+      - Blackpool (Harare)
+
+  - canonical: Blue Rangers
+    slug: blue-rangers
+    aliases:
+
+  - canonical: Blue Swallows
+    slug: blue-swallows
+    aliases:
+
+  - canonical: Border Strikers
+    slug: border-strikers
+    aliases:
+
+  # Buffaloes is the Mutare army club, separate from Green Buffaloes in Harare.
+  - canonical: Buffaloes
+    slug: buffaloes-mutare
+    aliases:
+
+  # A different club from Bulawayo City. The two clubs played each other.
+  - canonical: Bulawayo Chiefs
+    slug: bulawayo-chiefs
+    aliases:
+
+  - canonical: Bulawayo City
+    slug: bulawayo-city
+    aliases:
+
+  - canonical: Bulawayo Rovers
+    slug: bulawayo-rovers
+    aliases:
+
+  - canonical: Bulawayo Sables
+    slug: bulawayo-sables
+    aliases:
+
+  - canonical: Buymore
+    slug: buymore
+    aliases:
+
+  - canonical: CAM and Motor Mine
+    slug: cam-and-motor-mine
+    aliases:
+      - Cam and Motor Mine
+
+  # A different club from CAPS United. The two clubs played each other in 2007 and 2008.
+  - canonical: CAPS FC
+    slug: caps-fc
+    aliases:
+
+  - canonical: CAPS United
+    slug: caps-united
+    aliases:
+      - CAPS
+      - Caps United
+      - CAPS Utd
+      - CAPS United (Harare)
+
+  # Chapungu (1990s), Chapungu United (2002), Chapungu (later).
+  - canonical: Chapungu United
+    slug: chapungu
+    aliases:
+      - Chapungu
+      - Chapungu (Gweru)
+      - Chapungu (Harare)
+
+  - canonical: Chegutu Pirates
+    slug: chegutu-pirates
+    aliases:
+
+  - canonical: Chicken Inn
+    slug: chicken-inn
+    aliases:
+
+  - canonical: Chiredzi FC
+    slug: chiredzi
+    aliases:
+      - Chiredzi
+
+  # A different club from Railstars. The two clubs played each other in 2002.
+  - canonical: Chrome Stars
+    slug: chrome-stars
+    aliases:
+
+  - canonical: Circle United
+    slug: circle-united
+    aliases:
+      - Circle
+
+  - canonical: Cranborne Bullets
+    slug: cranborne-bullets
+    aliases:
+
+  - canonical: Darryn T Africa
+    slug: darryn-t
+    aliases:
+      - Darryn T
+
+  - canonical: Dongo Sawmills
+    slug: dongo-sawmills
+    aliases:
+
+  - canonical: Douglas Warriors
+    slug: douglas-warriors
+    aliases:
+
+  - canonical: Dynamos
+    slug: dynamos-harare
+    aliases:
+      - Dynamos (Harare)
+
+  - canonical: Eagles
+    slug: eagles-zimbabwe
+    aliases:
+
+  - canonical: Eastern Lions
+    slug: eastern-lions
+    aliases:
+
+  # Eiffel Flats remains separate after the 2005 merger.
+  - canonical: Eiffel Flats
+    slug: eiffel-flats
+    aliases:
+
+  # Eiffel Flats and Athletic Wildcats merged in Jan 2005 to form new club Eiffel Wildcats.
+  - canonical: Eiffel Wildcats
+    slug: eiffel-wildcats
+    aliases:
+      - Eiffel Wild Cats
+      - Athletic Wildcats
+
+  - canonical: FC Hunters
+    slug: fc-hunters
+    aliases:
+
+  # A different club from Ngezi Platinum. The two clubs played each other.
+  - canonical: FC Platinum
+    slug: fc-platinum
+    aliases:
+      - Platinum
+
+  - canonical: FC Victoria
+    slug: fc-victoria-zimbabwe
+    aliases:
+
+  - canonical: Fire Batteries
+    slug: fire-batteries
+    aliases:
+
+  - canonical: Flame Lily
+    slug: flame-lily
+    aliases:
+
+  # Green Buffaloes is the Harare club, separate from Buffaloes in Mutare.
+  - canonical: Green Buffaloes (Harare)
+    slug: green-buffaloes-harare
+    aliases:
+
+  - canonical: Green Fuel
+    slug: green-fuel
+    aliases:
+
+  - canonical: Gunners
+    slug: gunners-zimbabwe
+    aliases:
+
+  - canonical: Gweru United
+    slug: gweru-united
+    aliases:
+      - Gweru United (Gweru)
+
+  - canonical: Hackney
+    slug: hackney
+    aliases:
+
+  - canonical: Harare City
+    slug: harare-city
+    aliases:
+
+  - canonical: Hardbody
+    slug: hardbody
+    aliases:
+
+  - canonical: Hardrock
+    slug: hardrock
+    aliases:
+
+  - canonical: Herentals College
+    slug: herentals
+    aliases:
+      - Herentals
+
+  - canonical: Highlanders
+    slug: highlanders-bulawayo
+    aliases:
+      - Highlanders (Bulawayo)
+      - Zimbabwe Highlanders (Bulawayo)
+
+  - canonical: Highway
+    slug: highway-zimbabwe
+    aliases:
+
+  # A different club from Hwange and Shabanie Mine. The clubs played each other.
+  - canonical: How Mine
+    slug: how-mine
+    aliases:
+
+  # Wankie Colliery (until 2004), Hwange Colliery (2005).
+  # Source: Wikipedia, Hwange Colliery F.C.
+  - canonical: Hwange
+    slug: hwange
+    aliases:
+      - Wankie
+      - Wankie (Hwange)
+      - Wankie FC (Hwange)
+      - Wankie FC
+
+  # Jets and Air Zimbabwe Jets are one Harare club.
+  - canonical: Jets
+    slug: jets-zimbabwe
+    aliases:
+      - Air Zimb.
+      - Air Zimbabwe
+      - Air Zimbabwe Jets
+      - Air Zimbabwe Jets (Harare)
+
+  - canonical: Kambuzuma United
+    slug: kambuzuma-united
+    aliases:
+
+  - canonical: Kiglon Bird
+    slug: kiglon
+    aliases:
+      - Kiglon
+
+  - canonical: Kwekwe Cables
+    slug: kwekwe-cables
+    aliases:
+
+  - canonical: Kwekwe United FC
+    slug: kwekwe-united
+    aliases:
+      - Kwekwe United
+
+  - canonical: Lancashire Steel
+    slug: lancashire-steel
+    aliases:
+      - Lancashire
+      - Lancashire Steel (Kwekwe)
+      - Lancashire Steel (Redcliffe)
+
+  - canonical: Lengthens
+    slug: lengthens
+    aliases:
+      - Lenghtens
+      - Lenghthens
+
+  - canonical: Manica Diamonds
+    slug: manica-diamonds
+    aliases:
+
+  - canonical: Masvingo United
+    slug: masvingo-united
+    aliases:
+      - Masvingo
+      - Masvingo Utd
+
+  - canonical: Metal Box
+    slug: metal-box
+    aliases:
+
+  - canonical: Mhangura
+    slug: mhangura
+    aliases:
+      - Mhangura FC (Mhangura)
+
+  - canonical: Monomotapa United
+    slug: monomotapa-united
+    aliases:
+      - Monomotapa
+      - Monomatapa United
+
+  - canonical: Motor Action
+    slug: motor-action
+    aliases:
+
+  - canonical: Mushowani Stars
+    slug: mushowani-stars
+    aliases:
+
+  - canonical: Mutare City Rovers
+    slug: mutare-city
+    aliases:
+      - Mutare City
+
+  - canonical: Mwana Africa
+    slug: mwana-africa
+    aliases:
+
+  - canonical: MWOS FC
+    slug: mwos
+    aliases:
+      - MWOS
+
+  - canonical: Ngezi Platinum
+    slug: ngezi-platinum
+    aliases:
+
+  - canonical: Nichrut FC
+    slug: nichrut
+    aliases:
+      - Nichrut
+
+  - canonical: Njube Sundowns
+    slug: njube-sundowns
+    aliases:
+      - Sundowns
+
+  - canonical: Old Foundarians
+    slug: old-foundarians
+    aliases:
+
+  - canonical: Quelaton
+    slug: quelaton
+    aliases:
+
+  - canonical: Railstars
+    slug: united-railstars
+    aliases:
+      - United Railstars (Gwanda)
+      - Railstars (Gwanda)
+
+  - canonical: Rio Tinto
+    slug: rio-tinto-zimbabwe
+    aliases:
+
+  - canonical: Risco
+    slug: risco
+    aliases:
+
+  - canonical: Rufaro Rovers
+    slug: rufaro-rovers
+    aliases:
+
+  - canonical: Salisbury City
+    slug: salisbury-city
+    aliases:
+
+  - canonical: Salisbury United
+    slug: salisbury-united
+    aliases:
+
+  - canonical: Scottland FC
+    slug: scottland
+    aliases:
+      - Scottland
+
+  - canonical: Shabanie Mine
+    slug: shabanie-mine
+    aliases:
+      - Shabanie
+
+  - canonical: Sheasham
+    slug: sheasham
+    aliases:
+
+  - canonical: Shooting Stars
+    slug: shooting-stars-zimbabwe
+    aliases:
+      - Shooting stars
+
+  - canonical: Simba Bhora
+    slug: simba-bhora
+    aliases:
+
+  - canonical: Sporting Lions
+    slug: sporting-lions-zimbabwe
+    aliases:
+
+  - canonical: St Pauls
+    slug: st-pauls-zimbabwe
+    aliases:
+
+  - canonical: Tanganda FC
+    slug: tanganda
+    aliases:
+      - Tanganda FC (Mutare)
+
+  - canonical: TelOne FC
+    slug: telone
+    aliases:
+      - TelOne
+
+  - canonical: Tenax
+    slug: tenax
+    aliases:
+
+  - canonical: Tongogara
+    slug: tongogara
+    aliases:
+      - Tongagara
+      - Tongogara (Kadoma)
+
+  - canonical: Triangle United FC
+    slug: triangle-united
+    aliases:
+      - Triangle
+      - Triangle United
+
+  - canonical: Triple B
+    slug: triple-b
+    aliases:
+
+  - canonical: Tsholotsho Pirates
+    slug: tsholotsho
+    aliases:
+      - Tsholotsho
+
+  - canonical: Underhill
+    slug: underhill
+    aliases:
+
+  - canonical: Whawha
+    slug: whawha
+    aliases:
+
+  - canonical: Yadah Stars
+    slug: yadah-stars
+    aliases:
+
+  - canonical: Zimbabwe Saints
+    slug: zimbabwe-saints
+    aliases:
+      - Zim Saints
+      - Saints
+      - Zimbabwe Saints (Bulawayo)
+
+  - canonical: Ziscosteel
+    slug: ziscosteel
+    aliases:
+      - Ziscosteel (Redcliffe)
+
+  - canonical: ZPC Kariba FC
+    slug: zpc-kariba
+    aliases:
+      - ZPC Kariba

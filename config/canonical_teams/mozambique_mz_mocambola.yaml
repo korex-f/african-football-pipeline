@@ -1,0 +1,507 @@
+# config/canonical_teams/mozambique_mz_mocambola.yaml
+# Canonical team names for the Mozambique Moçambola.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: 1º de Maio de Quelimane
+    slug: 1-de-maio-quelimane
+    aliases:
+      - 1º de Maio
+      - 1.º de Maio
+      - 1º de Maio (Quelimane)
+
+  - canonical: Académica de Maputo
+    slug: academica-maputo
+    aliases:
+      - Académica
+      - Académica Maputo
+
+  - canonical: AD Macuácua
+    slug: ad-macuacua
+    aliases:
+      - AD Macuácuá
+      - AD de Macuácua
+
+  - canonical: AD Pemba
+    slug: ad-pemba
+    aliases:
+      - Associação Desportiva Pemba
+      - Associação Desportiva de Pemba
+
+  - canonical: Andorinhas Lichinga
+    slug: andorinhas-lichinga
+    aliases:
+
+  # A club of 1975. It is not Atlético Muçulmano.
+  - canonical: Atlético
+    slug: atletico-mozambique
+    aliases:
+
+  # A different club from Liga Muçulmana. The two clubs played each other.
+  - canonical: Atlético Muçulmano
+    slug: atletico-muculmano
+    aliases:
+      - Atl. Muçulmano
+
+  - canonical: Baía de Pemba FC
+    slug: baia-de-pemba
+    aliases:
+      - Baía de Pemba
+      - Baía Pemba FC
+
+  - canonical: Beira-Mar
+    slug: beira-mar-mozambique
+    aliases:
+
+  - canonical: Benfica de Macúti
+    slug: benfica-macuti
+    aliases:
+      - Benfica Macúti
+      - Benf. Macúti
+
+  - canonical: Benfica de Maputo
+    slug: benfica-maputo
+    aliases:
+      - Benfica
+      - Benfica Maputo
+      - ex-Benfica Maputo
+      - Sport Maputo e Benfica
+      - ex-Sport Maputo e Benfica
+
+  - canonical: Benfica de Nampula
+    slug: benfica-nampula
+    aliases:
+      - Benfica Nampula
+      - Benfica (Nampula)
+      - Sport Nampula e Benfica
+
+  - canonical: Benfica de Quelimane
+    slug: benfica-quelimane
+    aliases:
+      - Benfica Quelimane
+      - Benf. Quelimane
+      - Sport Quelimane e Benfica
+
+  - canonical: Black Bulls
+    slug: black-bulls-maputo
+    aliases:
+      - Black Bulls (Maputo)
+
+  - canonical: Brera Tchumene FC
+    slug: brera-tchumene
+    aliases:
+      - Brera Tchumene
+
+  - canonical: Cecil de Luabo
+    slug: cecil-de-luabo
+    aliases:
+      - Cecil
+      - CESSEL de Luabo
+
+  - canonical: Chamanculo
+    slug: chamanculo
+    aliases:
+
+  - canonical: Chibuto FC
+    slug: chibuto
+    aliases:
+      - Clube Chibuto
+      - Clube de Chibuto
+      - Clube do Chibuto
+
+  - canonical: Chingale de Tete
+    slug: chingale-tete
+    aliases:
+      - Chingale
+      - Chingale Tete
+      - CD Chingale
+      - CD Chingale (Tete)
+      - Chingale (Tete)
+
+  - canonical: Clube de Gaza
+    slug: clube-de-gaza
+    aliases:
+      - Clube Gaza
+      - Clube Gaza (Xai-Xai)
+      - Clube de Gaza (Xai-Xai)
+
+  - canonical: Conseng
+    slug: conseng
+    aliases:
+
+  - canonical: Costa do Sol
+    slug: costa-do-sol
+    aliases:
+      - Costa do Sol Maputo
+      - Costa Sol
+      - CD Costa do Sol
+      - CD Costa do Sol (Maputo)
+      - Costa do Sol (Maputo)
+      - Clube de Desportos Costa do Sol (Maputo)
+
+  - canonical: Cultural da Beira
+    slug: cultural-beira
+    aliases:
+      - Cultural
+
+  - canonical: Desportivo da Beira
+    slug: desportivo-beira
+    aliases:
+      - Desp. Beira
+
+  - canonical: Desportivo da Matola
+    slug: desportivo-matola
+    aliases:
+      - Desportivo Matola
+
+  - canonical: Desportivo de Maputo
+    slug: desportivo-maputo
+    aliases:
+      - Desportivo
+      - Desp. Maputo
+      - Desportivo Maputo
+      - GD de Maputo
+      - Grupo Desportivo de Maputo
+      - Desportivo (Maputo)
+
+  - canonical: Desportivo de Nacala
+    slug: desportivo-nacala
+    aliases:
+      - Desp. Nacala
+      - Desportivo Nacala
+
+  - canonical: Desportivo de Niassa
+    slug: desportivo-niassa
+    aliases:
+      - Desportivo Niassa
+
+  - canonical: Desportivo de Tete
+    slug: desportivo-tete
+    aliases:
+      - Desp. Tete
+
+  - canonical: Desportivo de Xai-Xai
+    slug: desportivo-xai-xai
+    aliases:
+      - Desp. Shai
+
+  - canonical: ECMEP
+    slug: ecmep
+    aliases:
+      - ECMEP (Nampula)
+
+  # Vilankulo FC, ENH Vilankulo, and AD Vilanculo are one club.
+  - canonical: ENH Vilankulo
+    slug: enh-vilankulo
+    aliases:
+      - ENH FC
+      - ENH de Vilankulo
+      - ENH FC (Vilankulo)
+      - AD Vilanculo
+      - Vilankulo FC
+      - Vilankulo
+      - VilanKulo FC
+
+  - canonical: Estrela Vermelha de Lichinga
+    slug: estrela-vermelha-lichinga
+    aliases:
+      - EV Lichinga
+
+  - canonical: Estrela Vermelha de Maputo
+    slug: estrela-vermelha-maputo
+    aliases:
+      - Estrela Vermelha
+      - Estr. Vermelha
+      - Est. Vermelha
+      - EV Maputo
+      - Estrela Vermelha Maputo
+      - Estrela Vermelha (Maputo)
+      - Estrela Vermelha (Beira)
+      - Clube Estrela Vermelha de Maputo
+
+  - canonical: Estrela Vermelha de Pemba
+    slug: estrela-vermelha-pemba
+    aliases:
+      - EV Pemba
+
+  - canonical: Estrela Vermelha de Quelimane
+    slug: estrela-vermelha-quelimane
+    aliases:
+      - EV Quelimane
+
+  - canonical: FC Lichinga
+    slug: fc-lichinga
+    aliases:
+      - Lichinga
+      - FC de Lichinga
+
+  - canonical: Ferroviário da Beira
+    slug: ferroviario-beira
+    aliases:
+      - Ferr. Beira
+      - Fer. Beira
+      - Ferrov. Beira
+      - Ferroviário Beira
+      - Clube Ferroviário da Beira
+      - Ferroviário (Beira)
+
+  - canonical: Ferroviário de Gaza
+    slug: ferroviario-gaza
+    aliases:
+      - Ferr. Gaza
+
+  - canonical: Ferroviário de Lichinga
+    slug: ferroviario-lichinga
+    aliases:
+      - Ferroviário Lichinga
+
+  - canonical: Ferroviário de Machipanda
+    slug: ferroviario-machipanda
+    aliases:
+      - Ferr. Machipanda
+
+  - canonical: Ferroviário de Mahotas
+    slug: ferroviario-mahotas
+    aliases:
+      - Ferr. Mahotas
+
+  - canonical: Ferroviário de Maputo
+    slug: ferroviario-maputo
+    aliases:
+      - Ferroviário
+      - Ferr. Maputo
+      - Fer. Maputo
+      - Ferrov. Maputo
+      - Ferroviário Maputo
+      - Clube Ferroviário de Maputo
+      - Ferroviário (Maputo)
+
+  - canonical: Ferroviário de Moatize
+    slug: ferroviario-moatize
+    aliases:
+      - Ferr. Moatize
+
+  - canonical: Ferroviário de Nacala
+    slug: ferroviario-nacala
+    aliases:
+      - Ferr. Nacala
+      - Fer. Nacala
+      - Ferroviário Nacala
+      - Ferroviario Nacala
+
+  - canonical: Ferroviário de Nampula
+    slug: ferroviario-nampula
+    aliases:
+      - Ferr. Nampula
+      - Fer. Nampula
+      - Ferrov. Nampula
+      - Ferroviário Nampula
+      - Clube Ferroviário de Nampula
+      - Ferroviario Nampula
+      - Ferroviário (Nampula)
+
+  - canonical: Ferroviário de Pemba
+    slug: ferroviario-pemba
+    aliases:
+      - Ferr. Pemba
+      - Ferrov. Pemba
+      - Ferroviário Pemba
+      - Clube Ferroviário de Pemba
+      - Ferroviario Pemba
+
+  - canonical: Ferroviário de Quelimane
+    slug: ferroviario-quelimane
+    aliases:
+      - Ferr. Quelimane
+      - Fer. Quelimane
+      - Ferroviário Quelimane
+      - Ferroviário (Quelimane)
+
+  - canonical: Flamingos
+    slug: flamingos-mozambique
+    aliases:
+
+  - canonical: GD Incomáti
+    slug: incomati
+    aliases:
+      - Incomáti
+      - Incomati
+      - Incomáti Xinavane
+      - Incomáti (Xinavane)
+      - GD Incomáti (Xinavane)
+
+  - canonical: Ima
+    slug: ima-mozambique
+    aliases:
+
+  - canonical: Inguri de Angoche
+    slug: inguri-de-angoche
+    aliases:
+      - Inguri
+
+  - canonical: Liga Desportiva de Maputo
+    slug: liga-desportiva-maputo
+    aliases:
+      - Liga Desportiva
+      - Liga Desportiva Maputo
+      - Liga Desportiva (Maputo)
+
+  - canonical: Liga Muçulmana
+    slug: liga-muculmana
+    aliases:
+      - Liga Muçulmana (Maputo)
+
+  - canonical: Mahafil
+    slug: mahafil
+    aliases:
+
+  - canonical: Maragra
+    slug: maragra
+    aliases:
+
+  - canonical: Matchedje de Maputo
+    slug: matchedje-maputo
+    aliases:
+      - Matchedje
+      - Matchedje Maputo
+      - Matchedje (Maputo)
+      - CD Matchedje (Maputo)
+      - CD Matchedje de Maputo
+      - Clube de Desportos Matchedje (Maputo)
+
+  - canonical: Matchedje de Mocuba
+    slug: matchedje-mocuba
+    aliases:
+      - Matchedje Mocuba
+      - Matchedje (Mocuba)
+
+  - canonical: Maxaquene
+    slug: maxaquene
+    aliases:
+      - Maxaquene Maputo
+      - CD Maxaquene
+      - CD Maxaquene (Maputo)
+      - CD da Maxaquene (Maputo)
+      - Maxaquene (Maputo)
+      - Clube de Desportos da Maxaquene (Maputo)
+
+  - canonical: Migração
+    slug: migracao
+    aliases:
+      - Migração Beira
+      - Migração (Namacha)
+      - Migração da Beira
+
+  - canonical: Muahivire
+    slug: muahivire-nampula
+    aliases:
+      - Muhaivire
+      - Muahivire Nampula
+      - Muhaivire de Nampula
+
+  - canonical: Namutequeliua
+    slug: namutequeliua
+    aliases:
+      - Namutequeliua de Nampula
+      - Namatuqueliua Nampula
+
+  - canonical: Nova Aliança
+    slug: nova-alianca-maxixe
+    aliases:
+      - Nova Aliança (Maxixe)
+      - Nova Aliança Maxixe
+
+  - canonical: Palmeiras
+    slug: palmeiras-quelimane
+    aliases:
+      - Palmeiras de Quelimane
+
+  # Palmeiras Beira and Palmeiras de Quelimane are separate clubs.
+  - canonical: Palmeiras Beira
+    slug: palmeiras-beira
+    aliases:
+
+  - canonical: Rodoviário
+    slug: rodoviario-mozambique
+    aliases:
+
+  - canonical: Sporting da Beira
+    slug: sporting-beira
+    aliases:
+      - Sporting
+      - Sporting Beira
+      - ex-Sporting Beira
+      - Sporting Clube da Beira
+      - ex-Sporting Clube da Beira
+
+  - canonical: Sporting de Nampula
+    slug: sporting-nampula
+    aliases:
+      - Sporting Nampula
+      - Sp. Nampula
+      - Sporting Clube de Nampula
+
+  - canonical: Sporting Tete
+    slug: sporting-tete
+    aliases:
+
+  - canonical: Texlom
+    slug: texlom
+    aliases:
+
+  - canonical: Textáfrica do Chimoio
+    slug: textafrica
+    aliases:
+      - Textáfrica
+      - Textáfrica Chimoio
+      - Textáfrica de Chimoio
+      - GDR Textáfrica
+      - GDR Textáfrica (Chimoio)
+      - Textáfrica (Chimoio)
+
+  - canonical: Têxtil do Púnguè
+    slug: textil-do-pungue
+    aliases:
+      - Têxtil
+      - Têxtil Púnguè
+      - Têxtil Pungué
+      - Têxtil (Pungué)
+      - Têxtil (Púnguè)
+      - GDC Têxtil Púnguè
+      - GDC Têxtil Púnguè (Beira)
+      - GDC Têxtil do Púnguè (Beira)
+      - GD da Companhia Têxtil do Púnguè (Beira)
+      - Grupo Desportivo da Companhia Têxtil do Púnguè (Beira)
+
+  # HCB Songo (1982), UD Songo (later).
+  # Source: Wikipedia, UD Songo.
+  - canonical: UD Songo
+    slug: ud-songo
+    aliases:
+      - HCB
+      - HCB Songo
+      - HCB de Songo
+      - Desport. HCB Songo
+      - Desportivo HCB (Songo)
+      - GD HCB de Songo
+      - União de Songo
+      - União Desportiva Songo
+
+  - canonical: UP Lichinga
+    slug: up-lichinga
+    aliases:
+      - UP de Lichinga
+
+  - canonical: UP Manica
+    slug: up-manica
+    aliases:
+
+  - canonical: Wane Pone
+    slug: wane-pone
+    aliases:
+      - Wane Pone (Inhassoro)
+
+  - canonical: "Águia d'Ouro"
+    slug: aguia-d-ouro-maputo
+    aliases:
+      - "Águia d'Ouro de Maputo"

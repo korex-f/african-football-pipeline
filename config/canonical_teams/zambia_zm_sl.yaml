@@ -1,0 +1,390 @@
+# config/canonical_teams/zambia_zm_sl.yaml
+# Canonical team names for the Zambia Super League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Afrisports FC
+    slug: afrisports-kitwe
+    aliases:
+      - Afrisports
+      - Afrisports FC (Kitwe)
+
+  - canonical: Atletico Lusaka
+    slug: atletico-lusaka
+    aliases:
+
+  - canonical: Bancroft North End
+    slug: bancroft-north-end
+    aliases:
+
+  - canonical: Buildcon
+    slug: buildcon-ndola
+    aliases:
+      - Buildcon (Ndola)
+
+  - canonical: Butondo Western Tigers
+    slug: butondo-western-tigers
+    aliases:
+
+  # Chambishi Blackburn became Chambishi in 1985.
+  - canonical: Chambishi
+    slug: chambishi
+    aliases:
+      - Chambishi FC
+      - Chambishi Blackburn
+
+  - canonical: Chilanga Heroes
+    slug: chilanga-heroes
+    aliases:
+
+  - canonical: Chirundu United
+    slug: chirundu-united
+    aliases:
+
+  # Choma Eagles (1997), Green Eagles (later).
+  # Source: Wikipedia, Green Eagles F.C.
+  - canonical: Choma Eagles
+    slug: green-eagles-choma
+    aliases:
+      - Choma Eagles (Choma)
+      - Green Eagles
+      - Green Eagles (Choma)
+      - Green Eagles (Kabwe)
+
+  - canonical: Circuit City
+    slug: circuit-city-lusaka
+    aliases:
+      - Circuit City (Lusaka)
+
+  # A different club from Lusaka City Council. The two clubs played each other in 2002.
+  - canonical: City of Lusaka
+    slug: city-of-lusaka
+    aliases:
+      - City of L
+
+  - canonical: City Snipers
+    slug: city-snipers
+    aliases:
+      - Snipers
+
+  - canonical: FC Leopards
+    slug: fc-leopards-kabwe
+    aliases:
+      - Leopards
+      - FC Leopards (Kabwe)
+
+  - canonical: Forest Rangers
+    slug: forest-rangers-ndola
+    aliases:
+      - Forest Rangers (Ndola)
+
+  - canonical: Green Buffaloes
+    slug: green-buffaloes-lusaka
+    aliases:
+      - Buffaloes
+      - Green Buffaloes (Lusaka)
+
+  - canonical: Indeni
+    slug: indeni-ndola
+    aliases:
+      - Indeni (Ndola)
+      - "Indeni [Ndola]"
+
+  # A different club from Kabwe Warriors. The two clubs played each other in 1968.
+  - canonical: Kabwe United
+    slug: kabwe-united
+    aliases:
+
+  # Broken Hill was renamed Kabwe; Broken Hill Warriors and Kabwe Warriors are one club.
+  - canonical: Kabwe Warriors
+    slug: kabwe-warriors
+    aliases:
+      - Kabwe
+      - Kabwe W.
+      - Kabwe warriors
+      - Broken Hill Warriors
+
+  - canonical: Kabwe Youth Soccer Academy
+    slug: kabwe-youth-academy
+    aliases:
+      - Kabwe Youth Academy
+
+  - canonical: Kafue Celtic
+    slug: kafue-celtic
+    aliases:
+
+  - canonical: Kalewa
+    slug: kalewa-ndola
+    aliases:
+      - Kalewa (Ndola)
+
+  # Kalulushi Modern Stars, Chibuluma Modern Stars (2001). The club is not Chibuluma Mines.
+  - canonical: Kalulushi Modern Stars
+    slug: kalulushi-modern-stars
+    aliases:
+      - Kalulushi
+      - Kalulushi M. Stars
+      - Kalulushi Modern St.
+      - Chibuluma
+      - Chibuluma Modern St.
+      - Chibuluma Modern Stars
+      - Chibuluma Modern Stars (Kalulushi)
+
+  - canonical: Kansanshi Dynamos
+    slug: kansanshi-dynamos
+    aliases:
+
+  # A different club from Nkana. The two clubs played each other.
+  - canonical: Kitwe United
+    slug: kitwe-united
+    aliases:
+
+  - canonical: Konkola Blades
+    slug: konkola-blades
+    aliases:
+      - Konjola Blades
+      - Konkola
+      - Konkola Blades (Chililabombwe)
+
+  # A different club from Konkola Blades. The two clubs played each other.
+  - canonical: Konkola Mine Police
+    slug: konkola-mine-police
+    aliases:
+      - Konkola Mine Police (Chililabombwe)
+
+  - canonical: Lifebuoy Strikers
+    slug: lifebuoy-strikers
+    aliases:
+
+  - canonical: Lime Hotspurs
+    slug: lime-hotspurs-ndola
+    aliases:
+      - Lime Hotspurs (Ndola)
+
+  - canonical: Lumwana Radiants
+    slug: lumwana-radiants
+    aliases:
+
+  - canonical: Lusaka Celtic
+    slug: lusaka-celtic
+    aliases:
+
+  - canonical: Lusaka City Council
+    slug: lusaka-city-council
+    aliases:
+      - Lusaka CC
+
+  - canonical: Lusaka Dynamos
+    slug: lusaka-dynamos
+    aliases:
+      - Lukaka Dynamos
+
+  - canonical: Lusaka Queens Park
+    slug: lusaka-queens-park
+    aliases:
+
+  - canonical: Lusaka Tigers
+    slug: lusaka-tigers
+    aliases:
+
+  - canonical: Makeni All Stars
+    slug: makeni-all-stars
+    aliases:
+
+  - canonical: Mines United
+    slug: mines-united-kabwe
+    aliases:
+      - Mines United (Kabwe)
+
+  # A different club from Mufulira Wanderers. The two clubs played each other.
+  - canonical: Mufulira Blackpool
+    slug: mufulira-blackpool
+    aliases:
+
+  - canonical: Mufulira United
+    slug: mufulira-united
+    aliases:
+
+  - canonical: Mufulira Wanderers
+    slug: mufulira-wanderers
+    aliases:
+      - Mufulira
+      - Mufulira W.
+
+  - canonical: Mutondo Stars
+    slug: mutondo-stars
+    aliases:
+
+  - canonical: MUZA
+    slug: muza-mazabuka
+    aliases:
+      - FC MUZA (Mazabuka)
+
+  - canonical: Nakambala Leopards
+    slug: nakambala-leopards
+    aliases:
+      - Nakambala Leopards (Mazabuka)
+
+  - canonical: NAPSA Stars
+    slug: napsa-stars
+    aliases:
+      - NAPSA Stars (Lusaka)
+
+  - canonical: National Assembly
+    slug: national-assembly
+    aliases:
+      - National Assembly FC
+      - National Assembly (Lusaka)
+      - National Assembly FC (Lusaka)
+
+  # Nchanga Sports and Nchanga Rangers were separate 1962 league clubs.
+  - canonical: Nchanga Rangers
+    slug: nchanga-rangers
+    aliases:
+      - Nchanga
+      - Nchanga R.
+      - Nchanga Ranchers
+      - Nchanga Ranches
+      - Nchanga Rangers (Chingola)
+
+  # Nchanga Sports and Nchanga Rangers were separate 1962 league clubs.
+  - canonical: Nchanga Sports
+    slug: nchanga-sports
+    aliases:
+
+  # Ndola FC and Ndola United were separate 1962 league clubs.
+  - canonical: Ndola FC
+    slug: ndola-fc
+    aliases:
+
+  # Ndola FC and Ndola United were separate 1962 league clubs.
+  - canonical: Ndola United
+    slug: ndola-united
+    aliases:
+      - Ndola
+
+  - canonical: Ndola Wanderers
+    slug: ndola-wanderers
+    aliases:
+      - Nadola Wanderers
+
+  - canonical: New Monze Swallows
+    slug: new-monze-swallows
+    aliases:
+      - New Monze Swallows (Monze)
+
+  # Rhokana United, Nkana Red Devils, Nkana.
+  # Source: Wikipedia, Nkana F.C.
+  - canonical: Nkana
+    slug: nkana
+    aliases:
+      - Nkana FC
+      - Nkana (Kitwe)
+      - Nkana FC (Kitwe)
+      - Nkana Red Devils
+      - Rokana
+      - Rokana United
+      - Rhokana United
+
+  - canonical: Nkwazi
+    slug: nkwazi
+    aliases:
+      - Nkwazi FC
+      - Nkhwazi
+      - Nkwiza
+      - Nkwazi (Lusaka)
+      - Nkwiza (Kitwe)
+
+  - canonical: Power Dynamos
+    slug: power-dynamos
+    aliases:
+      - Power
+      - Poer Dynamos
+      - Power Dyn
+      - Power Dynamos (Kitwe)
+
+  - canonical: Prison Leopards
+    slug: prison-leopards-kabwe
+    aliases:
+      - Prisons Leopards
+      - Prison Leopards (Kabwe)
+
+  - canonical: Profund Warriors
+    slug: profund-warriors
+    aliases:
+      - Profund W.
+      - Profund Warriors (Lusaka)
+
+  - canonical: Railway Express
+    slug: railway-express-ndola
+    aliases:
+      - Rail Express
+      - Railway Express (Ndola)
+
+  - canonical: Real Nakonde
+    slug: real-nakonde
+    aliases:
+
+  - canonical: Red Arrows
+    slug: red-arrows-lusaka
+    aliases:
+      - Red Arrows (Lusaka)
+
+  - canonical: Roan United
+    slug: roan-united
+    aliases:
+      - Roan
+      - Roan U.
+      - Roan Utd
+      - Roan United (Chililabombwe)
+      - Roan United (Luanshya)
+
+  - canonical: Strike Rovers
+    slug: strike-rovers-zambia
+    aliases:
+
+  - canonical: Trident
+    slug: trident-kalumbila
+    aliases:
+      - Trident (Kalumbila)
+
+  - canonical: Young Arrows
+    slug: young-arrows-lusaka
+    aliases:
+      - Young Arrows (Lusaka)
+
+  - canonical: Young Green Eagles
+    slug: young-green-eagles
+    aliases:
+      - Young Green Eagles (Kafue)
+
+  - canonical: Zambia Army
+    slug: zambia-army
+    aliases:
+
+  - canonical: Zambia Police
+    slug: zambia-police
+    aliases:
+
+  # A different club from Zanaco. The two clubs played each other.
+  - canonical: Zamsure
+    slug: zamsure
+    aliases:
+      - Zamsure (Lusaka)
+
+  - canonical: Zamtel FC
+    slug: zamtel
+    aliases:
+      - Zamtel
+      - Zamtel FC (Ndola)
+
+  - canonical: Zanaco
+    slug: zanaco
+    aliases:
+      - Zanaco (Lusaka)
+
+  - canonical: ZESCO United
+    slug: zesco-united
+    aliases:
+      - Zesco United
+      - ZESCO United (Ndola)
