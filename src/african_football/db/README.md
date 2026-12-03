@@ -263,3 +263,19 @@ INSERT INTO source_tables (...) VALUES (...);   -- one for each row
 **Why:** The first live run of RSSSF found a database without migration 002. The error (`relation "source_tables" does not exist`) came in each season, after three attempts with waits. A check before the work gives one message with the command that corrects it.
 
 **How:** The check does not change the database: it does not make `schema_migrations` (`migrate()` does). `to_regclass('schema_migrations')` gives NULL for a table that does not exist, without an error. Then the check compares the versions in the table with the files in `migrations/`.
+
+## 17. One rule in one place: a generated column
+
+**What:** `team_aliases.alias_key` and `source_matches.home_team_key` / `away_team_key` are generated columns (migration 003). The database makes them from the text: lower case, no spaces at the ends, one space between words ([decision 31](../../../docs/decisions/0031-canonical-teams-in-the-database.md)).
+
+**Why:** A name gets its team when its key is the same as the key of an alias. If Python made one key and SQL the other, two rules could disagree on some letters (`İ`, `ß`), and a match could fail without an error. With a generated column, there is one rule, and no code can write a key that does not agree with it.
+
+**How:** `GENERATED ALWAYS AS (lower(regexp_replace(btrim(alias), '\s+', ' ', 'g'))) STORED`. The loader and `sync_teams()` never write a key. They only compare keys: `a.alias_key = sm.home_team_key`.
+
+## 18. INSERT ... ON CONFLICT ... RETURNING to find a contradiction
+
+**What:** `sync_teams()` writes each alias with `ON CONFLICT (league_code, alias_key) DO UPDATE ... RETURNING team_id`.
+
+**Why:** A file can give one name to two teams of a league (`Enyimba` and ` enyimba ` for two slugs). The unique key stops the second row, but an error with no name of the teams does not help a person. `DO NOTHING` is not correct either: it gives no row back, and the contradiction is lost.
+
+**How:** `DO UPDATE` with a change that does nothing gives back the row that is already there. If its `team_id` is not the team of the new alias, the function raises `TeamsError` with the two teams. The whole sync is one transaction, thus the database does not change. The same form finds a slug with two canonical names.

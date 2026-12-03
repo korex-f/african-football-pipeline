@@ -262,6 +262,18 @@ The `TeamNormalizer` resolves raw scraped names to canonical forms using a two-s
 
 Canonical team files are YAML with explicit aliases, curated per league as the pipeline discovers new name variations.
 
+The database uses the same files, with exact aliases only ([decision 31](docs/decisions/0031-canonical-teams-in-the-database.md)). Each match gets the ids of its teams, and the coverage counts teams by their id. A name without an alias keeps no team. To see the names of a league that need an alias:
+
+```bash
+uv run --env-file .env python -m african_football.db.teams review npfl
+```
+
+After a change to a file, write it to the database (a run also does this for its league):
+
+```bash
+uv run --env-file .env python -m african_football.db.teams sync
+```
+
 ### Awarded Matches
 
 The scraper finds walkover matches and marks them with `awarded: true`. It does not get halftime scores for these matches. The TXT export shows these matches as `3-0 (awarded)`. If the source shows no score, the TXT export shows `awarded`. This is usual for walkovers in cups.
