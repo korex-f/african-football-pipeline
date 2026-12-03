@@ -1,0 +1,562 @@
+# config/canonical_teams/congo_cg_l1.yaml
+# Canonical team names for the Congo Ligue 1.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+
+  - canonical: Abeilles
+    slug: abeilles-congo
+    aliases: []
+
+  - canonical: AC Léopards de Dolisie
+    slug: ac-leopards-dolisie
+    aliases:
+      - AC Léopard
+      - AC Léopard de Dolisie
+      - AC Léopards
+      - AS Léopard de Dolisie
+      - AC Léopards de Dolisie
+
+  - canonical: Académie de Diata
+    slug: academie-diata
+    aliases:
+      - FC Diata
+
+  - canonical: ACJM de Pointe Noire
+    slug: acjm-pointe-noire
+    aliases:
+      - ACJM
+
+  - canonical: ACM
+    slug: acm
+    aliases: []
+
+  - canonical: Aigles Sport de Brazzaville
+    slug: aigles-sport
+    aliases:
+      - Aigles Sport
+
+  - canonical: Ajax de Ouenzé
+    slug: ajax-ouenze
+    aliases:
+      - Ajax
+
+  - canonical: AJS Centrale
+    slug: ajs-centrale
+    aliases: []
+
+  - canonical: Ami Sport de N'Kayi
+    slug: ami-sport-n-kayi
+    aliases: []
+
+  - canonical: AS Cheminots
+    slug: as-cheminots
+    aliases:
+      - AS Cheminot
+      - Cheminot
+      - AS Cheminot de Pointe-Noire
+
+  - canonical: AS Gendarmerie de Brazzaville
+    slug: as-gendarmerie
+    aliases:
+      - AS Gendarmerie
+
+  - canonical: AS Jeunesse Unie de Kintélé
+    slug: as-jeunesse-unie-kintele
+    aliases:
+      - AS JUK
+
+  - canonical: AS Kimbonguéla de Kinkala
+    slug: as-kimbonguela-kinkala
+    aliases:
+      - AS Kimbonguéla
+
+  - canonical: AS Lynx
+    slug: as-lynx
+    aliases: []
+
+  - canonical: AS Mbako de Brazzaville
+    slug: as-mbako
+    aliases:
+      - AS Mbako
+
+  - canonical: AS Nabemba de la Sangha
+    slug: as-nabemba-sangha
+    aliases:
+      - AS Nabemba
+
+  - canonical: AS Otohô d'Oyo
+    slug: as-otoho-d-oyo
+    aliases:
+      - AS Otohô
+
+  - canonical: AS Penarol
+    slug: as-penarol
+    aliases: []
+
+  - canonical: AS Police de Brazzaville
+    slug: as-police-brazzaville
+    aliases:
+      - AS Police (Brazzaville)
+      - AS Police
+      - Police
+
+  - canonical: AS Ponténégrine
+    slug: as-pontenegrine
+    aliases:
+      - AS Ponténegrine (ASP)
+      - ASP
+      - ASP de Pointe-Noire
+
+  - canonical: AS Vegas (Brazzaville)
+    slug: as-vegas
+    aliases:
+      - AS Vegas
+
+  - canonical: ASL de Lekana
+    slug: asl-lekana
+    aliases: []
+
+  - canonical: Avenir FC
+    slug: avenir
+    aliases: []
+
+  - canonical: Bana Nouvelle Génération
+    slug: bana-nouvelle-generation
+    aliases: []
+
+  - canonical: Baïgon rouge
+    slug: baigon-rouge
+    aliases: []
+
+  - canonical: Bira Foot
+    slug: bira-foot
+    aliases: []
+
+  - canonical: CARA de Brazzaville
+    slug: cara
+    aliases:
+      - CARA
+
+  - canonical: CARA de Djambala
+    slug: cara-djambala
+    aliases: []
+
+  - canonical: Carpillon de Sibiti
+    slug: carpillon-sibiti
+    aliases:
+      - Carpillon
+      - Carpillon (Lékoumou)
+      - Carpillon de Sibiti
+
+  - canonical: CFFGMT
+    slug: cffgmt
+    aliases: []
+
+  - canonical: Club 57 de Brazzaville
+    slug: club-57
+    aliases:
+      - Club 57
+
+  - canonical: Club des Jeunes
+    slug: des-jeunes
+    aliases: []
+
+  - canonical: CS Asico de Dolisie
+    slug: cs-asico-dolisie
+    aliases: []
+
+  - canonical: Diables Noirs de Brazzaville
+    slug: diables-noirs
+    aliases:
+      - Diables Noirs
+      - Diables
+
+  # Owner decision: "Diables-Noires Espérance du Pool" (2001) is a source error (RSSSF lost the hyphen
+  # between Diables-Noirs and Espérance du Pool). It has no team on purpose.
+  - canonical: Elecsport de Nkayi
+    slug: elecsport-nkayi
+    aliases:
+      - Elec Sport de Nkayi
+      - Elecsport
+
+  - canonical: Engouali
+    slug: engouali
+    aliases: []
+
+  - canonical: Epéna d'Impfondo
+    slug: epena-d-impfondo
+    aliases:
+      - Epéna
+
+  - canonical: Equipe de Mouyondzi
+    slug: equipe-mouyondzi
+    aliases: []
+
+  - canonical: Espoir
+    slug: espoir-congo
+    aliases: []
+
+  - canonical: FC Bilombé de Pointe-Noire
+    slug: bilombe
+    aliases:
+      - FC Bilombé
+
+  - canonical: FC Comus
+    slug: comus
+    aliases: []
+
+  - canonical: FC Cuvette
+    slug: cuvette
+    aliases: []
+
+  - canonical: FC Erosion
+    slug: erosion
+    aliases: []
+
+  - canonical: FC Flamengo
+    slug: flamengo
+    aliases: []
+
+  - canonical: FC Kondzo
+    slug: kondzo
+    aliases:
+      - AS Kondzo
+      - AS Kondzo de Brazzaville
+
+  - canonical: FC Libota
+    slug: fc-libota
+    aliases: []
+
+  - canonical: FC Nathaly's
+    slug: nathaly-s
+    aliases: []
+
+  - canonical: FC Nzété
+    slug: nzete
+    aliases: []
+
+  - canonical: FC Racine
+    slug: racine
+    aliases: []
+
+  - canonical: Golgotha
+    slug: golgotha
+    aliases: []
+
+  - canonical: Inter Club d'Owando
+    slug: inter-d-owando
+    aliases: []
+
+  - canonical: Inter Club de Brazzaville
+    slug: interclub-brazzaville
+    aliases:
+      - Interclub
+      - Inter Club B
+      - Inter Club
+      - Inter
+      - Interclub de Brazzaville
+
+  - canonical: Inter Club de Dolisie
+    slug: inter-dolisie
+    aliases:
+      - Inter Dolisie
+      - Inter Club D
+      - Interclub de Dolisie
+
+  - canonical: Inter Club de Gamboma
+    slug: inter-club-gamboma
+    aliases: []
+
+  - canonical: Inter Club de Kinkala
+    slug: inter-club-kinkala
+    aliases:
+      - Inter de Kinkala
+
+  - canonical: Inter Club de Kinkala
+    slug: inter-club-kinkala
+    aliases:
+      - Inter de Kinkala
+
+  - canonical: Inter Club de Nkayi
+    slug: inter-nkayi
+    aliases:
+      - Inter Club N
+      - Interclub de N'kayi
+      - Inter Nkayi
+
+  - canonical: Inter Club de Pointe Noire
+    slug: inter-pointe-noire
+    aliases: []
+
+  - canonical: Interclub Espoirs
+    slug: interclub-espoirs
+    aliases: []
+
+  - canonical: Ismaël de Nkayi
+    slug: ismael-nkayi
+    aliases: []
+
+  - canonical: Jeunes Fauves de Dolisie
+    slug: jeunes-fauves-dolisie
+    aliases:
+      - Jeunes Fauves
+
+  - canonical: Jeunesse Sportive de Ouenzé
+    slug: jeunesse-sportive-ouenze
+    aliases: []
+
+  - canonical: Jeunesse Sportive de Talangaï
+    slug: jeunesse-sportive-talangai
+    aliases: []
+
+  - canonical: Jeunesse Sportive les Bougainvillées (JSB)
+    slug: jeunesse-sportive-bougainvillees
+    aliases:
+      - Bougainvillée
+      - JS Bougainvillées
+      - Jeunesse Sportive les Bougainvillées
+
+  - canonical: JS Ollombo
+    slug: js-ollombo
+    aliases: []
+
+  - canonical: JS Poto-Poto
+    slug: js-poto-poto
+    aliases:
+      - JS Poto Poto
+
+  - canonical: JS Talangaï
+    slug: js-talangai
+    aliases:
+      - JS de Talangaï
+
+  - canonical: JSB de Pointe-Noire
+    slug: jsb
+    aliases:
+      - JSB
+
+  - canonical: JSP
+    slug: jsp
+    aliases: []
+
+  - canonical: JST
+    slug: jst
+    aliases: []
+
+  - canonical: Kotoko
+    slug: kotoko
+    aliases:
+      - Kotoko Mfoa
+
+  - canonical: Kouilou Football Académie
+    slug: kouilou-academie
+    aliases: []
+
+  - canonical: La Mancha de Pointe-Noire
+    slug: la-mancha
+    aliases:
+      - La Mancha
+      - Mancha
+      - CS La Mancha
+      - CF La Mancha
+
+  - canonical: Le CFA
+    slug: cfa
+    aliases: []
+
+  - canonical: Lion de Talas
+    slug: lion-talas
+    aliases: []
+
+  - canonical: Loto Sport
+    slug: loto-sport
+    aliases: []
+
+  - canonical: Manchester (Pointe-Noire)
+    slug: manchester-pointe-noire
+    aliases:
+      - Manchester
+
+  - canonical: Mont Dole
+    slug: mont-dole
+    aliases: []
+
+  - canonical: Munisport Atlantic
+    slug: munisport-atlantic
+    aliases:
+      - Munisport
+
+  - canonical: Ngando
+    slug: ngando
+    aliases: []
+
+  - canonical: Nico-Nicoyé de Pointe-Noire
+    slug: nico-nicoye
+    aliases:
+      - Nico Nicoye de Pte-Noire
+      - Nico-Nicoye (Pointe-Noire)
+      - Nico-Nicoyé
+
+  - canonical: Olympic
+    slug: olympic
+    aliases: []
+
+  - canonical: Patronage d'Owando
+    slug: patronage-d-owando
+    aliases: []
+
+  - canonical: Patronage Sainte-Anne
+    slug: patronage-sainte-anne
+    aliases:
+      - Patronage
+      - Patronage S.-Anne
+      - Patronage Sainte Anne
+
+  - canonical: Pigeon Vert de Pointe-Noire
+    slug: pigeon-vert
+    aliases:
+      - Pigeon Vert (Pointe-Noire)
+      - Pigeon Vert
+
+  - canonical: Racing Club de Brazzaville
+    slug: racing-brazzaville
+    aliases: []
+
+  - canonical: Racing Club Oualembo
+    slug: racing-oualembo
+    aliases: []
+
+  - canonical: RCST de Dolisie
+    slug: rcst-dolisie
+    aliases:
+      - RCST
+
+  - canonical: Régie Financière de Sibiti
+    slug: regie-financiere-sibiti
+    aliases:
+      - Régie financière
+
+  - canonical: Saint Michel de Ouénzé
+    slug: saint-michel-ouenze
+    aliases:
+      - Saint-Michel de Ouenzé
+      - St Michel de Ouenzé
+      - Saint Michel de Ouenzé
+
+  - canonical: Saint-Michel de Madingou
+    slug: saint-michel-madingou
+    aliases: []
+
+  - canonical: Sangha Sport
+    slug: sangha-sport
+    aliases: []
+
+  - canonical: SMO
+    slug: smo
+    aliases: []
+
+  - canonical: Socobois de Dolisie
+    slug: socobois-dolisie
+    aliases:
+      - Socobois
+      - Socobois (Dolisie)
+
+  - canonical: Sonad'eau de Dolisie
+    slug: sonad-eau-dolisie
+    aliases: []
+
+  - canonical: Sporting Maya
+    slug: maya
+    aliases: []
+
+  # Owner decision: Jambon, FC Jambon and Tongo FC Jambon are one club.
+  - canonical: Tongo FC Jambon
+    slug: tongo-jambon
+    aliases:
+      - Tongo FC
+      - FC Jambon
+      - Jambon
+
+  - canonical: Tourbillon
+    slug: tourbillon
+    aliases: []
+
+  - canonical: TP Mystère
+    slug: tp-mystere
+    aliases:
+      - TPM
+      - Tout Puissant Mystère
+
+  - canonical: TP Zala
+    slug: tp-zala
+    aliases: []
+
+  - canonical: Tsakapélé
+    slug: tsakapele-congo
+    aliases: []
+
+  - canonical: Union Sport Mbingui
+    slug: union-sport-mbingui
+    aliases:
+      - US Mbingui
+      - Union Sport
+      - Union
+
+  - canonical: Univers
+    slug: univers
+    aliases: []
+
+  - canonical: US Bantou de Dolisie
+    slug: us-bantou
+    aliases:
+      - US Bantou
+
+  - canonical: US Saint-Pierre de Pointe-Noire
+    slug: us-saint-pierre
+    aliases:
+      - US Saint Pierre
+      - US Saint-Pierre
+
+  - canonical: USK d'Ewo
+    slug: usk-d-ewo
+    aliases: []
+
+  - canonical: USM de Madingou
+    slug: usm-madingou
+    aliases: []
+
+  - canonical: V.Club Mokanda
+    slug: v-club-mokanda
+    aliases:
+      - V. Club Mokanda
+      - V.Club
+      - V. Club
+
+  - canonical: Vasariah
+    slug: vasariah
+    aliases: []
+
+  - canonical: VTC
+    slug: vtc
+    aliases: []
+
+  - canonical: Étoile d'Impfondo
+    slug: etoile-impfondo
+    aliases:
+      - Etoile d'Impfondo
+
+  - canonical: Étoile d'Owando
+    slug: etoile-owando
+    aliases:
+      - Etoile d'Owando
+
+  - canonical: Étoile du Congo
+    slug: etoile-congo-brazzaville
+    aliases:
+      - Etoile du Congo
+      - Etoile du Congo de Brazzaville
+      - FC Etoile du Congo
+      - Étoile du Congo de Brazzaville
+      - Etoile
+      - Etoile du Congo (Brazzaville)

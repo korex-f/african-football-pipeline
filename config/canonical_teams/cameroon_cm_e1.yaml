@@ -1,0 +1,498 @@
+# config/canonical_teams/cameroon_cm_e1.yaml
+# Canonical team names for the Cameroon Elite One.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+
+  - canonical: Aigle Nkongsamba
+    slug: aigle-nkongsamba
+    aliases: []
+
+  - canonical: Aigle Royal de la Menoua
+    slug: aigle-royal-menoua
+    aliases:
+      - Aigle
+      - Aigle de la Menoua
+      - Aigle R. Menoua
+      - Aigle Royal
+      - Aigle Royal de la Menoua (Dschang)
+      - Aigle Royal Menoua
+      - Aigle Dschang
+      - AS Aigle Royal de la Menoua
+
+  - canonical: Aigle Royal du Moungo
+    slug: aigle-royal-moungo
+    aliases:
+      - Aigle R. Moungo
+      - Aigle Royal (Moungo)
+
+  - canonical: APEJES Football Academy (Mfou)
+    slug: apejes-academy
+    aliases:
+      - APEJES
+      - APEJES Football Academy
+
+  - canonical: AS Cetef de Bonabéri (Douala)
+    slug: as-cetef-bonaberi
+    aliases:
+      - AS Cetef
+
+  - canonical: AS Fortuna (Mfou)
+    slug: as-fortuna
+    aliases:
+      - Fortuna
+
+  - canonical: AS Matelots (Douala)
+    slug: as-matelots
+    aliases:
+      - Matelots
+
+  - canonical: ASMY
+    slug: asmy
+    aliases:
+      - Asmy 1er
+
+  - canonical: Avion du Nkam FC (Douala)
+    slug: avion-nkam
+    aliases:
+      - Avion
+
+  - canonical: Bamboutos FC de Mbouda
+    slug: bamboutos
+    aliases:
+      - Bamboutos de Mbouda
+      - Bamboutos FC (Mbouda)
+      - Bamboutos
+      - Bamboutos (Mbouda)
+
+  - canonical: Bamilékés
+    slug: bamilekes-cameroon
+    aliases: []
+
+  - canonical: Botafogo de Buéa
+    slug: botafogo-buea
+    aliases: []
+
+  - canonical: Botafogo FC (Douala)
+    slug: botafogo
+    aliases:
+      - Botafogo
+
+  - canonical: Camark Bamenda
+    slug: camark-bamenda
+    aliases: []
+
+  - canonical: Canon Sportif de Yaoundé
+    slug: canon-sportif-yaounde
+    aliases:
+      - Canon Yaounde
+      - Canon (Yaoundé)
+      - Canon de Yaoundé
+      - Canon Yaoundé
+      - Canon Sportif (Yaoundé)
+      - Canon
+      - Canon Sportif
+
+  - canonical: Caïman de Douala
+    slug: caiman-douala
+    aliases:
+      - Caïman Douala
+      - Caïman
+      - Caiman
+
+  - canonical: Cintra de Yaoundé
+    slug: cintra
+    aliases:
+      - Cintra Yaoundé
+      - Cintra (Yaoundé)
+      - Cintra
+
+  - canonical: Colombe Sportive du Dja et Lobo
+    slug: colombe-sportive-dja-et-lobo
+    aliases:
+      - Colombe
+      - Colombe Sangmelina
+      - Colombe Sangmélima
+
+  - canonical: Cosmos FA (Bafia)
+    slug: cosmos-bafia
+    aliases:
+      - Cosmos
+      - Cosmos de Bafia
+
+  - canonical: Coton Sport FC (Garoua)
+    slug: coton-sport
+    aliases:
+      - Coton Sport
+      - Coton Sport FC
+      - Cotonsport
+      - Coton
+      - Cotonsport (Garoua)
+      - Cotonsport FC de Garoua
+      - Cotonsport de Garoua
+      - Cotonsport Garoua
+
+  - canonical: CPSB
+    slug: cpsb
+    aliases: []
+
+  - canonical: Danay FC (Yagoua)
+    slug: danay
+    aliases:
+      - Danay
+
+  # Owner decision: Diamant (1955/56) and Diamant de Yaoundé are one club.
+  - canonical: Diamant de Yaounde
+    slug: diamant-yaounde
+    aliases:
+      - Diamant
+
+  - canonical: Djiko FC (Bandjoun)
+    slug: djiko
+    aliases:
+      - Djiko
+
+  - canonical: Douala Athletic Club (Douala)
+    slug: douala-athletic
+    aliases:
+      - Douala AC
+
+  - canonical: Dragon FC (Yaoundé)
+    slug: dragon
+    aliases:
+      - Dragon
+
+  - canonical: Durandal
+    slug: durandal-cameroon
+    aliases: []
+
+  - canonical: Dynamo de Douala
+    slug: dynamo-douala
+    aliases:
+      - Dynamo
+      - Dynamo Douala
+
+  - canonical: Eding Sport FC de la Lékié (Mfou)
+    slug: eding-sport-lekie
+    aliases:
+      - Eding Sport
+
+  - canonical: Espérance FC de Guider
+    slug: esperance-guider
+    aliases:
+      - Espérance
+      - Espérance (Guider)
+      - Espérance de Guider
+      - Espérance FC
+      - Espérance Guider
+      - Esperance
+
+  - canonical: Fauve Azur Elite de Yaoundé
+    slug: fauve-azur-elite-yaounde
+    aliases:
+      - Fauve Azur
+
+  - canonical: FC International Lion Ngoma d'Ebolowa
+    slug: international-lion-ngoma
+    aliases:
+      - Lion Ngoma
+      - FC Inter Lion Ngoma
+
+  - canonical: Feutcheu FC
+    slug: feutcheu
+    aliases:
+      - Feutcheu
+
+  - canonical: Foudre Sportive d'Akonolinga
+    slug: foudre-sportive-d-akonolinga
+    aliases:
+      - Foudre
+      - Foudre Sportive
+
+  - canonical: Fovu Club (Baham)
+    slug: fovu-baham
+    aliases:
+      - Fovu
+      - Fovu (Baham)
+      - Fovu Baham
+      - Fovu Club
+      - Fovu Club de Baham
+
+  - canonical: Free Boys Bamenda
+    slug: free-boys-bamenda
+    aliases:
+      - Free Boys
+
+  # Owner decision: Foumban is the capital of Noun, so Federal Foumban is the same club.
+  - canonical: Fédéral Sporting Club du Noun
+    slug: federal-noun
+    aliases:
+      - Fédéral
+      - Federal Foumban
+
+  - canonical: Gazelle FA (Garoua)
+    slug: gazelle-fa
+    aliases:
+      - Gazelle
+
+  - canonical: Girondins Ngaoundéré
+    slug: girondins-ngaoundere
+    aliases:
+      - Girondins
+
+  - canonical: Hirondelle
+    slug: hirondelle-cameroon
+    aliases: []
+
+  - canonical: Impôts FC de Yaoundé
+    slug: impots-yaounde
+    aliases:
+      - Impôts
+
+  - canonical: Jeunesse
+    slug: jeunesse-cameroon
+    aliases: []
+
+  - canonical: Kadji Sport Academy de Douala
+    slug: kadji-sport-academy-douala
+    aliases:
+      - KSA
+      - KSA Douala
+
+  - canonical: Kumbo Strikers (Kumbo)
+    slug: kumbo-strikers
+    aliases:
+      - Kumbo
+      - Kumbo Strikers
+
+  - canonical: L'éclair
+    slug: eclair-cameroon
+    aliases: []
+
+  - canonical: Les Astres FC de Douala
+    slug: astres-douala
+    aliases:
+      - Les Astres FC (Douala)
+      - Astres
+      - Les Astres
+      - Les Astres FC
+
+  - canonical: Lion Blessé (Fotouni)
+    slug: lion-blesse
+    aliases:
+      - Lion Blessé
+
+  - canonical: Léopard
+    slug: leopard-cameroon
+    aliases: []
+
+  - canonical: Mount Cameroon FC de Buéa
+    slug: mount-cameroon
+    aliases:
+      - Mount Cameroon
+      - Mount Cameroon FC (Buéa)
+      - Mount Cameroon (Buéa)
+      - Mount Cameroon FC
+      - Mt Cameroon
+      - Mt. Cameroon
+      - Mnt Cameroon
+      - Mont Cameroon
+      - Mont Cameroun
+      - Mount Cameroun
+      - Mt Cameroun
+
+  - canonical: New Star FC CNIC UIC (Douala)
+    slug: new-star-cnic-uic
+    aliases:
+      - New Star
+      - New Star FC
+
+  - canonical: Njalla Quan Sports Academy (Limbé)
+    slug: njalla-quan-sports-academy
+    aliases:
+      - Njalla Quan
+
+  - canonical: Ofta de Kribi
+    slug: ofta-kribi
+    aliases:
+      - Ofta
+
+  - canonical: Olympic Mvolyé
+    slug: olympic-mvolye
+    aliases:
+      - Olympic
+      - Olympic Mvolye
+      - Mvolyé
+      - Olympics
+
+  - canonical: Oryx
+    slug: oryx-cameroon
+    aliases: []
+
+  - canonical: Panthère du Ndé (Bangangté)
+    slug: panthere-nde
+    aliases:
+      - Panthère
+      - Panthère du Ndé
+      - Panthere
+      - Panthère Bangangté
+      - Panthere Bangangte
+
+  - canonical: Port FC Douala
+    slug: port-douala
+    aliases:
+      - Port FC
+      - Port
+
+  - canonical: PWD Social Club de Bamenda
+    slug: pwd-bamenda
+    aliases:
+      - PWD de Bamenda
+      - PWD
+      - PWD Bamenda
+
+  - canonical: Racing Football Club de Bafoussam
+    slug: racing-bafoussam
+    aliases:
+      - Racing
+      - Racing Bafoussam
+      - Racing FC de Bafoussam
+      - Racing (Bafoussam)
+      - Racing F Club de Bafoussam
+      - Racing de Bafoussam
+
+  - canonical: Renaissance FC de Ngoumou
+    slug: renaissance-ngoumou
+    aliases:
+      - Renaissance
+      - Renaissance de Ngoumou
+      - Renaissance FC (Ngoumou)
+      - Renaissance FC de Ngoumou
+      - Renaissance Ng.
+
+  - canonical: Roumdé Adjia FC (Garoua)
+    slug: roumde-adjia
+    aliases:
+      - Roumdé Adjia
+      - Roumde Adjia
+
+  - canonical: Sable FC de Batié
+    slug: sable-batie
+    aliases:
+      - Sable
+      - Sable (Batié)
+      - Sable Batie
+      - Sable Batié
+      - Sable de Batié
+      - Sable FC
+      - Sable FC (Batié)
+
+  - canonical: Sahel FC de Maroua
+    slug: sahel-maroua
+    aliases:
+      - Sahel
+
+  - canonical: Sanaga
+    slug: sanaga-cameroon
+    aliases: []
+
+  - canonical: Santos Yaounde
+    slug: santos-yaounde
+    aliases: []
+
+  - canonical: Scorpion FC de Bé
+    slug: scorpion-de-be
+    aliases:
+      - Scorpion
+      - Scorpion FC (Bey)
+      - Scorpion de Bé
+
+  - canonical: Stade Bandjoun
+    slug: stade-bandjoun
+    aliases:
+      - Stade
+      - Stade (Bandjoun)
+      - Stade Badjoun
+      - Bandjoun
+
+  - canonical: Stade Renard de Melong
+    slug: stade-renard-melong
+    aliases:
+      - Stade Renard
+
+  - canonical: Tigre
+    slug: tigre-cameroon
+    aliases: []
+
+  - canonical: Tiko United (Tiko)
+    slug: tiko-united
+    aliases:
+      - Tiko
+      - Tiko United
+
+  - canonical: Tonnerre Kalara Club de Yaoundé
+    slug: tonnerre-kalara-yaounde
+    aliases:
+      - Tonnerre (Yaoundé)
+      - Tonnerre Kalara Club (Yaoundé)
+      - Tonnerre
+      - Tonnerre Yaoundé
+      - Tonnerre Yaounde
+
+  - canonical: UMS de Loum
+    slug: ums-loum
+    aliases:
+      - UMS
+
+  - canonical: Union Sportive de Douala
+    slug: union-douala
+    aliases:
+      - Union
+      - Union Douala
+      - Union Sportive
+      - Union Sportive (Douala)
+
+  - canonical: Unisport FC du Haut Nkam (Bafang)
+    slug: unisport-haut-nkam
+    aliases:
+      - Unisport
+      - Unisport (Bafang)
+      - Unisport FC de Bafang
+      - Unisport Bafang
+      - Unisport de Bafang
+      - Unisport du Haut Nkam (Bafang)
+
+  - canonical: Université de Ngaoundéré FC
+    slug: universite-ngaoundere
+    aliases:
+      - Ngaoundéré
+      - Université
+      - Université de Ngaoundéré
+      - University FC (Nagoundéré)
+      - University
+      - University FC
+      - University FC de Ngaoundéré
+      - Nagoundéré
+
+  - canonical: Vent
+    slug: vent-cameroon
+    aliases: []
+
+  - canonical: Victoria United de Limbé
+    slug: victoria-united
+    aliases:
+      - Victoria United
+      - Victoria United (Limbé)
+      - Victoria
+      - Victoria U.
+      - Victoria United FC (Limbe)
+
+  - canonical: Yaoundé II FC
+    slug: yaounde-ii
+    aliases:
+      - Yaoundé II
+
+  - canonical: YOSA Bamenda
+    slug: yosa-bamenda
+    aliases:
+      - YOSA
