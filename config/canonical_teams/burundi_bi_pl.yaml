@@ -1,0 +1,385 @@
+# config/canonical_teams/burundi_bi_pl.yaml
+# Canonical team names.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+
+  - canonical: Académie Tchité FC (Bujumbura)
+    slug: academie-tchite
+    aliases:
+      - Académie Tchité
+      - Academie Tchité
+      - Académic Tchité
+
+  - canonical: Africa Sport
+    slug: africa-sport-burundi
+    aliases: []
+
+  # Aigle Noir (2016), Aigle Noir CS (2023)
+  - canonical: Aigle Noir CS (Makamba)
+    slug: aigle-noir-makamba
+    aliases:
+      - Aigle Noir
+      - Aigle Noir (Makamba)
+
+  - canonical: Alsafa Onze Africain
+    slug: alsafa-onze-africain
+    aliases: []
+
+  # Owner decision: Athlético Olympique was renamed Athlético Academy in 2019: one club.
+  - canonical: Athlético Academy (Bujumbura)
+    slug: athletico-olympic
+    aliases:
+      - Athlético Academy
+      - Athlético
+      - Athlético Olympic
+      - Athlético Olympic (Bujumbura)
+      - Athlético Olympique
+      - Atletico Olympic
+      - Atlético Olympic
+      - Atlético Olympiic
+      - Athletico
+      - Atlético
+      - Atletico
+
+  # Owner decision: Athlético New Oil is the 2021 merger of Athlético Academy and New Oil FC: a new club.
+  - canonical: Athlético New Oil FC (Bujumbura)
+    slug: athletico-new-oil
+    aliases:
+      - Athlético New Oil
+
+  - canonical: BG Green Maze FC
+    slug: bg-green-maze
+    aliases:
+      - BG Green Maze
+
+  - canonical: Brother's Men
+    slug: brothers-men-burundi
+    aliases: []
+
+  - canonical: BS Dynamik (Bujumbura)
+    slug: bs-dynamik
+    aliases:
+      - BS Dynamik
+
+  - canonical: Bujumbura City (Bujumbura)
+    slug: bujumbura-city
+    aliases:
+      - Bujumbura City
+
+  - canonical: Bumamuru Standard FC (Cibitoke)
+    slug: bumamuru-standard
+    aliases:
+      - Bumamuru Standard
+
+  - canonical: Burundi Direct
+    slug: burundi-direct
+    aliases: []
+
+  - canonical: Chanic
+    slug: chanic-burundi
+    aliases: []
+
+  - canonical: Deira Academy FC (Bujumbura)
+    slug: deira-academy
+    aliases:
+      - Deira Academy
+
+  - canonical: Delta Star de Gatumba (Mutimbuzi)
+    slug: delta-star
+    aliases:
+      - Delta Star (Gatumba)
+      - Delta Star
+      - Delta
+
+  - canonical: Elite FC (Burundi)
+    slug: elite-fc-burundi
+    aliases:
+      - Elite
+      - Elite FC
+
+  - canonical: Espoir de Gatumba (Mutimbuzi)
+    slug: espoir-gatumba
+    aliases:
+      - Espoir
+      - Espoir (Mutimbuzi)
+
+  - canonical: Etoile de l’Est (Burundi)
+    slug: etoile-est-burundi
+    aliases:
+      - Etoile de l'Est
+
+  - canonical: FC Barcelone
+    slug: fc-barcelone-burundi
+    aliases: []
+
+  - canonical: FC Touba
+    slug: fc-touba-burundi
+    aliases:
+      - FC TOUBA
+
+  - canonical: Flambeau de l'Est (Ruyigi)
+    slug: flambeau-l-est
+    aliases:
+      - Flambeau de l'Est
+      - Flambeau de l’Est
+      - Flambeau de l’Est (Ruyigi)
+
+  - canonical: Flambeau du Centre (Gitega)
+    slug: flambeau-centre
+    aliases:
+      - Flambeau du Centre
+
+  - canonical: Flamengo de Ngagara (Bujumbura)
+    slug: flamengo-ngagara
+    aliases:
+      - Flamengo
+      - Flamingo
+      - Flamingo de Ngagara
+
+  - canonical: Garage Express FC (Gitega)
+    slug: garage-express
+    aliases:
+      - Garage Express
+
+  # Owner decision: Inter FC (founded 1929) and Inter Star (founded 1977) are two separate clubs.
+  - canonical: Inter FC
+    slug: inter
+    aliases: []
+
+  # Owner decision: separate from Inter FC; founded 1977.
+  - canonical: Inter Star (Bujumbura)
+    slug: inter-star
+    aliases:
+      - Inter Star
+      - InterStar
+      - Inter Stars
+
+  - canonical: Kamenge FC (Bujumbura)
+    slug: kamenge
+    aliases:
+      - Kamenge
+
+  - canonical: Kayanza United (Kayanza)
+    slug: kayanza-united
+    aliases:
+      - Kayanza United
+
+  - canonical: Le Messager (Bujumbura)
+    slug: messager
+    aliases:
+      - Le Messager B'bura
+      - Messager Bujumbura
+
+  - canonical: Le Messager (Ngozi)
+    slug: messager-ngozi
+    aliases:
+      - Le Messager Ngozi
+
+  - canonical: Les Crocos FC (Rumonge)
+    slug: crocos
+    aliases:
+      - Les Crocos
+
+  - canonical: Les Eléphants FC (Bubanza)
+    slug: elephants
+    aliases:
+      - Les Eléphants
+
+  - canonical: Les Guêpiers du Lac (Bujumbura)
+    slug: guepiers-lac
+    aliases:
+      - Les Guêpiers du Lac
+
+  - canonical: Les Jeunes Athlétiques (Bujumbura)
+    slug: jeunes-athletiques
+    aliases:
+      - Jeunes Athlétiques
+
+  - canonical: Les Lierres FC (Bujumbura)
+    slug: lierres
+    aliases:
+      - Les Lierres
+
+  - canonical: LLB Académic (Bujumbura)
+    slug: llb-academic
+    aliases:
+      - LLB Académic
+      - LLB Academic
+      - Academic
+      - Académic
+
+  - canonical: LLB Amasipiri FC (Bujumbura)
+    slug: llb-amasipiri
+    aliases:
+      - Amasipiri
+
+  - canonical: LLB S4A FC (Bujumbura)
+    slug: llb-s4a
+    aliases:
+      - LLB S4A
+
+  - canonical: Lorenzia
+    slug: lorenzia-burundi
+    aliases: []
+
+  - canonical: Magara Star (Nyanza)
+    slug: magara-star
+    aliases:
+      - Magara Star
+
+  - canonical: Magara Young Boys
+    slug: magara-young-boys
+    aliases: []
+
+  - canonical: Maniema Fantastique (Bujumbura)
+    slug: maniema-fantastique
+    aliases:
+      - Maniema Fantastique
+      - Maniema
+      - Maniema FC
+
+  - canonical: Moso Sugar Company (Butemba)
+    slug: moso-sugar-company
+    aliases:
+      - Moso Sugar
+
+  - canonical: Musongati FC (Gitega)
+    slug: musongati
+    aliases:
+      - Musongati
+
+  - canonical: Muyinga FC
+    slug: muyinga-fc-burundi
+    aliases: []
+
+  - canonical: Muzinga FC (Bujumbura)
+    slug: muzinga
+    aliases:
+      - Muzinga
+      - Muzinga (Bujumbura)
+      - Muzinga FC
+
+  - canonical: Never Give Up
+    slug: never-give-up-burundi
+    aliases: []
+
+  - canonical: Ngozi City (Ngozi)
+    slug: ngozi-city
+    aliases:
+      - Ngozi City
+      - Ngozi City FC (Ngozi)
+
+  - canonical: Nile Olympic
+    slug: nile-olympic-burundi
+    aliases: []
+
+  - canonical: Nyanza United
+    slug: nyanza-united
+    aliases: []
+
+  - canonical: Olympic Muremera
+    slug: olympic-muremera
+    aliases: []
+
+  - canonical: Olympic Star (Muyinga)
+    slug: olympic-star
+    aliases:
+      - Olympic Star
+
+  - canonical: Panthère Noir
+    slug: panthere-noir-burundi
+    aliases: []
+
+  - canonical: Prince Louis (Bujumbura)
+    slug: prince-louis
+    aliases:
+      - Prince Louis
+      - Prince-Louis Bwagasore
+
+  - canonical: Renaissance
+    slug: renaissance-burundi
+    aliases: []
+
+  - canonical: Royal FC (Muramvya)
+    slug: royal
+    aliases:
+      - Royal
+      - Royal FC
+
+  - canonical: Royal Vision 2026
+    slug: royal-vision-2026
+    aliases: []
+
+  - canonical: Rukinzo FC (Bujumbura)
+    slug: rukinzo
+    aliases:
+      - Rukinzo
+
+  - canonical: Rumonge
+    slug: rumonge-burundi
+    aliases: []
+
+  - canonical: Rumuri
+    slug: rumuri-burundi
+    aliases:
+      - Universitaire Rumuri
+
+  - canonical: Rusizi FC (Cibitoke)
+    slug: rusizi
+    aliases:
+      - Rusizi
+
+  - canonical: Santos (Burundi)
+    slug: santos-burundi
+    aliases:
+      - Santos
+
+  - canonical: Telaviv FC (Bujumbura)
+    slug: telaviv
+    aliases:
+      - Telaviv
+
+  - canonical: Tigre Noir FC (Ruyigi)
+    slug: tigre-noir
+    aliases:
+      - Tigre Noir
+
+  - canonical: Top Junior FC (Kayanza)
+    slug: top-junior
+    aliases:
+      - Top Junior
+
+  - canonical: Union Sporting (Bujumbura)
+    slug: union-bujumbura
+    aliases:
+      - Union Sporting
+
+  - canonical: Vital'ô (Bujumbura)
+    slug: vital-o
+    aliases:
+      - Vital'ô
+      - Vital’o
+      - Vital'O
+      - Vital'o
+      - Vital'O FC
+
+  - canonical: Volontaires (Kanyosha)
+    slug: volontaires
+    aliases:
+      - Volontaires
+      - Volontaire
+
+  - canonical: Wazee (Rumonge)
+    slug: wazee
+    aliases:
+      - Wazee
+
+  - canonical: Young Star
+    slug: young-star-burundi
+    aliases: []
+
+  - canonical: Zèbre de Gitega
+    slug: zebre-gitega
+    aliases:
+      - Zèbre

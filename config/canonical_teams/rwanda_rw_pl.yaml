@@ -1,0 +1,326 @@
+# config/canonical_teams/rwanda_rw_pl.yaml
+# Canonical team names for the Rwanda Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+
+  - canonical: Al-Hilal (Omdurman)
+    slug: al-hilal-omdurman
+    aliases:
+      - Al-Hilal
+
+  - canonical: Al-Merreikh (Omdurman)
+    slug: al-merreikh-omdurman
+    aliases:
+      - Al-Merreikh
+
+  - canonical: Amagaju FC
+    slug: amagaju
+    aliases:
+      - Amagaju
+      - Amagaju (Gikongoro)
+      - Amagaju (Nyamagabe)
+
+  - canonical: Amaregura
+    slug: amaregura-rwanda
+    aliases: []
+
+  - canonical: APR FC
+    slug: apr
+    aliases:
+      - APR
+      - APR FC (Kigali)
+      - "APR FC [Army team]"
+
+  - canonical: Armée Patriotique Rwandaise (APR) FC (Kigali)
+    slug: armee-patriotique-rwandaise
+    aliases: []
+
+  - canonical: AS Muhanga
+    slug: as-muhanga
+    aliases:
+      - Muhanga
+      - Muhanga (Gitarama)
+
+  - canonical: Astrida
+    slug: astrida-rwanda
+    aliases: []
+
+  - canonical: ATRACO FC (Kigali)
+    slug: atraco
+    aliases:
+      - ATRACO
+      - ATRACO FC
+
+  - canonical: Bugesera FC
+    slug: bugesera
+    aliases:
+      - Bugesera
+
+  - canonical: Citadins (Kigali)
+    slug: citadins-kigali
+    aliases:
+      - Citadins
+      - Citadins (Kigali)
+      - Les Citadins
+
+  - canonical: Cyanika
+    slug: cyanika-rwanda
+    aliases: []
+
+  - canonical: Electrogaz FC (Kigali)
+    slug: electrogaz
+    aliases:
+      - Electrogaz
+
+  - canonical: Espoir FC
+    slug: espoir-cyangugu
+    aliases:
+      - Espoir
+      - Espoir FC (Cyangugu)
+
+  - canonical: Espérance
+    slug: esperance-rwanda
+    aliases: []
+
+  - canonical: Etincelles FC
+    slug: etincelles
+    aliases:
+      - Etincelles
+      - Etincelles FC (Gisenyi)
+      - Etincelles (Gisenyi)
+
+  - canonical: Etoile de l'Est FC
+    slug: etoile-l-est
+    aliases:
+      - Etoile de l'Est
+
+  - canonical: Flash FC
+    slug: flash
+    aliases:
+      - Flash
+      - Flash FC (Gitarama)
+      - Flash Gitarama
+
+  - canonical: Gasogi United
+    slug: gasogi-united
+    aliases: []
+
+  - canonical: Gicumbi FC
+    slug: gicumbi
+    aliases:
+      - Gicumbi
+
+  - canonical: Gorilla FC
+    slug: gorilla
+    aliases:
+      - Gorilla
+
+  - canonical: Heroes FC
+    slug: heroes
+    aliases:
+      - Heroes
+
+  # Owner decision: Intare Ruhengeri and Intare FC (Butare) are one club that moved between Butare and Ruhengeri.
+  - canonical: Intare FC (Butare)
+    slug: intare-fc-butare
+    aliases:
+      - Intare
+      - Intare FC
+      - Intare FC (Butare)
+      - Intare Ruhengeri (Butare)
+
+  - canonical: Isonga FC
+    slug: isonga
+    aliases:
+      - Isonga
+
+  - canonical: Kabgayi
+    slug: kabgayi-rwanda
+    aliases: []
+
+  - canonical: Kansi
+    slug: kansi-rwanda
+    aliases: []
+
+  - canonical: Kibuye FC
+    slug: kibuye
+    aliases:
+      - Kibuye
+
+  # Les Citadins (2000), Renaissance FC (1998), Kigali City FC (2003).
+  - canonical: Kigali City FC
+    slug: kigali-city
+    aliases:
+      - Kigali
+      - Kigali City
+
+  # AS Kigali (2006), Kigali FC (2026).
+  - canonical: Kigali FC
+    slug: kigali-fc
+    aliases:
+      - AS Kigali
+
+  - canonical: Kirehe FC
+    slug: kirehe
+    aliases:
+      - Kirehe
+
+  - canonical: KIST FC
+    slug: kist
+    aliases:
+      - KIST
+      - KIST FC (Kigali)
+
+  - canonical: La Jeunesse
+    slug: la-jeunesse-rwanda
+    aliases:
+      - Jeunesse
+      - La Jeunesse (Kigali)
+      - La Jeunesse (Nyamirambo)
+      - La Jeunesse FC (Kigali)
+      - Jeunesse FC
+      - La Jeunesse FC
+      - La Jeunnesse FC
+
+  - canonical: Léopard FC (Kigali)
+    slug: leopard-fc-kigali
+    aliases:
+      - Léopard
+      - Léopard FC
+      - Léopards
+      - Léopards FC (Kigali)
+
+  - canonical: Marines FC
+    slug: marines
+    aliases:
+      - Marines
+      - Marines FC (Gisenyi)
+      - FC Marines
+      - FC Marines (Gisenyi)
+      - Marine
+
+  - canonical: Military Police FC
+    slug: military-police-rwanda
+    aliases:
+      - Military
+
+  - canonical: Miroplast FC
+    slug: miroplast
+    aliases:
+      - Miroplast
+
+  - canonical: Muhazi United FC
+    slug: muhazi-united
+    aliases:
+      - Muhazi United
+
+  - canonical: Mukungwa FC (Ruhengeri)
+    slug: mukungwa
+    aliases:
+      - Mukungwa
+
+  - canonical: Mukura Victory Sports FC
+    slug: mukura-victory-sports
+    aliases:
+      - Mukura FC
+      - Mukura VC (Butare)
+      - Mukura VC (Kigali)
+      - Mukura VS
+      - Mukura
+      - Mukura Victory FC (Butare)
+
+  - canonical: Musanze FC
+    slug: musanze
+    aliases:
+      - Musanze
+      - Musanze FC (Ruhengeri)
+
+  - canonical: Nyanza FC (Butare)
+    slug: nyanza-fc-butare
+    aliases:
+      - Nyanza
+      - Nyanza FC (Butare)
+
+  - canonical: Nyanza I
+    slug: nyanza-i-rwanda
+    aliases: []
+
+  - canonical: Nyanza II
+    slug: nyanza-ii-rwanda
+    aliases: []
+
+  - canonical: Pepinières FC
+    slug: pepinieres
+    aliases:
+      - Pepinières
+
+  - canonical: Police FC
+    slug: police-kibungo
+    aliases:
+      - Police
+      - Police FC (Kibungo)
+      - Police Kibungo
+
+  - canonical: Rayon Sports FC (Kigali)
+    slug: rayon-sport
+    aliases:
+      - Rayon
+      - Rayon Sport
+      - Rayon Sport FC (Kigali)
+      - Rayon Sport FC (Nyanza)
+      - Rayon Sports
+      - Rayon Sport (Kigali)
+      - Rayon Sports (Kigali)
+
+  - canonical: Renaissance FC (Kigali)
+    slug: renaissance-kigali
+    aliases:
+      - Renaissance
+      - Renaissance FC
+
+  - canonical: Rutsiro FC
+    slug: rutsiro
+    aliases:
+      - Rutsiro
+
+  - canonical: Rwamagana City FC
+    slug: rwamagana-city
+    aliases:
+      - Rwamagana City
+
+  - canonical: SC Kiyovu Sport (Kigali)
+    slug: kiyovu-sport
+    aliases:
+      - Kiyovu
+      - Kiyovu Sport
+      - Kiyovu Sports
+      - Kiyovu Sport (Kigali)
+      - Kiyovu Sports (Kigali)
+      - SC Kiyovu Sport
+
+  - canonical: Sunrise FC
+    slug: sunrise
+    aliases:
+      - Sunrise
+
+  - canonical: Umuraybo (Rwamagana)
+    slug: umuraybo
+    aliases:
+      - Umuraybo
+
+  - canonical: Vision FC
+    slug: vision
+    aliases:
+      - Vision
+
+  - canonical: Zèbres FC (Byumba)
+    slug: zebres
+    aliases:
+      - Zebres FC
+      - Zèbres
+      - Zèbres FC (Bymba)
+      - Zèbres de Byumba (Butare)
+      - Zebra
+      - Zèbres FC
+      - Zebres

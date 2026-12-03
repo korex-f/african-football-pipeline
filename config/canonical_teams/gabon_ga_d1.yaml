@@ -1,0 +1,443 @@
+# config/canonical_teams/gabon_ga_d1.yaml
+# Canonical team names for the Gabon Championnat National D1.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+
+  - canonical: AC Bongoville (Bongoville)
+    slug: bongoville
+    aliases:
+      - Bongoville
+
+  - canonical: AC Evizo (Lambaréné)
+    slug: evizo
+    aliases:
+      - AC Evizo
+      - AO Evizo
+      - Evizo
+
+  - canonical: Adouma FC (Lambaréné)
+    slug: adouma
+    aliases:
+      - Adouma
+
+  - canonical: Aigles de Belinga
+    slug: aigles-belinga
+    aliases:
+      - Aigles Belinga
+      - Aigles Bélinga
+      - Aigles de Bélinga
+      - Belinga
+      - Bélinga
+
+  - canonical: Aigles Verts (Libreville)
+    slug: aigles-verts-libreville
+    aliases:
+      - Aigles Verts
+      - Aigles-Verts
+
+  - canonical: Akanda FC (Libreville)
+    slug: akanda
+    aliases:
+      - Akanda
+      - Akanda FC
+
+  - canonical: Anges ABC (Libreville)
+    slug: anges-abc
+    aliases:
+      - Anges
+      - Anges ABC
+
+  - canonical: AO Cercle Mbéri Sportif (Libreville)
+    slug: cercle-mberi-sportif
+    aliases:
+      - Cercle Mbéri Sportif (Libreville)
+      - CMS
+      - Cercle Mbéri
+      - AO Cercle Mbérie Sportif (Libreville)
+      - Cercle Mbéri Sportif
+
+  - canonical: AS Comaco (Port-Gentil)
+    slug: as-comaco
+    aliases:
+      - AS Comaco
+
+  - canonical: AS Dikaki (Fougamou)
+    slug: as-dikaki
+    aliases:
+      - Dikaki
+
+  - canonical: AS Lowe
+    slug: as-lowe
+    aliases: []
+
+  - canonical: AS Mangasport (Moanda)
+    slug: mangasport
+    aliases:
+      - AS Mangasport
+      - Mangasport
+      - Mangasport (Moanda)
+      - Manga Sport (Moanda)
+      - Manga Sport
+      - Mangaport
+
+  - canonical: AS OPRAG (Port-Gentil)
+    slug: as-oprag
+    aliases:
+      - AS OPRAG
+
+  - canonical: AS Pélican (Lambaréné)
+    slug: as-pelican
+    aliases:
+      - As Pélican
+      - AS Pélican
+      - Pélican
+
+  - canonical: AS Scolaire
+    slug: as-scolaire-gabon
+    aliases:
+      - Scolaire
+
+  - canonical: AS SOGARA (Port-Gentil)
+    slug: as-sogara
+    aliases:
+      - AS SOGARA
+      - AS Sogara
+      - Sogara
+
+  - canonical: AS Solidarité (Port-Gentil)
+    slug: as-solidarite
+    aliases:
+      - AS Solidarité
+      - Solidarité
+
+  - canonical: AS Stade Mandji (Port-Gentil)
+    slug: stade-mandji
+    aliases:
+      - AS Stade Mandji
+      - Stade Mandji
+      - Stade Mandji (Port-Gentil)
+
+  - canonical: AS Surprise (Tchibanga)
+    slug: as-surprise
+    aliases:
+      - Surprise
+
+  - canonical: ASCM
+    slug: ascm
+    aliases: []
+
+  - canonical: Bouenguidi Sport (Koulamoutou)
+    slug: bouenguidi-sport
+    aliases:
+      - Bouenguidi
+
+  - canonical: CAPO (Libreville)
+    slug: capo
+    aliases:
+      - CAPO
+
+  - canonical: Centre Sportif de Bendjé
+    slug: centre-sportif-bendje
+    aliases:
+      - CS Bendjé
+
+  - canonical: Cercle Sportif Batavéa (Libreville)
+    slug: cercle-sportif-batavea
+    aliases:
+      - CSB
+      - CSB (Libreville)
+
+  - canonical: CF Mounana
+    slug: mounana
+    aliases:
+      - Mounana
+      - CF Mounana (Libreville)
+
+  - canonical: CS Stade d'Akébé (Libreville)
+    slug: stade-d-akebe
+    aliases:
+      - Stade Akebe
+      - Stade Akébé
+      - Stade d'Akebe
+      - Akebe
+      - Akébé
+      - Stade d'Akébé
+      - Stade d’Akébé
+      - Stade d'Akebé
+      - Stade d'Akébé (Libreville)
+
+  # Owner decision: Delta FC (1988-94) and Delta Téléstar (founded 2002) are two separate clubs.
+  - canonical: Delta FC (Libreville)
+    slug: delta
+    aliases:
+      - Delta
+
+  # Owner decision: separate from Delta FC (Libreville); founded 2002.
+  - canonical: Delta Téléstar Gabon Télécom FC
+    slug: delta-telestar
+    aliases:
+      - Téléstar
+      - Téléstars
+
+  - canonical: En Avant Estuaire FC
+    slug: en-avant-estuaire
+    aliases:
+      - En Avant Estuaire
+
+  - canonical: ENSP (Franceville)
+    slug: ensp
+    aliases:
+      - ENSP
+
+  - canonical: Faucons FC (Libreville)
+    slug: faucons
+    aliases:
+      - Faucons
+
+  # FC 105 (1975), temporarily ASMO.
+  - canonical: FC 105 (Libreville)
+    slug: '105'
+    aliases:
+      - FC 105
+      - FC 105 Libreville
+      - Football Canon 105 (Libreville)
+      - F Canon 105
+      - ASMO/FC 105
+
+  - canonical: FC 120 (Oyem)
+    slug: '120'
+    aliases:
+      - FC 120
+
+  - canonical: FC Doumayekou (Oyem)
+    slug: doumayekou
+    aliases:
+      - Doumayekou
+
+  - canonical: Franceville
+    slug: franceville-gabon
+    aliases: []
+
+  - canonical: Jeunesse Athletic Club (Port-Gentil)
+    slug: jeunesse-athletic
+    aliases:
+      - JAC
+
+  - canonical: Jeunesse Sportive Libreville
+    slug: jeunesse-sportive-libreville
+    aliases:
+      - JSL
+
+  - canonical: JS Basso
+    slug: js-basso
+    aliases: []
+
+  - canonical: JS Libreville
+    slug: js-libreville
+    aliases: []
+
+  - canonical: Lambaréné AC
+    slug: lambarene
+    aliases:
+      - Lambaréné
+
+  - canonical: Locomotive FC (Libreville)
+    slug: locomotive
+    aliases:
+      - Locomotive
+
+  - canonical: Lozo Sport FC (Lastourville)
+    slug: lozo-sport
+    aliases:
+      - Lozo Sport
+
+  - canonical: Mbilinga FC (Port-Gentil)
+    slug: mbilinga
+    aliases:
+      - Mbilinga
+
+  - canonical: Mbombey
+    slug: mbombey-gabon
+    aliases:
+      - Stade Mbombey
+
+  - canonical: Missile FC (Libreville)
+    slug: missile
+    aliases:
+      - Missile
+      - Missile FC
+      - "Missiles FC\t(Libreville)"
+      - Missiles
+
+  - canonical: Mitzic
+    slug: mitzic-gabon
+    aliases: []
+
+  - canonical: Munadji 76 (Tchibanga)
+    slug: munadji-76
+    aliases:
+      - Munadji 76
+      - Munadi 76
+      - Munadji
+
+  - canonical: Ndzimba FC
+    slug: ndzimba-fc
+    aliases:
+      - Ndzimba
+      - Nzimba
+      - Ndzimba FC
+
+  - canonical: Nguen'Asuku FC (Franceville)
+    slug: nguen-asuku
+    aliases:
+      - Nguen'Asuku
+
+  - canonical: Ntsa Igali (Lambaréné)
+    slug: ntsa-igali
+    aliases:
+      - Nsta Igali
+      - Ntsa Igali
+
+  - canonical: O'Mbilia Nzami (Libreville)
+    slug: o-mbilia-nzami
+    aliases:
+      - O'Mbilanziami
+      - O'Mbilia Nzami
+
+  - canonical: Océan Club (Mayoumba)
+    slug: ocean
+    aliases:
+      - Océan Club
+
+  - canonical: Ogooué FC (Franceville)
+    slug: ogooue
+    aliases:
+      - Ogooué
+
+  - canonical: Olympique de Mandji (Port-Gentil)
+    slug: olympique-mandji
+    aliases:
+      - Olymp. Mandji
+      - Olympique Mandji (Port-Gentil)
+
+  - canonical: OM
+    slug: om
+    aliases: []
+
+  - canonical: Oyem AC (Oyem)
+    slug: oyem
+    aliases:
+      - Oyem AC
+
+  # Owner decision: POG = Port-Gentil FC (expelled in mid-2016/17); the name Port-Gentil is the same club.
+  - canonical: POG FC (Port-Gentil)
+    slug: pog
+    aliases:
+      - POG
+      - POG FC
+      - Port-Gentil
+
+  - canonical: Pétrosport (Port-Gentil)
+    slug: petrosport
+    aliases:
+      - Pétrosport
+      - Pétro Sport
+      - Pétro Sport (Port-Gentil)
+      - Petrosport
+
+  - canonical: Royal
+    slug: royal-gabon
+    aliases: []
+
+  - canonical: Sapins FC (Libreville)
+    slug: sapins
+    aliases:
+      - Sapins
+
+  - canonical: Shellsport FC (Port-Gentil)
+    slug: shellsport
+    aliases:
+      - Shellsport
+      - Shellsport (Port-Gentil)
+
+  - canonical: Sogéa FC (Libreville)
+    slug: sogea
+    aliases:
+      - Sogéa
+      - Sogéa FC
+      - Sógea FC
+
+  - canonical: Stade Migovéen (Lambaréné)
+    slug: stade-migoveen
+    aliases:
+      - Stade Migovéen
+
+  - canonical: Stade Nynois
+    slug: stade-nynois
+    aliases: []
+
+  - canonical: Tout Puissant Akwembé (Libreville)
+    slug: tout-puissant-akwembe
+    aliases:
+      - TP Akwembé
+      - TP Akwembé (Libreville)
+      - TP Akwembe
+      - TP Akwembè
+      - Akwembe
+      - Akwembé
+
+  - canonical: Télésport (Bakoumba)
+    slug: telesport
+    aliases:
+      - Télésport
+
+  - canonical: US Bitam (Bitam)
+    slug: us-bitam
+    aliases:
+      - Bitam
+      - US Bitam
+
+  - canonical: US Oyem (Oyem)
+    slug: us-oyem
+    aliases:
+      - Oyem
+      - US Oyem
+
+  - canonical: USB
+    slug: usb
+    aliases: []
+
+  - canonical: USM Libreville
+    slug: usm-libreville
+    aliases:
+      - USM (Libreville)
+      - USM
+
+  - canonical: USO (Oyem)
+    slug: uso
+    aliases:
+      - USO
+
+  - canonical: VAC
+    slug: vac
+    aliases: []
+
+  # V. Club (1977), Vautour Club Mangoungou (1987), Vautour Club (2022).
+  - canonical: Vautour Club Mangoungou (Libreville)
+    slug: vautour-club-mangoungou
+    aliases:
+      - Mangoungou
+      - V. Club
+      - VC Mangoungou
+      - Vautour Club (Libreville)
+      - Vautour
+      - V. Club Mangoungou (Libreville)
+
+  - canonical: Wongosport
+    slug: wongosport
+    aliases:
+      - Wongosport (Lastoursville)
+      - Wongo Sport (Lastoursville)
+      - Wongo Sport
+      - Wongoport
