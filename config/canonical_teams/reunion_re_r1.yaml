@@ -188,9 +188,6 @@ teams:
       - SS Ste. Rosiénne
       - SS Sainte-Rosiénne
 
-  - canonical: La Tamponnaise
-    slug: la-tamponnaise
-
   # USSA Léopards (to 2000), US Saint-André Léopards (2000), OCSA Léopards (2017)
   - canonical: OCSA Léopards
     slug: leopards-saint-andre
@@ -335,9 +332,11 @@ teams:
       - Saint-Marie
       - CS Ste Marie
 
-  - canonical: US Stade Tamponnaise
+  # US Stade Tamponnaise (to 2014), La Tamponnaise (from 2018): one club (owner's research, 2026-12-03)
+  - canonical: La Tamponnaise
     slug: stade-tamponnaise
     aliases:
+      - US Stade Tamponnaise
       - Stade Tamponnaise
       - Tamponnaise
       - Tampon
