@@ -11,7 +11,7 @@
 1. **Full forms only (the decision).** The new forms have all the numbers of a `SourceTableRow`. No change to the model or the database.
 2. **Full and short forms.** Short rows need empty won, drawn, lost and goals: a model change, a migration, and a table check without goals. Decision 7's table check needs the goals, thus a short table adds little to verification.
 
-The user chose option 1. A later change can add short rows.
+The project chose option 1. A later change can add short rows.
 
 ## The forms
 

@@ -10,7 +10,7 @@ Each entry records what changed, why, how, the verification and the trade-offs. 
 
 **How the project did it** ([decision 31](docs/decisions/0031-canonical-teams-in-the-database.md)):
 
-- The user chose the database, exact aliases only, and one id for each club in all leagues.
+- The choices: the database, exact aliases only, and one id for each club in all leagues.
 - The key of a name is a generated column: one rule for the aliases and the matches ([db README](src/african_football/db/README.md) section 17).
 - `sync_teams()` refuses a slug with two canonical names and an alias of two teams, and then writes nothing (section 18).
 - The scraper writes the file of its league before each run.
@@ -30,7 +30,7 @@ Each entry records what changed, why, how, the verification and the trade-offs. 
 
 **How the project did it:**
 
-- `validate_data()` gets the `SourceMatch` records of `scrape()` (the user chose this, not a status in the export: the exported files do not change).
+- `validate_data()` gets the `SourceMatch` records of `scrape()` (not a status in the export: the exported files do not change).
 - `_NO_SCORE_EXPECTED`: the statuses POSTPONED, CANCELLED and ABANDONED. For these matches, the scores are not checked; the date, the round and the stage are still checked.
 - The checked fields are the `SourceMatch` fields: `home_goals`, `away_goals`, `match_date`, `round_name`, `stage`. The model already makes sure that each match has its two teams, thus the teams are not checked. The reports use these names (`home_goals`, not `home_score`).
 
@@ -65,8 +65,8 @@ Each entry records what changed, why, how, the verification and the trade-offs. 
 **How the project did it** ([decision 30](docs/decisions/0030-rsssf-in-the-pipeline.md)):
 
 - `FootballScraper(source=...)` and `SOURCES`: the RSSSF adapter needs no browser, loads the final tables, and has no halftime scores.
-- `parse_args()` and `discover()` in `main.py`; the user chose a `--source` option.
-- `_source_dir()` in `utils/file_saver.py`; the user chose a subfolder for RSSSF only.
+- `parse_args()` and `discover()` in `main.py`: a `--source` option.
+- `_source_dir()` in `utils/file_saver.py`: a subfolder for RSSSF only.
 - `pending()` in `db/migrate.py` ([db README](src/african_football/db/README.md) section 16).
 - `RETRY_WAITS` of the RSSSF client: 5, 15, 45, 120 and 300 seconds.
 
@@ -83,7 +83,7 @@ Each entry records what changed, why, how, the verification and the trade-offs. 
 
 **Why it was necessary:** The survey found 703 year-size jumps in 298 seasons. The list of champions gives one year for 375 seasons over two years (`2019` = `Angola 2018/19`), and the first month on a page is not always the first month of the season.
 
-**How the project did it** ([decision 29](docs/decisions/0029-dates.md)): `title_years()`, `_date_window()`, `_month()`, `_ZONE` with group words, and `ParseResult.year_jumps`. The user chose the title for the dates only; the season labels do not change. Module README sections 28 and 29.
+**How the project did it** ([decision 29](docs/decisions/0029-dates.md)): `title_years()`, `_date_window()`, `_month()`, `_ZONE` with group words, and `ParseResult.year_jumps`. The title gives the years of the dates only; the season labels do not change. Module README sections 28 and 29.
 
 **Verification:**
 
@@ -120,7 +120,7 @@ Each entry records what changed, why, how, the verification and the trade-offs. 
 1. **All survey seasons**, compared with `main`: 21,310 table rows (21,079) in 1,468 seasons (1,449). Problems: 975 (1,243). Table checks that agree: 903 (896). No season has fewer rows; no check is worse.
 2. 7 new tests, with 3 survey pages as fixtures. 5 deliberate breaks, each caught.
 
-**Trade-offs:** About 900 short rows (points only, played and points) stay problems: they need a model and database change (the user chose full forms only).
+**Trade-offs:** About 900 short rows (points only, played and points) stay problems: they need a model and database change (the project chose full forms only).
 
 ## November 2026: Final tables on RSSSF pages of all African countries
 
