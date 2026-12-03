@@ -1,0 +1,432 @@
+# config/canonical_teams/ghana_gh_pl.yaml
+# Canonical team names for the Ghana Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Accra Hearts of Oak SC
+    slug: hearts-of-oak
+    aliases:
+      - Hearts of Oak
+      - Hearts of Oak SC
+      - Accra Hearts of Oak
+      - Hearts
+
+  - canonical: Accra Lions FC
+    slug: accra-lions
+    aliases:
+      - Accra Lions
+
+  - canonical: Adansiman FC
+    slug: adansiman
+    aliases:
+      - Adansiman
+
+  - canonical: Aduana FC
+    slug: aduana
+    aliases:
+      - Aduana
+      - Aduana Stars
+
+  - canonical: Afienya United FC
+    slug: afienya-united
+    aliases:
+      - Afienya United
+      - Afienya U.
+      - Afienya
+
+  - canonical: Amidaus Professionals FC
+    slug: amidaus-professionals
+    aliases:
+      - Amidaus Professionals
+
+  - canonical: Asante Kotoko SC
+    slug: asante-kotoko
+    aliases:
+      - Asante Kotoko
+      - Asante Kotoko FC
+      - Kotoko
+      - Asante
+
+  # Goldfields SC (1978), AshantiGold SC (2004)
+  - canonical: Ashanti Gold SC
+    slug: ashanti-gold
+    aliases:
+      - AshantiGold
+      - AshantiGold SC
+      - Ashanti Gold
+      - Ashanti Gold FC
+      - Obuasi Ashanti Gold SC
+      - AshGold
+      - Ashanti
+      - Goldfields
+      - Goldfields SC
+      - Obuasi Goldfields
+
+  # Not Brong-Ahafo United FC
+  - canonical: B.A. Stars FC
+    slug: ba-stars
+    aliases:
+      - B.A. Stars
+
+  - canonical: Basake Holy Stars FC
+    slug: holy-stars
+    aliases:
+      - Basake Holy Stars
+      - Holy Stars
+
+  - canonical: Bechem United FC
+    slug: bechem-united
+    aliases:
+      - Bechem United
+      - Bechem
+
+  - canonical: Berekum Arsenal FC
+    slug: berekum-arsenal
+    aliases:
+      - Berekum Arsenal
+      - Berekum Arsenals
+      - Arsenal
+      - Arsenals
+
+  - canonical: Berekum Chelsea FC
+    slug: berekum-chelsea
+    aliases:
+      - Berekum Chelsea
+      - Chelsea
+
+  - canonical: Bibiani Gold Stars FC
+    slug: bibiani-gold-stars
+    aliases:
+      - Bibiani Gold Stars
+
+  - canonical: Bofoakwa Tano FC
+    slug: bofoakwa-tano
+    aliases:
+      - Bofoakwa Tano
+      - Tano Bofoakwa
+      - Tano Bafoakwa
+      - Bofoakwa
+      - Bafoakwa
+
+  - canonical: Bolga All Stars FC
+    slug: bolga-all-stars
+    aliases:
+      - Bolga All Stars
+      - Bolga AllStars
+
+  - canonical: Brong-Ahafo United FC
+    slug: ba-united
+    aliases:
+      - Brong Ahafo United
+      - Brong-Ahofu United
+      - BA United
+      - B.A. United
+      - BA Untd
+
+  # Also Cape Coast Mysterious Ebusua Dwarfs
+  - canonical: Cape Coast Ebusua Dwarfs
+    slug: ebusua-dwarfs
+    aliases:
+      - Ebusua Dwarfs
+      - Ebusua
+      - Dwarfs
+      - Mysterious Dwarfs
+
+  - canonical: Dawu Youngstars FC
+    slug: dawu-youngstars
+    aliases:
+      - Dawu Youngstars
+      - Dawu Youngsters
+      - Dawu
+
+  - canonical: Dreams FC
+    slug: dreams
+    aliases:
+      - Dreams
+
+  - canonical: Elmina Sharks FC
+    slug: elmina-sharks
+    aliases:
+      - Elmina Sharks
+
+  - canonical: FC Samartex 1996
+    slug: samartex
+    aliases:
+      - Samartex
+
+  - canonical: GHAPOHA Readers FC
+    slug: ghapoha-readers
+    aliases:
+      - Ghapoha
+
+  - canonical: Great Olympics FC
+    slug: great-olympics
+    aliases:
+      - Great Olympics
+      - Olympics
+
+  - canonical: Heart of Lions FC
+    slug: heart-of-lions
+    aliases:
+      - Heart of Lions
+      - Kpando Heart of Lions
+
+  - canonical: Hohoe United FC
+    slug: hohoe-united
+    aliases:
+      - Hohoe United
+
+  - canonical: Hotspurs FC
+    slug: hotspurs
+    aliases:
+      - Hotspurs
+
+  - canonical: Inter Allies FC
+    slug: inter-allies
+    aliases:
+      - Inter Allies
+      - Inter-Allies
+      - Inter-Allies FC
+      - International Allies FC
+
+  - canonical: Karela United FC
+    slug: karela-united
+    aliases:
+      - Karela United
+      - Karela
+
+  - canonical: King Faisal FC
+    slug: king-faisal
+    aliases:
+      - King Faisal
+      - King Faisal Babes
+      - King Faisal Babies
+      - Faisal
+
+  - canonical: Kumapim Stars FC
+    slug: kumapim-stars
+    aliases:
+      - Kumapim Star
+
+  - canonical: Kumasi Cornerstones FC
+    slug: cornerstones
+    aliases:
+      - Cornerstones
+
+  - canonical: Kwaebibirem United FC
+    slug: kwaebibirem-united
+    aliases:
+      - Kwaebibirem
+
+  # All Stars FC (Wa), Wa All Stars, Legon Cities FC (2019)
+  - canonical: Legon Cities FC
+    slug: legon-cities
+    aliases:
+      - Legon Cities
+      - Wa All Stars
+      - Wa All Stars FC
+      - All Stars
+      - All Stars FC
+
+  - canonical: Liberty Professionals FC
+    slug: liberty-professionals
+    aliases:
+      - Liberty Professionals
+      - Liberty Prof.
+      - Liberty
+
+  - canonical: Maxbees FC
+    slug: maxbees
+    aliases:
+      - Maxbees
+
+  # Kessben FC (Kumasi) was bought in 2010, renamed Medeama SC and moved to Tarkwa (2011)
+  - canonical: Medeama SC
+    slug: medeama
+    aliases:
+      - Medeama
+      - Kessben
+      - Kessben FC
+
+  # Not Mighty Jets FC (Jos, Nigeria)
+  - canonical: Mighty Jets FC (Accra)
+    slug: mighty-jets-accra
+    aliases:
+      - Mighty Jets
+
+  - canonical: Nations FC
+    slug: nations
+    aliases:
+      - Nations
+
+  - canonical: Neoplan Stars FC
+    slug: neoplan-stars
+    aliases:
+      - Neoplan Star
+
+  - canonical: New Edubiase United FC
+    slug: new-edubiase
+    aliases:
+      - New Edubiase
+      - New Edubiase FC
+      - Edubiase
+
+  - canonical: Nsoatreman FC
+    slug: nsoatreman
+    aliases:
+      - Nsoatreman
+
+  - canonical: Oda Kotoku Royals FC
+    slug: kotoku-royals
+    aliases:
+      - Kotoku Royals
+
+  - canonical: Okwawu United FC
+    slug: okwawu-united
+    aliases:
+      - Okwawu United
+      - Okwawu
+      - Okwahu United
+      - Okwahu
+
+  - canonical: Power FC
+    slug: power
+    aliases:
+      - Power
+
+  - canonical: Prestea Mine Stars FC
+    slug: prestea-mine-stars
+    aliases:
+      - Prestea Mine Stars
+      - Prestea Mines Stars
+      - Mine Stars
+      - Mines Stars
+
+  - canonical: Real Republicans FC
+    slug: real-republicans
+    aliases:
+      - Real Republicans
+
+  - canonical: Real Sportive FC
+    slug: real-sportive
+    aliases:
+      - Real Sportive
+      - Sportive
+
+  - canonical: Real Tamale United FC
+    slug: real-tamale-united
+    aliases:
+      - Real Tamale United
+      - Real Tamale
+      - RTU
+      - Tamale United
+      - Tamale Untd
+
+  - canonical: Saint Mirren FC
+    slug: saint-mirren
+    aliases:
+      - Saint Mirren
+
+  - canonical: Sekondi Eleven Wise FC
+    slug: eleven-wise
+    aliases:
+      - Eleven Wise
+      - XI Wise
+
+  - canonical: Sekondi Hasaacas FC
+    slug: hasaacas
+    aliases:
+      - Sekondi Hasaacas
+      - Hasaacas
+
+  - canonical: Stay Cool FC
+    slug: stay-cool
+    aliases:
+      - Stay Cool
+
+  - canonical: Susu Biribi FC
+    slug: susu-biribi
+    aliases:
+      - Susu Biribi
+
+  # Registered as Gamba All Blacks until 2009
+  - canonical: Swedru All Blacks FC
+    slug: swedru-all-blacks
+    aliases:
+      - Swedru All Blacks
+      - All Blacks
+      - Gamba All Blacks
+
+  # Agona Swedru; not Swedru All Blacks FC ('Adona' is a spelling error on the page)
+  - canonical: Swedru Professionals FC
+    slug: swedru-professionals
+    aliases:
+      - Agona Swedru Professionals
+      - Adona Swedru Professionals
+
+  - canonical: Tamale City FC
+    slug: tamale-city
+    aliases:
+      - Tamale City
+
+  - canonical: Techiman City FC
+    slug: techiman-city
+    aliases:
+      - Techiman City
+
+  - canonical: Techiman Eleven Wonders FC
+    slug: eleven-wonders
+    aliases:
+      - Techiman Eleven Wonders
+      - Eleven Wonders
+
+  - canonical: Tema Youth FC
+    slug: tema-youth
+    aliases:
+      - Tema Youth
+
+  - canonical: Venomous Vipers FC
+    slug: venomous-vipers
+    aliases:
+      - Venomous Vipers
+
+  - canonical: Vision FC
+    slug: vision
+    aliases:
+      - Vision
+
+  - canonical: Volta Heroes FC
+    slug: volta-heroes
+    aliases:
+      - Volta Heroes
+
+  - canonical: Voradep FC
+    slug: voradep
+    aliases:
+      - Voradep
+
+  - canonical: Wenchi Young Apostles FC
+    slug: young-apostles
+    aliases:
+      - Young Apostles
+
+  # Feyenoord Academy, West African Football Academy (2014)
+  - canonical: West African Football Academy
+    slug: wafa
+    aliases:
+      - WAFA
+      - West Africa Football Academy
+      - Feyenoord Academy
+      - Feyenoord
+
+  - canonical: Yeji Stars FC
+    slug: yeji-stars
+    aliases:
+      - Yeji Stars
+      - Yeji
+
+  - canonical: Zaytuna United FC
+    slug: zaytuna-united
+    aliases:
+      - Zaytuna United
+      - Zaytuna
