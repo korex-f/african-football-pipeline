@@ -39,6 +39,7 @@ import psycopg
 
 from african_football.db.loader import LoadSummary, RunRecorder
 from african_football.db.reader import read_season_matches
+from african_football.db.teams import read_team_files, sync_teams
 from african_football.exports.legacy import to_legacy_stages
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord
@@ -197,6 +198,9 @@ class FootballScraper:
 
         # autocommit=True: RunRecorder needs it (see db/loader.py).
         with psycopg.connect(self.database_url, autocommit=True) as conn:
+            # The canonical teams of the league, from its file (decision 31).
+            # A file that is not correct stops the run before it starts.
+            sync_teams(conn, read_team_files([self.league]))
             recorder = RunRecorder.start(
                 conn, self.league, self.season, source.name, PIPELINE_VERSION
             )

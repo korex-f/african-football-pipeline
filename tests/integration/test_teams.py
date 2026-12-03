@@ -1,0 +1,214 @@
+"""
+Integration tests for the canonical teams in the database (db/teams.py,
+migration 003, decision 31).
+
+The tests use a new database with all the migrations (the pipeline_database
+fixture). They write matches with RunRecorder, as the pipeline does.
+"""
+
+from datetime import date
+from typing import Any
+
+import psycopg
+import pytest
+
+from african_football.db.loader import RunRecorder
+from african_football.db.teams import (
+    Team,
+    TeamsError,
+    resolve_team_ids,
+    sync_teams,
+    unmatched_names,
+)
+from african_football.models.season_model import SeasonRecord, SeasonStatus
+from african_football.models.source_match import MatchStatus, SourceMatch
+
+pytestmark = pytest.mark.db
+
+SEASON = SeasonRecord(
+    season="2023/2024",
+    start_year=2023,
+    end_year=2024,
+    status=SeasonStatus.COMPLETED,
+    url="https://example.com/results/",
+)
+
+TEAMS = {
+    "npfl": [
+        Team("enyimba", "Enyimba FC", ("Enyimba", "Enyimba International FC")),
+        Team("kano-pillars", "Kano Pillars FC", ("Kano Pillars", "Pillars")),
+        Team("rivers-united", "Rivers United FC", ("Rivers United",)),
+    ]
+}
+
+
+def _match(match_id: str, home: str, away: str, **changes: Any) -> SourceMatch:
+    fields: dict[str, Any] = dict(
+        source="rsssf",
+        source_match_id=match_id,
+        league_code="npfl",
+        season="2023/2024",
+        timezone="Africa/Lagos",
+        match_date=date(2024, 1, 7),
+        home_team_raw=home,
+        away_team_raw=away,
+        home_goals=1,
+        away_goals=0,
+        status=MatchStatus.PLAYED,
+    )
+    fields.update(changes)
+    return SourceMatch(**fields)
+
+
+def _load(url: str, league, matches: list[SourceMatch]) -> RunRecorder:
+    with psycopg.connect(url, autocommit=True) as conn:
+        recorder = RunRecorder.start(conn, league, SEASON, "rsssf", "test")
+        recorder.load([], matches)
+        return recorder
+
+
+def _ids(url: str) -> dict[str, tuple]:
+    with psycopg.connect(url) as conn:
+        rows = conn.execute(
+            "SELECT source_match_id, home_team_id, away_team_id FROM source_matches"
+        ).fetchall()
+    return {row[0]: (row[1], row[2]) for row in rows}
+
+
+def _sync(url: str, files) -> None:
+    with psycopg.connect(url, autocommit=True) as conn:
+        sync_teams(conn, files)
+
+
+def test_sync_writes_the_teams_and_the_aliases(pipeline_database):
+    _sync(pipeline_database, TEAMS)
+    with psycopg.connect(pipeline_database) as conn:
+        teams = conn.execute("SELECT count(*) FROM teams").fetchone()
+        aliases = conn.execute(
+            "SELECT alias_key, team_id FROM team_aliases WHERE alias = 'Enyimba International FC'"
+        ).fetchone()
+    assert teams == (3,)
+    assert aliases == ("enyimba international fc", "enyimba")
+
+
+def test_loader_gives_the_team_ids(pipeline_database, nigeria_npfl):
+    _sync(pipeline_database, TEAMS)
+    _load(
+        pipeline_database,
+        nigeria_npfl,
+        [
+            _match("m1", "Enyimba", "Rivers United"),
+            # Upper and lower case and extra spaces do not change the name.
+            _match("m2", "  ENYIMBA   international FC ", "pillars"),
+            # A similar name is not a match.
+            _match("m3", "Enyimba Intl", "Lobi Stars"),
+            # The canonical name is also a name of its team.
+            _match("m4", "Enyimba FC", "Kano Pillars FC"),
+        ],
+    )
+    assert _ids(pipeline_database) == {
+        "m1": ("enyimba", "rivers-united"),
+        "m2": ("enyimba", "kano-pillars"),
+        "m3": (None, None),
+        "m4": ("enyimba", "kano-pillars"),
+    }
+
+
+def test_coverage_counts_two_aliases_as_one_team(pipeline_database, nigeria_npfl):
+    # 'Pillars' and 'Kano Pillars' are one team: 3 teams, not 4.
+    _sync(pipeline_database, TEAMS)
+    recorder = _load(
+        pipeline_database,
+        nigeria_npfl,
+        [
+            _match("m1", "Pillars", "Enyimba"),
+            _match("m2", "Kano Pillars", "Rivers United"),
+        ],
+    )
+    with psycopg.connect(pipeline_database) as conn:
+        expected = conn.execute(
+            "SELECT expected_matches FROM season_coverage WHERE season_id = %s",
+            (recorder.season_id,),
+        ).fetchone()
+    assert expected == (3 * 2,)
+
+
+def test_names_without_a_team_count_as_their_names(pipeline_database, nigeria_npfl):
+    # A league without a file of canonical teams: 4 names, 4 teams.
+    recorder = _load(
+        pipeline_database,
+        nigeria_npfl,
+        [_match("m1", "Pillars", "Enyimba"), _match("m2", "Kano Pillars", "Rivers")],
+    )
+    with psycopg.connect(pipeline_database) as conn:
+        expected = conn.execute(
+            "SELECT expected_matches FROM season_coverage WHERE season_id = %s",
+            (recorder.season_id,),
+        ).fetchone()
+    assert expected == (4 * 3,)
+
+
+def test_sync_gives_the_old_matches_their_teams(pipeline_database, nigeria_npfl):
+    # The matches are in the database before the file has their aliases.
+    _load(pipeline_database, nigeria_npfl, [_match("m1", "Pillars", "Enyimba")])
+    assert _ids(pipeline_database) == {"m1": (None, None)}
+    _sync(pipeline_database, TEAMS)
+    assert _ids(pipeline_database) == {"m1": ("kano-pillars", "enyimba")}
+
+
+def test_removed_alias_removes_the_team(pipeline_database, nigeria_npfl):
+    _sync(pipeline_database, TEAMS)
+    _load(pipeline_database, nigeria_npfl, [_match("m1", "Pillars", "Enyimba")])
+    without_pillars = {
+        "npfl": [
+            TEAMS["npfl"][0],
+            Team("kano-pillars", "Kano Pillars FC", ("Kano Pillars",)),
+        ]
+    }
+    _sync(pipeline_database, without_pillars)
+    assert _ids(pipeline_database) == {"m1": (None, "enyimba")}
+
+
+def test_one_alias_for_two_teams_writes_nothing(pipeline_database):
+    bad = {
+        "npfl": [
+            Team("enyimba", "Enyimba FC", ("Enyimba",)),
+            Team("enugu-rangers", "Rangers International FC", (" enyimba ",)),
+        ]
+    }
+    with pytest.raises(TeamsError, match="enyimba"):
+        _sync(pipeline_database, bad)
+    with psycopg.connect(pipeline_database) as conn:
+        assert conn.execute("SELECT count(*) FROM teams").fetchone() == (0,)
+
+
+def test_one_slug_with_another_name_in_the_database(pipeline_database):
+    _sync(pipeline_database, TEAMS)
+    renamed = {"nnl": [Team("enyimba", "Enyimba of Aba", ())]}
+    with pytest.raises(TeamsError, match="enyimba"):
+        _sync(pipeline_database, renamed)
+
+
+def test_review_lists_the_names_without_a_team(pipeline_database, nigeria_npfl):
+    _sync(pipeline_database, TEAMS)
+    _load(
+        pipeline_database,
+        nigeria_npfl,
+        [
+            _match("m1", "Enyimba Intl", "Lobi Stars"),
+            _match("m2", "Lobi Stars", "Enyimba"),
+        ],
+    )
+    with psycopg.connect(pipeline_database) as conn:
+        names = unmatched_names(conn, "npfl")
+    assert [(n.name, n.matches, n.seasons) for n in names] == [
+        ("Lobi Stars", 2, ("2023/2024", "2023/2024")),
+        ("Enyimba Intl", 1, ("2023/2024", "2023/2024")),
+    ]
+    # Only a suggestion: the match keeps no team.
+    assert names[1].suggestion == ("enyimba", "Enyimba")
+
+
+def test_resolve_needs_one_filter(pipeline_database):
+    with psycopg.connect(pipeline_database) as conn, pytest.raises(ValueError):
+        resolve_team_ids(conn)

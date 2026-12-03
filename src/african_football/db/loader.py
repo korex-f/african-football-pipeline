@@ -40,6 +40,7 @@ from typing import LiteralString
 
 import psycopg
 
+from african_football.db.teams import resolve_team_ids
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord
 from african_football.models.source_match import SourceMatch
@@ -109,19 +110,26 @@ _UPSERT_MATCH = f"""
 # Write the coverage of the season from the matches of this run (decision 7).
 # - n is the number of different teams in the matches of the run. For a double
 #   round-robin league, the expected number of matches is n * (n - 1).
+# - A team is its team id. A name without a team id counts as its name
+#   ('raw:' cannot be the start of a slug). Thus 'Pillars' and 'Kano Pillars'
+#   are one team when both are aliases of kano-pillars (decision 31), and a
+#   league without a file of canonical teams counts its names, as before.
 # - found counts only the played and awarded matches. A postponed or
 #   cancelled match is not a result.
 # - Data of one source never replaces a 'verified' season. The WHERE of
 #   DO UPDATE then writes nothing.
 _UPSERT_COVERAGE = """
     WITH run_matches AS (
-        SELECT home_team_raw, away_team_raw, status
+        SELECT
+            coalesce(home_team_id, 'raw:' || home_team_raw) AS home_team,
+            coalesce(away_team_id, 'raw:' || away_team_raw) AS away_team,
+            status
         FROM source_matches WHERE last_run_id = %(run_id)s
     ),
     teams AS (
-        SELECT home_team_raw AS team FROM run_matches
+        SELECT home_team AS team FROM run_matches
         UNION
-        SELECT away_team_raw FROM run_matches
+        SELECT away_team FROM run_matches
     ),
     counts AS (
         SELECT
@@ -340,6 +348,10 @@ class RunRecorder:
                     matches_new += 1
                 elif changed:
                     matches_changed += 1
+
+            # The team ids of the matches of this run (decision 31), before
+            # the coverage counts the teams.
+            resolve_team_ids(self.conn, run_id=self.run_id)
 
             not_seen_row = self.conn.execute(
                 """
