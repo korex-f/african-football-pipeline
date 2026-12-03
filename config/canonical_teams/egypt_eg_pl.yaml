@@ -1,0 +1,422 @@
+# config/canonical_teams/egypt_eg_pl.yaml
+# Canonical team names for the Egypt Premier League.
+# Aliases are spelling / naming variants that should normalize to canonical.
+
+teams:
+  - canonical: Al Ahly SC
+    slug: al-ahly
+    aliases:
+      - Ahly
+      - Ahli
+      - Al-Ahly
+      - Al Ahly
+      - Al Ahly (Cairo)
+      - Al-Ahly (Cairo)
+
+  # Not Ittihad El Shorta SC
+  - canonical: Al Ittihad Alexandria Club
+    slug: al-ittihad-alexandria
+    aliases:
+      - Ittihad
+      - Al-Ittihad
+      - Al Ittihad
+      - Itt Alex
+      - Ittihad Alexandria
+      - Ittihad (Alexandria)
+      - Al Ittihad (Alexandria)
+      - Al-Ittihad (Alexandria)
+
+  - canonical: Al Masry SC
+    slug: al-masry
+    aliases:
+      - Masry
+      - Al Masry
+      - Al Masri
+      - Al Masry (Port Said)
+      - Al-Masry (Port Said)
+
+  - canonical: Al Mokawloon Al Arab SC
+    slug: al-mokawloon
+    aliases:
+      - Mokawloon
+      - Mokawleen
+      - Al Mokaoulun
+      - Al-Mokaoulun
+      - Mokawloon al-Arab (Cairo)
+
+  - canonical: Alaab Damanhour SC
+    slug: alaab-damanhour
+    aliases:
+      - "Ala'ab"
+      - "Ala'ab Damanhour"
+
+  - canonical: Aluminium Nag Hammadi SC
+    slug: aluminium-nag-hammadi
+    aliases:
+      - Aluminium
+      - Aluminium (Naja Hammadi)
+      - Aluminium (Naq Hammadi)
+
+  - canonical: Assiut Cement SC
+    slug: assiut-cement
+    aliases:
+      - Assiut Cement
+      - Assiout Cement
+
+  - canonical: Aswan SC
+    slug: aswan
+    aliases:
+      - Aswan
+      - Assuan
+
+  - canonical: Baladiyat El Mahalla SC
+    slug: baladiyat-el-mahalla
+    aliases:
+      - B Mehalla
+      - Baladeya M
+      - Bal. Mahalla
+      - Baladeya Mahalla
+      - Baladeyet Al-Mahalla
+      - Baladiyyat Al-Mehalla
+      - Baladiyyat Al Mehalla
+
+  - canonical: Beni Suef SC
+    slug: beni-suef
+    aliases:
+      - Bani Suef
+
+  - canonical: Ceramica Cleopatra FC
+    slug: ceramica-cleopatra
+    aliases:
+      - Ceramica Cl
+      - Ceramica Cleopatra
+      - Ceramica Cleopatra (Cairo)
+
+  # Al Ittihad Othman, Dina Farms (1997/98), also Mazarea Dina
+  - canonical: Dina Farms SC
+    slug: dina-farms
+    aliases:
+      - Dina Farms
+      - Dina
+      - Mazarea Dina (Cairo)
+      - Itt Othman
+      - Ittihad Osman
+      - Al Ittihad Othman
+
+  - canonical: ENPPI SC
+    slug: enppi
+    aliases:
+      - ENPPI
+      - ENPII
+      - ENBE
+      - ENPPI (Cairo)
+
+  # El Sharkia Lel Dokhan. Not El Sharkia SC
+  - canonical: Eastern Company SC
+    slug: eastern-company
+    aliases:
+      - Sharkeyah LD
+      - El-Sharkeyah Leldukhan
+
+  - canonical: El Dakhleya SC
+    slug: el-dakhleya
+    aliases:
+      - Dakhleya
+      - Al-Dakhleya
+
+  - canonical: El Entag El Harby SC
+    slug: el-entag-el-harby
+    aliases:
+      - Intag Harby
+
+  - canonical: El Gouna FC
+    slug: el-gouna
+    aliases:
+      - Gouna
+      - Al-Gouna
+
+  - canonical: El Koroum SC
+    slug: el-koroum
+    aliases:
+      - Koroum
+      - Koroum (Alexandria)
+
+  - canonical: El Mansoura SC
+    slug: el-mansoura
+    aliases:
+      - Mansoura
+      - Masoura
+      - Mansoura (Mansoura)
+
+  - canonical: El Minya SC
+    slug: el-minya
+    aliases:
+      - Minya
+      - El-Minya
+      - Menya
+
+  - canonical: El Nasr Lel Taadeen SC
+    slug: el-nasr-lel-taadeen
+    aliases:
+      - Nasr Taadeen
+      - Al-Nasr Taadeen
+
+  # Not El Nasr Lel Taadeen SC
+  - canonical: El Nasr SC (Cairo)
+    slug: el-nasr-cairo
+    aliases:
+      - Nasr
+      - Al-Nasr (Cairo)
+
+  # Also Canal SC: 'qanah' means canal
+  - canonical: El Qanah FC
+    slug: el-qanah
+    aliases:
+      - Canal
+      - Qanah
+      - Qanat
+      - Qanat (Port Said)
+
+  - canonical: El Raja SC (Marsa Matruh)
+    slug: el-raja-marsa-matruh
+    aliases:
+      - "Razja'h"
+
+  - canonical: El Sekka El Hadid SC
+    slug: el-sekka-el-hadid
+    aliases:
+      - Sekka
+      - Al-Sekka Al-Hadid
+      - Al-Sekka (Cairo)
+
+  - canonical: El Shams SC
+    slug: el-shams
+    aliases:
+      - Shams
+      - Al Shams
+
+  # Zagazig. Not Eastern Company SC
+  - canonical: El Sharkia SC
+    slug: el-sharkia
+    aliases:
+      - Sharqiya
+      - Sharkya
+      - Al-Sharkya
+      - Sharqiya (Zaqaziq)
+      - Sharqeya
+
+  - canonical: El Tersana SC
+    slug: el-tersana
+    aliases:
+      - Tersana
+      - Al Tersana
+      - Al Tersana (Cairo)
+      - Al-Tersana (Cairo)
+
+  - canonical: FC Masr
+    slug: fc-masr
+    aliases:
+      - Masr
+      - FC Masr (Cairo)
+
+  # Ghazl means spinning: RSSSF writes 'Al Mehalla Fillery' in 2000/01. Not Baladiyat El Mahalla SC
+  - canonical: Ghazl El Mahalla SC
+    slug: ghazl-el-mahalla
+    aliases:
+      - G Mehalla
+      - Gh Mahalla
+      - Ghazl Mehalla
+      - Ghazl Mahalla
+      - Ghazl Al-Mehalla
+      - Mehalla F
+      - Al Mehalla Fillery
+
+  # Not Suez SC
+  - canonical: Ghazl El Suez SC
+    slug: ghazl-el-suez
+    aliases:
+      - Ghazl Suez
+      - G Suez
+      - Ghazl Al-Suez
+
+  # El Maaden (1994), Goldi (2001)
+  - canonical: Goldi SC
+    slug: goldi
+    aliases:
+      - Goldy
+      - Goldy (Fayoom)
+      - "Ma'aden"
+      - "Ma'aden (Fayoom)"
+
+  - canonical: Gomhoriat Shebin SC
+    slug: gomhoriat-shebin
+    aliases:
+      - Shebin
+      - Gomhuriat Shebin
+
+  - canonical: Haras El Hodoud SC
+    slug: haras-el-hodoud
+    aliases:
+      - H Hodoud
+      - Haras Hodoud
+      - Haras al-Hodoud (Alexandria)
+      - Haras Al-Hodoud (Alexandria)
+
+  - canonical: Ismaily SC
+    slug: ismaily
+    aliases:
+      - Ismaily
+      - Ismaili
+      - Al Ismaili
+      - Ismaily (Ismailiya)
+
+  - canonical: Ittihad El Shorta SC
+    slug: ittihad-el-shorta
+    aliases:
+      - Shorta
+      - Ittihad Al-Shorta
+      - Al-Shourta
+
+  # Not FC Masr
+  - canonical: Misr Lel Makkasa SC
+    slug: misr-lel-makkasa
+    aliases:
+      - Misr Maqasah
+      - Misr Al-Maqasah
+      - Misr al-Maqasah
+
+  # Coca-Cola FC (2011), Future FC (2021, after a purchase), Modern Future FC (2023), Modern Sport FC (2024)
+  - canonical: Modern Sport FC
+    slug: modern-sport
+    aliases:
+      - Modern Sport
+      - Modern Sport FC (Cairo)
+      - Modern Future
+      - Future
+      - Future SC (Cairo)
+
+  - canonical: National Bank of Egypt SC
+    slug: national-bank-of-egypt
+    aliases:
+      - National Bank
+
+  - canonical: Nogoom El Mostakbal FC
+    slug: nogoom-el-mostakbal
+    aliases:
+      - N Mostaqbal
+      - Nogoom al-Mostaqbal
+
+  - canonical: Olympic Club (Alexandria)
+    slug: olympic-alexandria
+    aliases:
+      - Olympic
+      - Olympic (Alexandria)
+      - Olimpic Alex.
+
+  - canonical: Petrojet SC
+    slug: petrojet
+    aliases:
+      - Petrojet
+
+  - canonical: Petrol Assiut SC
+    slug: petrol-assiut
+    aliases:
+      - Assiut Petrol
+      - Assyut Petrol
+      - Asyut Petrol
+      - Assiout Petroleum
+
+  - canonical: Pharco FC
+    slug: pharco
+    aliases:
+      - Pharco
+      - Pharco FC (Alexandria)
+
+  # Al Assiouty Sport (Beni Suef, 2008) was bought in 2018, renamed Pyramids FC and moved to Cairo
+  - canonical: Pyramids FC
+    slug: pyramids
+    aliases:
+      - Pyramids
+      - Assiouty
+      - Al Assiouty Sport
+      - Al-Assiouty (Meidoum)
+
+  - canonical: Smouha SC
+    slug: smouha
+    aliases:
+      - Semouha
+      - Semouha (Alexandria)
+      - Smouha
+
+  # Not Sohag Railways SC
+  - canonical: Sohag FC
+    slug: sohag
+    aliases:
+      - Sohag
+
+  - canonical: Sohag Railways SC
+    slug: sohag-railways
+    aliases:
+      - Sohag R
+      - Sohag Railways
+
+  - canonical: Suez Cement SC
+    slug: suez-cement
+    aliases:
+      - Suez Cement
+
+  - canonical: Suez SC
+    slug: suez-sc
+    aliases:
+      - Suez
+      - Suez (Suez)
+      - Al Suez
+
+  - canonical: "Tala'ea El Gaish SC"
+    slug: talaea-el-gaish
+    aliases:
+      - Jaish
+      - Al-Jaish
+      - Al-Jaish (Cairo)
+
+  - canonical: Tanta SC
+    slug: tanta
+    aliases:
+      - Tanta
+
+  - canonical: Telecom Egypt SC
+    slug: telecom-egypt
+    aliases:
+      - Itesalat
+      - Itesalat (Al-Masry)
+
+  - canonical: Telephonat Beni Suef SC
+    slug: telephonat-beni-suef
+    aliases:
+      - Telefonad BS
+      - Telefonad Beni Suef
+
+  - canonical: Wadi Degla SC
+    slug: wadi-degla
+    aliases:
+      - Wadi Degla
+
+  - canonical: Younan SC (Alexandria)
+    slug: younan-alexandria
+    aliases:
+      - Younan
+      - Younan (Alexandria)
+
+  - canonical: ZED FC
+    slug: zed
+    aliases:
+      - ZED
+
+  # Farouk Club (1941), Zamalek SC (1952)
+  - canonical: Zamalek SC
+    slug: zamalek
+    aliases:
+      - Zamalek
+      - Zamalek (Cairo)
+      - Farouk
+      - Farouk Club
