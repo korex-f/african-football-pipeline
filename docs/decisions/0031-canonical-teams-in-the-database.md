@@ -46,7 +46,7 @@ If Python made the key of one side and SQL the key of the other side, the two ru
 - The scraper writes the file of its league to the database before each run. A file that is not correct stops the run before it starts.
 - The loader gives the ids to the matches of the run, in the transaction of `load()`, before the coverage.
 
-`sync_teams()` refuses two contradictions, and then writes nothing: a slug with two different canonical names (in two files, or in a file and the database), and one alias for two teams of one league.
+`sync_teams()` refuses two contradictions, and then writes nothing: a slug with two different canonical names (in two files, or in a file and the database), and one alias for two teams of one league in the same season (decision 34 made an alias able to have seasons; before, one alias for two teams of a league was always an error).
 
 ## The coverage
 

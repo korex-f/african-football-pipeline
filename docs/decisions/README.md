@@ -39,3 +39,4 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 31 | [Canonical teams in the database: one id for each club, and only exact aliases](0031-canonical-teams-in-the-database.md) |
 | 32 | [The national leagues of 44 more African countries in leagues.yaml](0032-african-leagues.md) |
 | 33 | [Canonical teams of all African leagues: worker agents, review checks and club identity rules](0033-canonical-teams-of-all-african-leagues.md) |
+| 34 | [Season-scoped aliases: one name for two clubs in different years](0034-season-scoped-aliases.md) |

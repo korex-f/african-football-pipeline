@@ -2,6 +2,28 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: An alias can be for some seasons only
+
+**What happened:** An alias in `config/canonical_teams/*.yaml` can have a first season (`from`) and a last season (`to`), for example `{name: Cape Town Spurs, from: 2020/2021}`. The canonical name has `canonical_from` and `canonical_to`. Migration 004 adds `from_start_year` and `to_start_year` to `team_aliases`. `resolve_team_ids()` gives a match the team whose alias contains the season of the match. [Decision 34](docs/decisions/0034-season-scoped-aliases.md).
+
+**Why it was necessary:** An alias was for the whole league. Two names went to the wrong club: "Cape Town Spurs" (34 matches of Ajax Cape Town in 2022/2023 and 2023/2024 went to the old Cape Town Spurs) and "Bouaké" in 1987 and 1988 (3 matches of ASC Bouaké went to Bouaké FC).
+
+**How the project did it:**
+
+- `Team` has `canonical_from` and `canonical_to`, and its `aliases` are text or `Alias(name, from_season, to_season)`. `read_team_files()` reads the new form and refuses a label that is not a season, a key that is not known, and a first season after the last season.
+- `check_aliases()` refuses the same name in two teams of a league when their seasons overlap. This replaces the error "one alias for two teams" for the case of seasons that are apart. `sync_teams()` calls it before the first write.
+- Migration 004 drops `UNIQUE (league_code, alias_key)` and adds an exclusion constraint on the league, the key and the range of years (extension `btree_gist`). The columns are start years, thus the join with `seasons.start_year` is a comparison of two numbers.
+- `sync_teams()` writes the years. The coverage refresh needs no change.
+- The files of South Africa and the Ivory Coast use the new form, and the comments about the limit are removed.
+
+**Verification:**
+
+1. Tests of the reader, and database tests: one name with two ranges gives two teams by season, both ends are included, a season outside all ranges has no team, a plain alias is for all seasons, an overlap writes nothing, and the database refuses an overlap that does not come from `sync_teams()`.
+2. The research script `check` gives the same result for `za_psl` and `ci_l1` before and after (0 names without a team, 0 matches with one team on both sides), with a copy of the script that uses the seasons of the aliases.
+3. All tests pass, with the database tests.
+
+**Trade-offs:** The database needs the extension `btree_gist`. A limit of an alias is a start year, thus two seasons of a league with the same start year are one year for an alias. A name that a person forgot to limit is found only when a second team has it.
+
 ## December 2026: Text that is not a club is not a team
 
 **What happened:** `parse_lines()` and `_result_parts()` do not read a match from a line when a "team" is text that is not a club. Seven forms are now handled with general rules, not a list of names. A cup heading with a season and a wide gap ('Cup  1994/95') now starts a new competition. The scan of the 47 leagues found 13 seasons with these lines.

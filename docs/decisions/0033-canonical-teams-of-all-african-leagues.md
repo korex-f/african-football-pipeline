@@ -62,6 +62,6 @@ For each league before its pull request:
 
 ## Trade-offs
 
-- **An alias is for the whole league, not for one season.** A name of two clubs gives the matches of one club to the other club. Known cases: "Cape Town Spurs" (34 matches of Ajax Cape Town after 2020 go to the old Spurs); "Bouaké" in 1987/88 (3 matches of ASC Bouaké go to Bouaké FC). A fix needs aliases with seasons, which is a change of the pipeline.
+- **An alias is for the whole league, not for one season.** A name of two clubs gives the matches of one club to the other club. Known cases: "Cape Town Spurs" (34 matches of Ajax Cape Town after 2020 go to the old Spurs); "Bouaké" in 1987/88 (3 matches of ASC Bouaké go to Bouaké FC). [Decision 34](0034-season-scoped-aliases.md) fixes this with aliases that have seasons.
 - **The parser gives some names that are not clubs** (Namibia: "In round", "or 2-1"; Tunisia 1994/95: cup text). These names have no team. A later fix of the parser removes them.
 - **The owner decisions come from web research**, recorded in each PR as "owner's research". Some clubs could not be identified; each has its own team.

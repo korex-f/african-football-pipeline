@@ -273,13 +273,13 @@ INSERT INTO source_tables (...) VALUES (...);   -- one for each row
 
 **How:** `GENERATED ALWAYS AS (lower(regexp_replace(btrim(alias), '\s+', ' ', 'g'))) STORED`. The loader and `sync_teams()` never write a key. They only compare keys: `a.alias_key = sm.home_team_key`.
 
-## 18. INSERT ... ON CONFLICT ... RETURNING to find a contradiction
+## 18. A contradiction between two aliases: a check in Python and an exclusion constraint
 
-**What:** `sync_teams()` writes each alias with `ON CONFLICT (league_code, alias_key) DO UPDATE ... RETURNING team_id`.
+**What:** A name can be the alias of two teams of a league only if their seasons do not overlap ([decision 34](../../../docs/decisions/0034-season-scoped-aliases.md)). `check_aliases()` finds a contradiction before the sync writes, and the exclusion constraint `team_aliases_no_overlap` (migration 004) stops it in the database.
 
-**Why:** A file can give one name to two teams of a league (`Enyimba` and ` enyimba ` for two slugs). The unique key stops the second row, but an error with no name of the teams does not help a person. `DO NOTHING` is not correct either: it gives no row back, and the contradiction is lost.
+**Why:** `UNIQUE (league_code, alias_key)` allowed one row for each name, thus it also stopped a name for two clubs in two different periods. A unique key cannot compare ranges. The first version of this section used `ON CONFLICT ... DO UPDATE ... RETURNING` to find the other team, but `ON CONFLICT` cannot use an exclusion constraint to infer a conflict.
 
-**How:** `DO UPDATE` with a change that does nothing gives back the row that is already there. If its `team_id` is not the team of the new alias, the function raises `TeamsError` with the two teams. The whole sync is one transaction, thus the database does not change. The same form finds a slug with two canonical names.
+**How:** `EXCLUDE USING gist (league_code WITH =, alias_key WITH =, int4range(from_start_year, to_start_year, '[]') WITH &&)`. The extension `btree_gist` is needed for `=` on text in a GiST index. A NULL limit of `int4range` is no limit. `check_aliases()` has the same rule in Python and names the two teams in the message, which the database error does not. The whole sync is one transaction, thus the database does not change if a check fails. The slug with two canonical names is still found with `INSERT ... ON CONFLICT (team_id) DO UPDATE ... RETURNING canonical_name`.
 
 ## 19. Single quotes and double quotes in SQL
 
