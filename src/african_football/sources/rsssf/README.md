@@ -320,7 +320,7 @@ The lesson: a test of completeness must be tested on tables that are not complet
 
 **Why:** A row of numbers does not say which number is which. A wrong order gives a row that looks correct but is wrong. The model `SourceTableRow` checks that won + drawn + lost is played. A row read in a wrong order almost never passes this check, thus it becomes a problem and not a wrong row.
 
-**How:** The forms share their parts (`_POSITION_TEAM`, `_POINTS_NOTE`) and their group names, thus one function makes the row from any of them. The main form is first: a new form can only add rows that the main form did not read. The comparison of all survey seasons confirmed it: no season has fewer rows.
+**How:** The forms share their parts (`_POSITION_TEAM`, `_POINTS_NOTE`) and their group names, thus one function makes the row from any of them. A tied team has no position number in the final table: `_TIE_FORMS` are the same forms with `_NO_POSITION_TEAM` in place of `_POSITION_TEAM`. They apply only when the line follows a row, the line has the full numbers of a row, and the points are the points of that row. The tied row has the position of the row above. The main form is first: a new form can only add rows that the main form did not read. The comparison of all survey seasons confirmed it: no season has fewer rows.
 
 ## 27. Find what a reader misses: compare with a wider search
 
