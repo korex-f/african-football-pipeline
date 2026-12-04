@@ -84,28 +84,38 @@ _OTHER_TABLE = re.compile(r"^\s*(?:\w+ )*Tables?\b.*:\s*$", re.IGNORECASE)
 # 'drawn' can be two numbers: '13  7/ 5  5' (Nigeria 1991 and 1992, when a
 # score draw and a goalless draw gave different points). Then drawn = 7 + 5.
 _POSITION_TEAM = r"^\s*(?P<position>\d+)\.\s*(?P<team>\S(?:.*?\S)?)"
+# A tied team has no position number: RSSSF prints it with spaces in place
+# of the number. The line starts with spaces, and then the team name. The
+# name does not start with a digit or a '-' (' -.Arua FC' is a team that
+# has no position, not a tied team).
+_NO_POSITION_TEAM = r"^\s+(?P<team>[^\d\s-](?:.*?\S)?)"
 # The points, with an optional mark for a footnote ('5*'), and the note.
 _POINTS_NOTE = r"\s+(?P<points>-?\d+)(?P<mark>\*)?(?:\s+(?P<note>\S.*?))?\s*$"
-_ROW = re.compile(
-    _POSITION_TEAM + r"\s+(?P<played>\d+)\s+(?P<won>\d+)"
+_COLUMNS = (
+    r"\s+(?P<played>\d+)\s+(?P<won>\d+)"
     r"\s+(?P<drawn>\d+)(?:\s*/\s*(?P<drawn2>\d+))?\s+(?P<lost>\d+)"
     r"\s+(?P<gf>\d+)\s*-\s*(?P<ga>\d+)" + _POINTS_NOTE
 )
-
 # Two more forms of a full row (decision 27). The goals in two columns,
 # without '-': ' 1. Cotonsport Garoua  30 19  4  7  41  17  58  Champions'.
-_ROW_GOAL_COLUMNS = re.compile(
-    _POSITION_TEAM + r"\s+(?P<played>\d+)\s+(?P<won>\d+)\s+(?P<drawn>\d+)"
+_COLUMNS_GOAL_COLUMNS = (
+    r"\s+(?P<played>\d+)\s+(?P<won>\d+)\s+(?P<drawn>\d+)"
     r"\s+(?P<lost>\d+)\s+(?P<gf>\d+)\s+(?P<ga>\d+)" + _POINTS_NOTE
 )
 # The points first (Réunion, with 4 points for a win):
 # ' 1.JS St Pierroise   65  22  13  4  5  33- 20'.
-_ROW_POINTS_FIRST = re.compile(
-    _POSITION_TEAM + r"\s+(?P<points>-?\d+)\s+(?P<played>\d+)\s+(?P<won>\d+)"
+_COLUMNS_POINTS_FIRST = (
+    r"\s+(?P<points>-?\d+)\s+(?P<played>\d+)\s+(?P<won>\d+)"
     r"\s+(?P<drawn>\d+)\s+(?P<lost>\d+)\s+(?P<gf>\d+)\s*-\s*(?P<ga>\d+)"
     r"(?P<mark>)(?:\s+(?P<note>\S.*?))?\s*$"
 )
+_COLUMN_FORMS = (_COLUMNS, _COLUMNS_GOAL_COLUMNS, _COLUMNS_POINTS_FIRST)
+_ROW, _ROW_GOAL_COLUMNS, _ROW_POINTS_FIRST = (
+    re.compile(_POSITION_TEAM + columns) for columns in _COLUMN_FORMS
+)
 _ROW_FORMS = (_ROW, _ROW_GOAL_COLUMNS, _ROW_POINTS_FIRST)
+# The same forms for a tied team, without a position number.
+_TIE_FORMS = tuple(re.compile(_NO_POSITION_TEAM + columns) for columns in _COLUMN_FORMS)
 
 # A table row has a number after a space, after the team name. A numbered
 # list of teams ('1.Stationery Stores FC, Lagos;') has none. A team name can
@@ -206,6 +216,10 @@ def parse_tables(
         for line in lines
     )
     row_number = 0
+    # True if the last text line of the final table gave a row. A tied row
+    # follows a row. A line after a note ('record:  12  1  4  7  9-15  7')
+    # is the note of the row above, not a tied team.
+    after_row = False
 
     # A plain table ('Table:', 'Reported Table:', or a group heading outside
     # a final block) can be the final table of its stage (decision 26). The
@@ -261,6 +275,7 @@ def parse_tables(
                 if not _HAS_NUMBERS.search(line):
                     # A numbered list of teams ('1.Stationery Stores FC,
                     # Lagos;'), not a table row.
+                    after_row = False
                     continue
                 row_number += 1
                 row, problem = _table_row(line, league_code, season, stage, row_number)
@@ -268,6 +283,29 @@ def parse_tables(
                     current.append(row)
                 if problem is not None:
                     problems.append(problem)
+                after_row = row is not None
+                continue
+            tie = _tie_match(line) if current and after_row else None
+            if tie is not None and int(tie["points"]) == current[-1].points:
+                # A team that is tied with the team above it has no position
+                # number. It has the position of the previous row. A team
+                # with other points is not tied: the table does not give
+                # its position (Kenya 1997 has no numbers for the places 6
+                # to 14), thus the row is not read.
+                row_number += 1
+                row, problem = _table_row(
+                    line,
+                    league_code,
+                    season,
+                    stage,
+                    row_number,
+                    tie_position=current[-1].position,
+                )
+                if row is not None:
+                    current.append(row)
+                if problem is not None:
+                    problems.append(problem)
+                after_row = row is not None
                 continue
             if (
                 _IN_TABLE.match(line)
@@ -276,6 +314,9 @@ def parse_tables(
             ):
                 # A blank line, a separator, the next line of a note, or a
                 # line between the heading and the first row ('NB: ...').
+                # A line with text is a note: no tied row after it.
+                if re.search(r"\w", line):
+                    after_row = False
                 continue
             # Any other line ends the final table. It can be the heading of
             # a plain table.
@@ -321,8 +362,23 @@ def parse_tables(
     return rows, list(dict.fromkeys(problems))
 
 
+def _tie_match(line: str) -> Optional[re.Match[str]]:
+    """Give the match of a tied row (no position number), or None.
+
+    The line must have the full numbers of one of the row forms. Thus the
+    next line of a note, which has no such numbers, is never a row. The
+    caller checks that the points are the points of the row above.
+    """
+    return next((m for m in (form.match(line) for form in _TIE_FORMS) if m), None)
+
+
 def _table_row(
-    line: str, league_code: str, season: str, stage: str, row_number: int
+    line: str,
+    league_code: str,
+    season: str,
+    stage: str,
+    row_number: int,
+    tie_position: Optional[int] = None,
 ) -> tuple[Optional[SourceTableRow], Optional[str]]:
     """Give the SourceTableRow of a table line, or the problem of the line.
 
@@ -330,8 +386,14 @@ def _table_row(
     columns, the points first. The first form that matches is used. The
     model then checks that won + drawn + lost is played: a row read in a
     wrong order is a problem, not a row.
+
+    A tied row has no position number. The caller gives tie_position, the
+    position of the previous row, and the tied forms are used.
     """
-    row = next((m for m in (form.match(line) for form in _ROW_FORMS) if m), None)
+    if tie_position is not None:
+        row = _tie_match(line)
+    else:
+        row = next((m for m in (form.match(line) for form in _ROW_FORMS) if m), None)
     if row is None:
         return None, f"table row not read: {line.strip()}"
     note = " ".join(part for part in (row["mark"], row["note"]) if part) or None
@@ -343,7 +405,9 @@ def _table_row(
                 season=season,
                 stage=stage,
                 row_number=row_number,
-                position=int(row["position"]),
+                position=tie_position
+                if tie_position is not None
+                else int(row["position"]),
                 team_raw=row["team"],
                 played=int(row["played"]),
                 won=int(row["won"]),

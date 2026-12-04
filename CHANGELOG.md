@@ -2,6 +2,26 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: A tied team in a final table is a row
+
+**What happened:** `parse_tables()` now reads a team that RSSSF prints without a position number. The team is tied with the team above it. The new row has the position of the row above.
+
+**Why it was necessary:** RSSSF prints the second of two tied teams with spaces in place of the number (Egypt 2008/09: ` 1.Al-Ahly ... 63` and then `   Ismaily ... 63`). `_POSITION_TEAM` needs `\d+\.`, and `_IN_TABLE` takes an indented line as the next line of a note. Thus the row was lost and no problem was reported. A table with a lost row has too few teams.
+
+**How the project did it:**
+
+- `_NO_POSITION_TEAM` is a new start of a row: spaces, and then a team name that does not start with a digit or a `-`. The three row forms are now built from their column parts (`_COLUMN_FORMS`). `_TIE_FORMS` are the same forms with the new start.
+- A line is a tied row only if all these are true: the table has a row, the last line with text gave a row (a blank line or a separator line between is allowed, a note line is not), the line has the full numbers of a row form, and its points are the points of the row above.
+- The tied row has the position of the row above. `row_number` stays unique and in order.
+- Plain tables (`Table:`) do not change.
+
+**Verification:**
+
+1. Seven new tests: the Egypt 2008/09 rows; a tied row after a separator line; a note line is not a row; a record line after a note is not a row; a row with other points is not a tie; the first row of a table is not a tie; a team with `-.` has no position and is not a tie.
+2. A run of `parse_tables()` on the 2,562 survey pages before and after the change: 13 pages changed, 13 rows added, no row changed or lost. The run with the arguments of the pipeline (2,226 seasons) gives 11 pages and 11 rows.
+
+**Trade-offs:** Some rows without a number stay unread, as before. A row with other points than the row above is not a tie: the page does not give its position (Kenya 1997 has no numbers for the places 6 to 14). A row that starts with `-.` (` -.Arua FC`, a team that withdrew) has no position. A tied row in a plain `Table:` is not read (Mauritius 2003). A later change can read these rows with their own rules.
+
 ## December 2026: A sync of the teams writes the coverage again
 
 **What happened:** `sync_teams()` writes the coverage of each season of the league again, after it gives the matches their team ids. A new module, `db/coverage.py`, has the SQL of the coverage and the new function `refresh_coverage()`.

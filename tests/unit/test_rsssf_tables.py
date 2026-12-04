@@ -187,6 +187,91 @@ def test_row_forms():
     ]
 
 
+def test_tied_row_has_the_position_of_the_row_above():
+    # Egypt 2008/09: RSSSF prints a tied team without a position number.
+    rows, problems = _page_tables(
+        "Final Table:\n"
+        " 1.Al-Ahly (Cairo)              30 18  9  3  52-25  63  Playoff\n"
+        "   Ismaily (Ismailiya)          30 20  3  7  52-31  63  Playoff\n"
+        " 3.Petrojet                     30 13 12  5  47-38  51\n"
+    )
+    assert problems == []
+    assert [(r.row_number, r.position, r.team_raw) for r in rows] == [
+        (1, 1, "Al-Ahly (Cairo)"),
+        (2, 1, "Ismaily (Ismailiya)"),
+        (3, 3, "Petrojet"),
+    ]
+    assert rows[1].note == "Playoff"
+
+
+def test_tied_row_after_a_separator_line():
+    rows, problems = _page_tables(
+        "Final Table:\n"
+        " 1.Zamalek                 14  12  2  0  34- 9  26\n"
+        "-------------------------------------------------\n"
+        "   Ismaily                 14  12  2  0  30- 9  26\n"
+    )
+    assert problems == []
+    assert [(r.position, r.team_raw) for r in rows] == [(1, "Zamalek"), (1, "Ismaily")]
+
+
+def test_note_line_is_not_a_tied_row():
+    # An indented text without the numbers of a row is the note of the row
+    # above. A line with some numbers, but not all, is a note too.
+    rows, problems = _page_tables(
+        "Final Table:\n"
+        " 1.Zamalek                 14  12  2  0  34- 9  26\n"
+        "   Ismaily were fined 3 points after 14 matches\n"
+        "   Replay 2-1 on 12 June\n"
+        " 2.Ismaily                 14   8  2  4  27-15  18\n"
+    )
+    assert problems == []
+    assert [(r.position, r.team_raw) for r in rows] == [(1, "Zamalek"), (2, "Ismaily")]
+
+
+def test_record_line_after_a_note_is_not_a_tied_row():
+    # Libya 2006/07: the 'record' of a team with annulled matches has the
+    # numbers of a row, but it is a part of the note above it.
+    rows, _ = _page_tables(
+        "Final Table:\n"
+        " 1.Zamalek                 14  12  2  0  34- 9  26\n"
+        " 2.Al-Charara     all matches annulled;\n"
+        "   record:        12  1  4  7  9-15  7  Relegated\n"
+    )
+    assert [(r.position, r.team_raw) for r in rows] == [(1, "Zamalek")]
+
+
+def test_team_without_a_position_is_not_a_tied_row():
+    # Uganda 1996: ' -.Arua FC' withdrew. It has no position.
+    rows, _ = _page_tables(
+        "Final Table:\n"
+        " 1.Zamalek                 14  12  2  0  34- 9  26\n"
+        " -.Arua Municipal FC        4   0  2  2   3-10   2  [withdrew]\n"
+    )
+    assert [(r.position, r.team_raw) for r in rows] == [(1, "Zamalek")]
+
+
+def test_row_without_a_number_and_with_other_points_is_not_a_tie():
+    # Kenya 1997: RSSSF gives no position to the places 6 to 14. The points
+    # are not the points of the row above, thus the position is not known.
+    rows, _ = _page_tables(
+        "Final Table:\n"
+        " 5.Kenya Breweries        34 14 11  9 45-33  53\n"
+        "   Nzoia Sugar (Bungoma)  34 13 10 11 35-32  49\n"
+    )
+    assert [(r.position, r.team_raw) for r in rows] == [(5, "Kenya Breweries")]
+
+
+def test_first_row_without_a_number_is_not_a_tie():
+    # A table has no row above the first row: nothing to tie with.
+    rows, _ = _page_tables(
+        "Final Table:\n"
+        "   Zamalek                 14  12  2  0  34- 9  26\n"
+        " 2.Ismaily                 14   8  2  4  27-15  18\n"
+    )
+    assert [(r.position, r.team_raw) for r in rows] == [(2, "Ismaily")]
+
+
 def test_tables_that_are_not_final_are_not_read():
     # A plain 'Table:' that is not complete (decision 26), a table before
     # the last round, and a sentence.
