@@ -9,6 +9,7 @@ This folder has the code that writes to the pipeline database (PostgreSQL 18). F
 | `loader.py` | Writes one collection run: the league, the season, the run, the stored pages and the matches ([decision 18](../../../docs/decisions/0018-loader-records-each-run.md)) |
 | `reader.py` | Reads the matches of the latest succeeded run of a season for the exports ([decision 19](../../../docs/decisions/0019-exports-read-from-the-database.md)) |
 | `migrations/002_source_tables.sql` | The final tables of the seasons ([decision 23](../../../docs/decisions/0023-final-tables-and-the-table-check.md)) |
+| `coverage.py` | The SQL of the season coverage, and `refresh_coverage()`: writes the coverage of a league again after a sync of the teams |
 
 The sections below explain the techniques in this code. Each section gives what the technique is, why the code uses it, and how. The examples use the tables of `001_initial.sql`.
 
@@ -279,3 +280,22 @@ INSERT INTO source_tables (...) VALUES (...);   -- one for each row
 **Why:** A file can give one name to two teams of a league (`Enyimba` and ` enyimba ` for two slugs). The unique key stops the second row, but an error with no name of the teams does not help a person. `DO NOTHING` is not correct either: it gives no row back, and the contradiction is lost.
 
 **How:** `DO UPDATE` with a change that does nothing gives back the row that is already there. If its `team_id` is not the team of the new alias, the function raises `TeamsError` with the two teams. The whole sync is one transaction, thus the database does not change. The same form finds a slug with two canonical names.
+
+## 19. Single quotes and double quotes in SQL
+
+**What:** In SQL, `'failed'` is a text value, and `"failed"` is a name (a column or a table).
+
+**Why:** In Python, the two quotes are the same. In SQL, they are not. `WHERE status <> "failed"` looks for a column with the name `failed`, and PostgreSQL gives `column "failed" does not exist`.
+
+**How:** Put text values in single quotes: `c.status <> 'failed'`. The SQL in a Python `"""` string can have single quotes without a change.
+
+## 20. `assert` or `if` for a row that is missing
+
+**What:** `fetchone()` gives `None` when the query gives no row. The code checks this with `assert` or with `if`.
+
+**Why:** The two checks have different meanings:
+
+- `assert row is not None`: the query always gives a row (an `INSERT ... RETURNING` without a `WHERE`, a `count(*)`). `None` is an error in the code, and the program must stop.
+- `if row is not None`: `None` is a normal result. The conditional upsert of the coverage gives no row for a 'verified' season ([section 13](#13-a-conditional-upsert-do-update--where)). An `assert` there stops the sync of a league with one verified season.
+
+**How:** `refresh_coverage()` counts only the seasons that changed: `if coverage_row is not None: count += 1`. The loader does the same after the same SQL.

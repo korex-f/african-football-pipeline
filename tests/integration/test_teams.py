@@ -12,6 +12,7 @@ from typing import Any
 import psycopg
 import pytest
 
+from african_football.db.coverage import refresh_coverage
 from african_football.db.loader import RunRecorder
 from african_football.db.teams import (
     Team,
@@ -212,3 +213,63 @@ def test_review_lists_the_names_without_a_team(pipeline_database, nigeria_npfl):
 def test_resolve_needs_one_filter(pipeline_database):
     with psycopg.connect(pipeline_database) as conn, pytest.raises(ValueError):
         resolve_team_ids(conn)
+
+
+def _coverage(url: str, season_id: int) -> tuple:
+    with psycopg.connect(url) as conn:
+        row = conn.execute(
+            "SELECT expected_matches, status FROM season_coverage WHERE season_id = %s",
+            (season_id,),
+        ).fetchone()
+    assert row is not None
+    return row
+
+
+def test_sync_writes_the_coverage_again(pipeline_database, nigeria_npfl):
+    # Before the sync, 'Pillars' and 'Kano Pillars' are two teams: 4 teams.
+    # After the sync, they are aliases of one team: 3 teams.
+    recorder = _load(
+        pipeline_database,
+        nigeria_npfl,
+        [
+            _match("m1", "Pillars", "Enyimba"),
+            _match("m2", "Kano Pillars", "Rivers United"),
+        ],
+    )
+    assert _coverage(pipeline_database, recorder.season_id)[0] == 4 * 3
+
+    _sync(pipeline_database, TEAMS)
+
+    assert _coverage(pipeline_database, recorder.season_id)[0] == 3 * 2
+
+
+def test_refresh_counts_the_changed_seasons(pipeline_database, nigeria_npfl):
+    _load(pipeline_database, nigeria_npfl, [_match("m1", "Enyimba", "Pillars")])
+    with psycopg.connect(pipeline_database, autocommit=True) as conn:
+        assert refresh_coverage(conn, "npfl") == 1
+        # A league without coverage rows: nothing to write, and no error.
+        assert refresh_coverage(conn, "gh_pl") == 0
+
+
+def test_refresh_keeps_a_verified_season(pipeline_database, nigeria_npfl):
+    recorder = _load(
+        pipeline_database, nigeria_npfl, [_match("m1", "Pillars", "Enyimba")]
+    )
+    with psycopg.connect(pipeline_database, autocommit=True) as conn:
+        conn.execute(
+            "UPDATE season_coverage SET expected_matches = 99, status = 'verified'"
+            " WHERE season_id = %s",
+            (recorder.season_id,),
+        )
+        assert refresh_coverage(conn, "npfl") == 0
+    assert _coverage(pipeline_database, recorder.season_id) == (99, "verified")
+
+
+def test_refresh_keeps_a_failed_season(pipeline_database, nigeria_npfl):
+    # A failed run writes a 'failed' coverage row with the id of the run.
+    # The run has no matches, so a refresh must not change the row.
+    with psycopg.connect(pipeline_database, autocommit=True) as conn:
+        recorder = RunRecorder.start(conn, nigeria_npfl, SEASON, "rsssf", "test")
+        recorder.fail(RuntimeError("no page"))
+        assert refresh_coverage(conn, "npfl") == 0
+    assert _coverage(pipeline_database, recorder.season_id) == (None, "failed")

@@ -40,6 +40,7 @@ from typing import LiteralString
 
 import psycopg
 
+from african_football.db.coverage import UPSERT_COVERAGE
 from african_football.db.teams import resolve_team_ids
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord
@@ -104,59 +105,6 @@ _UPSERT_MATCH = f"""
             ELSE source_matches.updated_at
         END
     RETURNING xmax = 0 AS inserted, updated_at = now() AS changed
-"""
-
-
-# Write the coverage of the season from the matches of this run (decision 7).
-# - n is the number of different teams in the matches of the run. For a double
-#   round-robin league, the expected number of matches is n * (n - 1).
-# - A team is its team id. A name without a team id counts as its name
-#   ('raw:' cannot be the start of a slug). Thus 'Pillars' and 'Kano Pillars'
-#   are one team when both are aliases of kano-pillars (decision 31), and a
-#   league without a file of canonical teams counts its names, as before.
-# - found counts only the played and awarded matches. A postponed or
-#   cancelled match is not a result.
-# - Data of one source never replaces a 'verified' season. The WHERE of
-#   DO UPDATE then writes nothing.
-_UPSERT_COVERAGE = """
-    WITH run_matches AS (
-        SELECT
-            coalesce(home_team_id, 'raw:' || home_team_raw) AS home_team,
-            coalesce(away_team_id, 'raw:' || away_team_raw) AS away_team,
-            status
-        FROM source_matches WHERE last_run_id = %(run_id)s
-    ),
-    teams AS (
-        SELECT home_team AS team FROM run_matches
-        UNION
-        SELECT away_team FROM run_matches
-    ),
-    counts AS (
-        SELECT
-            (SELECT count(*) FROM teams) AS n,
-            (SELECT count(*) FROM run_matches
-             WHERE status IN ('played', 'awarded')) AS found
-    )
-    INSERT INTO season_coverage
-        (season_id, expected_matches, found_matches, status, last_run_id)
-    SELECT
-        %(season_id)s,
-        n * (n - 1),
-        found,
-        CASE
-            WHEN found > 0 AND found >= n * (n - 1) THEN 'complete_single_source'
-            ELSE 'incomplete'
-        END,
-        %(run_id)s
-    FROM counts
-    ON CONFLICT (season_id) DO UPDATE SET
-        expected_matches = EXCLUDED.expected_matches,
-        found_matches = EXCLUDED.found_matches,
-        status = EXCLUDED.status,
-        last_run_id = EXCLUDED.last_run_id,
-        updated_at = now()
-    WHERE season_coverage.status <> 'verified'
-    RETURNING expected_matches, status
 """
 
 
@@ -363,7 +311,7 @@ class RunRecorder:
             assert not_seen_row is not None
 
             coverage_row = self.conn.execute(
-                _UPSERT_COVERAGE,
+                UPSERT_COVERAGE,
                 {"season_id": self.season_id, "run_id": self.run_id},
             ).fetchone()
             if coverage_row is None:
