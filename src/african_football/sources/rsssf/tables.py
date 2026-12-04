@@ -262,7 +262,9 @@ def parse_tables(
             teams
         )
         all_tied = all(
-            kind == "row" and int(_tie_match(text)["points"]) == current[-1].points
+            kind == "row"
+            and (tie := _tie_match(text)) is not None
+            and int(tie["points"]) == current[-1].points
             for kind, text in run
             if kind != "note"
         )
