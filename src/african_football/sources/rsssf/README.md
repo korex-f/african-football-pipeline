@@ -166,6 +166,8 @@ For a deliberate break, the project removed rule 1. The fixture tests did not fa
 
 This is a general lesson: when a test does not fail after a deliberate break, either the rule is not necessary, or a different rule hides it. Find out which.
 
+A cup that follows the league on a page can start without a heading rule of the list above ('Cup Final [Aug 9]', '"Tafel Lager" NFA Cup', 'Liberia FA Knock-Out Competition'). `_is_cup_heading()` finds it: a short line with a cup word, an empty line before it, no ':' with text, no 'Championship' word, and a result within 10 lines after it. The lines in the `<pre>` block of an `<h4>` use only this rule (`cup_only`): a league block of structure A can have a cup at its end (Congo 2008).
+
 ## 13. The year of a date without a year
 
 A season over two years (for example 2023/24) has dates from September to June. The parser keeps the month of the first date of the competition. A month on or after it is in the first year; an earlier month is in the second year:

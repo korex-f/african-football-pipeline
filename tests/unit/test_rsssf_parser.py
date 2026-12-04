@@ -1074,6 +1074,148 @@ def test_a_cup_heading_with_a_season_and_a_wide_gap_starts_a_competition():
     assert "AS Marsa" not in competitions[0].text
 
 
+def test_a_cup_final_heading_with_a_colon_starts_a_competition():
+    # Djibouti 1991: the final of the cup follows the league table.
+    text = (
+        "[why AS Port played one round less, or rather all the other teams "
+        "played\n"
+        " one extra round is unknown]\n"
+        "\n"
+        "Cup Final:\n"
+        "Aéroport Djibouti      2-1     AS Port Djibouti\n"
+    )
+    competitions = split_one_block(text, "Djibouti 1991")
+    assert [c.name for c in competitions] == ["Djibouti 1991", "Cup Final:"]
+    assert "Aéroport" not in competitions[0].text
+
+
+def test_a_cup_final_heading_with_a_date_starts_a_competition():
+    # Cameroon 1981.
+    text = "Promoted: Foudre Akonolinga\n\nCup Final [Aug 9]\nDynamo Douala 2-0 Union Douala\n"
+    assert [c.name for c in split_one_block(text, "Cameroon 1981")] == [
+        "Cameroon 1981",
+        "Cup Final [Aug 9]",
+    ]
+
+
+def test_a_cup_heading_with_a_quote_starts_a_competition():
+    # Namibia 2002/03: the heading starts with a quote.
+    text = (
+        "Topscorer: William Shilufya (Liverpool)  27\n"
+        "\n"
+        '"Tafel Lager" NFA Cup \n'
+        "\n"
+        "[Mar 1]\n"
+        "Tough Guys              2-2     Young Ones              [3-1 pen]\n"
+    )
+    names = [c.name for c in split_one_block(text, "Namibia 2002/03")]
+    assert names == ["Namibia 2002/03", '"Tafel Lager" NFA Cup']
+
+
+def test_a_knock_out_heading_starts_a_competition():
+    # Liberia 2007: 'Liberia FA Knock-Out Competition' has no cup word of
+    # the older rule.
+    text = (
+        "Cups 2007\n"
+        "\n"
+        "\n"
+        "Liberia FA Knock-Out Competition\n"
+        "\n"
+        "Round 1\n"
+        "[Aug 8]\n"
+        "Black Star              0-1 Zelor\n"
+    )
+    names = [c.name for c in split_one_block(text, "Liberia 2007")]
+    assert names[-1] == "Liberia FA Knock-Out Competition"
+
+
+def test_a_cup_heading_with_a_year_and_a_note_in_brackets():
+    # Kenya 1998 and Congo 2008.
+    text = (
+        "           after 9 rounds had already been played.\n"
+        "\n"
+        'Supercup ("Charity Shield") 1998 [played Jan 30, 1999]\n'
+        "Mathare United (Nairobi)        2-1   AFC Leopards (Nairobi)\n"
+        "\n"
+        "Coupe de la Ligue de Brazzaville 2008\n"
+        "\n"
+        "Round 1\n"
+        "Racing Club Oualembo       4-3 Ngando\n"
+    )
+    names = [c.name for c in split_one_block(text, "Kenya 1998")]
+    assert len(names) == 3
+    assert names[2] == "Coupe de la Ligue de Brazzaville 2008"
+
+
+def test_a_sentence_with_a_cup_word_does_not_start_a_competition():
+    # Nigeria 2009/10: a note that wraps ends with 'World Cup', and a league
+    # round follows it. 'Winners qualify for CAF Cup.' is a note too.
+    text = (
+        "[*1] Kaduna United played home matches in Gusau while the\n"
+        "     Kaduna Stadium was being prepared for the FIFA Under-17\n"
+        "     World Cup\n"
+        "\n"
+        "Round 1\n"
+        "Dolphins 1-1 Ocean Boys\n"
+        "\n"
+        "Winners qualify for CAF Cup.\n"
+        "\n"
+        "Round 2\n"
+        "Enyimba 0-0 Lobi Stars\n"
+    )
+    assert len(split_one_block(text, "Nigeria 2009/10")) == 1
+
+
+def test_a_cup_without_a_result_after_it_does_not_start_a_competition():
+    # Ethiopia: 'Cup Winners: ...' is a list of names, not a cup.
+    text = "Round 1\nA 1-0 B\n\nCup Winners: Benfica\n\nTop scorers:\nJohn 12\n"
+    assert len(split_one_block(text, "Page")) == 1
+
+
+def test_a_cup_with_a_championship_word_is_not_a_cup_heading():
+    # Ethiopia 1996: the 'Super League Championship Cup' decides the league.
+    text = '\n"Ethiopian Super League Championship Cup" 1996\n\nFinal [17-Nov-96]\nSt George  3-0 Dire Dawa Railways\n'
+    assert len(split_one_block(text, "Ethiopia 1996")) == 1
+
+
+def test_a_cup_that_is_a_championship_playoff_is_not_a_cup_heading():
+    # Lesotho 1999: the 'Independence Cup' is the championship playoff. Its
+    # final table decides the champion.
+    text = (
+        "LDF             0-2     Linare\n"
+        "\n"
+        "Independence Cup [Oct 1999]\n"
+        "(Championship Playoff)\n"
+        "\n"
+        "Arsenal      2-0 LMPS\n"
+        "Linare       2-1 LDF\n"
+    )
+    assert len(split_one_block(text, "Castle Premier League")) == 1
+
+
+def test_a_cup_heading_in_a_block_of_structure_a_starts_a_competition():
+    # Congo 2008: the <pre> block of the league has two cups at its end.
+    page = (
+        '<h4><a name="natpo">Championnat National 2008</a></h4>\n<pre>\n'
+        "Round 1\n"
+        "FC Bilombé 1-1 ASP\n"
+        "\n\n"
+        "Coupe du Congo 2008\n"
+        "\n"
+        "1/16 Finals\n"
+        "[Apr 5]\n"
+        "Interclub de N'kayi        0-1 La Mancha de Pointe-Noire\n"
+        "</pre>"
+    )
+    competitions = split_competitions(page)
+    assert [c.name for c in competitions] == [
+        "Championnat National 2008",
+        "Coupe du Congo 2008",
+    ]
+    assert not competitions[0].is_title
+    assert "Interclub" not in competitions[0].text
+
+
 def test_a_replay_on_the_line_of_the_first_match_is_not_read():
     # South Africa 1989: 'A-B 1-1, 5-1 (replay)' has two matches.
     parsed = parse_lines(
