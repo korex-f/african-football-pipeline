@@ -84,6 +84,12 @@ _COMPETITION_HEADING = re.compile(
     r"[^:\[\]]{3,80}$"
 )
 
+# A cup heading with a season and a wide gap: 'Cup  1994/95'. The gap would
+# make it look like a table row, thus it has its own pattern.
+_CUP_SEASON_HEADING = re.compile(
+    r"^(?:Cup|Coupe|Copa|Ta[çc]a)[ \t]+\d{4}(?:/\d{2,4})?[ \t]*$", re.IGNORECASE
+)
+
 # The kinds of competition names, for choose_league() (decision 24).
 _CUP = re.compile(
     r"\b(?:cup|coupe|copa|ta[çc]a|trophy|shield|super ?cup|supercoupe"
@@ -243,7 +249,40 @@ _TEAMS_FIRST = re.compile(
 # A heading with numbers, not a result: 'Rounds 6-9 missing', 'Round 19
 # [postponed from Mar 2-4 ...]', 'Table (based on known results w/o ...)'.
 # The parser does not report these lines as 'not read'.
-_NOT_A_TEAM = re.compile(r"^(?:rounds?|tables?|results?|matches)\b", re.IGNORECASE)
+_NOT_A_TEAM = re.compile(
+    r"^(?:rounds?|in rounds?|tables?|results?|matches)\b", re.IGNORECASE
+)
+
+# Text that looks like a team, but is not a club. The project found these
+# forms in RSSSF notes:
+# - 'In round 9-12 Santos had 2 wins': 'In round' is the start of a
+#   sentence, not a club ('Go Round' is a club);
+# - 'Held 27-29 November 1992 at Freetown': a date range, not a score;
+# - 'Nampula champions', 'Oshikoto region winners': a role, not a club;
+# - 'at home (to Ramblers?)', 'or 2-1', 'and 1-0': the next words of a
+#   sentence. They start in lower case (a real team that starts in lower
+#   case does not start with one of these words);
+# - '(replay)': a note in ( ) after a second score ('A-B 1-1, 5-1 (replay)');
+# - 'lt', 'ann (0-0)': a result word where an away team must be (the second
+#   leg of a line with two results).
+_PERIOD_TEAM = re.compile(
+    r"^(?:in|on|after|during)[ \t]+(?:rounds?|matchdays?|weeks?|days?)$",
+    re.IGNORECASE,
+)
+_DATE_RANGE = re.compile(r"^(?P<mon>[^\W\d_]{3,9})\.? \d{4}\b")
+_ROLE_TEAM = re.compile(r"\b(?:champions|runners-up|winners)$", re.IGNORECASE)
+_SENTENCE_START = re.compile(
+    r"(?:at|to|in|on|of|for|and|or|after|because|due|but|with|from|by)\b"
+)
+_RESULT_WORD_TEAM = re.compile(rf"(?:{_RESULT_WORDS})(?:[ \t]*\(.*\))?$", re.IGNORECASE)
+
+# A second score after 'or' in a result line: 'Civics  1-0 or 2-1  Life
+# Fighters'. The line has one match, and its first score is the result.
+_OR_SCORE = re.compile(rf"[ \t]+or[ \t]+(?:{_SCORE})(?=[ \t]{{2,}}|\t)")
+
+# A table row with no position number and no dot:
+# '13 Sp. Bafatá\t24   2  10  12  23-43  14 Relegated'.
+_COLUMNS_ROW = re.compile(r"^\S.*?(?:[ \t]+\d+){3,}[ \t]+\d+-\d+(?:[ \t]|$)")
 
 _TABLE_ROW = re.compile(r"^\s*\d+\.\s*\S")
 _FINAL_TABLE = re.compile(r"^\s*Final Table", re.IGNORECASE)
@@ -370,15 +409,16 @@ def _result_parts(line: str) -> Optional[_ResultParts]:
       a part of a sentence ('abandoned at 1-0 in 72'). Some pages have
       team names in lower case, with a wide gap ('kotoko      2-0 Hearts');
     - the score is in a note: '[' is open in the home team, or ']' closes
-      in the away team ('[award of 3-0 revoked]').
+      in the away team ('[award of 3-0 revoked]');
+    - a team is not a club (see _not_a_club()).
     """
-    if _TABLE_ROW.match(line) or _is_grid_row(line):
+    if _TABLE_ROW.match(line) or _COLUMNS_ROW.match(line) or _is_grid_row(line):
         return None
     match = _RESULT_LINE.match(line) or _TEAMS_FIRST.match(line)
     if match is None:
         return None
     home, away = match["home"].strip(), match["away"].strip()
-    if _SCORES.match(away) or ":" in home:
+    if _SCORES.match(away) or ":" in home or _not_a_club(home, away):
         return None
     one_space = line[match.end("home") : match.start("result")] == " "
     for team in (home, away):
@@ -389,6 +429,30 @@ def _result_parts(line: str) -> Optional[_ResultParts]:
     return _ResultParts(
         home, match["result"].lower(), away, (match["rest"] or "").strip()
     )
+
+
+def _not_a_club(home: str, away: str) -> bool:
+    """True if a "team" of a result line is text that is not a club.
+
+    The forms are in the comment of _PERIOD_TEAM. A line of this kind is not
+    a match. If the line has a result word, parse_lines() reports it.
+    """
+    month = _DATE_RANGE.match(away)
+    return (
+        _PERIOD_TEAM.search(home) is not None
+        or (month is not None and _month(month["mon"]) is not None)
+        or any(_ROLE_TEAM.search(team) for team in (home, away))
+        or _SENTENCE_START.match(away) is not None
+        or _RESULT_WORD_TEAM.match(away) is not None
+        or away.startswith("(")
+    )
+
+
+def _has_date_range(line: str) -> bool:
+    """True for a line with a range of days, not a score: 'Held 27-29
+    November 1992 at Freetown'."""
+    found = re.search(r"\d{1,2}-\d{1,2}[ \t]+(?P<text>[^\W\d_]{3,9}\.? \d{4}\b)", line)
+    return found is not None and _not_a_club("", found["text"])
 
 
 def _is_grid_row(line: str) -> bool:
@@ -402,9 +466,13 @@ def _is_grid_row(line: str) -> bool:
 
 
 def _is_two_leg(line: str) -> bool:
-    """True for a line of a two-leg tie: a team, two scores, a team."""
+    """True for a line of a two-leg tie: a team, a score, a second score or
+    a result word ('4-0  lt  AD Pemba'), a team."""
     return (
-        re.search(rf"\S[ \t]+(?:{_SCORE})[ \t]+(?:{_SCORE})[ \t]+[^\W\d_]", line)
+        re.search(
+            rf"\S[ \t]+(?:{_SCORE})[ \t]+(?:{_SCORE}|{_RESULT_WORDS})[ \t]+[^\W\d_]",
+            line,
+        )
         is not None
     )
 
@@ -440,7 +508,8 @@ def split_one_block(text: str, first_name: str) -> list[Competition]:
     A new competition starts at:
     1. a heading with a line of '=' under it;
     2. a heading line with a competition word (League, Division, Cup, ...)
-       and without ':', for example 'Division One (Second Level) early 2003';
+       and without ':', for example 'Division One (Second Level) early 2003',
+       or a cup heading with a season and a wide gap ('Cup  1994/95');
     3. the first line after a final table, if the results came before the
        table, and if the line is not a round, a date or a result of the
        league. Some pages start the cup there without a heading. A table in
@@ -476,7 +545,7 @@ def split_one_block(text: str, first_name: str) -> list[Competition]:
         ):
             close(_clean(line))
             continue
-        if (
+        if _CUP_SEASON_HEADING.match(line) or (
             _COMPETITION_HEADING.match(line)
             and not _is_result(line)
             and not _is_note(line)
@@ -807,8 +876,14 @@ def parse_lines(
             elif open_note:
                 continue_note(line)
             continue
-        if _TABLE_ROW.match(line) or line.startswith(("NB", "-", "(")):
+        if (
+            _TABLE_ROW.match(line)
+            or _COLUMNS_ROW.match(line)
+            or line.startswith(("NB", "-", "("))
+        ):
             continue
+        # 'Civics  1-0 or 2-1  Life Fighters': keep the first score.
+        line = _OR_SCORE.sub("", line)
 
         date_match = _DATE_LINE.match(line)
         if date_match is None and line.startswith("["):
@@ -862,8 +937,10 @@ def parse_lines(
             elif len(_SCORES.findall(line)) >= 2:
                 result.grid_lines += 1
             # A heading with numbers ('Rounds 6-9 missing') is not a result.
-            elif _LOOKS_LIKE_RESULT.search(line) and not _NOT_A_TEAM.match(
-                line.strip()
+            elif (
+                _LOOKS_LIKE_RESULT.search(line)
+                and not _NOT_A_TEAM.match(line.strip())
+                and not _has_date_range(line)
             ):
                 result.unparsed.append(line.strip())
             elif "]" in line:

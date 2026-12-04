@@ -41,7 +41,6 @@ teams:
   - canonical: Avenir Sportif de La Marsa
     slug: as-marsa
     aliases:
-      - AS Marsa(1)
       - Avenir de La Marsa
       - AS La Marsa
       - AS Marsa
@@ -88,7 +87,6 @@ teams:
     aliases:
       - CS Sfaxien
       - Sfaxien
-      - CS Sfaxien Sfax(1)
 
   - canonical: CO Transports
     slug: co-transports
@@ -136,7 +134,6 @@ teams:
       - Espérance Sportive
       - ES
       - ES Tunis
-      - Esperance Tunis(1)
       - Espérance ST
       - Espérance Sportive (Tunis)
       - Esperance ST
@@ -224,7 +221,6 @@ teams:
       - Ol. Beja
       - Ol. Béja
       - Olympique Beja
-      - Olympique Beja(1)
       - Olympique Béja
       - Olympique de Béjà
       - Béja

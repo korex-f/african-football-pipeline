@@ -2,6 +2,31 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Text that is not a club is not a team
+
+**What happened:** `parse_lines()` and `_result_parts()` do not read a match from a line when a "team" is text that is not a club. Seven forms are now handled with general rules, not a list of names. A cup heading with a season and a wide gap ('Cup  1994/95') now starts a new competition. The scan of the 47 leagues found 13 seasons with these lines.
+
+**Why it was necessary:** The match names without a team (research script `check`) had notes read as clubs: 'Liverpool lost', 'In round', 'Nampula champions', '(replay)', 'and 1-0', '14 Relegated'. Each name is a team that cannot get a team id, and each such match is a wrong match.
+
+**How the project did it:**
+
+- `_not_a_club()` rejects a result line if the home team is 'In round' (the start of a sentence; 'Go Round' is a club), the away team starts a date range ('27-29 November 1992'), a team ends with `champions`, `runners-up` or `winners` (a role, not a club), the away team starts with a word of a sentence in lower case (`at`, `to`, `or`, `and`, ...), or the away team is a result word (`lt`, `ann (0-0)`). A line with a result word is still reported as a problem. A heading or a date range is not.
+- `or 2-1` after the first score is removed when a team follows it (`Civics 1-0 or 2-1 Life Fighters`). The match has the first score. A line with `and 1-0` and no away team is not a match (it is counted as a grid line).
+- An away team that starts with `(` is a note, not a team ('A-B 1-1, 5-1 (replay)' has two matches and is not read).
+- `_CUP_SEASON_HEADING`: 'Cup  1994/95' (a cup word, a season, a wide gap) starts a new competition in `split_one_block()`. The wide gap hid it from the heading rule. Before this rule, the cup of Tunisia 1994/95 (with the penalty lines '(6-7 pen)') and of Botswana 1994 were read as league matches.
+- `_COLUMNS_ROW`: a line with 3 or more number columns and a score ('13 Sp. Bafatá  24 2 10 12 23-43 14 Relegated') is a table row. It is not a match and not a problem.
+- `_is_two_leg()` also counts '4-0  lt  AD Pemba'.
+- `config/canonical_teams/tunisia_tn_l1.yaml` loses four aliases ('AS Marsa(1)', 'CS Sfaxien Sfax(1)', 'Esperance Tunis(1)', 'Olympique Beja(1)'). '(1)' is the division mark of the cup page ('1 = 1st Division'), not a part of a name. Only the cup lines used these aliases.
+
+**Verification:**
+
+1. Ten new tests, with the real RSSSF lines of each form (one test for the cup heading).
+2. A dump of all matches and problems of the 2,226 league seasons, before and after: 13 seasons changed (35 matches removed, 4 added, no match changed in place). The changes are the lines of these forms and no other: 7 cup matches of Tunisia 1994/95 and 3 of Botswana 1994 leave the league.
+3. The research script `check` gives 0 names without a team for na_pl, tn_l1, eg_pl, mz_mocambola, sl_pl, za_psl, gw_cn and bw_pl.
+4. 606 tests pass, with the database tests.
+
+**Trade-offs:** Some real matches are no longer matches, and the parser reports them: the matches against an unnamed champion of a region (Mozambique 1976, Namibia 2001/02), a line with a replay (South Africa 1989) and a line with a second leg that is annulled (Egypt 1965/66). The page does not give the club or the order of the legs, thus the project does not guess. A team in lower case that starts with `at`, `to`, `in`, `on`, `of`, `for`, `and`, `or`, `after`, `because`, `due`, `but`, `with`, `from` or `by` would be lost: no such team exists in the survey. The cup heading rule knows four words (Cup, Coupe, Copa, Taça) and needs a season on the heading; a cup heading of another form can still leak into the league.
+
 ## December 2026: A tied team in a final table is a row
 
 **What happened:** `parse_tables()` now reads a team that RSSSF prints without a position number. The team is tied with the team above it. The new row has the position of the row above.
