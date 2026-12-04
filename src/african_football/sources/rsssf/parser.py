@@ -90,6 +90,23 @@ _CUP_SEASON_HEADING = re.compile(
     r"^(?:Cup|Coupe|Copa|Ta[çc]a)[ \t]+\d{4}(?:/\d{2,4})?[ \t]*$", re.IGNORECASE
 )
 
+# A cup heading in other forms, for example 'Cup Final [Aug 9]', 'Cup Final:',
+# '"Tafel Lager" NFA Cup', 'Liberia FA Knock-Out Competition' or
+# 'Coupe du Congo 2008'. The heading is a short line with a cup word. A
+# result must follow it, see _is_cup_heading().
+_CUP_HEADING_WORD = re.compile(
+    r"\b(?:cup|coupe|copa|ta[çc]a|coppa|supercup|supercoupe|shield|knock-?out"
+    r"|challenge)\b",
+    re.IGNORECASE,
+)
+# 'Championship Cup' and 'Independence Cup' with the line '(Championship
+# Playoff)' can be the final round of a league, thus they are not a cup
+# heading.
+_CHAMPIONSHIP_WORD = re.compile(
+    r"\b(?:championship|championnat|campeonato|play-?offs?)\b", re.IGNORECASE
+)
+_CUP_HEADING_TAIL = re.compile(r"(?:[ \t]*\[[^\]]*\])+$|:$")
+
 # The kinds of competition names, for choose_league() (decision 24).
 _CUP = re.compile(
     r"\b(?:cup|coupe|copa|ta[çc]a|trophy|shield|super ?cup|supercoupe"
@@ -492,7 +509,11 @@ def _is_result(line: str) -> bool:
 
 def split_competitions(page: str) -> list[Competition]:
     """Give the competitions of a season page, in page sequence."""
-    blocks = [Competition(_clean(m["name"]), m["text"]) for m in _H4_PRE.finditer(page)]
+    blocks = []
+    for m in _H4_PRE.finditer(page):
+        name = _clean(m["name"])
+        parts = split_one_block(m["text"], name, cup_only=True)
+        blocks.extend(parts or [Competition(name, m["text"])])
     if blocks:
         return blocks
     pre = _PRE.search(page)
@@ -502,7 +523,9 @@ def split_competitions(page: str) -> list[Competition]:
     return split_one_block(pre["text"], _clean(title["title"]) if title else "")
 
 
-def split_one_block(text: str, first_name: str) -> list[Competition]:
+def split_one_block(
+    text: str, first_name: str, cup_only: bool = False
+) -> list[Competition]:
     """Split the one <pre> block of structure B into competitions.
 
     A new competition starts at:
@@ -526,7 +549,7 @@ def split_one_block(text: str, first_name: str) -> list[Competition]:
     def close(new_name: str) -> None:
         nonlocal name, current, has_results, final_table, in_table
         if any(line.strip() for line in current):
-            is_title = not competitions and name == first_name
+            is_title = not cup_only and not competitions and name == first_name
             competitions.append(Competition(name, "\n".join(current), is_title))
         name, current = new_name, []
         has_results = final_table = in_table = False
@@ -534,6 +557,12 @@ def split_one_block(text: str, first_name: str) -> list[Competition]:
     for i, raw_line in enumerate(lines):
         line = _clean_line(raw_line)
         next_line = _clean_line(lines[i + 1]) if i + 1 < len(lines) else ""
+        if cup_only:
+            if _is_cup_heading(lines, i):
+                close(_clean(line))
+                continue
+            current.append(raw_line)
+            continue
         if _UNDERLINE.match(line):
             continue
         # A numbered round with a line of '=' under it ('Round 1') is a
@@ -545,16 +574,20 @@ def split_one_block(text: str, first_name: str) -> list[Competition]:
         ):
             close(_clean(line))
             continue
-        if _CUP_SEASON_HEADING.match(line) or (
-            _COMPETITION_HEADING.match(line)
-            and not _is_result(line)
-            and not _is_note(line)
-            # A row of a table of participants ('Liga Muçulmana    Maputo
-            # Cidade de Maputo') has gaps of two or more spaces.
-            and not re.search(r"\S {2,}\S|\t", line.strip())
-            # A line with a score is a result, also without a space
-            # ('Estrela Vermelha2-0 Liga Muçulmana').
-            and not re.search(r"\d-\d", line)
+        if (
+            _CUP_SEASON_HEADING.match(line)
+            or _is_cup_heading(lines, i)
+            or (
+                _COMPETITION_HEADING.match(line)
+                and not _is_result(line)
+                and not _is_note(line)
+                # A row of a table of participants ('Liga Muçulmana    Maputo
+                # Cidade de Maputo') has gaps of two or more spaces.
+                and not re.search(r"\S {2,}\S|\t", line.strip())
+                # A line with a score is a result, also without a space
+                # ('Estrela Vermelha2-0 Liga Muçulmana').
+                and not re.search(r"\d-\d", line)
+            )
         ):
             close(_clean(line))
             continue
@@ -571,6 +604,43 @@ def split_one_block(text: str, first_name: str) -> list[Competition]:
         current.append(raw_line)
     close("")
     return competitions
+
+
+def _is_cup_heading(lines: list[str], i: int) -> bool:
+    """True if line i is the heading of a cup, in any form.
+
+    The line is short, starts with a capital letter, a digit or a quote, and
+    has a cup word. It has no ':' with text after it ('Iwisa Cup : Orlando
+    Pirates' is a list of winners), no score and no gap of two spaces. It
+    does not end with '.': that is a note. The line before it is empty. The line after it
+    has no word like 'Championship' or 'Playoff'. A result must follow it
+    within 10 lines, thus a note about a cup does not split the league.
+    """
+    # A line after a text line is the end of a sentence that wraps
+    # ('... the FIFA Under-17' / 'World Cup').
+    if i > 0 and lines[i - 1].strip():
+        return False
+    line = _clean_line(lines[i]).strip()
+    head = _CUP_HEADING_TAIL.sub("", line).strip()
+    if (
+        not head
+        or not re.match(r"[\"“'A-Z0-9]", head)
+        or head.endswith(".")
+        or len(head.split()) > 8
+        or ":" in head
+        or "|" in head
+        or _CHAMPIONSHIP_WORD.search(head)
+        or re.search(r"\d-\d|\S {2,}\S|\t", head)
+        or not _CUP_HEADING_WORD.search(head)
+        or _is_result(line)
+    ):
+        return False
+    # The next line with text can say that the cup decides the league.
+    following = [_clean_line(x) for x in lines[i + 1 : i + 11]]
+    next_text = next((x for x in following if x.strip()), "")
+    if _CHAMPIONSHIP_WORD.search(next_text):
+        return False
+    return any(_is_result(x) for x in following)
 
 
 def _is_numbered_round(line: str) -> bool:

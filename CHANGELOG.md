@@ -2,6 +2,26 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: A cup heading of any form starts a competition
+
+**What happened:** `split_one_block()` now splits at a cup heading in many forms, not only 'Cup  1994/95'. The cups that followed a league on the same page are no longer league matches. The scan of the 2,226 league seasons found 25 seasons with leaked cup matches. 312 matches leave the leagues.
+
+**Why it was necessary:** The rule `_CUP_SEASON_HEADING` knew one form: a cup word, a season and a wide gap. The pages have other forms: 'Cup Final:' and 'Cup Final [Aug 9]' (Djibouti 1991, Cameroon 1981), '"Tafel Lager" NFA Cup' (Namibia 2001/02 and 2002/03), 'Liberia FA Knock-Out Competition' (Liberia 2007, 2009), 'Supercup ("Charity Shield") 1998 [played Jan 30, 1999]' (Kenya 1998), 'Castle Challenge Cup:' and '1990 JPS Knockout Cup' (South Africa 1989 to 1991), 'Coupe du Congo 2008' (Congo 2008), 'Coupe de l'Assemblée Nationale 2017' (Burkina Faso 2017). Their lines were read as league matches. In Congo 2008, 83 of the 116 matches were cup matches.
+
+**How the project did it:**
+
+- `_is_cup_heading()` is true for a line if all these are true: the line has a cup word (`_CUP_HEADING_WORD`: cup, coupe, copa, taça, coppa, supercup, supercoupe, shield, knock-out, challenge); it has at most 8 words and starts with a capital letter, a digit or a quote; it does not end with '.'; it has no ':' with text after it, no '|', no score and no gap of two spaces; neither the line nor the next line with text has the word 'Championship', 'Championnat', 'Campeonato' or 'Playoff'; the line before it is empty; and a result is in the 10 lines after it.
+- The empty line before stops a wrapped note ('... the FIFA Under-17' / 'World Cup' in Nigeria 2009/10 took all 380 matches in a first test). The result after it stops a note and a list ('Cup Winners: Benfica'). '|' stops a line of links ('Campeonato | Taça' of Cape Verde).
+- The `<pre>` blocks of structure A (`<h4>`) use `split_one_block(..., cup_only=True)`: only this rule splits them. A block without a cup heading is not changed.
+
+**Verification:**
+
+1. Nine new tests, with real RSSSF lines of each form, and tests for the notes that must not split.
+2. A dump of all matches and problems of the 2,226 league seasons, before and after: 24 seasons changed, no match added and no match changed in place. All 312 removed matches are cup matches. The league choice changed in 14 seasons without a league result (the cup final was the only result), and in Uganda 1968 to 1991 (the cup 'UFA Cup 1925' was the league, now the league '1960').
+3. All tests pass, with the database tests.
+
+**Trade-offs:** Some pages have a cup and no league results: the league choice is now 'tables only' or none (Cameroon 1981, Mauritania 1998, Niger 2000, Zambia 1970, Zanzibar 2012, Cape Verde Santiago 2026/27). This is correct: the matches were cups. A cup heading with a ':' and text, or a 'Championship' word, still stays in the league ('Ethiopian Super League Championship Cup' 1996 can be the decider of the league). 'Independence Cup [Oct 1999]' (Lesotho 1999) stays in the league: the line '(Championship Playoff)' after it and its final table decide the champion. A cup match with no heading, and no empty line before the heading, can still leak.
+
 ## December 2026: A run of rows without a number takes the order of the page
 
 **What happened:** `parse_tables()` now reads a run of rows without a position number when the page confirms the places. A run is the lines between two numbered rows. If the number of lines is the number of places between the two rows, each line takes the next place. A line without data (`Eldoret KCC   record unknown`) has a place but gives no row, and it is not a problem. Kenya 1997 gains 7 rows (places 6 to 14, with 10 and 11 for the two teams without data).
@@ -44,6 +64,7 @@ Each entry records what changed, why, how, the verification and the trade-offs. 
 
 **Trade-offs:** The database needs the extension `btree_gist`. A limit of an alias is a start year, thus two seasons of a league with the same start year are one year for an alias. A name that a person forgot to limit is found only when a second team has it.
 ||||||| parent of 164a576 (fix: give positions to a run of unnumbered table rows by order)
+||||||| parent of 0a68846 (wip)
 
 ## December 2026: Text that is not a club is not a team
 
