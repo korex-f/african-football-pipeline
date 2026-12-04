@@ -116,6 +116,12 @@ _ROW, _ROW_GOAL_COLUMNS, _ROW_POINTS_FIRST = (
 _ROW_FORMS = (_ROW, _ROW_GOAL_COLUMNS, _ROW_POINTS_FIRST)
 # The same forms for a tied team, without a position number.
 _TIE_FORMS = tuple(re.compile(_NO_POSITION_TEAM + columns) for columns in _COLUMN_FORMS)
+# A team that RSSSF lists without data: 'Eldoret KCC    record unknown'. The
+# team has a place in the table, but it has no row.
+_NO_DATA = re.compile(
+    _NO_POSITION_TEAM + r"\s+(?:record|results?)\s+(?:unknown|not known)\s*$",
+    re.IGNORECASE,
+)
 
 # A table row has a number after a space, after the team name. A numbered
 # list of teams ('1.Stationery Stores FC, Lagos;') has none. A team name can
@@ -216,10 +222,14 @@ def parse_tables(
         for line in lines
     )
     row_number = 0
-    # True if the last text line of the final table gave a row. A tied row
-    # follows a row. A line after a note ('record:  12  1  4  7  9-15  7')
-    # is the note of the row above, not a tied team.
-    after_row = False
+    # The lines without a position number after a numbered row (a run).
+    # run_base is the position of that row. It is None if the last line with
+    # text was not a row that was read: a line after a note
+    # ('record:  12  1  4  7  9-15  7') is the note of the row above, not a
+    # team. run has one (kind, line) for each line: kind "row" (the numbers of
+    # a row), "none" (a team without data) or "note" (text inside the run).
+    run_base: Optional[int] = None
+    run: list[tuple[str, str]] = []
 
     # A plain table ('Table:', 'Reported Table:', or a group heading outside
     # a final block) can be the final table of its stage (decision 26). The
@@ -229,9 +239,78 @@ def parse_tables(
     plain_read = True
     candidates: dict[str, tuple[list[SourceTableRow], bool]] = {}
 
+    def flush_run(next_position: Optional[int]) -> None:
+        """Read the run of lines without a position number, and clear it.
+
+        next_position is the position of the numbered row that ends the run.
+        If the lines (the teams without data too) fill the places between
+        the two numbered rows exactly, the order of the page gives the
+        positions: each line takes the next place. Inside such a run every
+        line has no number, thus a missing number does not show a tie, and
+        equal points are not equal places (the goal difference can decide).
+        One case is not read by order: all lines are rows with the points of
+        the numbered row above. Then the lines are a tie (Egypt 2008/09:
+        1, 1, 3), as in decision 27. If the lines do not fill the places,
+        only a line with the same points as the line above is read (a tie).
+        """
+        nonlocal row_number
+        teams = [kind for kind, _ in run if kind != "note"]
+        if run_base is None or not teams:
+            run.clear()
+            return
+        confirmed = next_position is not None and next_position - run_base - 1 == len(
+            teams
+        )
+        all_tied = all(
+            kind == "row" and int(_tie_match(text)["points"]) == current[-1].points
+            for kind, text in run
+            if kind != "note"
+        )
+        by_order = confirmed and not all_tied
+        # The points and the position of the line above, or None if the
+        # line above gave no row.
+        above: Optional[tuple[int, int]] = (current[-1].points, run_base)
+        place = run_base
+        stage_name = current[-1].stage
+        for kind, text in run:
+            if kind == "note":
+                if not by_order:
+                    above = None
+                continue
+            place += 1
+            if kind == "none":
+                above = None
+                continue
+            match = _tie_match(text)
+            points = int(match["points"]) if match else None
+            if by_order:
+                position = place
+            elif above is not None and points == above[0]:
+                position = above[1]
+            else:
+                above = None
+                continue
+            row_number += 1
+            row, problem = _table_row(
+                text,
+                league_code,
+                season,
+                stage_name,
+                row_number,
+                tie_position=position,
+            )
+            if row is not None:
+                current.append(row)
+            if problem is not None:
+                problems.append(problem)
+            above = (row.points, position) if row is not None else None
+        run.clear()
+
     def close_table() -> None:
         """Keep the rows of the table that ends now."""
-        nonlocal current
+        nonlocal current, run_base
+        flush_run(None)
+        run_base = None
         if current:
             first = tables.setdefault(current[0].stage, current)
             if first is not current and _values(first) != _values(current):
@@ -275,38 +354,25 @@ def parse_tables(
                 if not _HAS_NUMBERS.search(line):
                     # A numbered list of teams ('1.Stationery Stores FC,
                     # Lagos;'), not a table row.
-                    after_row = False
+                    flush_run(None)
+                    run_base = None
                     continue
+                flush_run(int(line.lstrip().split(".", 1)[0]))
                 row_number += 1
                 row, problem = _table_row(line, league_code, season, stage, row_number)
                 if row is not None:
                     current.append(row)
                 if problem is not None:
                     problems.append(problem)
-                after_row = row is not None
+                run_base = row.position if row is not None else None
                 continue
-            tie = _tie_match(line) if current and after_row else None
-            if tie is not None and int(tie["points"]) == current[-1].points:
-                # A team that is tied with the team above it has no position
-                # number. It has the position of the previous row. A team
-                # with other points is not tied: the table does not give
-                # its position (Kenya 1997 has no numbers for the places 6
-                # to 14), thus the row is not read.
-                row_number += 1
-                row, problem = _table_row(
-                    line,
-                    league_code,
-                    season,
-                    stage,
-                    row_number,
-                    tie_position=current[-1].position,
-                )
-                if row is not None:
-                    current.append(row)
-                if problem is not None:
-                    problems.append(problem)
-                after_row = row is not None
-                continue
+            if run_base is not None:
+                if _tie_match(line) is not None:
+                    run.append(("row", line))
+                    continue
+                if _NO_DATA.match(line):
+                    run.append(("none", line))
+                    continue
             if (
                 _IN_TABLE.match(line)
                 or _OTHER_TABLE.match(line) is None
@@ -316,7 +382,7 @@ def parse_tables(
                 # line between the heading and the first row ('NB: ...').
                 # A line with text is a note: no tied row after it.
                 if re.search(r"\w", line):
-                    after_row = False
+                    run.append(("note", line))
                 continue
             # Any other line ends the final table. It can be the heading of
             # a plain table.
@@ -387,8 +453,9 @@ def _table_row(
     model then checks that won + drawn + lost is played: a row read in a
     wrong order is a problem, not a row.
 
-    A tied row has no position number. The caller gives tie_position, the
-    position of the previous row, and the tied forms are used.
+    A row without a position number uses the tied forms. The caller gives
+    tie_position, the position that the row takes (the position of the row
+    above for a tie, or a position from the order of the page).
     """
     if tie_position is not None:
         row = _tie_match(line)
