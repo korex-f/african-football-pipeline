@@ -252,14 +252,100 @@ def test_team_without_a_position_is_not_a_tied_row():
 
 
 def test_row_without_a_number_and_with_other_points_is_not_a_tie():
-    # Kenya 1997: RSSSF gives no position to the places 6 to 14. The points
-    # are not the points of the row above, thus the position is not known.
+    # A row without a number and with other points is not a tie. The page
+    # does not confirm the place: no numbered row follows, thus the row is
+    # not read.
     rows, _ = _page_tables(
         "Final Table:\n"
         " 5.Kenya Breweries        34 14 11  9 45-33  53\n"
         "   Nzoia Sugar (Bungoma)  34 13 10 11 35-32  49\n"
     )
     assert [(r.position, r.team_raw) for r in rows] == [(5, "Kenya Breweries")]
+
+
+KENYA_1997 = (
+    "Final Table:\n"
+    " 5.Kenya Breweries        34 14 11  9 45-33  53\n"
+    "   Nzoia Sugar (Bungoma)  34 13 10 11 35-32  49\n"
+    "   Ulinzi Stars (Thika)   34 12 10 12 34-34  46\n"
+    "   Chemelil Sugar         34 10 16  8 31-31  46\n"
+    "   Reli                   34 11 13 10 25-26  46\n"
+    "   Eldoret KCC            record unknown\n"
+    "   Rivatex (Eldoret)      record unknown\n"
+    "   Shabana (Kisii)        34 11  8 15 37-47  41\n"
+    "   Kisumu Posta           34  9 12 13 23-33  39\n"
+    "   Re-Union               34  7 15 12 32-42  36\n"
+    "15.Sony Sugar             34  8 11 15 29-40  35\n"
+)
+
+
+def test_run_of_rows_without_a_number_takes_the_order_of_the_page():
+    # Kenya 1997: nine lines between the places 5 and 15 fill the places 6
+    # to 14. Three teams have 46 points, but they get 7, 8 and 9: a missing
+    # number inside a run does not show a tie. A team without data has a
+    # place (10, 11), but no row, and it is not a problem.
+    rows, problems = _page_tables(KENYA_1997)
+    assert problems == []
+    assert [(r.position, r.team_raw) for r in rows] == [
+        (5, "Kenya Breweries"),
+        (6, "Nzoia Sugar (Bungoma)"),
+        (7, "Ulinzi Stars (Thika)"),
+        (8, "Chemelil Sugar"),
+        (9, "Reli"),
+        (12, "Shabana (Kisii)"),
+        (13, "Kisumu Posta"),
+        (14, "Re-Union"),
+        (15, "Sony Sugar"),
+    ]
+    assert [r.row_number for r in rows] == list(range(1, 10))
+
+
+def test_run_of_rows_without_a_number_that_does_not_fit_is_not_read():
+    # The page gives 8 lines for 9 places: the order does not confirm the
+    # places. Only a line with the same points as the line above is read.
+    text = KENYA_1997.replace("   Rivatex (Eldoret)      record unknown\n", "")
+    rows, problems = _page_tables(text)
+    assert [(r.position, r.team_raw) for r in rows] == [
+        (5, "Kenya Breweries"),
+        (15, "Sony Sugar"),
+    ]
+    assert problems == []
+
+
+def test_equal_points_inside_a_confirmed_run_still_get_the_next_place():
+    rows, _ = _page_tables(
+        "Final Table:\n"
+        " 1.Zamalek                 14  12  2  0  34- 9  26\n"
+        "   Ismaily                 14   8  2  4  27-15  18\n"
+        "   Petrojet                14   8  2  4  25-17  18\n"
+        "   Tersana                 14   5  3  6  20-20  13\n"
+        " 5.Haras                   14   4  3  7  15-22  11\n"
+    )
+    assert [(r.position, r.team_raw) for r in rows] == [
+        (1, "Zamalek"),
+        (2, "Ismaily"),
+        (3, "Petrojet"),
+        (4, "Tersana"),
+        (5, "Haras"),
+    ]
+
+
+def test_team_without_data_is_not_a_tie():
+    # A team without data has no points. The line after it is not tied with
+    # the row above it, even if the points are the same.
+    rows, problems = _page_tables(
+        "Final Table:\n"
+        " 1.Zamalek                 14  12  2  0  34- 9  26\n"
+        "   Ismaily                 record unknown\n"
+        "   Petrojet                14  12  2  0  30- 9  26\n"
+        " 4.Haras                   14   4  3  7  15-22  11\n"
+    )
+    assert problems == []
+    assert [(r.position, r.team_raw) for r in rows] == [
+        (1, "Zamalek"),
+        (3, "Petrojet"),
+        (4, "Haras"),
+    ]
 
 
 def test_first_row_without_a_number_is_not_a_tie():

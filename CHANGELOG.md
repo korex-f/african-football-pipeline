@@ -2,6 +2,26 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: A run of rows without a number takes the order of the page
+
+**What happened:** `parse_tables()` now reads a run of rows without a position number when the page confirms the places. A run is the lines between two numbered rows. If the number of lines is the number of places between the two rows, each line takes the next place. A line without data (`Eldoret KCC   record unknown`) has a place but gives no row, and it is not a problem. Kenya 1997 gains 7 rows (places 6 to 14, with 10 and 11 for the two teams without data).
+
+**Why it was necessary:** RSSSF gives no numbers for the places 6 to 14 of Kenya 1997. The rows had other points than the row above, thus the tie rule of the previous change did not read them. The table had 9 rows for 18 teams.
+
+**How the project did it:**
+
+- `parse_tables()` keeps the lines without a number after a numbered row in a run (`run`, `run_base`). Each line is a row (it has the numbers of a row form), a team without data (`_NO_DATA`), or a note.
+- `flush_run()` reads the run when the next numbered row, a heading or the end of the table closes it. If the count of row lines and no-data lines is `next position - base position - 1`, the run is confirmed. Each line takes the place `base + its index`, with no tie inference: inside a run every line has no number, thus a missing number does not show a tie, and equal points are not equal places (the goal difference can decide). A note line in the run is not counted. One case keeps the tie rule: all lines are rows with the points of the numbered row above (Egypt 2008/09, 1, 1, 3). Order by place would give a wrong place there.
+- If the count does not fit, the rule of the previous change stays: only a line with the same points as the line above is read, and only if no note, no unread line and no team without data is between them.
+- `row_number` counts the rows that are read, thus the numbered rows after a run have a higher `row_number`.
+
+**Verification:**
+
+1. Four new tests (the Kenya 1997 run, a run with a wrong count, a tie inside a run, a team without data). The test of a row with other points now has no numbered row after it.
+2. A dump of the rows of the 2,226 league seasons, before and after: one season changed (ke_pl 1997), 7 rows added, no row lost. The `position` and the values of the existing rows are the same. The `row_number` of 4 existing rows (Sony Sugar and the three after it) is higher by 7.
+
+**Trade-offs:** The places of teams after a team without data depend on the order of the page: a team without data can be tied with a neighbour, and the page does not show this. Teams with equal points in a confirmed run get different places (Kenya 1997: three teams with 46 points get 7, 8 and 9, in the order of the page). A run with a wrong count (a missing line, a note read as a team) is not read, and the parser does not report it.
+
 ## December 2026: An alias can be for some seasons only
 
 **What happened:** An alias in `config/canonical_teams/*.yaml` can have a first season (`from`) and a last season (`to`), for example `{name: Cape Town Spurs, from: 2020/2021}`. The canonical name has `canonical_from` and `canonical_to`. Migration 004 adds `from_start_year` and `to_start_year` to `team_aliases`. `resolve_team_ids()` gives a match the team whose alias contains the season of the match. [Decision 34](docs/decisions/0034-season-scoped-aliases.md).
@@ -23,6 +43,7 @@ Each entry records what changed, why, how, the verification and the trade-offs. 
 3. All tests pass, with the database tests.
 
 **Trade-offs:** The database needs the extension `btree_gist`. A limit of an alias is a start year, thus two seasons of a league with the same start year are one year for an alias. A name that a person forgot to limit is found only when a second team has it.
+||||||| parent of 164a576 (fix: give positions to a run of unnumbered table rows by order)
 
 ## December 2026: Text that is not a club is not a team
 
