@@ -41,6 +41,7 @@ import psycopg
 import yaml
 
 from african_football.config.config_loader import load_leagues
+from african_football.db.coverage import refresh_coverage
 from african_football.models.league_model import LeagueConfig
 
 # The folder of the files of the canonical teams.
@@ -202,6 +203,7 @@ def sync_teams(conn: psycopg.Connection, files: dict[str, list[Team]]) -> None:
                             f"{row[0]!r} and of {team.team_id!r}"
                         )
             resolve_team_ids(conn, league_code=league_code)
+            refresh_coverage(conn, league_code=league_code)
 
 
 # Give each match the ids of its teams: the team of the alias with the same

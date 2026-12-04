@@ -2,6 +2,29 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: A sync of the teams writes the coverage again
+
+**What happened:** `sync_teams()` writes the coverage of each season of the league again, after it gives the matches their team ids. A new module, `db/coverage.py`, has the SQL of the coverage and the new function `refresh_coverage()`.
+
+**Why it was necessary:** The coverage counts the teams of a season by their team id (decision 31). Before this change, only a load of a run wrote the coverage. A sync that made two names one team did not change the expected number of matches until the next run of each season. Step 5, part 4 (the status rules) reads the coverage, thus the old numbers give wrong statuses.
+
+**How the project did it:**
+
+- The SQL of the coverage moved from `loader.py` to `coverage.py`, with no change. `loader.py` imports `teams.py` (`resolve_team_ids`). If `teams.py` imported `loader.py`, the import would be circular. Thus both modules import from `coverage.py`, and `coverage.py` imports neither of them.
+- `refresh_coverage(conn, league_code)` finds the coverage rows of the league with their last run, and runs the same SQL for each row. It gives the number of seasons that changed.
+- `sync_teams()` calls it after `resolve_team_ids()`, in the same transaction.
+- A 'verified' season does not change: the `WHERE` of the upsert keeps it. A 'failed' season does not change: its run has no matches, and a new count makes it 'incomplete' and hides the failure.
+
+**Verification:**
+
+1. Four new tests: a sync makes 4 teams 3 (12 expected matches become 6); the count of the changed seasons, and 0 for a league without coverage; a 'verified' season stays; a 'failed' season stays.
+2. A deliberate break of each new line (the call in `sync_teams()`, the 'failed' filter, the `if` of the count, the league filter) makes a test fail.
+3. 589 tests pass, with the database tests.
+
+**Trade-offs:** The coverage of a season uses its last run, also when that run is old. A sync writes the coverage of all the seasons of a league, also when the sync changed no alias. This is fast (183 seasons in the database today) and is simpler than finding the changed seasons.
+
+**After the merge:** Run `uv run --env-file .env python -m african_football.db.teams sync` once. Then the coverage of the three loaded leagues uses their team files.
+
 ## December 2026: The canonical teams of all African leagues
 
 **What happened:** Each of the 44 leagues of decision 32 has a file of canonical teams. `config/canonical_teams/` has 47 files, with 3,217 teams and 5,878 aliases. Decision 33.
