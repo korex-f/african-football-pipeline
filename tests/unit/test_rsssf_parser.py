@@ -31,6 +31,7 @@ from african_football.sources.rsssf.parser import (
     parse_lines,
     parse_page,
     split_competitions,
+    split_one_block,
     title_years,
     to_source_match,
     top_league,
@@ -944,3 +945,159 @@ def test_season_longer_than_12_months_is_a_problem():
     text = "".join(f"{d}\nHome {i}   1-0 Away {i}\n" for i, d in enumerate(dates))
     parsed = parse_lines(Competition("League", text), 2019, 2020)
     assert parsed.year_jumps == 1
+
+
+# ---------------------------------------------------------------------------
+# Text that is not a club (the names without a team of the 47 leagues)
+# ---------------------------------------------------------------------------
+
+
+def test_a_second_score_with_or_keeps_the_first_score():
+    # Namibia 2003/04: 'Civics 1-0 or 2-1 Life Fighters' is one match.
+    rows = _rows(
+        "Civics              1-0 or 2-1  Life Fighters\n"
+        "African Stars       0-0 or 1-1  Ramblers\n"
+    )
+    assert [(r.home, r.result, r.away) for r in rows] == [
+        ("Civics", "1-0", "Life Fighters"),
+        ("African Stars", "0-0", "Ramblers"),
+    ]
+
+
+def test_a_line_with_two_scores_and_no_away_team_is_not_a_match():
+    # Egypt 1990/91: the results of one team against Ismaily.
+    parsed = parse_lines(
+        Competition(
+            "League",
+            "Port Fouad 4-0\nSekka      2-1 and 1-0\nKoroum     1-0 and 2-0\n",
+        ),
+        1990,
+        1991,
+    )
+    assert parsed.rows == []
+    assert parsed.grid_lines == 2
+
+
+def test_a_result_word_after_a_score_is_not_an_away_team():
+    # Egypt 1965/66: 'Qanah 1-3 ann (0-0)'. Mozambique 1976: the second leg
+    # of a tie is 'lt'.
+    parsed = parse_lines(
+        Competition(
+            "League",
+            "Qanah       1-3 ann (0-0)\n"
+            "Desportivo de Maputo \t4-0  lt  AD Pemba\n"
+            "Académica de Maputo     4-0 AD Pemba\n",
+        ),
+        1976,
+        1976,
+    )
+    assert [(r.home, r.away) for r in parsed.rows] == [
+        ("Académica de Maputo", "AD Pemba")
+    ]
+    assert (parsed.grid_lines, parsed.two_leg_lines) == (1, 1)
+
+
+def test_a_role_is_not_a_club_and_is_a_problem():
+    # Mozambique 1976, Namibia 2001/02: the other team is a region
+    # champion that the page does not name. The match is not read, and the
+    # parser reports the line.
+    parsed = parse_lines(
+        Competition(
+            "League",
+            "AD Pemba \t\tbt       Nampula champions\n"
+            "Desportivo de Tete \tbt       Manica e Sofala runners-up\n"
+            "African Stars             bt    Oshikoto region winners\n",
+        ),
+        1976,
+        1976,
+    )
+    assert parsed.rows == []
+    assert len(parsed.unparsed) == 3
+
+
+def test_the_words_of_a_sentence_are_not_an_away_team():
+    # Namibia 2002/03: 'Liverpool lost  0-3  at home (to Ramblers?)'.
+    parsed = parse_lines(
+        Competition(
+            "League",
+            "Friends         4-4     Young Ones\n"
+            "Liverpool lost  0-3     at home (to Ramblers?)\n",
+        ),
+        2002,
+        2003,
+    )
+    assert [(r.home, r.away) for r in parsed.rows] == [("Friends", "Young Ones")]
+    assert parsed.unparsed == ["Liverpool lost  0-3     at home (to Ramblers?)"]
+
+
+def test_a_heading_with_a_range_of_rounds_is_not_a_match():
+    # Namibia 2004/05. A club called 'Go Round' stays a team (Nigeria 2018).
+    parsed = parse_lines(
+        Competition(
+            "League",
+            "In round 9-12 Santos had 2 wins, 2 draws\n"
+            "In rounds 9-12 Black Africa won 4 points (4 draws or 1 win)\n"
+            "Go Round                1-0 Akwa United\n",
+        ),
+        2004,
+        2005,
+    )
+    assert [(r.home, r.away) for r in parsed.rows] == [("Go Round", "Akwa United")]
+    assert parsed.unparsed == []
+
+
+def test_a_range_of_days_is_not_a_score():
+    # Sierra Leone 1992.
+    parsed = parse_lines(
+        Competition("League", "Held 27-29 November 1992 at Freetown\n"), 1992, 1992
+    )
+    assert parsed.rows == []
+    assert parsed.unparsed == []
+
+
+def test_a_cup_heading_with_a_season_and_a_wide_gap_starts_a_competition():
+    # Tunisia 1994/95: the cup follows the league on the page. Its lines
+    # ('A(1) - B(1)   1-2', '(6-7 pen)') are not league matches.
+    text = (
+        "   Jamel Limam (ST)\n"
+        "\n"
+        "Cup  1994/95\n"
+        "\n"
+        "1 = 1st Division.\n"
+        "x = Division unknown.\n"
+        "Quarterfinals:\n"
+        "AS Marsa(1)                 - Esperance Tunis(1)          1-2\n"
+        "CS Korba(x)                 - CS Sfaxien Sfax(1)          1-1 (6-7 pen)\n"
+    )
+    competitions = split_one_block(text, "Tunisia 1994/95")
+    assert [c.name for c in competitions] == ["Tunisia 1994/95", "Cup 1994/95"]
+    assert "AS Marsa" not in competitions[0].text
+
+
+def test_a_replay_on_the_line_of_the_first_match_is_not_read():
+    # South Africa 1989: 'A-B 1-1, 5-1 (replay)' has two matches.
+    parsed = parse_lines(
+        Competition(
+            "League",
+            "Moroka Swallows-Mamelodi Sundowns 1-1, 5-1 (replay)\n",
+        ),
+        1989,
+        1989,
+    )
+    assert parsed.rows == []
+    assert parsed.grid_lines == 1
+
+
+def test_a_table_row_without_a_dot_is_not_a_match():
+    # Guinea-Bissau 1994: the note 'Relegated' follows the points.
+    parsed = parse_lines(
+        Competition(
+            "League",
+            "13 Sp. Bafatá\t24   2  10  12  23-43  14 Relegated\n"
+            "14 Ajuda Sport\t00   0   0   0   0-0    0 Relegated\n",
+        ),
+        1994,
+        1994,
+    )
+    assert parsed.rows == []
+    assert parsed.unparsed == []
