@@ -1,6 +1,6 @@
 """
 Integration tests for the canonical teams in the database (db/teams.py,
-migration 003, decision 31).
+migrations 003 and 004, decisions 31 and 34).
 
 The tests use a new database with all the migrations (the pipeline_database
 fixture). They write matches with RunRecorder, as the pipeline does.
@@ -15,6 +15,7 @@ import pytest
 from african_football.db.coverage import refresh_coverage
 from african_football.db.loader import RunRecorder
 from african_football.db.teams import (
+    Alias,
     Team,
     TeamsError,
     resolve_team_ids,
@@ -273,3 +274,139 @@ def test_refresh_keeps_a_failed_season(pipeline_database, nigeria_npfl):
         recorder.fail(RuntimeError("no page"))
         assert refresh_coverage(conn, "npfl") == 0
     assert _coverage(pipeline_database, recorder.season_id) == (None, "failed")
+
+
+# Two clubs that used one name in different years (decision 34).
+TWO_CLUBS = {
+    "npfl": [
+        Team(
+            "old-spurs",
+            "Cape Town Spurs",
+            ("Spurs",),
+            canonical_to="1998/1999",
+        ),
+        Team(
+            "ajax",
+            "Ajax Cape Town",
+            (Alias("Cape Town Spurs", from_season="2020/2021"),),
+        ),
+    ]
+}
+
+
+def _load_season(url: str, league, label: str, matches: list[SourceMatch]) -> None:
+    start = int(label[:4])
+    season = SeasonRecord(
+        season=label,
+        start_year=start,
+        end_year=start + 1 if "/" in label else start,
+        status=SeasonStatus.COMPLETED,
+        url="https://example.com/results/",
+    )
+    with psycopg.connect(url, autocommit=True) as conn:
+        recorder = RunRecorder.start(conn, league, season, "rsssf", "test")
+        recorder.load([], matches)
+
+
+def test_a_name_of_two_clubs_gives_a_team_by_season(pipeline_database, nigeria_npfl):
+    _sync(pipeline_database, TWO_CLUBS)
+    _load_season(
+        pipeline_database,
+        nigeria_npfl,
+        "1996/1997",
+        [_match("old", "Cape Town Spurs", "Spurs", season="1996/1997")],
+    )
+    _load_season(
+        pipeline_database,
+        nigeria_npfl,
+        "2022/2023",
+        [_match("new", "Cape Town Spurs", "Spurs", season="2022/2023")],
+    )
+    assert _ids(pipeline_database) == {
+        "old": ("old-spurs", "old-spurs"),
+        # 'Spurs' is for all seasons, so it is the old club also in 2022/2023.
+        "new": ("ajax", "old-spurs"),
+    }
+
+
+def test_the_seasons_include_both_ends(pipeline_database, nigeria_npfl):
+    _sync(pipeline_database, TWO_CLUBS)
+    for label in ("1998/1999", "1999/2000", "2019/2020", "2020/2021"):
+        _load_season(
+            pipeline_database,
+            nigeria_npfl,
+            label,
+            [_match(label, "Cape Town Spurs", "Enyimba", season=label)],
+        )
+    # No range has the seasons from 1999/2000 to 2019/2020: no team.
+    assert _ids(pipeline_database) == {
+        "1998/1999": ("old-spurs", None),
+        "1999/2000": (None, None),
+        "2019/2020": (None, None),
+        "2020/2021": ("ajax", None),
+    }
+
+
+def test_a_plain_alias_is_for_all_seasons(pipeline_database, nigeria_npfl):
+    _sync(pipeline_database, TEAMS)
+    for label in ("1990/1991", "2023/2024"):
+        _load_season(
+            pipeline_database,
+            nigeria_npfl,
+            label,
+            [_match(label, "Enyimba", "Pillars", season=label)],
+        )
+    assert _ids(pipeline_database) == {
+        "1990/1991": ("enyimba", "kano-pillars"),
+        "2023/2024": ("enyimba", "kano-pillars"),
+    }
+
+
+def test_a_change_of_the_seasons_gives_the_matches_again(
+    pipeline_database, nigeria_npfl
+):
+    _sync(pipeline_database, TWO_CLUBS)
+    _load_season(
+        pipeline_database,
+        nigeria_npfl,
+        "2022/2023",
+        [_match("new", "Cape Town Spurs", "Ajax Cape Town", season="2022/2023")],
+    )
+    assert _ids(pipeline_database)["new"] == ("ajax", "ajax")
+    # The file now has the name for the old club only: the match loses it.
+    old_only = {"npfl": [TWO_CLUBS["npfl"][0], Team("ajax", "Ajax Cape Town", ())]}
+    _sync(pipeline_database, old_only)
+    assert _ids(pipeline_database)["new"] == (None, "ajax")
+
+
+def test_two_teams_with_one_name_in_the_same_season_write_nothing(pipeline_database):
+    overlap = {
+        "npfl": [
+            Team("old-spurs", "Cape Town Spurs", (), canonical_to="2021/2022"),
+            Team(
+                "ajax",
+                "Ajax Cape Town",
+                (Alias("Cape Town Spurs", from_season="2020/2021"),),
+            ),
+        ]
+    }
+    with pytest.raises(TeamsError, match="Cape Town Spurs"):
+        _sync(pipeline_database, overlap)
+    with psycopg.connect(pipeline_database) as conn:
+        assert conn.execute("SELECT count(*) FROM teams").fetchone() == (0,)
+
+
+def test_the_database_refuses_aliases_that_overlap(pipeline_database):
+    # The check of the database, if a writer does not use sync_teams.
+    _sync(pipeline_database, TWO_CLUBS)
+    with psycopg.connect(pipeline_database, autocommit=True) as conn:
+        with pytest.raises(psycopg.errors.ExclusionViolation):
+            conn.execute(
+                "INSERT INTO team_aliases (league_code, alias, team_id, from_start_year)"
+                " VALUES ('npfl', ' CAPE town  spurs', 'ajax', 1990)"
+            )
+        # The same name with the seasons apart is correct.
+        conn.execute(
+            "INSERT INTO team_aliases (league_code, alias, team_id, from_start_year,"
+            " to_start_year) VALUES ('npfl', 'Cape Town Spurs', 'ajax', 2000, 2010)"
+        )

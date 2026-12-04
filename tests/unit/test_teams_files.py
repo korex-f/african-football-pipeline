@@ -9,7 +9,14 @@ from pathlib import Path
 
 import pytest
 
-from african_football.db.teams import Team, TeamsError, read_team_files, team_file
+from african_football.db.teams import (
+    Alias,
+    Team,
+    TeamsError,
+    read_team_files,
+    season_start_year,
+    team_file,
+)
 from african_football.models.league_model import LeagueConfig
 
 
@@ -67,3 +74,96 @@ def test_one_slug_with_two_names_in_two_files(nigeria_npfl, tmp_path):
     _write(tmp_path, nnl, "teams:\n  - canonical: Enyimba Aba\n    slug: enyimba\n")
     with pytest.raises(TeamsError, match="enyimba"):
         read_team_files([nigeria_npfl, nnl], tmp_path)
+
+
+def test_alias_with_seasons(nigeria_npfl, tmp_path):
+    _write(
+        tmp_path,
+        nigeria_npfl,
+        "teams:\n"
+        "  - canonical: Cape Town Spurs\n"
+        "    slug: cape-town-spurs\n"
+        "    canonical_to: 1998/1999\n"
+        "    aliases:\n"
+        "      - Spurs\n"
+        "      - {name: Old Name, to: 1988}\n"
+        "  - canonical: Ajax Cape Town\n"
+        "    slug: ajax-cape-town\n"
+        "    aliases:\n"
+        "      - {name: Cape Town Spurs, from: 2020/2021}\n"
+        "      - {name: Ajax, from: '2000', to: 2010/2011}\n",
+    )
+    teams = read_team_files([nigeria_npfl], tmp_path)["npfl"]
+    assert teams == [
+        Team(
+            "cape-town-spurs",
+            "Cape Town Spurs",
+            ("Spurs", Alias("Old Name", to_season="1988")),
+            canonical_to="1998/1999",
+        ),
+        Team(
+            "ajax-cape-town",
+            "Ajax Cape Town",
+            (
+                Alias("Cape Town Spurs", from_season="2020/2021"),
+                Alias("Ajax", "2000", "2010/2011"),
+            ),
+        ),
+    ]
+
+
+def test_one_name_in_two_teams_with_seasons_apart(nigeria_npfl, tmp_path):
+    _write(
+        tmp_path,
+        nigeria_npfl,
+        "teams:\n"
+        "  - {canonical: Old, slug: old, canonical_to: 1999, aliases: [X]}\n"
+        "  - {canonical: New, slug: new, aliases: [{name: Old, from: 2000}]}\n",
+    )
+    assert len(read_team_files([nigeria_npfl], tmp_path)["npfl"]) == 2
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        # One name in two teams, and the seasons overlap (also in one year).
+        "teams:\n"
+        "  - {canonical: Old, slug: old, canonical_to: 2000}\n"
+        "  - {canonical: New, slug: new, aliases: [{name: Old, from: 2000}]}\n",
+        # One name for all seasons and one name for some seasons.
+        "teams:\n"
+        "  - {canonical: Old, slug: old}\n"
+        "  - {canonical: New, slug: new, aliases: [{name: old, from: 2000}]}\n",
+        # The same team with two different seasons that overlap.
+        "teams:\n"
+        "  - {canonical: Old, slug: old, aliases: [{name: X, to: 2000}, {name: x, to: 2005}]}\n",
+        # The first season is after the last season.
+        "teams:\n"
+        "  - {canonical: Old, slug: old, aliases: [{name: X, from: 2005, to: 2000}]}\n",
+        # A label that is not a season, a mapping without a name, a wrong key.
+        "teams:\n  - {canonical: Old, slug: old, aliases: [{name: X, from: later}]}\n",
+        "teams:\n  - {canonical: Old, slug: old, aliases: [{from: 2000}]}\n",
+        "teams:\n  - {canonical: Old, slug: old, aliases: [{name: X, until: 2000}]}\n",
+        "teams:\n  - {canonical: Old, slug: old, canonical_to: soon}\n",
+    ],
+)
+def test_seasons_that_are_not_correct(nigeria_npfl, tmp_path, text):
+    _write(tmp_path, nigeria_npfl, text)
+    with pytest.raises(TeamsError):
+        read_team_files([nigeria_npfl], tmp_path)
+
+
+def test_same_name_and_seasons_twice_in_one_team_is_correct(nigeria_npfl, tmp_path):
+    _write(
+        tmp_path,
+        nigeria_npfl,
+        "teams:\n  - {canonical: Old FC, slug: old, aliases: ['old  fc', Old FC]}\n",
+    )
+    assert len(read_team_files([nigeria_npfl], tmp_path)["npfl"]) == 1
+
+
+@pytest.mark.parametrize(
+    ("label", "year"), [("2020/2021", 2020), ("1999/2000", 1999), ("1987", 1987)]
+)
+def test_start_year_of_a_label(label, year):
+    assert season_start_year(label) == year

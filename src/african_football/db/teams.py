@@ -14,8 +14,20 @@ The slug is the team id. One club has one id in all leagues: a club that
 goes down from the NPFL to the NNL keeps its id. Thus a slug must have the
 same canonical name in all files.
 
+An alias is for all seasons, unless the file gives a first season (from) or
+a last season (to), as season labels, both included (decision 34):
+
+      aliases:
+        - Spurs
+        - {name: Cape Town Spurs, from: 2020/2021}
+
+The canonical name has the keys canonical_from and canonical_to for the same
+purpose. The same name can be in two teams of a league if their seasons do
+not overlap.
+
 A name of a match gets a team id only if it is the same as an alias of its
-league (or the canonical name), after these changes: lower case, no spaces
+league (or the canonical name) in the season of the match, after these
+changes: lower case, no spaces
 at the start and at the end, one space between words. The database makes
 this key (migration 003). A similar name is never a match: a wrong match
 would put the matches of two clubs together, and no person would see it.
@@ -31,11 +43,12 @@ To list the names of a league that have no team:
 
 import argparse
 import os
+import re
 import sys
 from dataclasses import dataclass
 from difflib import get_close_matches
 from pathlib import Path
-from typing import Optional
+from typing import Optional, Union
 
 import psycopg
 import yaml
@@ -56,6 +69,23 @@ class TeamsError(Exception):
 
 
 @dataclass(frozen=True)
+class Alias:
+    """
+    A name of a club that is for some seasons only (decision 34).
+
+    name:        the name, as the source writes it.
+    from_season: the label of the first season of the name, for example
+                 '2020/2021', or None (no limit).
+    to_season:   the label of the last season of the name, or None.
+                 Both seasons are included.
+    """
+
+    name: str
+    from_season: Optional[str] = None
+    to_season: Optional[str] = None
+
+
+@dataclass(frozen=True)
 class Team:
     """
     One club of a file of canonical teams.
@@ -63,12 +93,20 @@ class Team:
     team_id:        the slug, for example 'enyimba'.
     canonical_name: the name that the pipeline shows, for example
                     'Enyimba FC'.
-    aliases:        the other names of the club in this league.
+    aliases:        the other names of the club in this league. A plain
+                    text is a name for all seasons. An Alias can have a
+                    first and a last season.
+    canonical_from, canonical_to:
+                    the seasons of the canonical name, as for an Alias.
+                    Needed when another club of the league used this name
+                    in other seasons. None: all seasons.
     """
 
     team_id: str
     canonical_name: str
-    aliases: tuple[str, ...]
+    aliases: tuple[Union[str, Alias], ...]
+    canonical_from: Optional[str] = None
+    canonical_to: Optional[str] = None
 
 
 @dataclass(frozen=True)
@@ -120,8 +158,87 @@ def read_team_files(
                     f"The slug {team.team_id!r} is {known[0]!r} in {known[1]} "
                     f"and {team.canonical_name!r} in {path.name}"
                 )
+        check_aliases(league.code, teams)
         files[league.code] = teams
     return files
+
+
+_SEASON_LABEL = re.compile(r"(\d{4})(?:/\d{2,4})?")
+
+# The seasons of one name, as start years: (first, last), None for no limit.
+_Years = tuple[Optional[int], Optional[int]]
+
+
+def season_start_year(label: str) -> int:
+    """Give the start year of a season label: '2020/2021' and '2020' give
+    2020. This is the number of seasons.start_year.
+
+    Raises TeamsError if the label has another form.
+    """
+    found = _SEASON_LABEL.fullmatch(label.strip())
+    if found is None:
+        raise TeamsError(f"{label!r} is not a season label (for example 2020/2021)")
+    return int(found.group(1))
+
+
+def _years(first: Optional[str], last: Optional[str]) -> _Years:
+    """Give the start years of two optional season labels."""
+    low = None if first is None else season_start_year(first)
+    high = None if last is None else season_start_year(last)
+    if low is not None and high is not None and low > high:
+        raise TeamsError(f"The first season {first!r} is after the last {last!r}")
+    return low, high
+
+
+def alias_rows(team: Team) -> list[tuple[str, _Years]]:
+    """Give each name of a team (the canonical name first) with its years.
+
+    Raises TeamsError if a season label is not correct.
+    """
+    rows = [(team.canonical_name, _years(team.canonical_from, team.canonical_to))]
+    for alias in team.aliases:
+        if isinstance(alias, str):
+            rows.append((alias, (None, None)))
+        else:
+            rows.append((alias.name, _years(alias.from_season, alias.to_season)))
+    return rows
+
+
+def _overlap(a: _Years, b: _Years) -> bool:
+    """True if two ranges of start years have a season in common."""
+    return (a[0] is None or b[1] is None or a[0] <= b[1]) and (
+        b[0] is None or a[1] is None or b[0] <= a[1]
+    )
+
+
+def _name_key(name: str) -> str:
+    """Give the key of a name, as the database makes it (migration 003)."""
+    return " ".join(name.split()).lower()
+
+
+def check_aliases(league_code: str, teams: list[Team]) -> None:
+    """Check the names of one league, before the database sees them.
+
+    The same name can be in two teams only if their seasons do not overlap.
+    The same name twice in one team is correct only with the same seasons
+    (the canonical name is often also an alias).
+
+    Raises TeamsError at the first name that breaks a rule.
+    """
+    seen: dict[str, list[tuple[str, _Years, str]]] = {}
+    for team in teams:
+        for name, years in alias_rows(team):
+            earlier = seen.setdefault(_name_key(name), [])
+            if any(t == team.team_id and y == years for t, y, _ in earlier):
+                continue  # the same name and seasons twice: one row
+            for team_id, other_years, other_name in earlier:
+                if _overlap(years, other_years):
+                    raise TeamsError(
+                        f"{league_code}: the name {name!r} is an alias of "
+                        f"{team_id!r} (as {other_name!r}) and of "
+                        f"{team.team_id!r} in the same season"
+                    )
+            earlier.append((team.team_id, years, name))
 
 
 def _parse(path: Path) -> list[Team]:
@@ -137,14 +254,48 @@ def _parse(path: Path) -> list[Team]:
         if not isinstance(slug, str) or not isinstance(canonical, str):
             raise TeamsError(f"{path.name}: team {number} needs 'slug' and 'canonical'")
         aliases = entry.get("aliases") or []
-        if not isinstance(aliases, list) or not all(
-            isinstance(a, str) for a in aliases
-        ):
-            raise TeamsError(
-                f"{path.name}: the aliases of {slug!r} are not a list of text"
-            )
-        teams.append(Team(slug, canonical, tuple(aliases)))
+        if not isinstance(aliases, list):
+            raise TeamsError(f"{path.name}: the aliases of {slug!r} are not a list")
+        parsed = tuple(_parse_alias(path, slug, alias) for alias in aliases)
+        first = _label(path, slug, entry.get("canonical_from"))
+        last = _label(path, slug, entry.get("canonical_to"))
+        teams.append(Team(slug, canonical, parsed, first, last))
     return teams
+
+
+def _label(path: Path, slug: str, value: object) -> Optional[str]:
+    """Read an optional season label of a file. A year without quotes is a
+    number in YAML, thus it also gives a label."""
+    if value is None:
+        return None
+    label = str(value)
+    try:
+        season_start_year(label)
+    except TeamsError as error:
+        raise TeamsError(f"{path.name}: {slug!r}: {error}") from None
+    return label
+
+
+def _parse_alias(path: Path, slug: str, alias: object) -> Union[str, Alias]:
+    """Read one alias: a text, or a mapping with 'name', 'from' and 'to'."""
+    if isinstance(alias, str):
+        return alias
+    if (
+        not isinstance(alias, dict)
+        or not isinstance(alias.get("name"), str)
+        or not set(alias) <= {"name", "from", "to"}
+    ):
+        raise TeamsError(
+            f"{path.name}: an alias of {slug!r} is text, or a mapping with "
+            f"'name' and the optional 'from' and 'to'"
+        )
+    first = _label(path, slug, alias.get("from"))
+    last = _label(path, slug, alias.get("to"))
+    try:
+        _years(first, last)
+    except TeamsError as error:
+        raise TeamsError(f"{path.name}: {slug!r}: {error}") from None
+    return Alias(alias["name"], first, last)
 
 
 def sync_teams(conn: psycopg.Connection, files: dict[str, list[Team]]) -> None:
@@ -157,8 +308,11 @@ def sync_teams(conn: psycopg.Connection, files: dict[str, list[Team]]) -> None:
 
     Raises TeamsError if a slug has another canonical name in the database
     (from the file of another league), or if one alias is a name of two
-    teams of one league.
+    teams of one league in the same season (check_aliases). The database
+    has the same rule as an exclusion constraint (migration 004).
     """
+    for league_code, teams in files.items():
+        check_aliases(league_code, teams)
     with conn.transaction():
         for league_code, teams in files.items():
             for team in teams:
@@ -180,45 +334,50 @@ def sync_teams(conn: psycopg.Connection, files: dict[str, list[Team]]) -> None:
             conn.execute(
                 "DELETE FROM team_aliases WHERE league_code = %s", (league_code,)
             )
+            written: set[tuple[str, str, _Years]] = set()
             for team in teams:
-                for alias in (team.canonical_name, *team.aliases):
-                    # An alias that is already there gives back its team. The
-                    # same team is correct (an alias that is the same as the
-                    # canonical name after the key changes). Another team is
-                    # a contradiction in the file.
-                    row = conn.execute(
+                for alias, years in alias_rows(team):
+                    # The same name and seasons twice in one team (an alias
+                    # that is the canonical name after the key changes) is
+                    # one row. check_aliases already refused two teams with
+                    # one name in one season.
+                    once = (team.team_id, _name_key(alias), years)
+                    if once in written:
+                        continue
+                    written.add(once)
+                    conn.execute(
                         """
-                        INSERT INTO team_aliases (league_code, alias, team_id)
-                        VALUES (%s, %s, %s)
-                        ON CONFLICT (league_code, alias_key)
-                            DO UPDATE SET league_code = EXCLUDED.league_code
-                        RETURNING team_id
-                        """,
-                        (league_code, alias, team.team_id),
-                    ).fetchone()
-                    assert row is not None
-                    if row[0] != team.team_id:
-                        raise TeamsError(
-                            f"{league_code}: the name {alias!r} is an alias of "
-                            f"{row[0]!r} and of {team.team_id!r}"
+                        INSERT INTO team_aliases (
+                            league_code, alias, team_id,
+                            from_start_year, to_start_year
                         )
+                        VALUES (%s, %s, %s, %s, %s)
+                        """,
+                        (league_code, alias, team.team_id, years[0], years[1]),
+                    )
             resolve_team_ids(conn, league_code=league_code)
             refresh_coverage(conn, league_code=league_code)
 
 
 # Give each match the ids of its teams: the team of the alias with the same
-# key in the league of the match, or NULL. NULL also replaces an old id whose
-# alias is not in the file any more.
+# key in the league of the match, whose seasons contain the season of the
+# match (a missing limit is no limit), or NULL. At most one alias fits
+# (migration 004). NULL also replaces an old id whose alias is not in the
+# file any more, or is not for this season.
 _RESOLVE = """
     UPDATE source_matches AS sm
     SET
         home_team_id = (
             SELECT a.team_id FROM team_aliases AS a
             WHERE a.league_code = s.league_code AND a.alias_key = sm.home_team_key
+              AND (a.from_start_year IS NULL OR a.from_start_year <= s.start_year)
+              AND (a.to_start_year IS NULL OR a.to_start_year >= s.start_year)
         ),
         away_team_id = (
             SELECT a.team_id FROM team_aliases AS a
             WHERE a.league_code = s.league_code AND a.alias_key = sm.away_team_key
+              AND (a.from_start_year IS NULL OR a.from_start_year <= s.start_year)
+              AND (a.to_start_year IS NULL OR a.to_start_year >= s.start_year)
         )
     FROM seasons AS s
     WHERE s.season_id = sm.season_id

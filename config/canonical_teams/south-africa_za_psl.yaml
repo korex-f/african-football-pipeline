@@ -19,12 +19,14 @@ teams:
       - Wanderers
 
   # Ajax Cape Town (1999) is a new club. It came from the merger of Cape Town Spurs and Seven Stars.
-  # It became Cape Town Spurs in 2020. The name Cape Town Spurs is an alias of the older club.
+  # It became Cape Town Spurs in 2020. The name Cape Town Spurs is for this club from 2020/2021,
+  # and for the older club (cape-town-spurs) until 1998/1999 (decision 34).
   # Source: Wikipedia franchise list.
   - canonical: Ajax Cape Town
     slug: ajax-cape-town
     aliases:
       - Ajax
+      - {name: Cape Town Spurs, from: 2020/2021}
 
   # Albany Celtic and Albany City are one club (1993 RSSSF typo).
   - canonical: Albany City
@@ -112,6 +114,7 @@ teams:
 
   # The older club of the 1980s and 1990s. It merged with Seven Stars in 1999.
   - canonical: Cape Town Spurs
+    canonical_to: 1998/1999
     slug: cape-town-spurs
     aliases:
       - Spurs
