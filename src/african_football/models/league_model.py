@@ -41,6 +41,10 @@ class LeagueConfig:
                          'Girabola|Campeonato Nacional'. Empty: the rules of
                          choose_league() decide (decision 24). Use it only
                          when the rules choose wrongly for this league.
+        season_links:    Pairs of season labels of this league that are one
+                         season, for example ('2023', '2022/2023'). Use a pair
+                         only when the match dates cannot link the two
+                         seasons (decision 35). Empty: the dates decide.
     """
 
     code: str
@@ -57,3 +61,4 @@ class LeagueConfig:
     rsssf_index: str = ""
     rsssf_section: str | tuple[str, ...] = ""
     rsssf_league: str = ""
+    season_links: tuple[tuple[str, str], ...] = ()

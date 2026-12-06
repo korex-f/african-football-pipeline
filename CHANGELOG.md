@@ -2,6 +2,24 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Season links: one season with two labels
+
+**What happened:** A new table `season_links` (migration 005) and a new module `db/season_links.py`. Two season rows of one league get a link when their match dates overlap, or when `leagues.yaml` names the pair (`season_links`). The command `uv run --env-file .env python -m african_football.db.season_links` writes the links of all the leagues again. See [decision 35](docs/decisions/0035-season-links.md).
+
+**Why it was necessary:** The sources share a season row only when their labels are the same. RSSSF '2023' and Soccerway '2022/2023' are two rows for one season, and the comparison of the sources (roadmap step 5.3) must know that they are one season.
+
+**How the project did it:**
+
+- `same_season()` compares two date ranges: the days in both ranges, divided by the days of the shorter range, must be 0.5 or more.
+- `season_ranges()` gives the first and the last match date of each season and source, from the last succeeded run only.
+- `link_seasons()` deletes the 'dates' links of the league, compares each pair of ranges of two sources and two season rows, and writes the links.
+- `link_overrides()` deletes the 'override' links of the league and writes one link for each pair of labels. An override replaces a 'dates' link of the same pair.
+- `LeagueConfig.season_links` holds the pairs. The config loader refuses a pair without 2 different labels.
+
+**Verification:** 34 new tests (unit and database). On a copy of the real database: 0 links in 48 leagues, which is correct (only Ghana has two sources, with the same labels). All CI checks pass.
+
+**Trade-offs:** No real case of two labels is in the database yet. A range ignores a break inside a season. There is no override that removes a wrong 'dates' link.
+
 ## December 2026: A cup heading of any form starts a competition
 
 **What happened:** `split_one_block()` now splits at a cup heading in many forms, not only 'Cup  1994/95'. The cups that followed a league on the same page are no longer league matches. The scan of the 2,226 league seasons found 25 seasons with leaked cup matches. 312 matches leave the leagues.
