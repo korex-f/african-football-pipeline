@@ -87,6 +87,39 @@ class TestLoadLeagues:
         league = load_leagues(write_yaml(tmp_path, data))[0]
         assert league.rsssf_section == ("before independence", "since independence")
 
+    def test_season_links_default_to_empty(self, tmp_path, sample_league_yaml_data):
+        config_file = write_yaml(tmp_path, sample_league_yaml_data)
+        assert load_leagues(config_file)[0].season_links == ()
+
+    def test_season_links_load_as_tuples_of_text(
+        self, tmp_path, sample_league_yaml_data
+    ):
+        # YAML reads the unquoted 2023 as a number. The label must be text.
+        data = sample_league_yaml_data.copy()
+        data["leagues"][0]["season_links"] = [[2023, "2022/2023"]]
+        config_file = write_yaml(tmp_path, data)
+        assert load_leagues(config_file)[0].season_links == (("2023", "2022/2023"),)
+
+    @pytest.mark.parametrize("pair", [["2023"], ["2023", "2022/2023", "2024"]])
+    def test_raises_value_error_for_a_pair_without_2_labels(
+        self, tmp_path, sample_league_yaml_data, pair
+    ):
+        data = sample_league_yaml_data.copy()
+        data["leagues"][0]["season_links"] = [pair]
+        config_file = write_yaml(tmp_path, data)
+        with pytest.raises(ValueError, match="2 labels"):
+            load_leagues(config_file)
+
+    @pytest.mark.parametrize("pair", [["2023", "2023"], [2023, "2023"]])
+    def test_raises_value_error_for_a_pair_with_one_label_two_times(
+        self, tmp_path, sample_league_yaml_data, pair
+    ):
+        data = sample_league_yaml_data.copy()
+        data["leagues"][0]["season_links"] = [pair]
+        config_file = write_yaml(tmp_path, data)
+        with pytest.raises(ValueError, match="same label"):
+            load_leagues(config_file)
+
     def test_loads_multiple_leagues(self, tmp_path, sample_league_yaml_data):
         data = sample_league_yaml_data.copy()
         data["leagues"].append(

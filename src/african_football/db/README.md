@@ -299,3 +299,39 @@ INSERT INTO source_tables (...) VALUES (...);   -- one for each row
 - `if row is not None`: `None` is a normal result. The conditional upsert of the coverage gives no row for a 'verified' season ([section 13](#13-a-conditional-upsert-do-update--where)). An `assert` there stops the sync of a league with one verified season.
 
 **How:** `refresh_coverage()` counts only the seasons that changed: `if coverage_row is not None: count += 1`. The loader does the same after the same SQL.
+
+## 21. The last row of each group: `max()` and `GROUP BY` in a CTE
+
+**What:** `season_ranges()` must use only the last succeeded run of each season and source.
+
+**Why:** A source can load a season again. A match that is not on the new page stays in `source_matches` with the id of the old run. Its date can stretch the range.
+
+**How:** A CTE finds the last run of each group, and a join keeps only its matches:
+
+```sql
+WITH latest AS (
+    SELECT season_id, source, max(run_id) AS run_id
+    FROM collection_runs
+    WHERE status = 'succeeded'
+    GROUP BY season_id, source
+)
+... JOIN latest AS l ON m.last_run_id = l.run_id
+```
+
+A run id is for one season and one source, thus the join on the run id is sufficient. A join on the source only joins each match to each season of the source.
+
+## 22. A pair without a direction: `a < b` and a primary key
+
+**What:** A row of `season_links` says that two seasons are one season. (7, 12) and (12, 7) are the same link.
+
+**Why:** The primary key `(season_id_a, season_id_b)` sees two different keys and accepts both rows.
+
+**How:** The constraint `CHECK (season_id_a < season_id_b)` gives each pair one form: the smaller id is first. The code writes `min(x, y), max(x, y)`. Then the primary key refuses a second copy, and a season cannot have a link to itself.
+
+## 23. `ON CONFLICT DO NOTHING` or `DO UPDATE`, and `rowcount`
+
+**What:** Two functions write the same table. Each can meet a row that is already there.
+
+**Why:** `link_seasons()` must not replace an override. `link_overrides()` must replace a 'dates' row, or the override is lost when the next run deletes the 'dates' rows.
+
+**How:** `link_seasons()` writes with `ON CONFLICT DO NOTHING`. `link_overrides()` writes with `ON CONFLICT (season_id_a, season_id_b) DO UPDATE SET method = 'override'`. The two functions count with `cursor.rowcount`: 1 for a row that was written or changed, 0 for a row that the conflict stopped. A counter that adds 1 for each INSERT counts the stopped rows too.

@@ -113,6 +113,7 @@ def _parse_league_entry(entry: dict) -> LeagueConfig:
         rsssf_index=entry.get("rsssf_index", ""),
         rsssf_section=_section(entry.get("rsssf_section", "")),
         rsssf_league=entry.get("rsssf_league", ""),
+        season_links=_season_links(entry.get("season_links", [])),
     )
 
 
@@ -120,3 +121,28 @@ def _section(value: str | list[str]) -> str | tuple[str, ...]:
     """Give the rsssf_section of a YAML entry: one heading as text, or a list
     of headings as a tuple (a dataclass field must not be a list)."""
     return tuple(value) if isinstance(value, list) else value
+
+
+def _season_links(value: list[list[str]]) -> tuple[tuple[str, str], ...]:
+    """Give the season_links of a YAML entry as a tuple of label pairs.
+
+    Each pair must have 2 different labels. str() makes a label text: YAML
+    reads an unquoted 2023 as a number, but seasons.label is text. The
+    comparison of the labels is after str(), thus [2023, "2023"] is the same
+    label.
+
+    Raises:
+        ValueError: A pair does not have 2 labels, or its 2 labels are the
+            same.
+    """
+    links: list[tuple[str, str]] = []
+    for pair in value:
+        if len(pair) != 2:
+            raise ValueError(f"A season_links pair must have 2 labels: {pair}.")
+        label_a, label_b = str(pair[0]), str(pair[1])
+        if label_a == label_b:
+            raise ValueError(
+                f"A season_links pair must not have the same label: {pair}."
+            )
+        links.append((label_a, label_b))
+    return tuple(links)
