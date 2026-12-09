@@ -2,7 +2,7 @@
 
 This pipeline collects historical football data for African domestic leagues. It collects the match results for each season. It normalises the team names, validates the data, and exports the data as JSON and as OpenFootball text.
 
-The pipeline runs on one local computer. It uses Python, Playwright, Airflow, and PostgreSQL. The project is changing PostgreSQL into the central store of the pipeline data (roadmap step 3). Cloud platforms are not in the scope of the project at this time. For the reasons, refer to [decision 1](docs/decisions/0001-no-cloud-platforms.md).
+The pipeline runs on one local computer. It uses Python, Playwright, Airflow, and PostgreSQL. PostgreSQL is the central store of the pipeline data. Cloud platforms are not in the scope of the project at this time. For the reasons, refer to [decision 1](docs/decisions/0001-no-cloud-platforms.md).
 
 The code uses typed Python, automated tests, and conventional commits. The tests include regression tests that use saved copies of web pages.
 
@@ -379,7 +379,7 @@ At the end of each step, the pipeline works.
 | 2 | Make a source-neutral match model and an adapter interface. Change Soccerway to fetch, parse, and raw storage. The output does not change. | ✅ Done |
 | 3 | Add the PostgreSQL schema and loading. Make the exports from the database. Add a season coverage table. | ✅ Done |
 | 4 | Add an RSSSF adapter. Start with the NPFL. Read multiple page formats and the final tables. | ✅ Done (`main.py --source rsssf`; the fixes from the Africa survey) |
-| 5 | Add reconciliation between sources, validation rules, and season statuses | Planned |
+| 5 | Add reconciliation between sources, validation rules, and season statuses | ✅ Done (canonical teams, season links, match pairs, verified seasons, Soccerway final tables: decisions 31 to 38) |
 | 6 | Add the Source Manager with fallback and resume. The Airflow DAG calls the library. | Planned |
 | 7 | Add more leagues from RSSSF, and federation and league sites | Later |
 
