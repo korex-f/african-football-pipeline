@@ -24,6 +24,18 @@ leagues:
     submission_code: ng1
     rsssf_index: tablesn/nigchamp.html
     rsssf_section: National League/Nigeria Football League
+    expected_matches:
+      # 2 groups of 10 (90 matches each) and a Super League of 4 teams (6).
+      # RSSSF page nig06; group tables played 18 each.
+      "2006": 186
+      # Same format as 2006. RSSSF page nig07; group tables played 18 each.
+      "2007": 186
+      # 2 groups of 12 (132 each) and a Super Six playoff (15). RSSSF page
+      # nig2019; the sum of the played column of the 3 tables is 2 * 279.
+      "2019": 279
+      # 2 groups of 10 (90 each) and a Super Six playoff (15). RSSSF page
+      # nig2023; the sum of the played column of the 3 tables is 2 * 195.
+      "2023": 195
 
   - code: nnl
     name: Nigeria National League
@@ -41,6 +53,10 @@ leagues:
     timezone: Africa/Accra
     submission_code: gh1
     rsssf_index: tablesg/ghachamp.html
+    expected_matches:
+      # Normalization Committee special competition: group A 7 teams (42),
+      # group B 8 teams (56), and 3 playoff matches. RSSSF page gha2019.
+      "2019": 101
 
   - code: eg_pl
     name: Egypt Premier League
@@ -51,6 +67,16 @@ leagues:
     submission_code: eg1
     rsssf_index: tablese/egychamp.html
     rsssf_section: National League
+    expected_matches:
+      # Season abandoned in July 2013 (RSSSF page egy2013 note). 2 groups of
+      # 9 teams; the played column of the 2 tables sums to 2 * 136.
+      "2013": 136
+      # 2 groups of 11 (110 each), a championship playoff of 4 teams (6) and
+      # a relegation playoff (1). RSSSF page egy2014.
+      "2013/2014": 227
+      # Regular stage of 18 teams (153), then 2 playoff groups of 9 teams,
+      # each a single round-robin (36 + 36). RSSSF page egy2025.
+      "2024/2025": 225
 
   - code: dz_l1
     name: Algerian Ligue Professionnelle 1
