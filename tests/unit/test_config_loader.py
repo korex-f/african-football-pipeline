@@ -120,6 +120,52 @@ class TestLoadLeagues:
         with pytest.raises(ValueError, match="same label"):
             load_leagues(config_file)
 
+    def test_expected_matches_default_to_empty(self, tmp_path, sample_league_yaml_data):
+        config_file = write_yaml(tmp_path, sample_league_yaml_data)
+        assert load_leagues(config_file)[0].expected_matches == {}
+
+    def test_expected_matches_without_values_are_empty(
+        self, tmp_path, sample_league_yaml_data
+    ):
+        # 'expected_matches:' without values is None in YAML.
+        data = sample_league_yaml_data.copy()
+        data["leagues"][0]["expected_matches"] = None
+        assert load_leagues(write_yaml(tmp_path, data))[0].expected_matches == {}
+
+    def test_expected_matches_load_with_text_labels(
+        self, tmp_path, sample_league_yaml_data
+    ):
+        # YAML reads the unquoted 2019 as a number. The label must be text.
+        data = sample_league_yaml_data.copy()
+        data["leagues"][0]["expected_matches"] = {2019: 90, "2020/2021": 0}
+        league = load_leagues(write_yaml(tmp_path, data))[0]
+        assert league.expected_matches == {"2019": 90, "2020/2021": 0}
+
+    @pytest.mark.parametrize("number", [-1, 240.5, "240", True, None])
+    def test_raises_value_error_for_a_number_that_is_not_whole(
+        self, tmp_path, sample_league_yaml_data, number
+    ):
+        data = sample_league_yaml_data.copy()
+        data["leagues"][0]["expected_matches"] = {"2017": number}
+        with pytest.raises(ValueError, match="whole number"):
+            load_leagues(write_yaml(tmp_path, data))
+
+    def test_raises_value_error_for_a_label_two_times(
+        self, tmp_path, sample_league_yaml_data
+    ):
+        data = sample_league_yaml_data.copy()
+        data["leagues"][0]["expected_matches"] = {2017: 240, "2017": 240}
+        with pytest.raises(ValueError, match="two times"):
+            load_leagues(write_yaml(tmp_path, data))
+
+    def test_raises_value_error_for_expected_matches_that_are_a_list(
+        self, tmp_path, sample_league_yaml_data
+    ):
+        data = sample_league_yaml_data.copy()
+        data["leagues"][0]["expected_matches"] = [["2017", 240]]
+        with pytest.raises(ValueError, match="mapping"):
+            load_leagues(write_yaml(tmp_path, data))
+
     def test_loads_multiple_leagues(self, tmp_path, sample_league_yaml_data):
         data = sample_league_yaml_data.copy()
         data["leagues"].append(

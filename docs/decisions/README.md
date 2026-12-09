@@ -42,3 +42,4 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 34 | [Season-scoped aliases: one name for two clubs in different years](0034-season-scoped-aliases.md) |
 | 35 | [Season links: one season with two labels, found by the match dates or named in leagues.yaml](0035-season-links.md) |
 | 36 | [Match pairs: the two rows of one match in two sources, and their differences](0036-match-pairs.md) |
+| 37 | [Verified seasons: the rule of decision 7, from the match pairs and the final tables](0037-verified-seasons.md) |
