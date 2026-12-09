@@ -46,3 +46,4 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 38 | [Soccerway standings: the final tables of the Soccerway source](0038-soccerway-standings.md) |
 | 39 | [The Source Manager: each season from the best source, with fallback](0039-source-manager.md) |
 | 40 | [The pipeline run: one command, no questions](0040-pipeline-run.md) |
+| 41 | [Resume: a second run skips the seasons that are done](0041-pipeline-resume.md) |
