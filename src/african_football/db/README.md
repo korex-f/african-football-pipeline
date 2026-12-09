@@ -10,6 +10,8 @@ This folder has the code that writes to the pipeline database (PostgreSQL 18). F
 | `reader.py` | Reads the matches of the latest succeeded run of a season for the exports ([decision 19](../../../docs/decisions/0019-exports-read-from-the-database.md)) |
 | `migrations/002_source_tables.sql` | The final tables of the seasons ([decision 23](../../../docs/decisions/0023-final-tables-and-the-table-check.md)) |
 | `coverage.py` | The SQL of the season coverage, and `refresh_coverage()`: writes the coverage of a league again after a sync of the teams |
+| `migrations/005_season_links.sql`, `season_links.py` | Two season rows of one league that are one season ([decision 35](../../../docs/decisions/0035-season-links.md)) |
+| `migrations/006_match_pairs.sql`, `match_pairs.py` | Two match rows of two sources that are one match, and their differences ([decision 36](../../../docs/decisions/0036-match-pairs.md)) |
 
 The sections below explain the techniques in this code. Each section gives what the technique is, why the code uses it, and how. The examples use the tables of `001_initial.sql`.
 
@@ -335,3 +337,46 @@ A run id is for one season and one source, thus the join on the run id is suffic
 **Why:** `link_seasons()` must not replace an override. `link_overrides()` must replace a 'dates' row, or the override is lost when the next run deletes the 'dates' rows.
 
 **How:** `link_seasons()` writes with `ON CONFLICT DO NOTHING`. `link_overrides()` writes with `ON CONFLICT (season_id_a, season_id_b) DO UPDATE SET method = 'override'`. The two functions count with `cursor.rowcount`: 1 for a row that was written or changed, 0 for a row that the conflict stopped. A counter that adds 1 for each INSERT counts the stopped rows too.
+
+## 24. One key for two shapes: `LEFT JOIN` and `coalesce()`
+
+**What:** `fixture_rows()` gives each match row a season key. The rows of one season must have the same key, in the two shapes of a season: one season row with two sources, or two season rows with a link.
+
+**Why:** A plain `JOIN season_links` keeps only the rows of a linked season. The rows of a season without a link (Ghana 2017: one row, two sources) go out of the result.
+
+**How:**
+
+```sql
+SELECT coalesce(sl.season_id_a, m.season_id) AS season_key, ...
+FROM source_matches AS m
+LEFT JOIN season_links AS sl ON sl.season_id_b = m.season_id
+```
+
+A `LEFT JOIN` keeps each row of the left table. If no link fits, the columns of `sl` are NULL. `coalesce()` gives its first argument that is not NULL. Thus a row of the season `season_id_b` of a link gets `season_id_a`, and each other row keeps its own `season_id`:
+
+| Row | `m.season_id` | `sl.season_id_a` | `season_key` |
+|---|---|---|---|
+| Soccerway '2022/2023' (link 40, 41) | 41 | 40 | 40 |
+| RSSSF '2023' | 40 | NULL | 40 |
+| Ghana 2017, the two sources | 7 | NULL | 7 |
+
+## 25. Groups in a dict: `setdefault()`
+
+**What:** `group_fixtures()` puts the rows in a dict of dicts: fixture, then source, then `source_match_pk`.
+
+**Why:** Without `setdefault()`, each level needs an `if key not in d: d[key] = {}` before the value is added.
+
+**How:** `d.setdefault(key, {})` gives the value of the key. If the key is not there, it first adds the empty dict. The two levels are one line each:
+
+```python
+sources = fixtures.setdefault((season_key, home_team_id, away_team_id), {})
+sources.setdefault(source, {})[pk] = MatchFacts(...)
+```
+
+## 26. Many rows with one statement: `executemany()`
+
+**What:** `write_pairs()` writes some hundreds of pairs for a league.
+
+**Why:** A loop of `conn.execute()` sends each row and waits for each answer.
+
+**How:** `cursor.executemany(sql, rows)` runs one statement with each tuple of the list. psycopg 3 sends the rows in a pipeline, without a wait for each answer. The count is `len(rows)`: each row is written, because the pairs of the league were deleted first.

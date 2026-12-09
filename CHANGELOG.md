@@ -2,6 +2,23 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Match pairs: the two rows of one match in two sources
+
+**What happened:** A new table `match_pairs` (migration 006) and new functions in `db/match_pairs.py`. A match row of one source and a match row of another source are a pair when they have the same season, home team and away team. Each pair keeps `days_apart`, `same_status` and `same_score`. The command `uv run --env-file .env python -m african_football.db.match_pairs` writes the pairs of all the leagues again. See [decision 36](docs/decisions/0036-match-pairs.md).
+
+**Why it was necessary:** The rules of roadmap step 5.4 choose the correct data when the sources do not agree. They need the pairs and the differences.
+
+**How the project did it:**
+
+- `compare_matches()` gives the three differences of two rows.
+- `pair_fixture()` pairs the rows of one fixture: the nearest dates first, each row in one pair at most. An abandoned match that only one source gives stays without a pair.
+- `fixture_rows()` reads the rows of the last runs of a league, with a season key that is the same for one season row and for two linked season rows (`LEFT JOIN season_links` and `coalesce()`).
+- `group_fixtures()` and `pair_rows()` put the rows in fixtures and pair each two sources. `write_pairs()` deletes the pairs of the league and writes them again.
+
+**Verification:** 33 new tests (21 unit, 12 database). On a copy of the real database: 546 pairs in Ghana, one for each Soccerway row. Two pairs have a difference: a played and awarded match, and a date one day apart. All CI checks pass.
+
+**Trade-offs:** The nearest-first rule is not a full assignment. A match without team ids is not paired. Only one level of season links is used.
+
 ## December 2026: Season links: one season with two labels
 
 **What happened:** A new table `season_links` (migration 005) and a new module `db/season_links.py`. Two season rows of one league get a link when their match dates overlap, or when `leagues.yaml` names the pair (`season_links`). The command `uv run --env-file .env python -m african_football.db.season_links` writes the links of all the leagues again. See [decision 35](docs/decisions/0035-season-links.md).
