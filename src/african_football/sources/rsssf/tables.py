@@ -116,6 +116,13 @@ _ROW, _ROW_GOAL_COLUMNS, _ROW_POINTS_FIRST = (
 _ROW_FORMS = (_ROW, _ROW_GOAL_COLUMNS, _ROW_POINTS_FIRST)
 # The same forms for a tied team, without a position number.
 _TIE_FORMS = tuple(re.compile(_NO_POSITION_TEAM + columns) for columns in _COLUMN_FORMS)
+# A team with ' -.' in place of the position number: it left the league
+# (it withdrew) or the page does not rank it. The same forms as for a
+# numbered row.
+_UNRANKED_FORMS = tuple(
+    re.compile(r"^\s*-\.\s*(?P<team>\S(?:.*?\S)?)" + columns)
+    for columns in _COLUMN_FORMS
+)
 # A team that RSSSF lists without data: 'Eldoret KCC    record unknown'. The
 # team has a place in the table, but it has no row.
 _NO_DATA = re.compile(
@@ -368,6 +375,36 @@ def parse_tables(
                     problems.append(problem)
                 run_base = row.position if row is not None else None
                 continue
+            unranked = _unranked_match(line)
+            if (
+                unranked is not None
+                and current
+                and int(unranked["played"]) == current[-1].played
+            ):
+                # A team with ' -.' that played as many matches as the team
+                # above has a full record (Ghana 2024/25: Nsoatreman, 34
+                # played, withdrew and lost the last matches by awards).
+                # Its matches are in the results, thus its row must be in
+                # the table. It takes the place after the row above. A
+                # team with fewer matches left early: its matches are not
+                # in the results, and its row is not read.
+                flush_run(None)
+                row_number += 1
+                row, problem = _table_row(
+                    line,
+                    league_code,
+                    season,
+                    stage,
+                    row_number,
+                    tie_position=current[-1].position + 1,
+                    unranked=True,
+                )
+                if row is not None:
+                    current.append(row)
+                if problem is not None:
+                    problems.append(problem)
+                run_base = row.position if row is not None else None
+                continue
             if run_base is not None:
                 if _tie_match(line) is not None:
                     run.append(("row", line))
@@ -440,6 +477,11 @@ def _tie_match(line: str) -> Optional[re.Match[str]]:
     return next((m for m in (form.match(line) for form in _TIE_FORMS) if m), None)
 
 
+def _unranked_match(line: str) -> Optional[re.Match[str]]:
+    """Give the match of a row with ' -.' in place of the position, or None."""
+    return next((m for m in (form.match(line) for form in _UNRANKED_FORMS) if m), None)
+
+
 def _table_row(
     line: str,
     league_code: str,
@@ -447,6 +489,7 @@ def _table_row(
     stage: str,
     row_number: int,
     tie_position: Optional[int] = None,
+    unranked: bool = False,
 ) -> tuple[Optional[SourceTableRow], Optional[str]]:
     """Give the SourceTableRow of a table line, or the problem of the line.
 
@@ -457,9 +500,12 @@ def _table_row(
 
     A row without a position number uses the tied forms. The caller gives
     tie_position, the position that the row takes (the position of the row
-    above for a tie, or a position from the order of the page).
+    above for a tie, or a position from the order of the page). With
+    unranked=True, the row has ' -.' in place of the position number.
     """
-    if tie_position is not None:
+    if unranked:
+        row = _unranked_match(line)
+    elif tie_position is not None:
         row = _tie_match(line)
     else:
         row = next((m for m in (form.match(line) for form in _ROW_FORMS) if m), None)
