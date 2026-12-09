@@ -6,6 +6,7 @@ tests/integration/test_pipeline_run.py: they need the database.
 """
 
 import asyncio
+from datetime import date
 from pathlib import Path
 
 import pytest
@@ -15,8 +16,10 @@ from african_football.models.season_model import SeasonRecord, SeasonStatus
 from african_football.pipeline import run as run_module
 from african_football.pipeline.run import (
     LeagueReport,
+    done_labels,
     export_season,
     format_report,
+    is_done,
     parse_args,
     run_league,
     select_leagues,
@@ -25,6 +28,7 @@ from african_football.pipeline.source_manager import (
     Attempt,
     AttemptStatus,
     SeasonOutcome,
+    SeasonPlan,
 )
 from african_football.utils.logger import PipelineLogger
 
@@ -95,11 +99,18 @@ class _FakeRunner:
         return Attempt(source, season, status, found=found, expected=240, data=DATA)
 
 
-def _patch_discovery(monkeypatch, seasons: dict[str, list[SeasonRecord]]) -> None:
+def _patch_discovery(
+    monkeypatch,
+    seasons: dict[str, list[SeasonRecord]],
+    done: set[str] | None = None,
+) -> None:
     async def fake(league, logger, headless=True):
         return seasons, {}
 
     monkeypatch.setattr(run_module, "discover_all", fake)
+    monkeypatch.setattr(
+        run_module, "load_done_labels", lambda url, league: done or set()
+    )
     monkeypatch.setattr(
         run_module,
         "run_checks",
@@ -220,7 +231,7 @@ def test_report_has_a_line_for_each_season(ghana_pl) -> None:
         checks={"links": 0, "pairs": 240, "verified": 1},
     )
     text = format_report([report])
-    assert "gh_pl: 1 season(s), 1 complete, 0 failed" in text
+    assert "gh_pl: 1 season(s), 1 complete, 0 failed, 0 skipped (done before)" in text
     assert "2017" in text and "chosen: rsssf" in text
     assert "soccerway short 200/240, rsssf complete 240/240" in text
     assert "240 match pairs, 1 new verified season(s)" in text
@@ -240,3 +251,85 @@ def test_select_leagues(nigeria_npfl, ghana_pl) -> None:
     assert select_leagues(leagues, ["gh_pl"]) == [ghana_pl]
     with pytest.raises(ValueError, match="xx"):
         select_leagues(leagues, ["xx"])
+
+
+# resume (decision 41) ---------------------------------------------------------
+
+
+def test_done_labels() -> None:
+    rows = [
+        ("2016", "verified", 240),
+        ("2017", "complete_single_source", 240),
+        ("2018", "incomplete", 100),
+        # npfl 2019: 279 of the override; the coverage row says incomplete.
+        ("2019", "incomplete", 279),
+        # The override is more than n x (n - 1): the override decides.
+        ("2020", "complete_single_source", 240),
+    ]
+    assert done_labels(rows, {"2019": 279, "2020": 250}) == {"2016", "2017", "2019"}
+
+
+TODAY = date(2026, 12, 9)
+
+
+def test_is_done_skips_a_done_season_of_an_earlier_year() -> None:
+    plan = SeasonPlan("2017", {"rsssf": _season("2017", 2017, 2017)})
+    assert is_done(plan, {"2017"}, TODAY)
+    assert not is_done(plan, set(), TODAY)
+
+
+def test_is_done_never_skips_a_season_of_this_year() -> None:
+    plan = SeasonPlan("2025/2026", {"soccerway": _season("2025/2026", 2025, 2026)})
+    assert not is_done(plan, {"2025/2026"}, TODAY)
+
+
+def test_is_done_uses_the_label_of_each_source() -> None:
+    plan = SeasonPlan(
+        "2023/2024",
+        {
+            "soccerway": _season("2023/2024", 2023, 2024),
+            "rsssf": _season("2023-24", 2023, 2024),
+        },
+    )
+    assert is_done(plan, {"2023-24"}, TODAY)
+
+
+def test_run_league_skips_the_done_seasons(monkeypatch, ghana_pl, logger) -> None:
+    _patch_discovery(
+        monkeypatch,
+        {"rsssf": [_season("2016", 2016, 2016), _season("2017", 2017, 2017)]},
+        done={"2016"},
+    )
+    runner = _FakeRunner({("rsssf", "2017"): AttemptStatus.COMPLETE})
+    report = asyncio.run(
+        run_league(
+            ghana_pl, database_url="x", logger=logger, runner=runner, export=False
+        )
+    )
+    assert runner.calls == [("rsssf", "2017")]
+    assert report.skipped == ["2016"]
+    assert "1 skipped (done before)" in format_report([report])
+
+
+def test_run_league_without_resume_runs_all(monkeypatch, ghana_pl, logger) -> None:
+    _patch_discovery(
+        monkeypatch, {"rsssf": [_season("2016", 2016, 2016)]}, done={"2016"}
+    )
+    runner = _FakeRunner({("rsssf", "2016"): AttemptStatus.COMPLETE})
+    report = asyncio.run(
+        run_league(
+            ghana_pl,
+            database_url="x",
+            logger=logger,
+            runner=runner,
+            export=False,
+            resume=False,
+        )
+    )
+    assert runner.calls == [("rsssf", "2016")]
+    assert report.skipped == []
+
+
+def test_parse_args_no_resume() -> None:
+    assert parse_args(["--all"]).no_resume is False
+    assert parse_args(["--all", "--no-resume"]).no_resume is True

@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Resume
+
+**What happened:** `pipeline.run` skips each season that is done before the run: verified, or complete (with the override of `leagues.yaml`) and not in this year. `--no-resume` runs all the seasons. See [decision 41](docs/decisions/0041-pipeline-resume.md).
+
+**Why it was necessary:** A scheduled run of all the leagues loads each season again without resume. That is many hours of work that changes nothing.
+
+**How the project did it:** `load_done_labels()` reads the coverage rows of the league, `done_labels()` applies the rule, and `is_done()` decides for each season plan. A season with an override is done when its matches reach the override, because the coverage row uses n × (n − 1).
+
+**Verification:** 7 new unit tests and 1 database test. A real run on a copy of the database skipped Ghana 2016, 2017 and 2023/2024, and ran only 2018. All CI checks pass.
+
+**Trade-offs:** A skipped season gets no new files until step 6.4 makes the files from the database. A season runs until the end of the year in which it ends.
+
 ## December 2026: The pipeline run: one command, no questions
 
 **What happened:** A new command `uv run --env-file .env python -m african_football.pipeline.run --all` (or `--league CODE`, `--season LABEL`) runs all the steps without questions: discovery of the two sources, each season with fallback, the season links, the match pairs, the verification, the files and a report. See [decision 40](docs/decisions/0040-pipeline-run.md).

@@ -15,7 +15,7 @@ import pytest
 from african_football.db.loader import RunRecorder
 from african_football.models.season_model import SeasonRecord, SeasonStatus
 from african_football.models.source_match import MatchStatus, SourceMatch
-from african_football.pipeline.run import run_checks
+from african_football.pipeline.run import load_done_labels, run_checks
 
 pytestmark = pytest.mark.db
 
@@ -72,6 +72,9 @@ def test_run_checks_writes_pairs_and_verifies(pipeline_database, nigeria_npfl):
         "pairs": 2,
         "verified": 1,
     }
+    # Decision 41: the verified season is done; a second run skips it.
+    assert load_done_labels(pipeline_database, nigeria_npfl) == {"2023/2024"}
+
     # A second run finds the same pairs, and no new verified season.
     assert run_checks(pipeline_database, nigeria_npfl) == {
         "links": 0,

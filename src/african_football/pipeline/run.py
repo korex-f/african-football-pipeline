@@ -19,6 +19,10 @@ Usage:
     uv run --env-file .env python -m african_football.pipeline.run --league gh_pl
     uv run --env-file .env python -m african_football.pipeline.run \\
         --league gh_pl --season 2017 --season 2023/2024
+    uv run --env-file .env python -m african_football.pipeline.run --all --no-resume
+
+A second run skips the seasons that are done (verified or complete, and
+not in this year). --no-resume runs them again (decision 41).
 
 The command asks no questions. The exit code is 1 if a season failed in all
 its sources, or if the discovery of a league failed in all its sources.
@@ -30,6 +34,7 @@ import os
 import sys
 from collections.abc import Sequence
 from dataclasses import dataclass, field
+from datetime import date
 from functools import partial
 from pathlib import Path
 from typing import Any
@@ -48,6 +53,7 @@ from african_football.pipeline.source_manager import (
     AttemptStatus,
     Runner,
     SeasonOutcome,
+    SeasonPlan,
     plan_seasons,
     run_season,
     scrape_season,
@@ -64,6 +70,14 @@ JSON_DIR = Path("data/raw")
 TXT_DIR = Path("data/exports")
 REVIEW_DIR = Path("data/logs/unmatched_teams")
 
+# The coverage row of each season of a league (decision 41: resume).
+COVERAGE_OF_LEAGUE = """
+    SELECT s.label, c.status, c.found_matches
+    FROM season_coverage AS c
+    INNER JOIN seasons AS s ON c.season_id = s.season_id
+    WHERE s.league_code = %s
+"""
+
 
 @dataclass
 class LeagueReport:
@@ -76,6 +90,8 @@ class LeagueReport:
         checks:     The counts of the checks: season links, match pairs and
                     new verified seasons.
         files:      The files that the run wrote.
+        skipped:    The labels of the seasons that were done before the run
+                    (decision 41: resume).
     """
 
     league: LeagueConfig
@@ -83,6 +99,7 @@ class LeagueReport:
     discovery_errors: dict[str, str] = field(default_factory=dict)
     checks: dict[str, int] = field(default_factory=dict)
     files: list[Path] = field(default_factory=list)
+    skipped: list[str] = field(default_factory=list)
 
     @property
     def failed(self) -> list[SeasonOutcome]:
@@ -123,6 +140,50 @@ async def discover_all(
         for source, found in seasons.items()
     }
     return scrapeable, errors
+
+
+def done_labels(
+    rows: Sequence[tuple[str, str, int]], overrides: dict[str, int]
+) -> set[str]:
+    """Give the labels of the seasons that are done (decision 41).
+
+    A season is done if it is verified, or if it is complete. The coverage
+    row uses n x (n - 1) as the expected number. Thus for a label with an
+    override in leagues.yaml, the override decides, not the status.
+
+    Args:
+        rows: (label, status, found matches) of each season of the league.
+        overrides: The expected_matches of the league.
+    """
+    done: set[str] = set()
+    for label, status, found in rows:
+        if status == "verified":
+            done.add(label)
+        elif label in overrides:
+            if found > 0 and found >= overrides[label]:
+                done.add(label)
+        elif status == "complete_single_source":
+            done.add(label)
+    return done
+
+
+def load_done_labels(database_url: str, league: LeagueConfig) -> set[str]:
+    """Give the labels of the seasons of the league that are done."""
+    with psycopg.connect(database_url) as conn:
+        rows = conn.execute(COVERAGE_OF_LEAGUE, (league.code,)).fetchall()
+    return done_labels(rows, league.expected_matches)
+
+
+def is_done(plan: SeasonPlan, done: set[str], today: date) -> bool:
+    """Tell if the run can skip a season (decision 41).
+
+    A season that ends in this year or later always runs: its data can
+    still change. Another season is done if one of its labels is done.
+    """
+    seasons = plan.seasons.values()
+    if any(s.end_year >= today.year for s in seasons):
+        return False
+    return any(s.season in done for s in seasons)
 
 
 def run_checks(database_url: str, league: LeagueConfig) -> dict[str, int]:
@@ -226,6 +287,8 @@ async def run_league(
     headless: bool = True,
     runner: Runner | None = None,
     export: bool = True,
+    resume: bool = True,
+    today: date | None = None,
 ) -> LeagueReport:
     """Run all the steps for one league.
 
@@ -239,6 +302,9 @@ async def run_league(
         headless: Run the browser without a window.
         runner: Gets one season from one source. None: scrape_season().
         export: Write the files of the seasons.
+        resume: Skip the seasons that are done (decision 41). False: run
+            all the seasons.
+        today: The date of the run. None: the date of today.
 
     Returns:
         What the run did for the league.
@@ -252,7 +318,15 @@ async def run_league(
         plans = [
             p for p in plans if any(s.season in labels for s in p.seasons.values())
         ]
-    logger.log(f"{league.code}: {len(plans)} season(s) to run")
+    if resume:
+        done = load_done_labels(database_url, league)
+        when = today or date.today()
+        report.skipped = [p.label for p in plans if is_done(p, done, when)]
+        plans = [p for p in plans if p.label not in report.skipped]
+    logger.log(
+        f"{league.code}: {len(plans)} season(s) to run, "
+        f"{len(report.skipped)} done before"
+    )
 
     if runner is None:
         runner = partial(
@@ -286,7 +360,8 @@ def format_report(reports: Sequence[LeagueReport]) -> str:
         complete = sum(1 for o in report.outcomes if o.complete)
         lines.append(
             f"{report.league.code}: {len(report.outcomes)} season(s), "
-            f"{complete} complete, {len(report.failed)} failed"
+            f"{complete} complete, {len(report.failed)} failed, "
+            f"{len(report.skipped)} skipped (done before)"
         )
         for source, error in report.discovery_errors.items():
             lines.append(f"  discovery failed ({source}): {error}")
@@ -331,6 +406,11 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
         action="append",
         metavar="LABEL",
         help="only this season label, for example 2023/2024 (repeatable)",
+    )
+    parser.add_argument(
+        "--no-resume",
+        action="store_true",
+        help="run all the seasons, also the seasons that are done",
     )
     parser.add_argument("--headed", action="store_true", help="show the browser window")
     return parser.parse_args(argv)
@@ -383,6 +463,7 @@ async def run(argv: Sequence[str] | None = None) -> int:
                 logger=logger,
                 labels=labels,
                 headless=not args.headed,
+                resume=not args.no_resume,
             )
         )
 
