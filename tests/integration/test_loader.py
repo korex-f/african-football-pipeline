@@ -178,6 +178,26 @@ def test_load_writes_pages_matches_and_finishes_the_run(conn, ghana_pl):
     assert parsed == 3
 
 
+def test_load_gives_the_counts_of_this_run(conn, ghana_pl):
+    # 2 played matches and 1 postponed match, 6 teams. Only the played
+    # matches count (decision 39: the Source Manager uses these counts).
+    postponed = _match(
+        "m3", home_goals=None, away_goals=None, status=MatchStatus.POSTPONED
+    )
+    recorder = _start(conn, ghana_pl)
+    summary = recorder.load([], [_match("m1"), _match("m2"), postponed])
+    assert (summary.run_id, summary.run_teams, summary.run_found) == (
+        recorder.run_id,
+        6,
+        2,
+    )
+
+    # A second run of another source of the season counts only its matches.
+    rsssf = RunRecorder.start(conn, ghana_pl, SEASON, "rsssf", PIPELINE_VERSION)
+    other = rsssf.load([], [_match("r1", source="rsssf")])
+    assert (other.run_teams, other.run_found) == (2, 1)
+
+
 def test_load_keeps_the_values_of_each_column(conn, ghana_pl):
     match = _match(
         "m1",
