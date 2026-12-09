@@ -43,3 +43,4 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 35 | [Season links: one season with two labels, found by the match dates or named in leagues.yaml](0035-season-links.md) |
 | 36 | [Match pairs: the two rows of one match in two sources, and their differences](0036-match-pairs.md) |
 | 37 | [Verified seasons: the rule of decision 7, from the match pairs and the final tables](0037-verified-seasons.md) |
+| 38 | [Soccerway standings: the final tables of the Soccerway source](0038-soccerway-standings.md) |

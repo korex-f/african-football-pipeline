@@ -14,8 +14,8 @@ static HTML, thus the adapter uses plain HTTP, not a browser.
                          page (parser.py). The lines that the parser could
                          not read are in `problems`, and in the log.
     4. parse_tables:     read the final tables of the top league (tables.py).
-                         This is not a method of the SourceAdapter Protocol:
-                         the Soccerway results pages have no tables.
+                         It is a method of the SourceAdapter Protocol
+                         (decision 38).
 
 The season labels come from season_label(), thus a season has the same label
 as from Soccerway (decision 20). The text of the link gives the years, not

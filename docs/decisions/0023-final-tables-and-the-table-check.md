@@ -49,3 +49,4 @@ Thus the check is a diagnostic. It is not a rule that gives a status. Roadmap st
 - The check does not show which team is wrong.
 - Rows in other forms (only the points and the goal difference) are not read. They are problems.
 - Only RSSSF gives tables now. `RsssfAdapter.parse_tables` is not in the `SourceAdapter` Protocol, because the Soccerway results pages have no tables.
+- *Note (December 2026): [decision 38](0038-soccerway-standings.md) changes this. Soccerway also gives tables, and `parse_tables` is now in the Protocol.*

@@ -9,6 +9,8 @@ Soccerway or RSSSF. Each adapter does three tasks:
                          in the raw store. This step uses the network.
     3. parse:            read the stored pages and make SourceMatch
                          records. This step does not use the network.
+       parse_tables:     read the stored pages and make SourceTableRow
+                         records (the final tables), if the source has them.
 
 Because fetch and parse are different steps, you can parse the
 stored pages again after you correct a parser error. You do not
@@ -22,6 +24,7 @@ from typing import TYPE_CHECKING, Protocol
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord
 from african_football.models.source_match import SourceMatch
+from african_football.models.source_table import SourceTableRow
 
 if TYPE_CHECKING:
     from african_football.sources.raw_store import RawStore
@@ -84,4 +87,17 @@ class SourceAdapter(Protocol):
         store: "RawStore",
     ) -> list[SourceMatch]:
         """Read the stored pages and return one SourceMatch for each match."""
+        ...
+
+    def parse_tables(
+        self,
+        league: LeagueConfig,
+        season: SeasonRecord,
+        documents: list[RawDocument],
+        store: "RawStore",
+    ) -> list[SourceTableRow]:
+        """Read the stored pages and return the rows of the final tables.
+
+        Return an empty list if the source has no table for the season.
+        """
         ...

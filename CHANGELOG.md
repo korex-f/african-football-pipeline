@@ -2,6 +2,23 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Soccerway standings
+
+**What happened:** `SoccerwayAdapter` gets the standings page of each season and `SoccerwayAdapter.parse_tables` gives the final table. `parse_tables` is now in the `SourceAdapter` Protocol, and the scraper loads the tables of any source. See [decision 38](docs/decisions/0038-soccerway-standings.md).
+
+**Why it was necessary:** Decision 37 verifies a season with the table of the same source. Only RSSSF gave tables. Now the matches of each source are compared with its own table.
+
+**How the project did it:**
+
+- `sources/soccerway/standings.py`: `standings_url()` and `parse_standings_page()` (groups are stages, a table with no name has the league name as stage, the note has the qualification and points-deduction titles).
+- `SoccerwayAdapter.fetch` keeps the page under `standings_url(season.url)`. A missing table gives a warning and does not fail the run.
+- `SoccerwayAdapter.parse_tables` gives an empty list, and a warning, if a row is not readable: a partial table is never loaded.
+- The scraper calls `parse_tables` for every source, with no `isinstance` check.
+
+**Verification:** 22 unit tests in `test_soccerway_standings.py` (3 for `parse_tables`) and 1 extended database test. A real run of Ghana 2017 and 2023/2024 on a copy of the database loaded 16 and 18 Soccerway rows that agree with the RSSSF tables, and `verification` then verified Ghana 2017 by the Soccerway table. All CI checks pass.
+
+**Trade-offs:** The parser depends on the Soccerway class names. Only the Overall table is collected.
+
 ## December 2026: Verified seasons
 
 **What happened:** A new module `db/verification.py` and a new optional key `expected_matches` in `leagues.yaml`. The command `uv run --env-file .env python -m african_football.db.verification` changes a season to 'verified' when the rule of decision 7 is true. See [decision 37](docs/decisions/0037-verified-seasons.md).
