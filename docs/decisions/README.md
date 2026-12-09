@@ -45,3 +45,4 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 37 | [Verified seasons: the rule of decision 7, from the match pairs and the final tables](0037-verified-seasons.md) |
 | 38 | [Soccerway standings: the final tables of the Soccerway source](0038-soccerway-standings.md) |
 | 39 | [The Source Manager: each season from the best source, with fallback](0039-source-manager.md) |
+| 40 | [The pipeline run: one command, no questions](0040-pipeline-run.md) |

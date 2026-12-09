@@ -1,0 +1,396 @@
+"""
+run.py: run the pipeline without a person (roadmap step 6.2, decision 40).
+
+One command runs all the steps for each league:
+
+    1. discover:  the seasons of each source (the Soccerway archive, and the
+                  RSSSF list of champions).
+    2. collect:   each season from the best source, with fallback
+                  (source_manager.py, decision 39).
+    3. check:     the season links, the match pairs and the verification
+                  (decisions 35, 36 and 37), in one transaction.
+    4. export:    the JSON file of the chosen data of each season, and the
+                  OpenFootball TXT file only for a complete season.
+    5. report:    one line for each season: the chosen source, the counts,
+                  and the result of each source.
+
+Usage:
+    uv run --env-file .env python -m african_football.pipeline.run --all
+    uv run --env-file .env python -m african_football.pipeline.run --league gh_pl
+    uv run --env-file .env python -m african_football.pipeline.run \\
+        --league gh_pl --season 2017 --season 2023/2024
+
+The command asks no questions. The exit code is 1 if a season failed in all
+its sources, or if the discovery of a league failed in all its sources.
+"""
+
+import argparse
+import asyncio
+import os
+import sys
+from collections.abc import Sequence
+from dataclasses import dataclass, field
+from functools import partial
+from pathlib import Path
+from typing import Any
+
+import psycopg
+
+from african_football.config.config_loader import load_leagues
+from african_football.db.match_pairs import write_pairs
+from african_football.db.migrate import pending
+from african_football.db.season_links import link_overrides, link_seasons
+from african_football.db.teams import LEAGUES_FILE
+from african_football.db.verification import verify_league
+from african_football.models.league_model import LeagueConfig
+from african_football.models.season_model import SeasonRecord
+from african_football.pipeline.source_manager import (
+    AttemptStatus,
+    Runner,
+    SeasonOutcome,
+    plan_seasons,
+    run_season,
+    scrape_season,
+)
+from african_football.scraping.scraper import DEFAULT_RAW_ROOT
+from african_football.scraping.season_discoverer import SeasonDiscoverer
+from african_football.sources.rsssf.adapter import RsssfAdapter
+from african_football.utils.file_saver import build_season_str, save_json, save_txt
+from african_football.utils.logger import PipelineLogger
+from african_football.utils.team_normalizer import TeamNormalizer
+
+CANONICAL_TEAMS_DIR = Path("config/canonical_teams")
+JSON_DIR = Path("data/raw")
+TXT_DIR = Path("data/exports")
+REVIEW_DIR = Path("data/logs/unmatched_teams")
+
+
+@dataclass
+class LeagueReport:
+    """What one run did for one league.
+
+    Attributes:
+        league:     The league.
+        outcomes:   The result of each season.
+        discovery_errors: The error of each source whose discovery failed.
+        checks:     The counts of the checks: season links, match pairs and
+                    new verified seasons.
+        files:      The files that the run wrote.
+    """
+
+    league: LeagueConfig
+    outcomes: list[SeasonOutcome] = field(default_factory=list)
+    discovery_errors: dict[str, str] = field(default_factory=dict)
+    checks: dict[str, int] = field(default_factory=dict)
+    files: list[Path] = field(default_factory=list)
+
+    @property
+    def failed(self) -> list[SeasonOutcome]:
+        """The seasons that no source could load."""
+        return [o for o in self.outcomes if o.chosen is None]
+
+
+async def discover_all(
+    league: LeagueConfig, logger: PipelineLogger, headless: bool = True
+) -> tuple[dict[str, list[SeasonRecord]], dict[str, str]]:
+    """Give the seasons of each source that has the league.
+
+    A source without a page for the league (no slug, no rsssf_index) is not
+    used. A source whose discovery fails is not used, and its error is in
+    the second result. Only the seasons that can be scraped (completed, with
+    a URL) are in the result.
+
+    Returns:
+        The seasons of each source, and the error of each failed source.
+    """
+    seasons: dict[str, list[SeasonRecord]] = {}
+    errors: dict[str, str] = {}
+    if league.slug:
+        try:
+            async with SeasonDiscoverer(league, logger, headless) as discoverer:
+                seasons["soccerway"] = await discoverer.discover()
+        except Exception as e:
+            errors["soccerway"] = str(e)
+    if league.rsssf_index:
+        try:
+            seasons["rsssf"] = await RsssfAdapter(logger).discover_seasons(league)
+        except Exception as e:
+            errors["rsssf"] = str(e)
+    for source, error in errors.items():
+        logger.log(f"{league.code}: {source} discovery failed: {error}", level="ERROR")
+    scrapeable = {
+        source: [s for s in found if s.is_scrapeable()]
+        for source, found in seasons.items()
+    }
+    return scrapeable, errors
+
+
+def run_checks(database_url: str, league: LeagueConfig) -> dict[str, int]:
+    """Run the checks of one league after its seasons are loaded.
+
+    The order is necessary: the pairs need the season links, and the
+    verification needs the pairs. The checks are in one transaction: if one
+    fails, the league keeps its old links, pairs and statuses.
+
+    Returns:
+        The counts: 'links' (overrides and dates links), 'pairs' and
+        'verified' (the seasons that became verified in this run).
+    """
+    with psycopg.connect(database_url, autocommit=True) as conn:
+        with conn.transaction():
+            links = link_overrides(conn, league.code, league.season_links)
+            links += link_seasons(conn, league.code)
+            pairs = write_pairs(conn, league.code)
+            verified = verify_league(conn, league.code, league.expected_matches)
+    return {"links": links, "pairs": pairs, "verified": verified}
+
+
+def normalise_team_names(
+    data: dict[str, Any],
+    league: LeagueConfig,
+    season: SeasonRecord,
+    canonical_dir: Path = CANONICAL_TEAMS_DIR,
+    review_dir: Path = REVIEW_DIR,
+) -> dict[str, Any]:
+    """Change the team names of the exported data to the canonical names.
+
+    The data of a league without a file of canonical teams does not change.
+    A name without a canonical team stays, and goes to a review file.
+    """
+    canonical_path = canonical_dir / f"{league.country}_{league.code}.yaml"
+    if not canonical_path.exists():
+        return data
+    season_str = build_season_str(season.start_year, season.end_year)
+    review_path = review_dir / f"{league.country}_{league.code}_{season_str}.txt"
+    normalizer = TeamNormalizer(canonical_path, review_path)
+    for stage in data.get("stages", []):
+        for match in stage.get("matches", []):
+            match["home_team"] = normalizer.resolve(match["home_team"])
+            match["away_team"] = normalizer.resolve(match["away_team"])
+    return data
+
+
+def export_season(
+    outcome: SeasonOutcome,
+    league: LeagueConfig,
+    *,
+    canonical_dir: Path = CANONICAL_TEAMS_DIR,
+    json_dir: Path = JSON_DIR,
+    txt_dir: Path = TXT_DIR,
+) -> list[Path]:
+    """Write the files of the chosen data of one season.
+
+    Each season with a chosen source gets its JSON file. Only a complete
+    season gets its OpenFootball TXT file (decision 40): the TXT file is for
+    the submission, and an incomplete season is not submitted.
+
+    Returns:
+        The files that the function wrote.
+    """
+    chosen = outcome.chosen
+    if chosen is None or chosen.data is None or chosen.season is None:
+        return []
+    season = chosen.season
+    data = normalise_team_names(chosen.data, league, season, canonical_dir)
+    files = [
+        save_json(
+            data,
+            league,
+            season.start_year,
+            season.end_year,
+            base_dir=json_dir,
+            source=chosen.source,
+        )
+    ]
+    if outcome.complete:
+        files.append(
+            save_txt(
+                data,
+                league,
+                season.start_year,
+                season.end_year,
+                base_dir=txt_dir,
+                source=chosen.source,
+            )
+        )
+    return files
+
+
+async def run_league(
+    league: LeagueConfig,
+    *,
+    database_url: str,
+    logger: PipelineLogger,
+    labels: set[str] | None = None,
+    raw_root: Path = DEFAULT_RAW_ROOT,
+    headless: bool = True,
+    runner: Runner | None = None,
+    export: bool = True,
+) -> LeagueReport:
+    """Run all the steps for one league.
+
+    Args:
+        league: The league.
+        database_url: The pipeline database.
+        logger: The pipeline logger.
+        labels: Only the seasons with one of these labels (in any source).
+            None: all the seasons.
+        raw_root: The root folder of the raw store.
+        headless: Run the browser without a window.
+        runner: Gets one season from one source. None: scrape_season().
+        export: Write the files of the seasons.
+
+    Returns:
+        What the run did for the league.
+    """
+    report = LeagueReport(league)
+    logger.log_section(f"LEAGUE: {league.name} ({league.code})")
+
+    by_source, report.discovery_errors = await discover_all(league, logger, headless)
+    plans = plan_seasons(by_source)
+    if labels is not None:
+        plans = [
+            p for p in plans if any(s.season in labels for s in p.seasons.values())
+        ]
+    logger.log(f"{league.code}: {len(plans)} season(s) to run")
+
+    if runner is None:
+        runner = partial(
+            scrape_season,
+            logger=logger,
+            database_url=database_url,
+            raw_root=raw_root,
+            headless=headless,
+        )
+
+    for plan in plans:
+        logger.log_section(f"SEASON: {league.code} {plan.label}")
+        outcome = await run_season(league, plan, runner)
+        report.outcomes.append(outcome)
+        if export:
+            report.files.extend(export_season(outcome, league))
+
+    if any(o.chosen is not None for o in report.outcomes):
+        report.checks = run_checks(database_url, league)
+    return report
+
+
+def format_report(reports: Sequence[LeagueReport]) -> str:
+    """Give the report of a run: one block for each league.
+
+    A season line has the chosen source, the matches found and expected,
+    'complete' or 'NOT complete', and the result of each source that ran.
+    """
+    lines = ["=" * 70, "  PIPELINE RUN REPORT", "=" * 70]
+    for report in reports:
+        complete = sum(1 for o in report.outcomes if o.complete)
+        lines.append(
+            f"{report.league.code}: {len(report.outcomes)} season(s), "
+            f"{complete} complete, {len(report.failed)} failed"
+        )
+        for source, error in report.discovery_errors.items():
+            lines.append(f"  discovery failed ({source}): {error}")
+        for outcome in report.outcomes:
+            tried = ", ".join(
+                f"{a.source} {a.status.value}"
+                + (
+                    f" {a.found}/{a.expected}"
+                    if a.status is not AttemptStatus.FAILED
+                    else ""
+                )
+                for a in outcome.attempts
+                if a.status is not AttemptStatus.NO_SEASON
+            )
+            chosen = outcome.chosen.source if outcome.chosen else "none"
+            state = "complete" if outcome.complete else "NOT complete"
+            lines.append(
+                f"  {outcome.label:<10} {state:<13} chosen: {chosen:<9} ({tried})"
+            )
+        if report.checks:
+            lines.append(
+                f"  checks: {report.checks['links']} season links, "
+                f"{report.checks['pairs']} match pairs, "
+                f"{report.checks['verified']} new verified season(s)"
+            )
+    lines.append("=" * 70)
+    return "\n".join(lines)
+
+
+def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
+    """Read the command line."""
+    parser = argparse.ArgumentParser(
+        description="Run the pipeline for leagues without questions."
+    )
+    which = parser.add_mutually_exclusive_group(required=True)
+    which.add_argument("--all", action="store_true", help="all the leagues")
+    which.add_argument(
+        "--league", action="append", metavar="CODE", help="a league code (repeatable)"
+    )
+    parser.add_argument(
+        "--season",
+        action="append",
+        metavar="LABEL",
+        help="only this season label, for example 2023/2024 (repeatable)",
+    )
+    parser.add_argument("--headed", action="store_true", help="show the browser window")
+    return parser.parse_args(argv)
+
+
+def select_leagues(
+    leagues: list[LeagueConfig], codes: list[str] | None
+) -> list[LeagueConfig]:
+    """Give the leagues of the codes, in the order of leagues.yaml.
+
+    Raises:
+        ValueError: A code is not in leagues.yaml.
+    """
+    if codes is None:
+        return leagues
+    known = {league.code for league in leagues}
+    unknown = [code for code in codes if code not in known]
+    if unknown:
+        raise ValueError(f"Unknown league code(s): {', '.join(unknown)}")
+    return [league for league in leagues if league.code in codes]
+
+
+async def run(argv: Sequence[str] | None = None) -> int:
+    """The command line. Returns the exit code."""
+    args = parse_args(argv)
+    database_url = os.environ.get("DATABASE_URL")
+    if not database_url:
+        sys.exit("DATABASE_URL is not set. Run: uv run --env-file .env python -m ...")
+    with psycopg.connect(database_url, connect_timeout=10) as conn:
+        missing = pending(conn)
+    if missing:
+        sys.exit(
+            f"The database does not have the migrations {', '.join(missing)}. Run: "
+            "uv run --env-file .env python -m african_football.db.migrate"
+        )
+
+    try:
+        leagues = select_leagues(load_leagues(LEAGUES_FILE), args.league)
+    except ValueError as e:
+        sys.exit(str(e))
+    labels = set(args.season) if args.season else None
+
+    logger = PipelineLogger()
+    reports: list[LeagueReport] = []
+    for league in leagues:
+        reports.append(
+            await run_league(
+                league,
+                database_url=database_url,
+                logger=logger,
+                labels=labels,
+                headless=not args.headed,
+            )
+        )
+
+    print(format_report(reports))
+    print(f"Log file: {logger.log_file}")
+    failed = any(r.failed or (r.discovery_errors and not r.outcomes) for r in reports)
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(asyncio.run(run()))

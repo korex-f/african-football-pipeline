@@ -158,9 +158,18 @@ The pipeline database is a PostgreSQL 18 container (`pipeline-db`, `localhost:54
 
 ```bash
 # The pipeline database must run (docker compose up -d)
+
+# Without questions (roadmap step 6): all the steps, both sources with fallback
+uv run --env-file .env python -m african_football.pipeline.run --all
+uv run --env-file .env python -m african_football.pipeline.run --league gh_pl
+uv run --env-file .env python -m african_football.pipeline.run --league gh_pl --season 2023/2024
+
+# With menus: one source, the seasons that you choose
 uv run --env-file .env python main.py                  # Soccerway (the default)
 uv run --env-file .env python main.py --source rsssf   # RSSSF
 ```
+
+`pipeline.run` gets each season from Soccerway, and from RSSSF when Soccerway has no page for the season, fails, or gives fewer matches than expected ([decision 39](docs/decisions/0039-source-manager.md)). Then it runs the season links, the match pairs and the verification, writes the files, and prints a report. Only a complete season gets an OpenFootball TXT file ([decision 40](docs/decisions/0040-pipeline-run.md)).
 
 The pipeline writes each run to the database, and makes the JSON and TXT files from the matches in the database. Without `DATABASE_URL`, `main.py` stops with a message. If the database does not have all the migrations, `main.py` stops and gives the command that applies them.
 
