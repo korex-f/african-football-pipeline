@@ -2,6 +2,25 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Season count leftovers
+
+**What happened:** Three rules of the RSSSF reader change, and two seasons get an `expected_matches` value. A replayed match replaces the match that it repeats. A play-off heading with a colon is a stage. A final-table row with ` -.` in place of the position is read if the team has a full record.
+
+**Why it was necessary:** 15 seasons of Nigeria, Ghana and Egypt were 'complete_single_source' but not 'verified'. For each one, the project compared the matches in the database with the stored RSSSF page. Five seasons had a cause in the reader or in the expected count, and the other seasons have a cause in the source page (see the list below).
+
+**How the project did it:**
+
+- `parser.supersede_replayed()`: a row in `Replay Round N`, a row with a note that starts with `replay`, or a row before a match with the note `replay ordered`, gives the result `ann` (CANCELLED) to the match that the replay repeats. Nigeria 2005 (seven matches of week 20 that the league cancelled), Nigeria 2007/08 (an award that a replay replaced), Nigeria 2008/09 (`[annulled?!]` and then `[replay?!]`).
+- `_PLAYOFF_STAGE` accepts a colon after the name (`Relegation Playoff:`). Egypt 1997/98 had its play-off match in the last round of the league.
+- `tables.py`: a row ` -.Team` is read if the team played as many matches as the row above, and takes the next place. Ghana 2024/25: Nsoatreman withdrew and lost its last matches by awards, and its row was lost. A team with fewer matches (Uganda 1996, Arua) is not read, as before.
+- `leagues.yaml`: `expected_matches` 241 for Egypt 1997/1998 and 2008/2009 (240 league matches and 1 play-off match each; the play-off stages count, as in the other overrides).
+
+**Source errors, not changed:** Nigeria 2004 has two lines two times in round 34 (`Pillars 7-1 Gombe`, `Wikki 3-0 Gabros`). Egypt 1997/98 names its last round `Round 20`. Ghana 2008/09 has the row `13.AshantiGold SC  30 10 10 13` (10 + 10 + 13 is not 30). The final tables of Ghana 2015 (Kotoko), Nigeria 2023/24 (Gombe United), 2024/25 (Plateau United) and 2025/26 (Kano Pillars, Kwara United) have goals that the league deducted, and the page says it. Ghana 1958 and 1971 and Egypt 1991/92 have only the known results (two matches).
+
+**Verification:** Unit tests with the lines of the pages. A reload of the 99 seasons of the three leagues from the raw store on a copy of the database, then `season_links`, `match_pairs` and `verification`.
+
+**Trade-offs:** A replay is found by words (`Replay Round`, `replay`, `replay ordered`). A page with another word is not found.
+
 ## December 2026: The submission files
 
 **What happened:** A new module `pipeline/submission.py` writes the OpenFootball TXT file of each complete season to one folder, `data/submission/{country}/{league_code}/`. `pipeline.run` calls it after the checks of each league, and `python -m african_football.pipeline.submission --all` writes the files without a run. See [decision 42](docs/decisions/0042-submission-files.md).

@@ -220,8 +220,9 @@ _ROUND = re.compile(
 
 # A play-off of the league, for example 'Promotion/Relegation Playoff [May 4]'.
 # It is a stage of the league, not a new competition.
+# A colon after the name is allowed: 'Relegation Playoff:'.
 _PLAYOFF_STAGE = re.compile(
-    rf"^\s*(?P<name>[A-Z][\w/ -]*Play-?offs?(?: Final)?)\s*(?:{_DATE})?\s*$",
+    rf"^\s*(?P<name>[A-Z][\w/ -]*Play-?offs?(?: Final)?)\s*:?\s*(?:{_DATE})?\s*$",
     re.IGNORECASE,
 )
 
@@ -314,6 +315,11 @@ _NEXT_SEASON = re.compile(
     r"^[ \t]*(?:<b>\s*)?<a name=|<h[1-4]|</pre>", re.IGNORECASE | re.MULTILINE
 )
 
+# A replay: the row is in a round 'Replay Round 20', or its note starts with
+# 'replay'. A note 'replay ordered' is on the match that the replay replaces.
+_REPLAY_ROUND = re.compile(r"^Replay (?P<round>.+)$", re.IGNORECASE)
+_REPLAY_NOTE = re.compile(r"\W*replay", re.IGNORECASE)
+_REPLAY_ORDERED = re.compile(r"\breplay ordered", re.IGNORECASE)
 # Two or more scores on one line: a row of a results grid or a crosstable.
 _SCORES = re.compile(r"(?<![\d-])\d{1,2}-\d{1,2}(?![\d-])")
 _PENALTIES = re.compile(r"(?P<home>\d+)-(?P<away>\d+) ?pen")
@@ -1188,6 +1194,61 @@ def to_source_match(
     )
 
 
+def supersede_replayed(rows: list[ResultRow]) -> list[ResultRow]:
+    """Cancel the matches that a later replay of the same match replaces.
+
+    The project keeps one result for each match: the result of the replay.
+    The row of the replaced match gets the result 'ann' (CANCELLED), and it
+    stays in the list. A replaced match has a result (a score or an award),
+    the same home and away team as the replay, and the same stage. Three
+    forms tell that a row is a replay:
+
+    - Its round is 'Replay Round 20'. It replaces a row of 'Round 20'.
+      Nigeria 2005, week 20: seven matches were played, and then cancelled
+      (a dispute about referees). The replay round has the final results.
+    - Its note starts with 'replay'. It replaces the last earlier row of the
+      same teams. Nigeria 2008/09: 'Kano Pillars 0-0 Ocean Boys
+      [annulled?!]', and later the same line with '[replay?!]'.
+    - The note of the earlier row says 'replay ordered'. The next row of the
+      same teams replaces it. Nigeria 2007/08: 'Kwara United awd Niger
+      Tornadoes [awarded 3-0, ...; later replay ordered]', and then
+      'Kwara United 3-1 Niger Tornadoes'.
+    """
+    rows = list(rows)
+    for i, row in enumerate(rows):
+        in_round = _REPLAY_ROUND.match(row.round_name or "")
+        if in_round is not None or _REPLAY_NOTE.match(row.note or ""):
+            for j in range(i - 1, -1, -1):
+                earlier = rows[j]
+                if (
+                    earlier.stage != row.stage
+                    or (earlier.home, earlier.away) != (row.home, row.away)
+                    or not _has_result(earlier)
+                ):
+                    continue
+                if in_round is not None and earlier.round_name != in_round["round"]:
+                    continue
+                rows[j] = replace(earlier, result="ann")
+                break
+        if _REPLAY_ORDERED.search(row.note or "") and _has_result(row):
+            for later in rows[i + 1 :]:
+                if later.stage == row.stage and (later.home, later.away) == (
+                    row.home,
+                    row.away,
+                ):
+                    rows[i] = replace(row, result="ann")
+                    break
+    return rows
+
+
+def _has_result(row: ResultRow) -> bool:
+    """True if the row is a match with a score or an award."""
+    return (
+        row.result == "awd"
+        or re.fullmatch(r"\d{1,2}-\d{1,2}\*?", row.result) is not None
+    )
+
+
 def match_ids(rows: list[ResultRow], league_code: str, season: str) -> list[str]:
     """Give a stable ID for each row: league/season/stage/home-away.
 
@@ -1266,6 +1327,7 @@ def parse_page(
     # (decision 29). A page with many seasons has one title for all.
     years = (None if anchor else title_years(page)) or (start_year, end_year)
     parsed = parse_lines(competition, *years)
+    parsed.rows = supersede_replayed(parsed.rows)
     problems = [f"not read: {line}" for line in parsed.unparsed]
     if parsed.grid_lines:
         problems.append(

@@ -32,6 +32,7 @@ from african_football.sources.rsssf.parser import (
     parse_page,
     split_competitions,
     split_one_block,
+    supersede_replayed,
     title_years,
     to_source_match,
     top_league,
@@ -352,6 +353,106 @@ def test_round_with_a_date_and_a_round_without():
 def test_play_off_is_a_stage():
     rows = _rows("Round 30\nA   1-0 B\nRelegation Playoff [May 4]\nC   1-0 D\n")
     assert [r.stage for r in rows] == ["League", "Relegation Playoff"]
+
+
+def test_a_playoff_heading_with_a_colon_is_a_stage():
+    # Egypt 1997/98: 'Relegation Playoff:' after the table. Without the
+    # colon rule, its match was a match of the last round of the league.
+    rows = _rows(
+        "Round 20 [Jun 9]\n"
+        "Shams       2-4 Masry\n"
+        "\n"
+        "Relegation Playoff:\n"
+        "\n"
+        "Baladeya M  2-1 Ghazl Suez\n"
+    )
+    assert [(r.stage, r.round_name) for r in rows] == [
+        ("League", "Round 20"),
+        ("Relegation Playoff", None),
+    ]
+
+
+NIGERIA_2005_WEEK_20 = (
+    "Round 20\n"
+    "[Jul 16]\n"
+    "Kwara\t\t1-1 Insurance\n"
+    "NPA\t\t3-1 Berger\n"
+    "[Aug 24]\n"
+    "Tornadoes\tppd Sharks\n"
+    "\n"
+    "Replay Round 20\n"
+    "[Nov 20]\n"
+    "Tornadoes\t3-0 Sharks\n"
+    "[Nov 23]\n"
+    "NPA\t\t3-0 Berger\n"
+    "[Nov 23]\n"
+    "Kwara\t\tawd Insurance\t\t[0-3 awarded; Kwara walkover]\n"
+)
+
+
+def test_a_replay_round_replaces_the_played_matches_of_its_round():
+    # Nigeria 2005: the matches of week 20 were played, and then cancelled
+    # (a dispute about referees). The replay round has the final results.
+    rows = supersede_replayed(_rows(NIGERIA_2005_WEEK_20, 2005, 2005))
+    assert [(r.home, r.away, r.round_name, r.result) for r in rows] == [
+        ("Kwara", "Insurance", "Round 20", "ann"),
+        ("NPA", "Berger", "Round 20", "ann"),
+        ("Tornadoes", "Sharks", "Round 20", "ppd"),
+        ("Tornadoes", "Sharks", "Replay Round 20", "3-0"),
+        ("NPA", "Berger", "Replay Round 20", "3-0"),
+        ("Kwara", "Insurance", "Replay Round 20", "awd"),
+    ]
+
+
+def test_a_replay_that_a_note_names_replaces_the_earlier_match():
+    # Nigeria 2008/09, round 30: the first match is annulled, and the same
+    # line comes again as a replay. The earlier row of the same teams in
+    # another round is not a match that the replay replaces.
+    rows = supersede_replayed(
+        _rows(
+            "Round 4\n"
+            "Kano Pillars        0-0 Ocean Boys\n"
+            "Round 30\n"
+            "[Mar 28]\n"
+            "Kano Pillars        0-0 Ocean Boys             [annulled?!]\n"
+            "[Apr 15]\n"
+            "Kano Pillars        0-0 Ocean Boys             [replay?!]\n",
+            2008,
+            2009,
+        )
+    )
+    assert [r.result for r in rows] == ["0-0", "ann", "0-0"]
+
+
+def test_a_match_with_a_replay_ordered_note_is_replaced_by_the_next_one():
+    # Nigeria 2007/08, round 35: the award is replaced by a replay. The
+    # note of the other row has 'replay ordered' too, but no later row of
+    # the same teams: the row stays.
+    rows = supersede_replayed(
+        _rows(
+            "Round 35\n"
+            "[Apr 19]\n"
+            "Nasarawa United     1-1 Kano Pillars             [award of 0-3 revoked; replay\n"
+            "[Apr 20]                                          ordered but also revoked;\n"
+            "Gombe United        2-0 Wikki Tourists            original result stood]\n"
+            "Kwara United        awd Niger Tornadoes          [awarded 3-0, Tornadoes walked\n"
+            "[May 15]                                          off at 1-1; later replay ordered]\n"
+            "Kwara United        3-1 Niger Tornadoes       \n",
+            2007,
+            2008,
+        )
+    )
+    assert [(r.home, r.result) for r in rows] == [
+        ("Nasarawa United", "1-1"),
+        ("Gombe United", "2-0"),
+        ("Kwara United", "ann"),
+        ("Kwara United", "3-1"),
+    ]
+
+
+def test_a_match_without_a_replay_does_not_change():
+    rows = _rows("Round 1\nA   1-0 B\nRound 2\nB   1-0 A\n")
+    assert supersede_replayed(rows) == rows
 
 
 # ---------------------------------------------------------------------------

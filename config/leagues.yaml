@@ -68,6 +68,12 @@ leagues:
     rsssf_index: tablese/egychamp.html
     rsssf_section: National League
     expected_matches:
+      # 16 teams: 240 league matches and a relegation playoff of 1 match.
+      # RSSSF page egy98.
+      "1997/1998": 241
+      # 16 teams: 240 league matches and a championship playoff of 1 match
+      # (Ahly and Ismaily). RSSSF page egy09.
+      "2008/2009": 241
       # Season abandoned in July 2013 (RSSSF page egy2013 note). 2 groups of
       # 9 teams; the played column of the 2 tables sums to 2 * 136.
       "2013": 136

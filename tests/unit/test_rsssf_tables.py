@@ -251,6 +251,25 @@ def test_team_without_a_position_is_not_a_tied_row():
     assert [(r.position, r.team_raw) for r in rows] == [(1, "Zamalek")]
 
 
+def test_team_without_a_position_and_with_a_full_record_is_a_row():
+    # Ghana 2024/25: ' -.Nsoatreman FC' withdrew on Mar 14, and lost its
+    # last matches by awards. It played 34 matches, as the team above it, and
+    # its matches are in the results. It takes the place after the row above.
+    rows, problems = _page_tables(
+        "Final Table:\n"
+        "16.Accra Lions FC               34   9  8 17  32-44  35       Relegated\n"
+        "17.Legon Cities FC              34   7  4 23  23-53  25       Relegated\n"
+        " -.Nsoatreman FC                34   5  6 23  17-64  15  [-6] Relegated\n"
+    )
+    assert problems == []
+    assert [(r.position, r.team_raw, r.goals_for, r.goals_against) for r in rows] == [
+        (16, "Accra Lions FC", 32, 44),
+        (17, "Legon Cities FC", 23, 53),
+        (18, "Nsoatreman FC", 17, 64),
+    ]
+    assert rows[-1].note == "[-6] Relegated"
+
+
 def test_row_without_a_number_and_with_other_points_is_not_a_tie():
     # A row without a number and with other points is not a tie. The page
     # does not confirm the place: no numbered row follows, thus the row is
