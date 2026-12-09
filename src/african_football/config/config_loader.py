@@ -181,3 +181,20 @@ def _expected_matches(value: dict | None) -> dict[str, int]:
             )
         numbers[text] = number
     return numbers
+
+
+def select_leagues(
+    leagues: list[LeagueConfig], codes: list[str] | None
+) -> list[LeagueConfig]:
+    """Give the leagues of the codes, in the order of leagues.yaml.
+
+    Raises:
+        ValueError: A code is not in leagues.yaml.
+    """
+    if codes is None:
+        return leagues
+    known = {league.code for league in leagues}
+    unknown = [code for code in codes if code not in known]
+    if unknown:
+        raise ValueError(f"Unknown league code(s): {', '.join(unknown)}")
+    return [league for league in leagues if league.code in codes]

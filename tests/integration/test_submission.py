@@ -1,0 +1,113 @@
+"""
+Integration tests for the submission files (pipeline/submission.py,
+decision 42).
+"""
+
+from datetime import date
+from typing import Any
+
+import psycopg
+import pytest
+
+from african_football.db.loader import RunRecorder
+from african_football.models.season_model import SeasonRecord, SeasonStatus
+from african_football.models.source_match import MatchStatus, SourceMatch
+from african_football.pipeline.submission import write_submission
+
+pytestmark = pytest.mark.db
+
+
+def _season(label: str, start: int, end: int) -> SeasonRecord:
+    return SeasonRecord(
+        season=label,
+        start_year=start,
+        end_year=end,
+        status=SeasonStatus.COMPLETED,
+        url="https://example.com/results/",
+    )
+
+
+def _match(source: str, label: str, n: int, home: str, away: str) -> SourceMatch:
+    fields: dict[str, Any] = dict(
+        source=source,
+        source_match_id=f"{source}-{label}-{n}",
+        league_code="gh_pl",
+        season=label,
+        stage="Premier League",
+        round_name=f"Round {n}",
+        round_number=n,
+        timezone="Africa/Accra",
+        match_date=date(2017, 3, n),
+        home_team_raw=home,
+        away_team_raw=away,
+        home_goals=n,
+        away_goals=0,
+        status=MatchStatus.PLAYED,
+    )
+    return SourceMatch(**fields)
+
+
+def _load(conn, league, season, source, matches) -> None:
+    RunRecorder.start(conn, league, season, source, "test").load([], matches)
+
+
+def test_write_submission_writes_each_complete_season(
+    pipeline_database, ghana_pl, tmp_path
+):
+    s2016, s2017 = _season("2016", 2016, 2016), _season("2017", 2017, 2017)
+    with psycopg.connect(pipeline_database, autocommit=True) as conn:
+        # 2016: only RSSSF, complete (2 teams, 2 matches).
+        _load(
+            conn,
+            ghana_pl,
+            s2016,
+            "rsssf",
+            [
+                _match("rsssf", "2016", 1, "Hearts", "Kotoko"),
+                _match("rsssf", "2016", 2, "Kotoko", "Hearts"),
+            ],
+        )
+        # 2017: Soccerway short (1 of 2), RSSSF complete.
+        _load(
+            conn,
+            ghana_pl,
+            s2017,
+            "soccerway",
+            [_match("soccerway", "2017", 1, "Aduana", "Olympics")],
+        )
+        _load(
+            conn,
+            ghana_pl,
+            s2017,
+            "rsssf",
+            [
+                _match("rsssf", "2017", 1, "Aduana", "Olympics"),
+                _match("rsssf", "2017", 2, "Olympics", "Aduana"),
+            ],
+        )
+        # 2018: Soccerway short, no other source: no file.
+        _load(
+            conn,
+            ghana_pl,
+            _season("2018", 2018, 2018),
+            "soccerway",
+            [_match("soccerway", "2018", 1, "Aduana", "Olympics")],
+        )
+
+    files = write_submission(
+        pipeline_database, ghana_pl, tmp_path, canonical_dir=tmp_path / "none"
+    )
+    folder = tmp_path / ghana_pl.country / ghana_pl.code
+    assert files == [folder / "2016_gh1.txt", folder / "2017_gh1.txt"]
+
+    text = files[1].read_text(encoding="utf-8")
+    assert text.startswith("= 2017\n")
+    assert "# Matches    2\n" in text
+    assert "Olympics" in text and "2-0" in text
+
+    # A second export writes the same text.
+    again = write_submission(
+        pipeline_database, ghana_pl, tmp_path, canonical_dir=tmp_path / "none"
+    )
+    assert again == files
+    assert files[1].read_text(encoding="utf-8") == text

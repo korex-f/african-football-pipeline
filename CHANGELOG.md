@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: The submission files
+
+**What happened:** A new module `pipeline/submission.py` writes the OpenFootball TXT file of each complete season to one folder, `data/submission/{country}/{league_code}/`. `pipeline.run` calls it after the checks of each league, and `python -m african_football.pipeline.submission --all` writes the files without a run. See [decision 42](docs/decisions/0042-submission-files.md).
+
+**Why it was necessary:** The TXT files are the goal of the project. Before, each run wrote its TXT file in a folder for each source, also for incomplete seasons.
+
+**How the project did it:** The source of a season is the first source (Soccerway, then RSSSF) whose last succeeded run is complete, with the rule of the Source Manager. The matches come from the database. A season without a complete source gets no file. `select_leagues()` moved to `config_loader`, and `normalise_team_names()` moved to `pipeline/submission.py`.
+
+**Verification:** 6 new tests (5 unit, 1 database). A real export: 17 NPFL, 23 Ghana and 27 Egypt files, the same seasons that resume finds done. All CI checks pass.
+
+**Trade-offs:** The module computes the counts of each run again, with one small query for each season.
+
 ## December 2026: Resume
 
 **What happened:** `pipeline.run` skips each season that is done before the run: verified, or complete (with the override of `leagues.yaml`) and not in this year. `--no-resume` runs all the seasons. See [decision 41](docs/decisions/0041-pipeline-resume.md).

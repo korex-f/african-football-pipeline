@@ -170,7 +170,7 @@ uv run --env-file .env python main.py                  # Soccerway (the default)
 uv run --env-file .env python main.py --source rsssf   # RSSSF
 ```
 
-`pipeline.run` gets each season from Soccerway, and from RSSSF when Soccerway has no page for the season, fails, or gives fewer matches than expected ([decision 39](docs/decisions/0039-source-manager.md)). Then it runs the season links, the match pairs and the verification, writes the files, and prints a report. Only a complete season gets an OpenFootball TXT file ([decision 40](docs/decisions/0040-pipeline-run.md)). A second run skips the seasons that are done: verified, or complete and not in this year ([decision 41](docs/decisions/0041-pipeline-resume.md)).
+`pipeline.run` gets each season from Soccerway, and from RSSSF when Soccerway has no page for the season, fails, or gives fewer matches than expected ([decision 39](docs/decisions/0039-source-manager.md)). Then it runs the season links, the match pairs and the verification, writes the files, and prints a report. Each complete season gets one OpenFootball TXT file in `data/submission/{country}/{league_code}/`, from its first complete source ([decision 42](docs/decisions/0042-submission-files.md)). A second run skips the seasons that are done: verified, or complete and not in this year ([decision 41](docs/decisions/0041-pipeline-resume.md)). To write the TXT files again without a run: `uv run --env-file .env python -m african_football.pipeline.submission --all`.
 
 The pipeline writes each run to the database, and makes the JSON and TXT files from the matches in the database. Without `DATABASE_URL`, `main.py` stops with a message. If the database does not have all the migrations, `main.py` stops and gives the command that applies them.
 

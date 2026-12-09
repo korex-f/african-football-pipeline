@@ -72,17 +72,19 @@ def _compute_checksum(data: dict) -> str:
     return hashlib.sha256(serialised.encode("utf-8")).hexdigest()
 
 
-def _source_dir(league: LeagueConfig, base_dir: str | Path, source: str) -> Path:
+def _source_dir(league: LeagueConfig, base_dir: str | Path, source: str | None) -> Path:
     """
     Give the folder of the files of a league and a source.
 
     The Soccerway files stay in {base_dir}/{country}/{league_code}/, as
     before. The files of another source are in a subfolder with the source
     name ({base_dir}/{country}/{league_code}/rsssf/). Thus an RSSSF run does
-    not replace the Soccerway file of the same season.
+    not replace the Soccerway file of the same season. With source None,
+    the files are in {base_dir}/{country}/{league_code}/ (the submission
+    files of decision 42: each season has one source).
     """
     folder = Path(base_dir) / league.country / league.code
-    return folder if source == "soccerway" else folder / source
+    return folder if source in (None, "soccerway") else folder / source
 
 
 def _build_json_path(
@@ -115,7 +117,7 @@ def _build_txt_path(
     start_year: int,
     end_year: int,
     base_dir: str | Path = "data/exports",
-    source: str = "soccerway",
+    source: str | None = "soccerway",
 ) -> Path:
     """
     Build the output path for a TXT export file.
@@ -203,7 +205,7 @@ def save_txt(
     start_year: int,
     end_year: int,
     base_dir: str | Path = "data/exports",
-    source: str = "soccerway",
+    source: str | None = "soccerway",
 ) -> Path:
     """
     Save scraped match data as a human-readable TXT export.

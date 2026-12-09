@@ -111,6 +111,7 @@ def _patch_discovery(
     monkeypatch.setattr(
         run_module, "load_done_labels", lambda url, league: done or set()
     )
+    monkeypatch.setattr(run_module, "write_submission", lambda url, league, out_dir: [])
     monkeypatch.setattr(
         run_module,
         "run_checks",
@@ -189,34 +190,23 @@ def _outcome(status: AttemptStatus) -> SeasonOutcome:
     return SeasonOutcome("gh_pl", "2017", (attempt,), attempt)
 
 
-def test_a_complete_season_gets_json_and_txt(ghana_pl, tmp_path) -> None:
+@pytest.mark.parametrize("status", [AttemptStatus.COMPLETE, AttemptStatus.SHORT])
+def test_each_season_with_data_gets_only_json(ghana_pl, tmp_path, status) -> None:
+    # The TXT files come from the database after the checks (decision 42).
     files = export_season(
-        _outcome(AttemptStatus.COMPLETE),
+        _outcome(status),
         ghana_pl,
         canonical_dir=tmp_path / "none",
         json_dir=tmp_path / "json",
-        txt_dir=tmp_path / "txt",
-    )
-    assert [f.suffix for f in files] == [".json", ".txt"]
-    assert all(f.exists() for f in files)
-
-
-def test_an_incomplete_season_gets_only_json(ghana_pl, tmp_path) -> None:
-    files = export_season(
-        _outcome(AttemptStatus.SHORT),
-        ghana_pl,
-        canonical_dir=tmp_path / "none",
-        json_dir=tmp_path / "json",
-        txt_dir=tmp_path / "txt",
     )
     assert [f.suffix for f in files] == [".json"]
-    assert not (tmp_path / "txt").exists()
+    assert files[0].exists()
 
 
 def test_a_season_without_data_gets_no_file(ghana_pl, tmp_path) -> None:
     failed = Attempt("rsssf", _season("2017", 2017, 2017), AttemptStatus.FAILED)
     outcome = SeasonOutcome("gh_pl", "2017", (failed,), None)
-    assert export_season(outcome, ghana_pl, json_dir=tmp_path, txt_dir=tmp_path) == []
+    assert export_season(outcome, ghana_pl, json_dir=tmp_path) == []
 
 
 def test_report_has_a_line_for_each_season(ghana_pl) -> None:
