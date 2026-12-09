@@ -47,3 +47,4 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 39 | [The Source Manager: each season from the best source, with fallback](0039-source-manager.md) |
 | 40 | [The pipeline run: one command, no questions](0040-pipeline-run.md) |
 | 41 | [Resume: a second run skips the seasons that are done](0041-pipeline-resume.md) |
+| 42 | [The submission files: one TXT file for each complete season, from the database](0042-submission-files.md) |
