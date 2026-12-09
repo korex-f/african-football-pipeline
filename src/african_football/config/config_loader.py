@@ -114,6 +114,7 @@ def _parse_league_entry(entry: dict) -> LeagueConfig:
         rsssf_section=_section(entry.get("rsssf_section", "")),
         rsssf_league=entry.get("rsssf_league", ""),
         season_links=_season_links(entry.get("season_links", [])),
+        expected_matches=_expected_matches(entry.get("expected_matches")),
     )
 
 
@@ -146,3 +147,37 @@ def _season_links(value: list[list[str]]) -> tuple[tuple[str, str], ...]:
             )
         links.append((label_a, label_b))
     return tuple(links)
+
+
+def _expected_matches(value: dict | None) -> dict[str, int]:
+    """Give the expected_matches of a YAML entry: a number of matches for
+    each season label.
+
+    str() makes a label text: YAML reads an unquoted 2019 as a number, but
+    seasons.label is text. An empty key ('expected_matches:' without
+    values) is None in YAML, and gives no values.
+
+    Raises:
+        ValueError: The value is not a mapping, a label is two times in it
+            (2019 and "2019"), or a number is not a whole number of 0 or
+            more.
+    """
+    if value is None:
+        return {}
+    if not isinstance(value, dict):
+        raise ValueError(
+            f"expected_matches must be a mapping of a label to a number: {value!r}."
+        )
+    numbers: dict[str, int] = {}
+    for label, number in value.items():
+        text = str(label)
+        if text in numbers:
+            raise ValueError(f"expected_matches has the label {text!r} two times.")
+        # bool is a subclass of int: True is 1. Thus refuse a bool first.
+        if isinstance(number, bool) or not isinstance(number, int) or number < 0:
+            raise ValueError(
+                f"expected_matches of {text!r} must be a whole number of 0 or "
+                f"more: {number!r}."
+            )
+        numbers[text] = number
+    return numbers

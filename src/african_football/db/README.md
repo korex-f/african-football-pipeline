@@ -12,6 +12,7 @@ This folder has the code that writes to the pipeline database (PostgreSQL 18). F
 | `coverage.py` | The SQL of the season coverage, and `refresh_coverage()`: writes the coverage of a league again after a sync of the teams |
 | `migrations/005_season_links.sql`, `season_links.py` | Two season rows of one league that are one season ([decision 35](../../../docs/decisions/0035-season-links.md)) |
 | `migrations/006_match_pairs.sql`, `match_pairs.py` | Two match rows of two sources that are one match, and their differences ([decision 36](../../../docs/decisions/0036-match-pairs.md)) |
+| `verification.py` | Changes a season to 'verified' when the count is exact and a second source or the final table agrees ([decision 37](../../../docs/decisions/0037-verified-seasons.md)) |
 
 The sections below explain the techniques in this code. Each section gives what the technique is, why the code uses it, and how. The examples use the tables of `001_initial.sql`.
 
@@ -380,3 +381,42 @@ sources.setdefault(source, {})[pk] = MatchFacts(...)
 **Why:** A loop of `conn.execute()` sends each row and waits for each answer.
 
 **How:** `cursor.executemany(sql, rows)` runs one statement with each tuple of the list. psycopg 3 sends the rows in a pipeline, without a wait for each answer. The count is `len(rows)`: each row is written, because the pairs of the league were deleted first.
+
+## 27. Count with a condition: `count(DISTINCT ...) FILTER (WHERE ...)`
+
+**What:** `source_facts()` gives several counts of one group in one row: the matches that count, the matches with an equal pair, the matches with a different pair.
+
+**Why:** One query with a `WHERE` gives one count. Three counts need three queries, or one query with a condition for each count.
+
+**How:** `count(x) FILTER (WHERE condition)` counts only the rows of the group where the condition is true. The join to the pairs can give a match more than one row (a pair with each other source). `DISTINCT` counts the match one time:
+
+```sql
+count(DISTINCT r.source_match_pk) FILTER (WHERE r.counts) AS found,
+count(DISTINCT r.source_match_pk) FILTER (WHERE r.counts AND p.equal) AS equal_pairs
+```
+
+A `FILTER` condition that is NULL counts as false. Thus `NOT p.equal` for a match without a pair (NULL after the `LEFT JOIN`) does not count.
+
+## 28. The two sides of a pair: `UNION ALL`
+
+**What:** A match row can be `source_match_pk_a` or `source_match_pk_b` of a pair.
+
+**Why:** A join on one column finds only the pairs of one side.
+
+**How:** A CTE puts the two columns in one column. `UNION ALL` keeps all the rows, and it is faster than `UNION`, which removes the copies. A row is never on the two sides of one pair (`chk_match_pairs_two_rows`), thus there are no copies to remove:
+
+```sql
+paired AS (
+    SELECT source_match_pk_a AS pk, same_status AND same_score AS equal FROM match_pairs
+    UNION ALL
+    SELECT source_match_pk_b, same_status AND same_score FROM match_pairs
+)
+```
+
+## 29. A status that only goes up: `UPDATE ... WHERE status <> 'verified'`
+
+**What:** `verify_league()` changes a season to 'verified'. The loader writes 'complete_single_source' or 'incomplete'.
+
+**Why:** Decision 7: incomplete data never replaces verified data. A later run with fewer matches must not remove a proof.
+
+**How:** Two `WHERE` conditions do it. The upsert of the loader has `WHERE season_coverage.status <> 'verified'` in its `DO UPDATE`. The `UPDATE` of `verify_league()` has `WHERE season_id = %s AND status <> 'verified'`, thus `rowcount` is 0 for a season that is already verified, and the count of the command is the number of new verified seasons.

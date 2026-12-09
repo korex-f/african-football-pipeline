@@ -2,6 +2,23 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Verified seasons
+
+**What happened:** A new module `db/verification.py` and a new optional key `expected_matches` in `leagues.yaml`. The command `uv run --env-file .env python -m african_football.db.verification` changes a season to 'verified' when the rule of decision 7 is true. See [decision 37](docs/decisions/0037-verified-seasons.md).
+
+**Why it was necessary:** 'complete_single_source' was the best status: the count of one source. Decision 7 needs a proof from a second source or from the final table.
+
+**How the project did it:**
+
+- `source_facts()` gives the facts of each season and source of a league, from the last succeeded run: the teams, the matches that count, their goals, the matches with an equal pair or a different pair, and the sums of the final table.
+- `is_verified()` is true when the count is exactly the expected number (the override, or n × (n − 1)) and a second source agrees with each match, or the table has one stage and its goals are the goals of the matches.
+- `verify_league()` changes the coverage row to 'verified'. It never changes a verified row.
+- `LeagueConfig.expected_matches` holds the overrides. The config loader refuses a value that is not a whole number of 0 or more, and a label two times.
+
+**Verification:** 33 new tests (24 unit, 9 database). On a copy of the real database: 45 seasons verified (npfl 8, gh_pl 16, eg_pl 21), and a second run verified 0. All CI checks pass.
+
+**Trade-offs:** The table proof is a sum of goals. The override is only for 'verified'. A verified season stays verified.
+
 ## December 2026: Match pairs: the two rows of one match in two sources
 
 **What happened:** A new table `match_pairs` (migration 006) and new functions in `db/match_pairs.py`. A match row of one source and a match row of another source are a pair when they have the same season, home team and away team. Each pair keeps `days_apart`, `same_status` and `same_score`. The command `uv run --env-file .env python -m african_football.db.match_pairs` writes the pairs of all the leagues again. See [decision 36](docs/decisions/0036-match-pairs.md).

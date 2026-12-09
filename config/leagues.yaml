@@ -10,6 +10,9 @@
 # slug: "" if Soccerway has no page for the league (Soccerway runs stop).
 # rsssf_league: optional; a regular expression for the league's name on the
 #   RSSSF season pages, only if the rules choose the wrong competition.
+# expected_matches: optional; the expected number of matches of a season,
+#   by label (for example "2019": 90), only for a season that is not a
+#   double round-robin of its teams (decision 37).
 
 leagues:
   - code: npfl

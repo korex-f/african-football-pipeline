@@ -5,7 +5,7 @@ Defines structured configuration objects used across the pipeline
 to represent league metadata and scraping capabilties.
 """
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 
 @dataclass
@@ -45,6 +45,12 @@ class LeagueConfig:
                          season, for example ('2023', '2022/2023'). Use a pair
                          only when the match dates cannot link the two
                          seasons (decision 35). Empty: the dates decide.
+        expected_matches: The expected number of matches of some seasons,
+                         by label, for example {'2019': 90}. Use it for a
+                         season that is not a double round-robin of its
+                         teams: groups, a season that stopped, a stray
+                         match that adds teams (decision 37). A season
+                         without a value expects n * (n - 1) matches.
     """
 
     code: str
@@ -62,3 +68,6 @@ class LeagueConfig:
     rsssf_section: str | tuple[str, ...] = ""
     rsssf_league: str = ""
     season_links: tuple[tuple[str, str], ...] = ()
+    # A dict default must be a new dict for each object: one {} is shared
+    # by all objects, and dataclass refuses it.
+    expected_matches: dict[str, int] = field(default_factory=dict)
