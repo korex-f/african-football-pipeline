@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: The Source Manager
+
+**What happened:** A new module `pipeline/source_manager.py` gets each season from Soccerway, and from RSSSF only when Soccerway has no page for the season, fails, or gives fewer matches than expected. `LoadSummary` has the counts of the run (`run_id`, `run_teams`, `run_found`). `coverage.expected_matches()` is the one rule for the expected number. See [decision 39](docs/decisions/0039-source-manager.md).
+
+**Why it was necessary:** Roadmap step 6 is a pipeline that runs without a person. A person chose the source of each run, and nothing chose the data of a season.
+
+**How the project did it:** `plan_seasons()` puts the seasons of the sources together. `run_season()` runs the sources in order and stops at the first complete source. `judge()` compares the matches of the run with the expected number (the override of `leagues.yaml`, or n × (n − 1)). `choose()` gives the first complete source, or the source with the most matches. `scrape_season()` runs `FootballScraper` with three attempts.
+
+**Verification:** 19 new tests (18 unit, 1 database). A real run on a copy of the database: Ghana 2017 from Soccerway (complete), Ghana 2016 from RSSSF (no Soccerway season). All CI checks pass.
+
+**Trade-offs:** Two seasons with other labels and other years are two plans. A short source is still loaded. A permanent error is tried three times.
+
 ## December 2026: Soccerway standings
 
 **What happened:** `SoccerwayAdapter` gets the standings page of each season and `SoccerwayAdapter.parse_tables` gives the final table. `parse_tables` is now in the `SourceAdapter` Protocol, and the scraper loads the tables of any source. See [decision 38](docs/decisions/0038-soccerway-standings.md).

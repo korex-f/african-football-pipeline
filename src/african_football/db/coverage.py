@@ -64,6 +64,45 @@ UPSERT_COVERAGE = """
 """
 
 
+# The teams and the matches that count of one run, with the rules of
+# UPSERT_COVERAGE: a team without a team id counts as its name, and only the
+# played and awarded matches count.
+RUN_COUNTS = """
+    WITH run_matches AS (
+        SELECT
+            coalesce(home_team_id, 'raw:' || home_team_raw) AS home_team,
+            coalesce(away_team_id, 'raw:' || away_team_raw) AS away_team,
+            status
+        FROM source_matches WHERE last_run_id = %(run_id)s
+    )
+    SELECT
+        (SELECT count(*) FROM (
+            SELECT home_team FROM run_matches
+            UNION
+            SELECT away_team FROM run_matches
+        ) AS teams),
+        (SELECT count(*) FROM run_matches WHERE status IN ('played', 'awarded'))
+"""
+
+
+def expected_matches(teams: int, label: str, overrides: dict[str, int]) -> int:
+    """Give the expected number of matches of a season (decision 37).
+
+    The value of leagues.yaml (expected_matches) wins. Else the season is a
+    double round-robin: each team plays each other team two times, thus
+    n * (n - 1) matches. The verification and the Source Manager use this
+    one rule.
+
+    Args:
+        teams: The number of different teams in the matches.
+        label: The season label, for example '2019'.
+        overrides: The expected_matches of the league, by label.
+    """
+    if label in overrides:
+        return overrides[label]
+    return teams * (teams - 1)
+
+
 def refresh_coverage(conn: psycopg.Connection, league_code: str) -> int:
     """Write the coverage of each season of one league again.
 

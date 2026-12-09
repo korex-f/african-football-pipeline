@@ -24,6 +24,7 @@ from dataclasses import dataclass
 import psycopg
 
 from african_football.config.config_loader import load_leagues
+from african_football.db import coverage
 from african_football.db.teams import LEAGUES_FILE
 
 
@@ -69,13 +70,10 @@ class SourceFacts:
 def expected_matches(facts: SourceFacts, overrides: dict[str, int]) -> int:
     """Give the expected number of matches of a season.
 
-    The value of leagues.yaml (expected_matches) wins. Else the season is a
-    double round-robin: each team plays each other team two times, thus
-    n * (n - 1) matches.
+    The rule is coverage.expected_matches(): the value of leagues.yaml
+    (expected_matches) wins, else n * (n - 1).
     """
-    if facts.label in overrides:
-        return overrides[facts.label]
-    return facts.teams * (facts.teams - 1)
+    return coverage.expected_matches(facts.teams, facts.label, overrides)
 
 
 def source_agrees(facts: SourceFacts) -> bool:

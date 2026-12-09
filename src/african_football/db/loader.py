@@ -40,7 +40,7 @@ from typing import LiteralString
 
 import psycopg
 
-from african_football.db.coverage import UPSERT_COVERAGE
+from african_football.db.coverage import RUN_COUNTS, UPSERT_COVERAGE
 from african_football.db.teams import resolve_team_ids
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord
@@ -124,7 +124,14 @@ class LoadSummary:
                         this run did not write. The source does not show them
                         now. They stay in the table.
     expected_matches:   n * (n - 1) for the n teams of this run.
-    coverage_status:    the status in season_coverage after this run.
+    coverage_status:    the status in season_coverage after this run. The
+                        row is for the season, not for the source: a
+                        'verified' row can come from an earlier run.
+    run_id:             the id of this run.
+    run_teams:          the different teams in the matches of this run.
+    run_found:          the played and awarded matches of this run. The
+                        Source Manager compares it with the expected number
+                        (decision 39).
     table_rows:         the final table rows that the run wrote. 0: the run
                         had no table, and a stored table did not change.
     """
@@ -137,6 +144,9 @@ class LoadSummary:
     matches_not_seen: int
     expected_matches: int
     coverage_status: str
+    run_id: int
+    run_teams: int
+    run_found: int
     table_rows: int = 0
 
 
@@ -323,6 +333,11 @@ class RunRecorder:
                 ).fetchone()
                 assert coverage_row is not None
 
+            counts_row = self.conn.execute(
+                RUN_COUNTS, {"run_id": self.run_id}
+            ).fetchone()
+            assert counts_row is not None
+
             if tables:
                 self.conn.execute(
                     "DELETE FROM source_tables WHERE season_id = %s AND source = %s",
@@ -366,6 +381,9 @@ class RunRecorder:
             matches_not_seen=not_seen_row[0],
             expected_matches=coverage_row[0],
             coverage_status=coverage_row[1],
+            run_id=self.run_id,
+            run_teams=counts_row[0],
+            run_found=counts_row[1],
             table_rows=len(tables),
         )
 
