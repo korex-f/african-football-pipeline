@@ -14,6 +14,7 @@ from datetime import time
 from pathlib import Path
 from typing import Any, Optional
 
+import psycopg
 import pytest
 
 from african_football.models.league_model import LeagueConfig
@@ -26,6 +27,11 @@ from african_football.sources.soccerway.adapter import SoccerwayAdapter
 
 FIXTURES = Path(__file__).parent.parent / "fixtures" / "soccerway"
 RESULTS_URL = "https://ng.soccerway.com/nigeria/npfl-2023-2024/results/"
+STANDINGS_URL = "https://ng.soccerway.com/nigeria/npfl-2023-2024/standings/"
+STANDINGS_HTML = (
+    "<html><body><div class='ui-table'><div class='ui-table__body'>"
+    "<div class='ui-table__row'>Team A</div></div></div></body></html>"
+)
 TZ = "Africa/Lagos"
 
 # The match IDs in league_results.html. The third row (Rangers Int'l vs
@@ -78,8 +84,11 @@ def store(tmp_path) -> RawStore:
 class _FakeSite:
     """Answer the browser requests with fixture pages. Count the requests."""
 
-    def __init__(self, no_halftime: Optional[str] = None) -> None:
+    def __init__(
+        self, no_halftime: Optional[str] = None, has_standings: bool = True
+    ) -> None:
         self.no_halftime = no_halftime
+        self.has_standings = has_standings
         self.requests: list[str] = []
         self.results = (FIXTURES / "league_results.html").read_text()
         self.match_page = (FIXTURES / "match_page.html").read_text()
@@ -93,6 +102,11 @@ class _FakeSite:
         if url == RESULTS_URL:
             self.requests.append(url)
             await route.fulfill(body=self.results, content_type="text/html")
+        elif url == STANDINGS_URL:
+            self.requests.append(url)
+            # A page without table rows is a season without standings.
+            body = STANDINGS_HTML if self.has_standings else "<html></html>"
+            await route.fulfill(body=body, content_type="text/html")
         elif "/match/" in url:
             self.requests.append(url)
             body = self.match_page
@@ -136,8 +150,45 @@ def test_fetch_stores_results_and_match_pages(league, season, store):
         f"matches/{BENDEL}.html.gz",
         f"matches/{AKWA}.html.gz",
         "results.html.gz",
+        "standings.html.gz",
     ]
     assert all(d.timezone == TZ for d in store.documents())
+
+
+def test_fetch_stores_the_standings_page_under_the_standings_url(league, season, store):
+    adapter = asyncio.run(_fetch(league, season, store, _FakeSite()))
+
+    document = store.get(STANDINGS_URL)
+    assert document is not None
+    assert document.path == "standings.html.gz"
+    assert "ui-table__row" in store.load(document)
+    assert adapter.missing_standings == []
+
+
+def test_second_fetch_does_not_load_the_standings_page_again(league, season, store):
+    asyncio.run(_fetch(league, season, store, _FakeSite()))
+
+    site = _FakeSite()
+    asyncio.run(_fetch(league, season, store, site))
+
+    assert STANDINGS_URL not in site.requests
+
+
+def test_season_without_standings_does_not_fail_the_run(
+    league, season, store, monkeypatch
+):
+    monkeypatch.setattr(adapter_module, "STANDINGS_WAIT_MS", 300)
+    logger = _RecordingLogger()
+
+    adapter = asyncio.run(
+        _fetch(league, season, store, _FakeSite(has_standings=False), logger)
+    )
+
+    assert store.get(STANDINGS_URL) is None
+    assert adapter.missing_standings == [STANDINGS_URL]
+    assert any("no table rows" in m for m in logger.messages)
+    # The other pages are in the store.
+    assert store.get(RESULTS_URL) is not None
 
 
 def test_parse_makes_source_matches_from_stored_pages(league, season, store):
@@ -215,6 +266,13 @@ def test_football_scraper_uses_the_stored_pages(
     raw_root = tmp_path / "sources"
     store = RawStore(raw_root, "soccerway", "npfl", "2023/2024")
     asyncio.run(_fetch(league, season, store, _FakeSite()))
+    # Replace the small fake standings page with a real table page.
+    store.save(
+        STANDINGS_URL,
+        "standings.html",
+        (FIXTURES / "standings.html").read_text(encoding="utf-8"),
+        TZ,
+    )
 
     async def scrape():
         async with FootballScraper(
@@ -238,3 +296,12 @@ def test_football_scraper_uses_the_stored_pages(
     assert data["statistics"]["ht_scores_found"] == 2
     assert data["statistics"]["ht_scores_failed"] == []
     assert season.records_extracted == 3
+
+    with psycopg.connect(pipeline_database) as conn:
+        count, stages, sources = conn.execute(
+            "SELECT count(*), array_agg(DISTINCT stage), array_agg(DISTINCT source)"
+            " FROM source_tables"
+        ).fetchone()  # type: ignore[misc]
+    assert count == 18
+    assert stages == ["Nigeria Professional Football League"]
+    assert sources == ["soccerway"]

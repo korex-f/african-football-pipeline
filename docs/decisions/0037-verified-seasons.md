@@ -29,7 +29,7 @@ The first source (in alphabetical order) with a proof gives the numbers and the 
 
 **The table of the same source.** The table and the matches come from one run: one consistent read of one source. A table of a second source is not used: its proof is the second source rule. Example: in Ghana 2017 the RSSSF table (530 goals) agrees with the Soccerway matches (530), but not with the RSSSF matches (533, with a stray match). The season is not verified by the table.
 
-**The Soccerway tables.** The Soccerway website has a final table for a completed season, on a standings page. The pipeline fetches only the results pages, thus only RSSSF gives tables now (decision 23). The next step collects the Soccerway standings. Then the rule compares the Soccerway matches with the Soccerway table, as it compares the RSSSF matches with the RSSSF table.
+**The Soccerway tables.** The Soccerway website has a final table for a completed season, on a standings page. When this decision was written, the pipeline fetched only the results pages, thus only RSSSF gave tables (decision 23). [Decision 38](0038-soccerway-standings.md) collects the Soccerway standings. Then the rule compares the Soccerway matches with the Soccerway table, as it compares the RSSSF matches with the RSSSF table.
 
 ## The order of the commands
 
@@ -42,7 +42,7 @@ uv run --env-file .env python -m african_football.db.verification
 ## Verification
 
 1. 14 unit tests of the rule (with the real facts of Ghana 2023/2024 and 2017), 10 unit tests of `expected_matches` in the config loader, and 9 database tests.
-2. On a copy of the real database: 45 seasons verified (npfl 8, gh_pl 16, eg_pl 21). A second run verified 0. Ghana 2023/2024 has the two proofs (306 equal pairs, and the table). Ghana 2017 is not verified: Soccerway has the exact count (16 teams, 240 matches) but one pair has a different status and score (Great Olympics v Hearts of Oak), and the pipeline does not collect the Soccerway tables.
+2. On a copy of the real database: 45 seasons verified (npfl 8, gh_pl 16, eg_pl 21). A second run verified 0. Ghana 2023/2024 has the two proofs (306 equal pairs, and the table). Ghana 2017 is not verified: Soccerway has the exact count (16 teams, 240 matches) but one pair has a different status and score (Great Olympics v Hearts of Oak), and the pipeline did not collect the Soccerway tables at that time ([decision 38](0038-soccerway-standings.md) adds them).
 3. All CI checks pass (ruff, basedpyright, sqlfluff, all tests with the database).
 
 ## Trade-offs

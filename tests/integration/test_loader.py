@@ -330,6 +330,9 @@ class FakeAdapter:
     def parse(self, league, season, documents, store):
         return self.matches
 
+    def parse_tables(self, league, season, documents, store):
+        return []
+
 
 def _scraper(ghana_pl, logger, tmp_path: Path, adapter, database_url):
     scraper = FootballScraper(

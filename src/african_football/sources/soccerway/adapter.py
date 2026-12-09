@@ -4,15 +4,22 @@ adapter.py — The Soccerway source adapter.
 The adapter has the three steps of the SourceAdapter interface:
 
     1. discover_seasons: find the seasons in the Soccerway archive.
-    2. fetch:            get the results page and the match pages of one
-                         season with Playwright. Keep them in the raw store.
+    2. fetch:            get the results page, the standings page and the
+                         match pages of one season with Playwright. Keep
+                         them in the raw store.
     3. parse:            read the stored pages with the Python parser and
                          make SourceMatch records. No browser, no network.
+       parse_tables:     read the stored standings page and make
+                         SourceTableRow records (decision 38).
 
 Resume: fetch does not get a page again if the raw store has a complete
 copy. A match page is complete when it has a halftime score. If a match
 page has no halftime score, the store keeps it (the page can contain the
 kick-off time). The next fetch tries to get the page again.
+
+The standings page is optional. A season can have no table (for example,
+a season in progress). Then fetch writes a warning, does not keep the page
+and does not fail.
 
 Typical usage:
     async with SoccerwayAdapter(logger) as adapter:
@@ -36,6 +43,7 @@ from pydantic import ValidationError
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord
 from african_football.models.source_match import MatchStatus, SourceMatch
+from african_football.models.source_table import SourceTableRow
 from african_football.scraping.season_discoverer import SeasonDiscoverer
 from african_football.sources.base import RawDocument
 from african_football.sources.raw_store import RawStore, RawStoreError
@@ -46,6 +54,12 @@ from african_football.sources.soccerway.parser import (
     parse_match_page,
     parse_results_page,
     to_source_match,
+)
+from african_football.sources.soccerway.standings import (
+    STANDINGS_NAME,
+    STANDINGS_ROW,
+    parse_standings_page,
+    standings_url,
 )
 from african_football.utils.logger import PipelineLogger
 
@@ -61,6 +75,9 @@ HALFTIME_SCORE = (
 )
 
 RESULTS_NAME = "results.html"
+
+# Maximum time (milliseconds) to wait for the table rows on the standings page.
+STANDINGS_WAIT_MS = 15000
 
 # Number of passes for the match pages that have no halftime score.
 HALFTIME_PASSES = 3
@@ -88,6 +105,11 @@ class SoccerwayAdapter:
                         network error or a timeout during the last fetch.
         missing_halftime: The URLs of the match pages that had no halftime
                           score after the last fetch.
+        missing_standings: The URLs of the standings pages that the last
+                          fetch could not get (no table rows or a network
+                          error), and the URLs of the stored pages that
+                          parse_tables could not read. The run does not
+                          fail for these pages.
     """
 
     name = SOURCE_NAME
@@ -110,6 +132,7 @@ class SoccerwayAdapter:
         self.delay = delay
         self.network_errors = 0
         self.missing_halftime: list[str] = []
+        self.missing_standings: list[str] = []
         self._playwright: Optional[Playwright] = None
         self._browser: Optional[Browser] = None
         # The parsed match pages, by sha256. A real match page has approximately
@@ -152,6 +175,10 @@ class SoccerwayAdapter:
         """
         Get the pages of one season and keep them in the store.
 
+        The pages are the results page, the standings page and (if the
+        league needs halftime scores) the match pages. A missing standings
+        page does not stop the run: see missing_standings.
+
         Args:
             league:  The league configuration.
             season:  The season. It must have a results URL.
@@ -173,6 +200,7 @@ class SoccerwayAdapter:
 
         self.network_errors = 0
         self.missing_halftime = []
+        self.missing_standings = []
         timezone = league.timezone
 
         # Show dates and kick-off times in the local timezone of the league.
@@ -180,6 +208,9 @@ class SoccerwayAdapter:
         try:
             results = await self._fetch_results_page(
                 page, season.url, store, timezone, refresh
+            )
+            await self._fetch_standings_page(
+                page, standings_url(season.url), store, timezone, refresh
             )
             if league.fetch_halftime:
                 targets = self._match_page_targets(league, season, store.load(results))
@@ -207,6 +238,43 @@ class SoccerwayAdapter:
 
         return store.documents()
 
+    def parse_tables(
+        self,
+        league: LeagueConfig,
+        season: SeasonRecord,
+        documents: list[RawDocument],
+        store: RawStore,
+    ) -> list[SourceTableRow]:
+        """
+        Read the final tables from the stored standings page.
+
+        The stage of a table with no name is the league name. A season
+        with no stored standings page gives an empty list. If one row is
+        not readable, the function writes a warning, adds the URL to
+        missing_standings and gives an empty list: a partial table must
+        never be loaded. The matches of the run still load.
+        """
+        if not season.url:
+            return []
+        url = standings_url(season.url)
+        document = next((d for d in documents if d.url == url), None)
+        if document is None:
+            return []
+        try:
+            return parse_standings_page(
+                store.load(document),
+                league_code=league.code,
+                season=season.season,
+                default_stage=league.name,
+            )
+        except ValueError as e:
+            self.logger.log(
+                f"Standings page not read, no table for this run: {e}",
+                level="WARNING",
+            )
+            self.missing_standings.append(url)
+            return []
+
     async def _fetch_results_page(
         self,
         page: Page,
@@ -226,6 +294,42 @@ class SoccerwayAdapter:
         await page.wait_for_load_state("networkidle")
         await self._load_all_matches(page)
         return store.save(url, RESULTS_NAME, await page.content(), timezone)
+
+    async def _fetch_standings_page(
+        self,
+        page: Page,
+        url: str,
+        store: RawStore,
+        timezone: str,
+        refresh: bool,
+    ) -> None:
+        """
+        Get the standings page and keep it in the store.
+
+        Soccerway redirects the page to another address. The store key is
+        the address that standings_url gives, not the redirected address.
+        If the table rows do not come, the function writes a warning, does
+        not keep the page, and adds the URL to missing_standings.
+        """
+        if not refresh and store.has(url, timezone):
+            self.logger.log("Standings page: complete in the raw store")
+            return
+
+        self.logger.log(f"Loading: {url}")
+        try:
+            await page.goto(url, timeout=60000)
+            await page.wait_for_selector(STANDINGS_ROW, timeout=STANDINGS_WAIT_MS)
+        except PlaywrightTimeoutError:
+            self.logger.log(f"Standings page has no table rows: {url}", level="WARNING")
+            self.missing_standings.append(url)
+            return
+        except Exception as e:
+            if "timeout" in str(e).lower() or "network" in str(e).lower():
+                self.network_errors += 1
+            self.logger.log(f"Standings page failed: {url}: {e}", level="WARNING")
+            self.missing_standings.append(url)
+            return
+        store.save(url, STANDINGS_NAME, await page.content(), timezone)
 
     async def _load_all_matches(self, page: Page) -> None:
         """Click 'Show more matches' until all matches are on the page."""

@@ -6,7 +6,7 @@ Since version 1.1.0, it does not read the pages itself. It uses these parts:
 
     1. adapter.fetch:          gets the pages into the raw store.
     2. adapter.parse:          makes SourceMatch records from the stored pages.
-       adapter.parse_tables:   (RSSSF only) gives the rows of the final tables.
+       adapter.parse_tables:   gives the rows of the final tables.
     3. RunRecorder.load:       writes the run, the pages, the matches and the
                                tables to the pipeline database (db/loader.py).
     4. read_season_matches:    reads the matches of the run back from the
@@ -44,7 +44,6 @@ from african_football.exports.legacy import to_legacy_stages
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord
 from african_football.models.source_match import MatchStatus, SourceMatch
-from african_football.models.source_table import SourceTableRow
 from african_football.sources.base import SourceAdapter
 from african_football.sources.raw_store import RawStore
 from african_football.sources.rsssf.adapter import RsssfAdapter
@@ -210,12 +209,9 @@ class FootballScraper:
             try:
                 documents = await source.fetch(self.league, self.season, store)
                 parsed = source.parse(self.league, self.season, documents, store)
-                tables: list[SourceTableRow] = []
-                if isinstance(source, RsssfAdapter):
-                    # The final tables (decision 23): only RSSSF has them.
-                    tables = source.parse_tables(
-                        self.league, self.season, documents, store
-                    )
+                # The final tables (decisions 23 and 38): [] if the source
+                # has no table for the season.
+                tables = source.parse_tables(self.league, self.season, documents, store)
                 self.load_summary = recorder.load(documents, parsed, tables)
             except BaseException as error:
                 self._record_failure(recorder, error)
