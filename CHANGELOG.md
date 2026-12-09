@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: The pipeline run: one command, no questions
+
+**What happened:** A new command `uv run --env-file .env python -m african_football.pipeline.run --all` (or `--league CODE`, `--season LABEL`) runs all the steps without questions: discovery of the two sources, each season with fallback, the season links, the match pairs, the verification, the files and a report. See [decision 40](docs/decisions/0040-pipeline-run.md).
+
+**Why it was necessary:** Roadmap step 6 is a pipeline that runs without a person. `main.py` asks questions, runs one source, and does not run the checks.
+
+**How the project did it:** `pipeline/run.py` has `discover_all()`, `run_checks()`, `export_season()`, `run_league()` and `format_report()`. A complete season gets its JSON and TXT files, an incomplete season only its JSON file. The exit code is 1 if a season failed in all its sources.
+
+**Verification:** 10 new tests (9 unit, 1 database). A real run of Ghana 2016, 2017 and 2023/2024 on a copy of the database: 3 complete seasons (RSSSF, Soccerway, Soccerway), 546 pairs, exit code 0. All CI checks pass.
+
+**Trade-offs:** `main.py` and the Airflow tasks keep their own logic until step 6.5. The RSSSF files are still in a subfolder until step 6.4. A full run loads each season again until step 6.3.
+
 ## December 2026: The Source Manager
 
 **What happened:** A new module `pipeline/source_manager.py` gets each season from Soccerway, and from RSSSF only when Soccerway has no page for the season, fails, or gives fewer matches than expected. `LoadSummary` has the counts of the run (`run_id`, `run_teams`, `run_found`). `coverage.expected_matches()` is the one rule for the expected number. See [decision 39](docs/decisions/0039-source-manager.md).
