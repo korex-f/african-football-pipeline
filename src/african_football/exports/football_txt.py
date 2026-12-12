@@ -114,6 +114,24 @@ def _date_line(day: date, with_year: bool) -> str:
     return f"{text} {day.year}" if with_year else text
 
 
+# A stage name that is only the heading of the RSSSF page: a country and a
+# season, for example 'Egypt 2008/09' or 'Ghana 1960/61'.
+_HEADING_STAGE = re.compile(r"^[A-Z][A-Za-z' .-]* \d{4}(?:/\d{2}|/\d{4})?$")
+REGULAR_SEASON = "Regular Season"
+
+
+def stage_name(stage: str | None) -> str | None:
+    """Give the stage name for the file.
+
+    A stage name that is the heading of the page (a country and a season)
+    becomes 'Regular Season', the name of openfootball/world for the main
+    stage (decision 47).
+    """
+    if stage is not None and _HEADING_STAGE.match(stage):
+        return REGULAR_SEASON
+    return stage
+
+
 def _stages(
     matches: Sequence[SourceMatch],
 ) -> list[tuple[str | None, list[SourceMatch]]]:
@@ -121,7 +139,7 @@ def _stages(
     first match date; a stage without dates is last, in page sequence."""
     groups: dict[str | None, list[SourceMatch]] = {}
     for match in matches:
-        groups.setdefault(match.stage, []).append(match)
+        groups.setdefault(stage_name(match.stage), []).append(match)
 
     def first_day(item: tuple[str | None, list[SourceMatch]]) -> date:
         days = [m.match_date for m in item[1] if m.match_date is not None]
