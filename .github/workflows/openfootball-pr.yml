@@ -1,26 +1,43 @@
 name: Prepare OpenFootball PR
 
-# Decision 50: put the NEW seasons of one league (COMPARISON.json of the
-# branch submission-files, decision 49) on a branch of the fork of
-# openfootball/world. A person examines the branch and opens the pull
+# Decisions 50 and 51: put the NEW seasons of the leagues (COMPARISON.json of
+# the branch submission-files, decision 49) on branches of the fork of
+# openfootball/world. A person examines each branch and opens the pull
 # request: this workflow does not open it.
+#
+# - A season that is submitted already (in an open pull request of the owner
+#   to openfootball/world, or on a branch add-* of the fork) is not taken.
+# - At most MAX_SEASONS seasons for each branch: a league with more NEW
+#   seasons gets more than one branch.
+# - The weekly run calls this workflow for all the leagues (workflow_call).
 #
 # Setup (once): a fork of openfootball/world in the account of the owner of
 # this repository, and the repository secret OPENFOOTBALL_TOKEN (a
 # fine-grained token for only that fork, with "Contents: Read and write").
+# Without the secret, the workflow does nothing.
 
 on:
   workflow_dispatch:
     inputs:
       league:
-        description: "League code of config/leagues.yaml, for example gh_pl"
+        description: "League code of config/leagues.yaml (for example gh_pl), or all"
         required: true
+        default: all
         type: string
       seasons:
-        description: "Only these files, space separated (for example 2016_gh1.txt). Empty: all NEW seasons"
+        description: "Only for one league: only these files, space separated (for example 2016_gh1.txt). Empty: all NEW seasons"
         required: false
         default: ""
         type: string
+  workflow_call:
+    inputs:
+      league:
+        required: false
+        default: all
+        type: string
+    secrets:
+      OPENFOOTBALL_TOKEN:
+        required: false
 
 permissions:
   contents: read
@@ -32,95 +49,151 @@ concurrency:
 jobs:
   prepare:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 30
     env:
       OWNER: ${{ github.repository_owner }}
       LEAGUE: ${{ inputs.league }}
       SEASONS: ${{ inputs.seasons }}
+      MAX_SEASONS: "15"
     steps:
       - name: Check the token
+        id: token
         env:
           TOKEN: ${{ secrets.OPENFOOTBALL_TOKEN }}
         run: |
           if [ -z "$TOKEN" ]; then
-            echo "::error::The secret OPENFOOTBALL_TOKEN is not set. Refer to decision 50."
-            exit 1
+            echo "::warning::The secret OPENFOOTBALL_TOKEN is not set: no branches. Refer to decision 50."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Checkout repository
+        if: steps.token.outputs.ok == 'true'
         uses: actions/checkout@v7
 
       - name: Checkout the submission files
+        if: steps.token.outputs.ok == 'true'
         uses: actions/checkout@v7
         with:
           ref: submission-files
           path: submission
 
       - name: Install uv
+        if: steps.token.outputs.ok == 'true'
         uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
 
       - name: Install dependencies
+        if: steps.token.outputs.ok == 'true'
         run: uv sync --locked
 
       # A full clone without file contents (blobless): the fork can be behind
       # openfootball/world, and a push from a shallow clone can fail then.
       - name: Clone openfootball/world
+        if: steps.token.outputs.ok == 'true'
         run: git clone --quiet --filter=blob:none https://github.com/openfootball/world world
 
-      - name: Put the NEW seasons into the clone
+      # Decision 51: the files of the open pull requests of the owner, and of
+      # the branches add-* of the fork that are not merged.
+      - name: Find the submitted files
+        if: steps.token.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          uv run python -m african_football.pipeline.openfootball_prepare \
-            --league "$LEAGUE" --seasons "$SEASONS" \
-            --submission submission --world world --out pr
+          set -euo pipefail
+          : > pending.txt
+          gh api --paginate "repos/openfootball/world/pulls?state=open&per_page=100" \
+            -q ".[] | select(.user.login == \"$OWNER\") | .number" |
+          while read -r number; do
+            gh api --paginate "repos/openfootball/world/pulls/$number/files?per_page=100" \
+              -q '.[].filename' >> pending.txt
+          done
+          gh api --paginate "repos/$OWNER/world/branches?per_page=100" -q '.[].name' |
+          { grep '^add-' || true; } |
+          while read -r branch; do
+            gh api "repos/openfootball/world/compare/master...$OWNER:world:$branch" \
+              -q '.files[].filename' >> pending.txt
+          done
+          sort -u -o pending.txt pending.txt
+          echo "Submitted files: $(wc -l < pending.txt)"
 
-      - name: Push the branch to the fork
+      - name: Prepare and push the branches
+        if: steps.token.outputs.ok == 'true'
         env:
           TOKEN: ${{ secrets.OPENFOOTBALL_TOKEN }}
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          branch=$(cat pr/branch.txt)
           name=$(gh api "users/$OWNER" -q '.name // .login')
           id=$(gh api "users/$OWNER" -q .id)
           fork="https://x-access-token:${TOKEN}@github.com/${OWNER}/world.git"
-          if git ls-remote --exit-code --heads "$fork" "$branch" >/dev/null; then
-            echo "::error::The fork has the branch $branch already. Delete it, or choose other seasons."
-            exit 1
+          if [ "$LEAGUE" = all ]; then
+            codes=$(uv run python -m african_football.pipeline.scheduled codes | jq -r '.[]')
+          else
+            codes="$LEAGUE"
           fi
-          cd world
-          git switch --quiet -c "$branch"
-          git add africa
-          git -c user.name="$name" -c user.email="${id}+${OWNER}@users.noreply.github.com" \
-            commit --quiet -F ../pr/title.txt
-          git push --quiet "$fork" "HEAD:refs/heads/$branch"
-          echo "BRANCH=$branch" >> "$GITHUB_ENV"
+          mkdir -p pr
+          : > pr/branches.txt
+          for code in $codes; do
+            part=0
+            while true; do
+              part=$((part + 1))
+              out="pr/$code-$part"
+              git -C world checkout --quiet --detach origin/HEAD
+              git -C world clean -fdq
+              status=0
+              uv run python -m african_football.pipeline.openfootball_prepare \
+                --league "$code" --seasons "$SEASONS" --pending pending.txt \
+                --max "$MAX_SEASONS" --submission submission --world world \
+                --out "$out" || status=$?
+              if [ "$status" -eq 1 ]; then break; fi
+              if [ "$status" -ne 0 ]; then exit "$status"; fi
+              branch=$(cat "$out/branch.txt")
+              cat "$out/files.txt" >> pending.txt
+              if git ls-remote --exit-code --heads "$fork" "$branch" >/dev/null; then
+                echo "::warning::The fork has the branch $branch already: not replaced."
+                continue
+              fi
+              git -C world switch --quiet -c "$branch"
+              git -C world add africa
+              git -C world -c user.name="$name" \
+                -c user.email="${id}+${OWNER}@users.noreply.github.com" \
+                commit --quiet -F "../$out/title.txt"
+              git -C world push --quiet "$fork" "HEAD:refs/heads/$branch"
+              echo "$out $branch" >> pr/branches.txt
+              # Only one league: the input seasons gives one branch.
+              if [ -n "$SEASONS" ]; then break; fi
+            done
+          done
+          echo "New branches: $(wc -l < pr/branches.txt)"
 
-      - name: Upload the pull request text
+      - name: Upload the pull request texts
+        if: steps.token.outputs.ok == 'true'
         uses: actions/upload-artifact@v7
         with:
           name: openfootball-pr-${{ inputs.league }}
           path: pr/
+          if-no-files-found: ignore
           retention-days: 30
 
-      - name: Show the link to open the pull request
+      - name: Show the links to open the pull requests
+        if: steps.token.outputs.ok == 'true'
         run: |
-          link="https://github.com/openfootball/world/compare/master...${OWNER}:world:${BRANCH}?expand=1"
           {
-            echo "## OpenFootball pull request: $(cat pr/title.txt)"
+            echo "## OpenFootball pull requests"
             echo
-            echo "The branch \`${BRANCH}\` of \`${OWNER}/world\` has the files."
-            echo "Examine it, then open the pull request: [${link}](${link})"
-            echo
-            echo "Or with the GitHub CLI (the text is in the artifact):"
-            echo
-            echo '```'
-            echo "gh pr create -R openfootball/world --head ${OWNER}:${BRANCH} --title \"\$(cat title.txt)\" --body-file body.md"
-            echo '```'
-            echo
-            echo "### Description"
-            echo
-            cat pr/body.md
+            if [ ! -s pr/branches.txt ]; then
+              echo "No new branch: no NEW season that is not submitted already."
+            fi
+            while read -r out branch; do
+              link="https://github.com/openfootball/world/compare/master...${OWNER}:world:${branch}?expand=1"
+              echo "### $(cat "$out/title.txt")"
+              echo
+              echo "Branch \`${branch}\` of \`${OWNER}/world\`. Examine it, then open the pull request: [${link}](${link})"
+              echo
+              cat "$out/body.md"
+              echo
+            done < pr/branches.txt
           } >> "$GITHUB_STEP_SUMMARY"
-          echo "Open the pull request: $link"

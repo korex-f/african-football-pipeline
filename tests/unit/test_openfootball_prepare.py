@@ -103,3 +103,60 @@ def test_a_league_without_new_seasons_gives_no_branch(league, tmp_path) -> None:
         prepare(league, comparison, submission, tmp_path / "w", tmp_path / "o") is None
     )
     assert not (tmp_path / "w").exists()
+
+
+def test_submitted_seasons_are_not_taken_again(league, tmp_path) -> None:
+    # Decision 51: 2016 is in an open pull request (or a branch of the fork).
+    submission = _submission(tmp_path, ["2016_gh1.txt", "2021-22_gh1.txt"])
+    pending = {"africa/ghana/2016_gh1.txt", "africa/nigeria/2019_ng1.txt"}
+    seasons = new_seasons(league, COMPARISON, submission, pending=pending)
+    assert [s.name for s in seasons] == ["2021-22_gh1.txt"]
+    with pytest.raises(ValueError, match="Submitted already"):
+        new_seasons(league, COMPARISON, submission, ["2016_gh1.txt"], pending)
+
+
+def test_a_maximum_divides_the_seasons(league, tmp_path) -> None:
+    submission = _submission(tmp_path, ["2016_gh1.txt", "2021-22_gh1.txt"])
+    world, out = tmp_path / "world", tmp_path / "out"
+    first = prepare(league, COMPARISON, submission, world, out, max_files=1)
+    assert first == "add-ghana-premier-league-2016"
+    assert (out / "files.txt").read_text() == "africa/ghana/2016_gh1.txt\n"
+
+    # The next call gets the files of the first call as pending.
+    pending = set((out / "files.txt").read_text().split())
+    second = prepare(
+        league, COMPARISON, submission, world, tmp_path / "out2", (), pending, 1
+    )
+    assert second == "add-ghana-premier-league-2021-2022"
+    third = prepare(
+        league,
+        COMPARISON,
+        submission,
+        world,
+        tmp_path / "out3",
+        (),
+        pending | {"africa/ghana/2021-22_gh1.txt"},
+        1,
+    )
+    assert third is None
+
+
+def test_the_body_gives_the_stages_of_a_season_with_groups(league, tmp_path) -> None:
+    # Egypt 2013/2014: 22 teams in two groups, 227 matches.
+    submission = _submission(tmp_path, ["2016_gh1.txt", "2021-22_gh1.txt"])
+    path = submission / "ghana" / "gh_pl" / "2016_gh1.txt"
+    path.write_text(
+        path.read_text().replace(
+            "# Matches    240\n",
+            "# Matches    227\n# Stages     Group B (110)  Group A (110)  "
+            "Championship Playoff (6)  Relegation Playoff (1)\n",
+        ),
+        encoding="utf-8",
+    )
+    prepare(league, COMPARISON, submission, tmp_path / "w", tmp_path / "o")
+    body = (tmp_path / "o" / "body.md").read_text()
+    assert (
+        "- 2016: Group B (110), Group A (110), Championship Playoff (6), "
+        "Relegation Playoff (1)\n"
+    ) in body
+    assert "- 2021/22" not in body

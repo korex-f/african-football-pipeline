@@ -101,7 +101,13 @@ def test_the_workflow_has_the_schedule_and_the_jobs() -> None:
     assert "leagues" in triggers["workflow_dispatch"]["inputs"]
 
     jobs = workflow["jobs"]
-    assert set(jobs) == {"prepare", "league", "report", "keep-cache"}
+    assert set(jobs) == {
+        "prepare",
+        "league",
+        "report",
+        "openfootball-prs",
+        "keep-cache",
+    }
     assert jobs["league"]["strategy"]["fail-fast"] is False
     assert jobs["report"]["permissions"] == {"contents": "write"}
     assert workflow["permissions"] == {"contents": "read"}
@@ -146,15 +152,15 @@ def test_the_openfootball_pr_workflow_only_prepares_a_branch() -> None:
     # a branch to the fork, with the secret OPENFOOTBALL_TOKEN.
     text = (WORKFLOW.parent / "openfootball-pr.yml").read_text()
     workflow = yaml.safe_load(text)
-    assert set(workflow[True]) == {"workflow_dispatch"}
-    assert workflow[True]["workflow_dispatch"]["inputs"]["league"]["required"] is True
+    assert set(workflow[True]) == {"workflow_dispatch", "workflow_call"}
+    assert workflow[True]["workflow_call"]["inputs"]["league"]["default"] == "all"
     assert workflow["permissions"] == {"contents": "read"}
     assert "OPENFOOTBALL_TOKEN" in text
     steps = workflow["jobs"]["prepare"]["steps"]
     # No step opens the pull request (the summary only shows the command).
     lines = [line.strip() for s in steps for line in s.get("run", "").splitlines()]
     assert not any(line.startswith("gh pr create") for line in lines)
-    pushes = [s["run"] for s in steps if "git push" in s.get("run", "")]
+    pushes = [s["run"] for s in steps if " push --quiet" in s.get("run", "")]
     assert len(pushes) == 1 and "x-access-token:${TOKEN}" in pushes[0]
 
 
@@ -164,3 +170,32 @@ def test_the_weekly_comparison_also_writes_json() -> None:
         s for s in steps if s["name"] == "Compare the files with openfootball/world"
     )
     assert "--json data/submission/COMPARISON.json" in compare["run"]
+
+
+def test_the_weekly_run_prepares_the_branches_after_the_report() -> None:
+    # Decision 51: after a good report, branches for all the leagues.
+    jobs = yaml.safe_load(WORKFLOW.read_text())["jobs"]
+    job = jobs["openfootball-prs"]
+    assert job["needs"] == ["report"]
+    assert job["if"] == "needs.report.result == 'success'"
+    assert job["uses"] == "./.github/workflows/openfootball-pr.yml"
+    assert job["with"] == {"league": "all"}
+
+
+def test_submitted_files_are_found_before_the_branches_are_made() -> None:
+    # Decision 51: open pull requests of the owner and branches add-* of the
+    # fork give the pending list; the module gets it with a maximum.
+    workflow = yaml.safe_load((WORKFLOW.parent / "openfootball-pr.yml").read_text())
+    steps = workflow["jobs"]["prepare"]["steps"]
+    names = [step["name"] for step in steps]
+    find = steps[names.index("Find the submitted files")]["run"]
+    assert "pulls?state=open" in find and "grep '^add-'" in find
+    make = steps[names.index("Prepare and push the branches")]["run"]
+    assert names.index("Find the submitted files") < names.index(
+        "Prepare and push the branches"
+    )
+    assert "--pending pending.txt" in make and '--max "$MAX_SEASONS"' in make
+    # Without the secret, the workflow does nothing (no failure).
+    assert all(
+        step.get("if") == "steps.token.outputs.ok == 'true'" for step in steps[1:]
+    )

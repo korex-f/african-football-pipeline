@@ -1,6 +1,6 @@
 # 50. A manual workflow prepares the OpenFootball pull request; a person opens it
 
-*Status: accepted (December 2026). Roadmap step 6, the last part of the OpenFootball submission. Follows decisions 47 to 49. [All decisions](README.md)*
+*Status: accepted (December 2026), changed by [decision 51](0051-openfootball-auto-prepare.md): the weekly run calls the workflow for all the leagues, and submitted seasons are not taken again. Roadmap step 6, the last part of the OpenFootball submission. Follows decisions 47 to 49. [All decisions](README.md)*
 
 - **What:** The workflow `Prepare OpenFootball PR` (`.github/workflows/openfootball-pr.yml`) puts the NEW seasons of one league on a branch of the fork of openfootball/world:
   - It starts by hand, with a league code and, optionally, a list of file names.
@@ -36,7 +36,7 @@
 ## How the project did it
 
 1. **The selection and the text** (`src/african_football/pipeline/openfootball_prepare.py`).
-   - `new_seasons()` takes the NEW entries of the country and the submission code of the league, and reads the header of each file (`# Date`, `# Teams`, `# Matches`, `# Source`).
+   - `new_seasons()` takes the NEW entries of the country and the submission code of the league, and reads the header of each file (`# Date`, `# Teams`, `# Matches`, `# Stages`, `# Source`). For a season with more than one stage, the description gives the matches of each stage (decision 51): `# Teams` counts all the teams, and in a season with groups they do not all play each other (Egypt 2013/2014: two groups of 11, 227 matches).
    - `year_span()` gives the years for the title (`2021-2023` for 2021/22 and 2022/23).
    - `branch_name()`, `pr_title()` and `pr_body()` make the texts.
    - `prepare()` copies the files and writes `title.txt`, `body.md` and `branch.txt`. It returns no branch if the league has no NEW season (exit code 1).
