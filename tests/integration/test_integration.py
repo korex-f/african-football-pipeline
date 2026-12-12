@@ -271,7 +271,9 @@ class TestDataFlowThroughPipeline:
     def test_saved_txt_contains_halftime_scores(self, scraped_data, ghana_pl, tmp_path):
         path = save_txt(scraped_data, ghana_pl, 2016, 2017, base_dir=tmp_path)
         content = path.read_text()
-        assert "(1 - 0)" in content or "(0 - 0)" in content
+        # Football.TXT form: no spaces in the halftime score (decision 45).
+        assert "(1-0)" in content or "(1-1)" in content
+        assert " - " not in content
 
     def test_txt_filename_includes_submission_code(
         self, scraped_data, ghana_pl, tmp_path

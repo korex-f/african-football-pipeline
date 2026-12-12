@@ -3,10 +3,14 @@ Tests for the source rule of the submission files (pipeline/submission.py,
 decision 42). The database test is in tests/integration/test_submission.py.
 """
 
+from datetime import date
+
+from african_football.models.source_match import MatchStatus, SourceMatch
 from african_football.pipeline.submission import (
     SubmissionSeason,
     choose_sources,
     hold_back,
+    split_matches,
 )
 
 
@@ -88,3 +92,36 @@ def test_a_listed_incomplete_season_is_held_back_with_its_reason() -> None:
     kept, held = hold_back(seasons, {}, {"1971": "only the known results"})
     assert [s.label for s in kept] == ["1972"]
     assert held == {"1971": "only the known results"}
+
+
+def test_only_played_and_awarded_matches_are_in_the_file() -> None:
+    def match(n: int, status: MatchStatus, goals: int | None) -> SourceMatch:
+        return SourceMatch(
+            source="rsssf",
+            source_match_id=f"m{n}",
+            league_code="npfl",
+            season="2007/2008",
+            stage="",
+            round_name="Round 1",
+            round_number=1,
+            timezone="Africa/Lagos",
+            match_date=date(2007, 10, n),
+            home_team_raw=f"Home {n}",
+            away_team_raw=f"Away {n}",
+            home_goals=goals,
+            away_goals=goals,
+            status=status,
+        )
+
+    matches = [
+        match(1, MatchStatus.PLAYED, 1),
+        match(2, MatchStatus.AWARDED, 3),
+        match(3, MatchStatus.CANCELLED, None),
+        match(4, MatchStatus.ABANDONED, None),
+    ]
+    kept, left_out = split_matches(matches)
+    assert [m.source_match_id for m in kept] == ["m1", "m2"]
+    assert [(m["home_team"], m["left_out_reason"]) for m in left_out] == [
+        ("Home 3", "cancelled"),
+        ("Home 4", "abandoned"),
+    ]

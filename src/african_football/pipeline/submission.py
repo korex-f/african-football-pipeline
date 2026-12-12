@@ -46,9 +46,10 @@ from african_football.config.config_loader import load_leagues, select_leagues
 from african_football.db.coverage import RUN_COUNTS, expected_matches
 from african_football.db.reader import read_season_matches
 from african_football.db.teams import LEAGUES_FILE
-from african_football.exports.legacy import to_legacy_stages
+from african_football.exports.legacy import to_legacy_match, to_legacy_stages
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord, SeasonStatus
+from african_football.models.source_match import MatchStatus, SourceMatch
 from african_football.pipeline.source_manager import SOURCE_PRIORITY
 from african_football.utils.file_saver import build_season_str, save_txt
 from african_football.utils.team_normalizer import TeamNormalizer
@@ -61,6 +62,11 @@ REVIEW_DIR = Path("data/logs/unmatched_teams")
 # RSSSF survey of 56 countries: 44 seasons with a complete count have 2 to 5
 # teams, for example a final (2 teams) or a final round (4 teams).
 MIN_TEAMS = 4
+
+# The matches with a result. The submission file has only these matches
+# (decision 45). An abandoned, postponed or cancelled match gets a comment
+# line '# Left out' (a replay of an abandoned match is a played match).
+FILE_STATUSES = frozenset({MatchStatus.PLAYED, MatchStatus.AWARDED})
 
 # The last succeeded run of each source of each season of a league.
 LAST_RUNS = """
@@ -197,10 +203,10 @@ def normalise_team_names(
     season_str = build_season_str(season.start_year, season.end_year)
     review_path = review_dir / f"{league.country}_{league.code}_{season_str}.txt"
     normalizer = TeamNormalizer(canonical_path, review_path)
-    for stage in data.get("stages", []):
-        for match in stage.get("matches", []):
-            match["home_team"] = normalizer.resolve(match["home_team"])
-            match["away_team"] = normalizer.resolve(match["away_team"])
+    matches = [m for stage in data.get("stages", []) for m in stage["matches"]]
+    for match in matches + data.get("left_out", []):
+        match["home_team"] = normalizer.resolve(match["home_team"])
+        match["away_team"] = normalizer.resolve(match["away_team"])
     return data
 
 
@@ -220,12 +226,37 @@ def submission_seasons(
     return hold_back(chosen, league.expected_matches, league.incomplete_seasons)
 
 
+def split_matches(
+    matches: Sequence[SourceMatch],
+) -> tuple[list[SourceMatch], list[dict[str, Any]]]:
+    """Divide the matches into the matches of the file and the left-out matches.
+
+    Returns:
+        The played and awarded matches, and a legacy dict of each other
+        match with the key 'left_out_reason' (its status, for example
+        'cancelled').
+    """
+    kept = [m for m in matches if m.status in FILE_STATUSES]
+    left_out = []
+    for match in matches:
+        if match.status not in FILE_STATUSES:
+            legacy = to_legacy_match(match)
+            legacy["left_out_reason"] = match.status.value
+            left_out.append(legacy)
+    return kept, left_out
+
+
 def season_data(
     conn: psycopg.Connection, league: LeagueConfig, season: SubmissionSeason
 ) -> dict[str, Any]:
-    """Give the data of one season in the form that save_txt() reads."""
+    """Give the data of one season in the form that save_txt() reads.
+
+    The stages have only the played and awarded matches; the other
+    matches are in 'left_out' (split_matches()).
+    """
     matches = read_season_matches(conn, league.code, season.label, season.source)
-    stages = to_legacy_stages(matches)
+    kept, left_out = split_matches(matches)
+    stages = to_legacy_stages(kept)
     return {
         "league": league.code,
         "league_name": league.name,
@@ -236,6 +267,7 @@ def season_data(
         "source": season.source,
         "stages": stages,
         "total_matches": sum(len(s["matches"]) for s in stages),
+        "left_out": left_out,
     }
 
 

@@ -215,6 +215,13 @@ def save_txt(
     Stages are written in reverse order to present chronologically
     (Soccerway displays latest stage first).
 
+    A match line has the kick-off time only if the source gives it. The
+    file does not show a time that the source does not give.
+
+    data can have the key 'left_out': the matches that are not in the file
+    (for example a cancelled match). Each one gets a comment line
+    '# Left out' in the header, with its date and its reason.
+
     Args:
         data:       The scraped match data dictionary.
         league:     The league configuration object.
@@ -248,6 +255,13 @@ def save_txt(
                 )
                 file.write(f"# Stages     {stage_info}\n")
 
+            for m in data.get("left_out", []):
+                date = m["date"].split()[0] if m["date"] else "no date"
+                file.write(
+                    f"# Left out   {m['home_team']} v {m['away_team']}  "
+                    f"{date} ({m['left_out_reason']})\n"
+                )
+
             file.write("\n")
 
             for stage in reversed(data["stages"]):
@@ -276,14 +290,12 @@ def save_txt(
                     for date in sorted(dates.keys()):
                         file.write(f"  {date}\n")
                         for m in dates[date]:
-                            time = (
-                                m["date"].split()[1]
-                                if m["date"] and len(m["date"].split()) > 1
-                                else "15.00"
-                            )
+                            parts = m["date"].split() if m["date"] else []
+                            # No time from the source: no time in the line.
+                            time = f"{parts[1]:6} " if len(parts) > 1 else ""
                             score = _format_score(m)
                             file.write(
-                                f"    {time:6} {m['home_team']:24} v "
+                                f"    {time}{m['home_team']:24} v "
                                 f"{m['away_team']:24} {score}\n"
                             )
                     file.write("\n")
@@ -368,6 +380,11 @@ def _format_score(match: dict) -> str:
         A formatted score string for TXT export display.
     """
 
+    # The legacy halftime score has spaces ('1 - 0'). Football.TXT has none.
+    halftime = match.get("half_time_score")
+    if halftime is not None:
+        halftime = halftime.replace(" ", "")
+
     # Awarded Match
     if match.get("awarded"):
         if match.get("home_score") is not None and match.get("away_score") is not None:
@@ -378,14 +395,13 @@ def _format_score(match: dict) -> str:
     if match.get("penalty_shootout") and match.get("full_time_score"):
         base = f"{match['home_score']}-{match['away_score']} pen"
         fulltime = match["full_time_score"]
-        halftime = match["half_time_score"]
         detail = f"{fulltime} aet; {halftime}" if halftime is not None else fulltime
         return f"{base} ({detail})"
 
     if match.get("home_score") is not None and match.get("away_score") is not None:
         score = f"{match['home_score']}-{match['away_score']}"
-        if match.get("half_time_score") is not None:
-            score += f" ({match['half_time_score']})"
+        if halftime is not None:
+            score += f" ({halftime})"
         return score
 
     return "vs"
