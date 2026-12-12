@@ -128,3 +128,14 @@ def test_the_ci_checks_sample_files_with_the_parser() -> None:
     runs = [step.get("run", "") for step in ci["jobs"]["openfootball"]["steps"]]
     assert "uv run python scripts/write_football_txt_samples.py samples" in runs
     assert "scripts/check_football_txt.sh samples" in runs
+
+
+def test_the_comparison_is_before_the_commit_and_does_not_stop_it() -> None:
+    # Decision 49: COMPARISON.md goes to the branch with the files.
+    steps = yaml.safe_load(WORKFLOW.read_text())["jobs"]["report"]["steps"]
+    names = [step["name"] for step in steps]
+    compare = names.index("Compare the files with openfootball/world")
+    assert names.index("Check the submission files with the parser") < compare
+    assert compare < names.index("Commit the files to the branch submission-files")
+    assert steps[compare]["continue-on-error"] is True
+    assert "--out data/submission/COMPARISON.md" in steps[compare]["run"]
