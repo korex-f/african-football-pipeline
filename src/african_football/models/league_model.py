@@ -6,6 +6,24 @@ to represent league metadata and scraping capabilties.
 """
 
 from dataclasses import dataclass, field
+from datetime import date
+
+
+@dataclass(frozen=True)
+class SwappedMatch:
+    """A match that RSSSF gives with the wrong home team (decision 52).
+
+    Attributes:
+        match_date: The date of the match on the RSSSF page.
+        home:       The home team on the page (the true away team).
+        away:       The away team on the page (the true home team).
+        reason:     Why the page is wrong, with the proof.
+    """
+
+    match_date: date
+    home: str
+    away: str
+    reason: str
 
 
 @dataclass
@@ -56,6 +74,9 @@ class LeagueConfig:
                          only the known results'}. Such a season gets no
                          submission file, also if its count of matches is
                          the expected count (decision 44).
+        swapped_matches: The matches that RSSSF gives with the wrong home
+                         team, by season label. The RSSSF adapter changes the
+                         two teams and their scores (decision 52).
     """
 
     code: str
@@ -77,3 +98,4 @@ class LeagueConfig:
     # by all objects, and dataclass refuses it.
     expected_matches: dict[str, int] = field(default_factory=dict)
     incomplete_seasons: dict[str, str] = field(default_factory=dict)
+    swapped_matches: dict[str, tuple[SwappedMatch, ...]] = field(default_factory=dict)

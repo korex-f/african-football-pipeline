@@ -57,3 +57,4 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 49 | [The weekly run compares the submission files with openfootball/world](0049-openfootball-comparison.md) |
 | 50 | [A manual workflow prepares the OpenFootball pull request; a person opens it](0050-openfootball-pr-workflow.md) |
 | 51 | [The weekly run prepares the OpenFootball branches, without seasons that are submitted already](0051-openfootball-auto-prepare.md) |
+| 52 | [Wrong home teams and repeated lines of RSSSF](0052-swapped-and-repeated-matches.md) |

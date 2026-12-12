@@ -10,12 +10,13 @@ Typical usage:
     leagues = load_leagues("config/leagues.yaml")
 """
 
+from datetime import date
 from pathlib import Path
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 import yaml
 
-from african_football.models.league_model import LeagueConfig
+from african_football.models.league_model import LeagueConfig, SwappedMatch
 
 
 def load_leagues(config_path: str | Path) -> list[LeagueConfig]:
@@ -116,6 +117,7 @@ def _parse_league_entry(entry: dict) -> LeagueConfig:
         season_links=_season_links(entry.get("season_links", [])),
         expected_matches=_expected_matches(entry.get("expected_matches")),
         incomplete_seasons=_incomplete_seasons(entry.get("incomplete_seasons")),
+        swapped_matches=_swapped_matches(entry.get("swapped_matches")),
     )
 
 
@@ -229,3 +231,49 @@ def _incomplete_seasons(value: dict | None) -> dict[str, str]:
             )
         reasons[text] = reason.strip()
     return reasons
+
+
+def _swapped_matches(value: dict | None) -> dict[str, tuple[SwappedMatch, ...]]:
+    """Give the swapped_matches of a YAML entry: the matches of each season
+    label.
+
+    Raises:
+        ValueError: The value is not a mapping of a label to a list, or a
+            match does not have a date, two teams and a reason.
+    """
+    if value is None:
+        return {}
+    if not isinstance(value, dict):
+        raise ValueError(
+            f"swapped_matches must be a mapping of a label to a list: {value!r}."
+        )
+    result: dict[str, tuple[SwappedMatch, ...]] = {}
+    for label, entries in value.items():
+        if not isinstance(entries, list):
+            raise ValueError(f"swapped_matches of {label!r} must be a list.")
+        matches = []
+        for entry in entries:
+            if not isinstance(entry, dict) or set(entry) != {
+                "date",
+                "home",
+                "away",
+                "reason",
+            }:
+                raise ValueError(
+                    f"swapped_matches of {label!r}: a match must have date, home, "
+                    f"away and reason: {entry!r}."
+                )
+            texts = [entry["home"], entry["away"], entry["reason"]]
+            # YAML reads 2021-05-09 as a date.
+            if type(entry["date"]) is not date or not all(
+                isinstance(text, str) and text.strip() for text in texts
+            ):
+                raise ValueError(
+                    f"swapped_matches of {label!r}: the date must be a date, and "
+                    f"the teams and the reason must be texts: {entry!r}."
+                )
+            matches.append(
+                SwappedMatch(entry["date"], *(text.strip() for text in texts))
+            )
+        result[str(label)] = tuple(matches)
+    return result

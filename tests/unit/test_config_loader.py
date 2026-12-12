@@ -6,10 +6,12 @@ Tests cover valid configs, missing files, malformed YAML structures,
 and incomplete league entries.
 """
 
+from datetime import date
+
 import pytest
 
 from african_football.config.config_loader import load_leagues
-from african_football.models.league_model import LeagueConfig
+from african_football.models.league_model import LeagueConfig, SwappedMatch
 from tests.helpers import write_yaml
 
 
@@ -195,6 +197,36 @@ class TestLoadLeagues:
         data = sample_league_yaml_data.copy()
         data["leagues"][0]["incomplete_seasons"] = ["1958"]
         with pytest.raises(ValueError, match="mapping"):
+            load_leagues(write_yaml(tmp_path, data))
+
+    def test_swapped_matches_load(self, tmp_path, sample_league_yaml_data):
+        data = sample_league_yaml_data.copy()
+        entry = {
+            "date": date(2021, 5, 9),
+            "home": "Enyimba",
+            "away": "Enugu Rangers",
+            "reason": "two times at home",
+        }
+        data["leagues"][0]["swapped_matches"] = {"2020/2021": [entry]}
+        league = load_leagues(write_yaml(tmp_path, data))[0]
+        assert league.swapped_matches == {
+            "2020/2021": (
+                SwappedMatch(
+                    date(2021, 5, 9), "Enyimba", "Enugu Rangers", "two times at home"
+                ),
+            )
+        }
+
+    @pytest.mark.parametrize(
+        "change", [{"reason": " "}, {"date": "9 May"}, {"extra": "x"}]
+    )
+    def test_raises_value_error_for_a_wrong_swapped_match(
+        self, tmp_path, sample_league_yaml_data, change
+    ):
+        data = sample_league_yaml_data.copy()
+        entry = {"date": date(2021, 5, 9), "home": "A", "away": "B", "reason": "r"}
+        data["leagues"][0]["swapped_matches"] = {"2020/2021": [entry | change]}
+        with pytest.raises(ValueError, match="swapped_matches"):
             load_leagues(write_yaml(tmp_path, data))
 
     def test_loads_multiple_leagues(self, tmp_path, sample_league_yaml_data):

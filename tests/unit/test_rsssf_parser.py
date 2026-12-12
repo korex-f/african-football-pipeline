@@ -21,18 +21,21 @@ from typing import Any
 import pytest
 from pydantic import ValidationError
 
+from african_football.models.league_model import SwappedMatch
 from african_football.models.source_match import MatchStatus, SourceMatch
 from african_football.sources.rsssf.http import decode_page
 from african_football.sources.rsssf.parser import (
     Competition,
     ResultRow,
     _month,
+    drop_repeated,
     match_ids,
     parse_lines,
     parse_page,
     split_competitions,
     split_one_block,
     supersede_replayed,
+    swap_teams,
     title_years,
     to_source_match,
     top_league,
@@ -719,11 +722,12 @@ def test_competition_heading_without_underline():
 
 def test_algeria_1972_73_scores_with_an_en_dash():
     # All scores have an en dash ('1–1'). Before decision 25, 1 match.
-    # The page gives round 10 two times (the same 8 lines): 240 + 8.
+    # The page gives round 10 two times (the same 8 lines). The repeated
+    # lines are removed (decision 52): 240 matches, 16 teams.
     matches, problems = _parse("alg73.html", 1972, 1973)
-    assert len(matches) == 248
+    assert len(matches) == 240
     assert problems == []
-    assert Counter(m.round_name for m in matches)["Round 10"] == 16
+    assert Counter(m.round_name for m in matches)["Round 10"] == 8
     [match] = _find(matches, "CS Constantine", "MC Alger")[:1]
     assert (match.home_goals, match.away_goals) == (1, 1)
 
@@ -1344,3 +1348,57 @@ def test_a_table_row_without_a_dot_is_not_a_match():
     )
     assert parsed.rows == []
     assert parsed.unparsed == []
+
+
+# ---------------------------------------------------------------------------
+# Decision 52: lines that the page gives two times, and wrong home teams
+# ---------------------------------------------------------------------------
+
+
+def test_a_line_that_the_page_repeats_is_one_match():
+    # Nigeria 2004, round 34: the long note is at the right of the lines.
+    rows = _rows(
+        """
+Round 34 [Sep 22]
+Pillars         7-1 Gombe
+Wikki           3-0 Gabros
+Pillars         7-1 Gombe
+Wikki           3-0 Gabros
+
+Round 35 [Sep 29]
+Pillars         7-1 Gombe
+""",
+        2004,
+        2004,
+    )
+    assert len(rows) == 5
+    kept = drop_repeated(rows)
+    assert [(r.round_number, r.home) for r in kept] == [
+        (34, "Pillars"),
+        (34, "Wikki"),
+        (35, "Pillars"),
+    ]
+
+
+def test_a_swap_changes_the_teams_and_the_scores():
+    matches, _ = _parse("gha2024.html", 2023, 2024)
+    old = next(m for m in matches if m.home_goals != m.away_goals and m.match_date)
+    assert old.match_date is not None
+    swap = SwappedMatch(old.match_date, old.home_team_raw, old.away_team_raw, "test")
+    changed, problems = swap_teams(matches, [swap])
+    new = next(m for m in changed if m.source_match_id == old.source_match_id)
+    assert problems == []
+    assert (new.home_team_raw, new.away_team_raw) == (
+        old.away_team_raw,
+        old.home_team_raw,
+    )
+    assert (new.home_goals, new.away_goals) == (old.away_goals, old.home_goals)
+    assert sum(a != b for a, b in zip(matches, changed)) == 1
+
+
+def test_a_swap_without_a_match_is_a_problem():
+    matches, _ = _parse("gha2024.html", 2023, 2024)
+    swap = SwappedMatch(date(2000, 1, 1), "A", "B", "test")
+    changed, problems = swap_teams(matches, [swap])
+    assert changed == matches
+    assert len(problems) == 1 and "0 matches" in problems[0]
