@@ -199,6 +199,22 @@ jobs:
       - name: Check the submission files with the parser
         run: scripts/check_football_txt.sh data/submission
 
+      # Decision 49: which seasons are new to openfootball/world, which are the
+      # same, which differ. COMPARISON.md goes to the branch with the files.
+      # A failed comparison does not stop the files.
+      - name: Compare the files with openfootball/world
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth 1 --filter=blob:none --sparse \
+            https://github.com/openfootball/world "$RUNNER_TEMP/world"
+          git -C "$RUNNER_TEMP/world" sparse-checkout set africa
+          ruby scripts/football_txt_to_json.rb data/submission "$RUNNER_TEMP/ours.json"
+          ruby scripts/football_txt_to_json.rb "$RUNNER_TEMP/world/africa" "$RUNNER_TEMP/theirs.json"
+          uv run python -m african_football.pipeline.openfootball_compare \
+            "$RUNNER_TEMP/ours.json" "$RUNNER_TEMP/theirs.json" \
+            --out data/submission/COMPARISON.md
+
       - name: Commit the files to the branch submission-files
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -220,6 +236,7 @@ jobs:
             "" \
             "The weekly pipeline run writes this branch (decision 46). Do not edit it." \
             "Each complete season has one file: {country}/{league_code}/{season}_{code}.txt." \
+            "COMPARISON.md compares the files with openfootball/world (decision 49)." \
             "The message of each commit has the link to its run." > "$dir/README.md"
           cd "$dir"
           git config user.name "github-actions[bot]"

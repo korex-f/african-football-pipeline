@@ -54,3 +54,4 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 46 | [A free weekly run on GitHub Actions, with the database on Neon](0046-github-actions-weekly-run.md) |
 | 47 | [The submission files have the Football.TXT format of openfootball/world](0047-openfootball-format.md) |
 | 48 | [The parser of OpenFootball checks the submission files in the CI and in the weekly run](0048-openfootball-parser-check.md) |
+| 49 | [The weekly run compares the submission files with openfootball/world](0049-openfootball-comparison.md) |

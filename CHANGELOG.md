@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: The weekly run compares the files with openfootball/world
+
+**What happened:** Each weekly run writes `COMPARISON.md` to the branch `submission-files`. It gives a status for each season: NEW (not in openfootball/world), SAME, DIFFERENT (with the numbers and examples of the differences), or ONLY OPENFOOTBALL. A season with another file name in openfootball/world (`2015_ng1.txt` and `2014-15_ng1.txt`) is paired, and the report gives the OpenFootball name. See [decision 49](docs/decisions/0049-openfootball-comparison.md).
+
+**Why it was necessary:** A submission must send only new seasons, with the file names of openfootball/world. A difference can show an error on one of the two sides.
+
+**How the project did it:** `scripts/football_txt_to_json.rb` reads both sides with the parser of OpenFootball. `pipeline/openfootball_compare.py` finds the team names of the other side from the results, pairs the matches, and writes the report.
+
+**Verification:** The live data: 44 NEW, 8 SAME, 12 DIFFERENT, 4 ONLY OPENFOOTBALL; five NPFL seasons pair with another file name. 11 new unit tests. `actionlint` is clean. All CI checks pass.
+
+**Trade-offs:** The thresholds are a choice. The report does not decide which side is correct. `COMPARISON.md` changes when openfootball/world changes.
+
 ## December 2026: The parser of OpenFootball checks the files automatically
 
 **What happened:** The CI checks sample Football.TXT files with the parser of OpenFootball (`fbtok` 0.9.1). The weekly run checks all the real submission files before the commit to the branch `submission-files`; a failed file stops the commit and fails the run. See [decision 48](docs/decisions/0048-openfootball-parser-check.md).
