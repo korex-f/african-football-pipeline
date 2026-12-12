@@ -396,7 +396,7 @@ At the end of each step, the pipeline works.
 | 3 | Add the PostgreSQL schema and loading. Make the exports from the database. Add a season coverage table. | ✅ Done |
 | 4 | Add an RSSSF adapter. Start with the NPFL. Read multiple page formats and the final tables. | ✅ Done (`main.py --source rsssf`; the fixes from the Africa survey) |
 | 5 | Add reconciliation between sources, validation rules, and season statuses | ✅ Done (canonical teams, season links, match pairs, verified seasons, Soccerway final tables: decisions 31 to 38) |
-| 6 | Add the Source Manager with fallback and resume. The Airflow DAG calls the library. | 🔄 In progress: 6.1–6.6 built (decisions 39 to 46); the first cloud run needs the Neon setup of decision 46 |
+| 6 | Add the Source Manager with fallback and resume. The Airflow DAG calls the library. | ✅ Done (decisions 39 to 46): the weekly run on GitHub Actions writes the submission files to the branch `submission-files` |
 | 7 | Add more leagues from RSSSF, and federation and league sites | Later |
 
 ## Tech Stack

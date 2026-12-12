@@ -58,6 +58,7 @@ prepare ──> league (one job for each league, 4 at a time) ──> report
 3. The commands of the workflow ran on the local computer against a copy of the database, in the sequence of the jobs: `prepare`, `codes --leagues gh_pl`, `league gh_pl --summary …`, `report … --codes '["gh_pl"]'` (see the pull request).
 4. The branch script ran three times against a local test repository: the first run made the branch, the second run (no change) made no commit, the third run committed a new file and removed an old file.
 5. All CI checks pass.
+6. The first run on GitHub (manual, `leagues` = `gh_pl`, run 48915806661): all jobs succeeded in 1 hour 47 minutes. Soccerway answered the GitHub computers: 223 match pages of 2010/2011 with 0 failures, approximately 7 seconds for each page (the cache was empty). The report was the same as the local runs (46 seasons, 0 failed, 22 skipped, 21 files, 1958 and 1971 held back). The branch `submission-files` got 63 files (Ghana 21, Nigeria 17, Egypt 25) and the cache `raw-gh_pl-…` (94 MB) was saved.
 
 ## Trade-offs
 
