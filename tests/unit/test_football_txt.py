@@ -7,6 +7,7 @@ from african_football.exports.football_txt import (
     match_score,
     render_season,
     round_label,
+    stage_name,
     team_name,
 )
 from african_football.models.source_match import MatchStatus, SourceMatch
@@ -208,3 +209,30 @@ def test_a_team_name_has_no_brackets() -> None:
     )
     assert "Olympic Club Alexandria v ENPPI SC" in text
     assert "(" not in text.split("\n\n\n", 1)[1]
+
+
+def test_a_stage_named_as_the_page_heading_is_the_regular_season() -> None:
+    assert stage_name("Egypt 2008/09") == "Regular Season"
+    assert stage_name("Egypt 1999/2000") == "Regular Season"
+    assert stage_name("Ghana 2017") == "Regular Season"
+    assert stage_name("Championship Playoff") == "Championship Playoff"
+    assert stage_name("Group A") == "Group A"
+    assert stage_name(None) is None
+
+
+def test_the_file_uses_regular_season_for_a_heading_stage() -> None:
+    # Egypt 2008/2009 of RSSSF: the main stage has the name of the page.
+    league = [_match(1, date(2008, 8, 1), stage="Egypt 2008/09")]
+    playoff = [
+        _match(
+            2,
+            date(2009, 6, 1),
+            stage="Championship Playoff",
+            round_name=None,
+            round_number=None,
+        )
+    ]
+    text = render_season("Egypt | Premier League 2008/09", league + playoff)
+    assert "# Stages     Regular Season (1)  Championship Playoff (1)" in text
+    assert "▪ Regular Season, Matchday 1" in text
+    assert "Egypt 2008/09," not in text

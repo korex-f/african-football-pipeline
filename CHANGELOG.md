@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: "Regular Season" for a stage with the name of the RSSSF page
+
+**What happened:** A stage with the name of the RSSSF page heading (a country and a season, for example `Egypt 2008/09`) is now `Regular Season` in the submission files. See [decision 47](docs/decisions/0047-openfootball-format.md).
+
+**Why it was necessary:** In a season with more than one stage, the round lines show the stage name. Egypt 2008/2009 had `▪ Egypt 2008/09, Matchday 1`: the stage name was the page heading, not a stage.
+
+**How the project did it:** `stage_name()` in `exports/football_txt.py` with a regular expression, applied when the writer puts the matches into stages.
+
+**Verification:** 2 new unit tests. The 63 files of the three leagues, written again from the local database: only Egypt 2008/2009 changed, and all pass `fbquick`. All CI checks pass.
+
+**Trade-offs:** The rule uses the form of the name, not the page. A real stage with the name of a country and a year would also change; no stage of the three leagues has such a name.
+
 ## December 2026: The weekly run prepares the OpenFootball branches
 
 **What happened:** After each good weekly run, the workflow `Prepare OpenFootball PR` makes a branch in the fork of openfootball/world for each league with NEW seasons, at most 15 seasons for each branch. A season in an open pull request of the owner, or on a branch `add-*` of the fork, is not taken again. Without the secret `OPENFOOTBALL_TOKEN`, the workflow does nothing. A person still opens each pull request. See [decision 51](docs/decisions/0051-openfootball-auto-prepare.md).

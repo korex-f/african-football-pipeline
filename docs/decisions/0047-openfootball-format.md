@@ -55,6 +55,10 @@ To do the parser check again:
 docker run --rm -v "$PWD:/w" -w /w ruby:3.3-slim sh -c 'gem install --no-document fbtok >/dev/null && fbquick data/submission/ghana/gh_pl/2017_gh1.txt'
 ```
 
+## Later change: the main stage of an RSSSF page
+
+RSSSF gives the main stage of some old seasons the name of the page heading, for example `Egypt 2008/09`. A file shows stage names only when the season has more than one stage, thus Egypt 2008/2009 had `▪ Egypt 2008/09, Matchday 1`. Now `stage_name()` changes a stage name that is a country and a season to `Regular Season`, the name that openfootball/world uses. Of the 63 files of December 2026, only Egypt 2008/2009 changed.
+
 ## Trade-offs
 
 - **A match without a date is not in the parsed data of OpenFootball.** It is only a comment. The alternative was a wrong date. This applies to 10 matches, all from RSSSF pages of old seasons.
