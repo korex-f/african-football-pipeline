@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: The parser of OpenFootball checks the files automatically
+
+**What happened:** The CI checks sample Football.TXT files with the parser of OpenFootball (`fbtok` 0.9.1). The weekly run checks all the real submission files before the commit to the branch `submission-files`; a failed file stops the commit and fails the run. See [decision 48](docs/decisions/0048-openfootball-parser-check.md).
+
+**Why it was necessary:** OpenFootball reads the files with this parser. The first manual check found 5 files with parse errors; a manual check is easy to forget.
+
+**How the project did it:** `scripts/check_football_txt.sh` runs `fbquick` on each file and compares its match count with `# Matches`. `scripts/write_football_txt_samples.py` writes samples with each form for the CI. Both workflows install Ruby and the gem.
+
+**Verification:** The samples pass, a broken sample fails, and the 63 real files pass. `actionlint` is clean. 2 new unit tests. All CI checks pass.
+
+**Trade-offs:** The gem version is fixed. A failed check holds back all the files of the run from the branch. Ruby adds approximately 1 minute.
+
 ## December 2026: The submission files have the OpenFootball format
 
 **What happened:** The submission files have the form of the files in openfootball/world: `= Ghana | Premier League 2017`, a `# Date` and `# Source` header, `▪ Matchday 1`, date lines as `Sun Feb 12 2017`, `[awarded]`, and aligned columns. A match without a date is a `# No date` comment line. A team name has no brackets (`Olympic Club Alexandria`). See [decision 47](docs/decisions/0047-openfootball-format.md).

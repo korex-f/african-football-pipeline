@@ -78,6 +78,10 @@ airflow/
 ├── ci.yml                        ← Tests and checks for each pull request
 └── weekly-pipeline.yml           ← The weekly run on GitHub Actions: all leagues → files to the branch submission-files
 
+scripts/
+├── check_football_txt.sh         ← Checks Football.TXT files with the parser of OpenFootball (fbtok)
+└── write_football_txt_samples.py ← Sample files with each form, for the check in the CI
+
 docker-compose.yaml               ← The pipeline database (pipeline-db, PostgreSQL 18)
 .env.example                      ← DATABASE_URL for local work (copy to .env)
 
@@ -175,7 +179,7 @@ uv run --env-file .env python main.py                  # Soccerway (the default)
 uv run --env-file .env python main.py --source rsssf   # RSSSF
 ```
 
-`pipeline.run` gets each season from Soccerway, and from RSSSF when Soccerway has no page for the season, fails, or gives fewer matches than expected ([decision 39](docs/decisions/0039-source-manager.md)). Then it runs the season links, the match pairs and the verification, writes the files, and prints a report. Each complete season gets one OpenFootball TXT file in `data/submission/{country}/{league_code}/`, from its first complete source ([decision 42](docs/decisions/0042-submission-files.md)), in the Football.TXT form of [openfootball/world](https://github.com/openfootball/world) ([decision 47](docs/decisions/0047-openfootball-format.md)). An incomplete season gets no file, also if its count of matches is complete: a season in `incomplete_seasons` of `config/leagues.yaml`, or a season with very few teams, for example a page with only the final ([decision 44](docs/decisions/0044-incomplete-seasons.md)). A second run skips the seasons that are done: verified, or complete and not in this year ([decision 41](docs/decisions/0041-pipeline-resume.md)). To write the TXT files again without a run: `uv run --env-file .env python -m african_football.pipeline.submission --all`.
+`pipeline.run` gets each season from Soccerway, and from RSSSF when Soccerway has no page for the season, fails, or gives fewer matches than expected ([decision 39](docs/decisions/0039-source-manager.md)). Then it runs the season links, the match pairs and the verification, writes the files, and prints a report. Each complete season gets one OpenFootball TXT file in `data/submission/{country}/{league_code}/`, from its first complete source ([decision 42](docs/decisions/0042-submission-files.md)), in the Football.TXT form of [openfootball/world](https://github.com/openfootball/world) ([decision 47](docs/decisions/0047-openfootball-format.md)). The parser of OpenFootball checks the files in the CI and in the weekly run: `scripts/check_football_txt.sh FOLDER` ([decision 48](docs/decisions/0048-openfootball-parser-check.md)). An incomplete season gets no file, also if its count of matches is complete: a season in `incomplete_seasons` of `config/leagues.yaml`, or a season with very few teams, for example a page with only the final ([decision 44](docs/decisions/0044-incomplete-seasons.md)). A second run skips the seasons that are done: verified, or complete and not in this year ([decision 41](docs/decisions/0041-pipeline-resume.md)). To write the TXT files again without a run: `uv run --env-file .env python -m african_football.pipeline.submission --all`.
 
 **The weekly run.** Each Monday the workflow `weekly-pipeline.yml` runs all the leagues on GitHub Actions, with the Neon database (the repository secret `DATABASE_URL`). The newest submission files are on the branch [`submission-files`](../../tree/submission-files) and in the artifact of each run. To run it now: Actions > Weekly pipeline > Run workflow (the input `leagues` chooses leagues). For the setup (Neon, the first load, the secret), refer to [decision 46](docs/decisions/0046-github-actions-weekly-run.md).
 
