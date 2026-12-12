@@ -3,7 +3,11 @@ Tests for the source rule of the submission files (pipeline/submission.py,
 decision 42). The database test is in tests/integration/test_submission.py.
 """
 
-from african_football.pipeline.submission import SubmissionSeason, choose_sources
+from african_football.pipeline.submission import (
+    SubmissionSeason,
+    choose_sources,
+    hold_back,
+)
 
 
 def test_the_first_complete_source_in_the_order_is_chosen() -> None:
@@ -12,7 +16,7 @@ def test_the_first_complete_source_in_the_order_is_chosen() -> None:
         ("2017", 2017, 2017, "soccerway", (16, 240)),
     ]
     assert choose_sources(runs, {}) == [
-        SubmissionSeason("2017", 2017, 2017, "soccerway", 240, 240)
+        SubmissionSeason("2017", 2017, 2017, "soccerway", 240, 240, 16)
     ]
 
 
@@ -47,3 +51,40 @@ def test_the_seasons_are_oldest_first() -> None:
         ("1999", 1999, 1999, "rsssf", (2, 2)),
     ]
     assert [s.label for s in choose_sources(runs, {})] == ["1999", "2023/2024"]
+
+
+def _season(label: str, teams: int) -> SubmissionSeason:
+    year = int(label[:4])
+    return SubmissionSeason(label, year, year, "rsssf", teams * (teams - 1), 0, teams)
+
+
+def test_a_season_with_few_teams_is_held_back() -> None:
+    # gh_pl 1958: RSSSF has only the known results (2 teams, 2 matches).
+    seasons = [_season("1958", 2), _season("1959", 16), _season("1960", 18)]
+    kept, held = hold_back(seasons, {}, {})
+    assert [s.label for s in kept] == ["1959", "1960"]
+    assert held == {
+        "1958": "2 teams; a full season of the league has at least 8 (the median is 16)"
+    }
+
+
+def test_a_league_of_small_seasons_has_a_minimum_of_teams() -> None:
+    # Sao Tome: each season page has only the national final (2 teams).
+    seasons = [_season(str(year), 2) for year in (2013, 2014, 2015)]
+    kept, held = hold_back(seasons, {}, {})
+    assert kept == []
+    assert set(held) == {"2013", "2014", "2015"}
+
+
+def test_an_override_is_not_held_back_by_the_team_rule() -> None:
+    seasons = [_season("1958", 2), _season("1959", 16), _season("1960", 18)]
+    kept, held = hold_back(seasons, {"1958": 2}, {})
+    assert [s.label for s in kept] == ["1958", "1959", "1960"]
+    assert held == {}
+
+
+def test_a_listed_incomplete_season_is_held_back_with_its_reason() -> None:
+    seasons = [_season("1971", 16), _season("1972", 16)]
+    kept, held = hold_back(seasons, {}, {"1971": "only the known results"})
+    assert [s.label for s in kept] == ["1972"]
+    assert held == {"1971": "only the known results"}

@@ -30,6 +30,7 @@ from african_football.pipeline.source_manager import (
     SeasonOutcome,
     SeasonPlan,
 )
+from african_football.pipeline.submission import SubmissionResult
 from african_football.utils.logger import PipelineLogger
 
 
@@ -111,7 +112,11 @@ def _patch_discovery(
     monkeypatch.setattr(
         run_module, "load_done_labels", lambda url, league: done or set()
     )
-    monkeypatch.setattr(run_module, "write_submission", lambda url, league, out_dir: [])
+    monkeypatch.setattr(
+        run_module,
+        "write_submission",
+        lambda url, league, out_dir: SubmissionResult([], {}),
+    )
     monkeypatch.setattr(
         run_module,
         "run_checks",
@@ -225,6 +230,12 @@ def test_report_has_a_line_for_each_season(ghana_pl) -> None:
     assert "2017" in text and "chosen: rsssf" in text
     assert "soccerway short 200/240, rsssf complete 240/240" in text
     assert "240 match pairs, 1 new verified season(s)" in text
+
+
+def test_report_shows_the_held_back_seasons(ghana_pl) -> None:
+    report = LeagueReport(ghana_pl, held_back={"1958": "only the known results"})
+    text = format_report([report])
+    assert "held back (no file): 1958 (only the known results)" in text
 
 
 def test_parse_args_needs_all_or_a_league() -> None:

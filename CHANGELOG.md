@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: An incomplete season gets no submission file
+
+**What happened:** A season with a complete count of matches can now be held back: it gets no TXT file. The pipeline holds back a season in the new list `incomplete_seasons` of `config/leagues.yaml` (with the reason), and a season with fewer than 4 teams or fewer than half the median of the league (if it has no `expected_matches` value). The run report shows each held-back season with its reason. See [decision 44](docs/decisions/0044-incomplete-seasons.md).
+
+**Why it was necessary:** An incomplete season must never get a submission file. A page with only the final has 2 teams and 2 matches: a complete count. Ghana 1958 and 1971 and Egypt 1991/92 got files for this reason, and Egypt 2013 (abandoned) got one through its override. The RSSSF survey of 56 countries has 44 such small seasons, thus a list by hand is not sufficient.
+
+**How the project did it:** `hold_back()` in `pipeline/submission.py` runs after `choose_sources()`. `write_submission()` returns the files and the held-back seasons. `LeagueConfig` has `incomplete_seasons`; the loader checks it.
+
+**Verification:** 4 unit tests of the rule, 7 loader tests, report and database tests. All 44 small seasons of the survey are held back. An export from the live database: NPFL 16, Ghana 21, Egypt 25 files; 4 seasons held back. All CI checks pass.
+
+**Trade-offs:** A real small season (a first league of 6 teams) is held back too, until it gets an `expected_matches` value. A season that stopped after most of its matches needs the list.
+
 ## December 2026: The Airflow DAG calls the library
 
 **What happened:** A new DAG `african_football_pipeline` runs each Monday at 03:00: it applies the migrations, runs each league (3 at a time) with `run_league()`, and prints a report that fails if a league failed. A manual run can choose leagues with the parameter `leagues`. The old DAG, the test DAG and `airflow/plugins/pipeline_tasks.py` are removed. `main.py` uses the shared team-name code. A Soccerway match page that loaded is complete also without a halftime score, the halftime score gets 5 seconds after the kick-off time (measured: 0.9 to 2.0 seconds), and a season without halftime scores waits only for the kick-off time. See [decision 43](docs/decisions/0043-airflow-dag.md).

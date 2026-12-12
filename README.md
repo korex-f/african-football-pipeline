@@ -170,7 +170,7 @@ uv run --env-file .env python main.py                  # Soccerway (the default)
 uv run --env-file .env python main.py --source rsssf   # RSSSF
 ```
 
-`pipeline.run` gets each season from Soccerway, and from RSSSF when Soccerway has no page for the season, fails, or gives fewer matches than expected ([decision 39](docs/decisions/0039-source-manager.md)). Then it runs the season links, the match pairs and the verification, writes the files, and prints a report. Each complete season gets one OpenFootball TXT file in `data/submission/{country}/{league_code}/`, from its first complete source ([decision 42](docs/decisions/0042-submission-files.md)). A second run skips the seasons that are done: verified, or complete and not in this year ([decision 41](docs/decisions/0041-pipeline-resume.md)). To write the TXT files again without a run: `uv run --env-file .env python -m african_football.pipeline.submission --all`.
+`pipeline.run` gets each season from Soccerway, and from RSSSF when Soccerway has no page for the season, fails, or gives fewer matches than expected ([decision 39](docs/decisions/0039-source-manager.md)). Then it runs the season links, the match pairs and the verification, writes the files, and prints a report. Each complete season gets one OpenFootball TXT file in `data/submission/{country}/{league_code}/`, from its first complete source ([decision 42](docs/decisions/0042-submission-files.md)). An incomplete season gets no file, also if its count of matches is complete: a season in `incomplete_seasons` of `config/leagues.yaml`, or a season with very few teams, for example a page with only the final ([decision 44](docs/decisions/0044-incomplete-seasons.md)). A second run skips the seasons that are done: verified, or complete and not in this year ([decision 41](docs/decisions/0041-pipeline-resume.md)). To write the TXT files again without a run: `uv run --env-file .env python -m african_football.pipeline.submission --all`.
 
 The pipeline writes each run to the database, and makes the JSON and TXT files from the matches in the database. Without `DATABASE_URL`, `main.py` stops with a message. If the database does not have all the migrations, `main.py` stops and gives the command that applies them.
 
@@ -390,7 +390,7 @@ At the end of each step, the pipeline works.
 | 3 | Add the PostgreSQL schema and loading. Make the exports from the database. Add a season coverage table. | ✅ Done |
 | 4 | Add an RSSSF adapter. Start with the NPFL. Read multiple page formats and the final tables. | ✅ Done (`main.py --source rsssf`; the fixes from the Africa survey) |
 | 5 | Add reconciliation between sources, validation rules, and season statuses | ✅ Done (canonical teams, season links, match pairs, verified seasons, Soccerway final tables: decisions 31 to 38) |
-| 6 | Add the Source Manager with fallback and resume. The Airflow DAG calls the library. | 🔄 In progress: 6.1–6.5 done (decisions 39 to 43); 6.6, a free weekly run on GitHub Actions, is next |
+| 6 | Add the Source Manager with fallback and resume. The Airflow DAG calls the library. | 🔄 In progress: 6.1–6.5 done (decisions 39 to 44); 6.6, a free weekly run on GitHub Actions, is next |
 | 7 | Add more leagues from RSSSF, and federation and league sites | Later |
 
 ## Tech Stack

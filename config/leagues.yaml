@@ -13,6 +13,11 @@
 # expected_matches: optional; the expected number of matches of a season,
 #   by label (for example "2019": 90), only for a season that is not a
 #   double round-robin of its teams (decision 37).
+# incomplete_seasons: optional; the seasons that are not complete, by label,
+#   with the reason (for example "1958": "RSSSF has only the known results").
+#   Such a season gets no submission file (decision 44). The pipeline also
+#   holds back a season with fewer than 4 teams, or fewer than half the
+#   median of the league, if it has no expected_matches value.
 
 leagues:
   - code: npfl
@@ -57,6 +62,9 @@ leagues:
       # Normalization Committee special competition: group A 7 teams (42),
       # group B 8 teams (56), and 3 playoff matches. RSSSF page gha2019.
       "2019": 101
+    incomplete_seasons:
+      "1958": "RSSSF page gha58 has only the known results (2 teams)"
+      "1971": "RSSSF page gha71 has only the known results (2 teams)"
 
   - code: eg_pl
     name: Egypt Premier League
@@ -83,6 +91,9 @@ leagues:
       # Regular stage of 18 teams (153), then 2 playoff groups of 9 teams,
       # each a single round-robin (36 + 36). RSSSF page egy2025.
       "2024/2025": 225
+    incomplete_seasons:
+      "1991/1992": "RSSSF page egy92 has only the relegation playoff (2 teams)"
+      "2013": "season abandoned in July 2013 (RSSSF page egy2013 note)"
 
   - code: dz_l1
     name: Algerian Ligue Professionnelle 1

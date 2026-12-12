@@ -115,6 +115,7 @@ def _parse_league_entry(entry: dict) -> LeagueConfig:
         rsssf_league=entry.get("rsssf_league", ""),
         season_links=_season_links(entry.get("season_links", [])),
         expected_matches=_expected_matches(entry.get("expected_matches")),
+        incomplete_seasons=_incomplete_seasons(entry.get("incomplete_seasons")),
     )
 
 
@@ -198,3 +199,33 @@ def select_leagues(
     if unknown:
         raise ValueError(f"Unknown league code(s): {', '.join(unknown)}")
     return [league for league in leagues if league.code in codes]
+
+
+def _incomplete_seasons(value: dict | None) -> dict[str, str]:
+    """Give the incomplete_seasons of a YAML entry: a reason for each season
+    label.
+
+    str() makes a label text, as in _expected_matches(). An empty key gives
+    no values.
+
+    Raises:
+        ValueError: The value is not a mapping, a label is two times in it,
+            or a reason is not a text that is not empty.
+    """
+    if value is None:
+        return {}
+    if not isinstance(value, dict):
+        raise ValueError(
+            f"incomplete_seasons must be a mapping of a label to a reason: {value!r}."
+        )
+    reasons: dict[str, str] = {}
+    for label, reason in value.items():
+        text = str(label)
+        if text in reasons:
+            raise ValueError(f"incomplete_seasons has the label {text!r} two times.")
+        if not isinstance(reason, str) or not reason.strip():
+            raise ValueError(
+                f"incomplete_seasons of {text!r} must have a reason: {reason!r}."
+            )
+        reasons[text] = reason.strip()
+    return reasons

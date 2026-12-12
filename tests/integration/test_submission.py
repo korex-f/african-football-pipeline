@@ -3,6 +3,7 @@ Integration tests for the submission files (pipeline/submission.py,
 decision 42).
 """
 
+from dataclasses import replace
 from datetime import date
 from typing import Any
 
@@ -94,11 +95,33 @@ def test_write_submission_writes_each_complete_season(
             [_match("soccerway", "2018", 1, "Aduana", "Olympics")],
         )
 
-    files = write_submission(
-        pipeline_database, ghana_pl, tmp_path, canonical_dir=tmp_path / "none"
+    # The test seasons have 2 teams. The overrides say that 2 matches are a
+    # full season, thus the team rule (decision 44) does not hold them back.
+    # 2015 is in incomplete_seasons: it is held back with its reason.
+    with psycopg.connect(pipeline_database, autocommit=True) as conn:
+        _load(
+            conn,
+            ghana_pl,
+            _season("2015", 2015, 2015),
+            "rsssf",
+            [
+                _match("rsssf", "2015", 1, "Hearts", "Kotoko"),
+                _match("rsssf", "2015", 2, "Kotoko", "Hearts"),
+            ],
+        )
+    league = replace(
+        ghana_pl,
+        expected_matches={"2016": 2, "2017": 2},
+        incomplete_seasons={"2015": "only the known results"},
     )
+
+    result = write_submission(
+        pipeline_database, league, tmp_path, canonical_dir=tmp_path / "none"
+    )
+    files = result.files
     folder = tmp_path / ghana_pl.country / ghana_pl.code
     assert files == [folder / "2016_gh1.txt", folder / "2017_gh1.txt"]
+    assert result.held_back == {"2015": "only the known results"}
 
     text = files[1].read_text(encoding="utf-8")
     assert text.startswith("= 2017\n")
@@ -107,7 +130,7 @@ def test_write_submission_writes_each_complete_season(
 
     # A second export writes the same text.
     again = write_submission(
-        pipeline_database, ghana_pl, tmp_path, canonical_dir=tmp_path / "none"
+        pipeline_database, league, tmp_path, canonical_dir=tmp_path / "none"
     )
-    assert again == files
+    assert again.files == files
     assert files[1].read_text(encoding="utf-8") == text

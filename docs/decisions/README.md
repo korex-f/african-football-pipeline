@@ -49,3 +49,4 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 41 | [Resume: a second run skips the seasons that are done](0041-pipeline-resume.md) |
 | 42 | [The submission files: one TXT file for each complete season, from the database](0042-submission-files.md) |
 | 43 | [The Airflow DAG calls the library: one task for each league](0043-airflow-dag.md) |
+| 44 | [An incomplete season gets no submission file, also with a complete count](0044-incomplete-seasons.md) |
