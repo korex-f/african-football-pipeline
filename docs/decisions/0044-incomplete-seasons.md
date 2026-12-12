@@ -12,6 +12,7 @@
 
 ## The rules
 
+- **A season with a champion is complete.** A season that finished, with a champion and a final table, is complete also if a match was not played (NPFL 2007/2008: 1 of 380). Its real count goes to `expected_matches`. A season that stopped without a champion (Egypt 2013) is incomplete.
 - **The listed seasons first.** A season in `incomplete_seasons` is held back, with the reason of the list. Use the list for a season that the team rule cannot see, for example a season that stopped after most matches (Egypt 2013) and has an `expected_matches` value for its played matches.
 - **The team rule.** The limit is the larger of `MIN_TEAMS` (4) and half the median of the teams of the complete seasons of the league (the listed seasons are not in the median). In the 3 loaded leagues the complete seasons have 14 to 34 teams (median 17.5 to 20), and the 3 partial seasons have 2.
 - **An override means a person examined the format.** A season with an `expected_matches` value is not held back by the team rule. To allow a real small format (for example a national final of 2 teams), add its count to `expected_matches`.
@@ -27,15 +28,16 @@
    - `submission_seasons()` calls `hold_back()` after `choose_sources()`.
    - `write_submission()` returns `SubmissionResult(files, held_back)`, not a list of files.
 3. **The report** (`src/african_football/pipeline/run.py`, `src/african_football/pipeline/airflow_tasks.py`). `LeagueReport.held_back` gets the dict; `format_report()` writes one line for each held-back season; the Airflow summary has `held_back`.
-4. **The list** (`config/leagues.yaml`). gh_pl 1958 and 1971, eg_pl 1991/1992 and 2013, each with its reason and its RSSSF page.
+4. **The list** (`config/leagues.yaml`). gh_pl 1958 and 1971, eg_pl 1991/1992 and 2013, each with its reason and its RSSSF page. For npfl 2007/2008 (one match not played, a champion), add `"2007/2008": 379` to `expected_matches`.
 5. **The tests.** `hold_back()`: a small season, a league of only small seasons (the minimum of 4), an override, a listed season. The loader: text labels, the default, a missing reason, a list. The database test: two seasons with overrides get files, a listed season is held back with its reason.
 
 ## Verification
 
 1. 4 unit tests of `hold_back()`, 7 loader tests, 1 report test; the summary test and the database test have the held-back seasons.
 2. The survey (`data/survey/rsssf_africa_seasons.csv`): the team rule holds back all 44 small seasons with a complete count, for example Burkina Faso 1993 (cup final), Tunisia 1931/32 (final), Liberia 1969, all São Tomé seasons (national final of 2 teams), and the 2–3 team final rounds of Libya.
-3. An export from the live database (to a test folder): NPFL 16, Ghana 21, Egypt 25 files. Held back: gh_pl 1958, 1971; eg_pl 1991/1992, 2013. NPFL has 16 files, not 17 as in decision 42, because of the parser fix of PR #64: a replayed match replaces the first match, thus NPFL 2007/2008 has 379 of 380 matches.
-4. All CI checks pass.
+3. An export from the live database (to a test folder): NPFL 17, Ghana 21, Egypt 25 files. Held back: gh_pl 1958, 1971; eg_pl 1991/1992, 2013.
+4. NPFL 2007/2008 has 379 of 380 matches since the parser fix of PR #64 (a replayed match replaces the first match). The missing match, Wikki Tourists against Nasarawa United, was not played: RSSSF page nig08 has "n/p", and the final table has 37 games for these 2 teams. The season finished with a champion (Kano Pillars), thus it is complete: `expected_matches` has `"2007/2008": 379`, and the season gets its file.
+5. All CI checks pass.
 
 ## Trade-offs
 

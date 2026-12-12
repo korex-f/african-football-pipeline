@@ -41,6 +41,10 @@ leagues:
       # 2 groups of 10 (90 each) and a Super Six playoff (15). RSSSF page
       # nig2023; the sum of the played column of the 3 tables is 2 * 195.
       "2023": 195
+      # 20 teams (380), but Wikki Tourists vs Nasarawa United (Round 3) was
+      # not played: RSSSF page nig08 has "n/p", and the final table has 37
+      # games for these 2 teams. The season finished: Kano Pillars champions.
+      "2007/2008": 379
 
   - code: nnl
     name: Nigeria National League
