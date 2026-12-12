@@ -51,6 +51,11 @@ class LeagueConfig:
                          teams: groups, a season that stopped, a stray
                          match that adds teams (decision 37). A season
                          without a value expects n * (n - 1) matches.
+        incomplete_seasons: The seasons that are not complete, by label,
+                         with the reason, for example {'1958': 'RSSSF has
+                         only the known results'}. Such a season gets no
+                         submission file, also if its count of matches is
+                         the expected count (decision 44).
     """
 
     code: str
@@ -71,3 +76,4 @@ class LeagueConfig:
     # A dict default must be a new dict for each object: one {} is shared
     # by all objects, and dataclass refuses it.
     expected_matches: dict[str, int] = field(default_factory=dict)
+    incomplete_seasons: dict[str, str] = field(default_factory=dict)

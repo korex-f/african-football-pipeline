@@ -110,6 +110,7 @@ def league_summary(report: LeagueReport) -> dict[str, Any]:
         "skipped": len(report.skipped),
         "discovery_errors": dict(report.discovery_errors),
         "submission_files": len(report.submission),
+        "held_back": dict(report.held_back),
         "checks": dict(report.checks),
         "report": format_report([report]),
     }

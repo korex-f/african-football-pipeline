@@ -96,6 +96,8 @@ class LeagueReport:
                     (decision 41: resume).
         submission: The OpenFootball files of the complete seasons of the
                     league (decision 42).
+        held_back:  The seasons with a complete count that got no file, with
+                    the reason of each (decision 44).
     """
 
     league: LeagueConfig
@@ -105,6 +107,7 @@ class LeagueReport:
     files: list[Path] = field(default_factory=list)
     skipped: list[str] = field(default_factory=list)
     submission: list[Path] = field(default_factory=list)
+    held_back: dict[str, str] = field(default_factory=dict)
 
     @property
     def failed(self) -> list[SeasonOutcome]:
@@ -316,7 +319,9 @@ async def run_league(
         report.checks = run_checks(database_url, league)
     if export:
         # From the database: also the seasons that this run skipped.
-        report.submission = write_submission(database_url, league, SUBMISSION_DIR)
+        result = write_submission(database_url, league, SUBMISSION_DIR)
+        report.submission = result.files
+        report.held_back = result.held_back
     return report
 
 
@@ -357,6 +362,8 @@ def format_report(reports: Sequence[LeagueReport]) -> str:
                 f"  submission: {len(report.submission)} file(s) in "
                 f"{report.submission[0].parent}"
             )
+        for label, reason in report.held_back.items():
+            lines.append(f"  held back (no file): {label} ({reason})")
         if report.checks:
             lines.append(
                 f"  checks: {report.checks['links']} season links, "

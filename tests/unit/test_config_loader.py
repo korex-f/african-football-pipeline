@@ -166,6 +166,37 @@ class TestLoadLeagues:
         with pytest.raises(ValueError, match="mapping"):
             load_leagues(write_yaml(tmp_path, data))
 
+    def test_incomplete_seasons_load_with_text_labels(
+        self, tmp_path, sample_league_yaml_data
+    ):
+        data = sample_league_yaml_data.copy()
+        data["leagues"][0]["incomplete_seasons"] = {1958: " only the known results "}
+        league = load_leagues(write_yaml(tmp_path, data))[0]
+        assert league.incomplete_seasons == {"1958": "only the known results"}
+
+    def test_incomplete_seasons_default_to_empty(
+        self, tmp_path, sample_league_yaml_data
+    ):
+        config_file = write_yaml(tmp_path, sample_league_yaml_data)
+        assert load_leagues(config_file)[0].incomplete_seasons == {}
+
+    @pytest.mark.parametrize("reason", ["", "  ", None, 1])
+    def test_raises_value_error_for_an_incomplete_season_without_a_reason(
+        self, tmp_path, sample_league_yaml_data, reason
+    ):
+        data = sample_league_yaml_data.copy()
+        data["leagues"][0]["incomplete_seasons"] = {"1958": reason}
+        with pytest.raises(ValueError, match="must have a reason"):
+            load_leagues(write_yaml(tmp_path, data))
+
+    def test_raises_value_error_for_incomplete_seasons_that_are_a_list(
+        self, tmp_path, sample_league_yaml_data
+    ):
+        data = sample_league_yaml_data.copy()
+        data["leagues"][0]["incomplete_seasons"] = ["1958"]
+        with pytest.raises(ValueError, match="mapping"):
+            load_leagues(write_yaml(tmp_path, data))
+
     def test_loads_multiple_leagues(self, tmp_path, sample_league_yaml_data):
         data = sample_league_yaml_data.copy()
         data["leagues"].append(

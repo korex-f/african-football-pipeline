@@ -82,6 +82,7 @@ def test_league_summary_has_only_json_values(ghana_pl) -> None:
         ],
         skipped=["2017"],
         submission=[Path("data/submission/ghana/gh_pl/2016_gh1.txt")],
+        held_back={"1958": "only the known results"},
     )
     summary = league_summary(report)
     assert {k: v for k, v in summary.items() if k != "report"} == {
@@ -92,6 +93,7 @@ def test_league_summary_has_only_json_values(ghana_pl) -> None:
         "skipped": 1,
         "discovery_errors": {},
         "submission_files": 1,
+        "held_back": {"1958": "only the known results"},
         "checks": {},
     }
     assert "gh_pl: 2 season(s)" in summary["report"]
