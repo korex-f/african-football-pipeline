@@ -12,6 +12,8 @@ Each entry records what changed, why, how, the verification and the trade-offs. 
 
 **Verification:** With the real submitted files (43), no branch; with none, 4 branches (Egypt divided into 15 and 8). 4 new unit tests. `actionlint` is clean. All CI checks pass.
 
+Also: the description of a pull request lists the stages of each season with more than one stage (Egypt 2013/2014: 22 teams in two groups, thus 227 matches and not 462).
+
 **Trade-offs:** A branch of a closed pull request keeps its seasons "submitted" until it is deleted.
 
 ## December 2026: An awarded Soccerway match keeps its date

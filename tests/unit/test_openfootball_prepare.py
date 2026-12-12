@@ -139,3 +139,24 @@ def test_a_maximum_divides_the_seasons(league, tmp_path) -> None:
         1,
     )
     assert third is None
+
+
+def test_the_body_gives_the_stages_of_a_season_with_groups(league, tmp_path) -> None:
+    # Egypt 2013/2014: 22 teams in two groups, 227 matches.
+    submission = _submission(tmp_path, ["2016_gh1.txt", "2021-22_gh1.txt"])
+    path = submission / "ghana" / "gh_pl" / "2016_gh1.txt"
+    path.write_text(
+        path.read_text().replace(
+            "# Matches    240\n",
+            "# Matches    227\n# Stages     Group B (110)  Group A (110)  "
+            "Championship Playoff (6)  Relegation Playoff (1)\n",
+        ),
+        encoding="utf-8",
+    )
+    prepare(league, COMPARISON, submission, tmp_path / "w", tmp_path / "o")
+    body = (tmp_path / "o" / "body.md").read_text()
+    assert (
+        "- 2016: Group B (110), Group A (110), Championship Playoff (6), "
+        "Relegation Playoff (1)\n"
+    ) in body
+    assert "- 2021/22" not in body

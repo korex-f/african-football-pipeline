@@ -36,7 +36,7 @@
 ## How the project did it
 
 1. **The selection and the text** (`src/african_football/pipeline/openfootball_prepare.py`).
-   - `new_seasons()` takes the NEW entries of the country and the submission code of the league, and reads the header of each file (`# Date`, `# Teams`, `# Matches`, `# Source`).
+   - `new_seasons()` takes the NEW entries of the country and the submission code of the league, and reads the header of each file (`# Date`, `# Teams`, `# Matches`, `# Stages`, `# Source`). For a season with more than one stage, the description gives the matches of each stage (decision 51): `# Teams` counts all the teams, and in a season with groups they do not all play each other (Egypt 2013/2014: two groups of 11, 227 matches).
    - `year_span()` gives the years for the title (`2021-2023` for 2021/22 and 2022/23).
    - `branch_name()`, `pr_title()` and `pr_body()` make the texts.
    - `prepare()` copies the files and writes `title.txt`, `body.md` and `branch.txt`. It returns no branch if the league has no NEW season (exit code 1).

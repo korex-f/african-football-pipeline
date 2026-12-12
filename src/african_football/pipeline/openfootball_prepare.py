@@ -46,7 +46,7 @@ from african_football.db.teams import LEAGUES_FILE
 from african_football.models.league_model import LeagueConfig
 
 # The header lines of a submission file (decision 47) that the description uses.
-_HEADER = re.compile(r"^# (Date|Teams|Matches|Source) +(.+)$")
+_HEADER = re.compile(r"^# (Date|Teams|Matches|Stages|Source) +(.+)$")
 
 
 @dataclass(frozen=True)
@@ -56,7 +56,8 @@ class NewSeason:
     Attributes:
         name:    The file name, for example '2016_gh1.txt'.
         path:    The file in the submission folder.
-        header:  The '# Date', '# Teams', '# Matches' lines (key: value).
+        header:  The '# Date', '# Teams', '# Matches', '# Stages' lines
+                 (key: value).
         sources: The '# Source' URLs.
     """
 
@@ -190,6 +191,17 @@ def pr_body(league: LeagueConfig, seasons: Sequence[NewSeason]) -> str:
             f"| {h.get('Teams', '-')} | {h.get('Matches', '-')} "
             f"| {h.get('Date', '-')} | {sources} |"
         )
+    staged = [s for s in seasons if "Stages" in s.header]
+    if staged:
+        # '# Teams' counts all the teams of the season: for a season with
+        # groups, the teams do not all play each other (Egypt 2013/2014: two
+        # groups of 11, 227 matches).
+        lines.extend(
+            ["", "Seasons with more than one stage (matches in each stage):", ""]
+        )
+        for season in staged:
+            stages = ", ".join(season.header["Stages"].split("  "))
+            lines.append(f"- {season_label(season.name)}: {stages}")
     lines.extend(
         [
             "",
