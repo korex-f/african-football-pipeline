@@ -16,6 +16,13 @@ fork of openfootball/world. The module:
     4. Prints the name of the branch, for example
        add-ghana-premier-league-1999-2016.
 
+A season that is submitted already is not taken again (decision 51): the
+workflow gives the files of the open pull requests of the owner to
+openfootball/world, and of the branches add-* of the fork that are not
+merged, as the 'pending' list. With 'max_files', a league with many NEW
+seasons gets more than one pull request: the workflow calls the module
+again, with the files of the last call added to the pending list.
+
 The module does not commit, push or open the pull request. The workflow
 pushes the branch, and a person opens the pull request.
 
@@ -29,7 +36,7 @@ import json
 import re
 import shutil
 import sys
-from collections.abc import Sequence
+from collections.abc import Collection, Sequence
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -88,6 +95,7 @@ def new_seasons(
     comparison: Sequence[dict[str, Any]],
     submission: Path,
     only: Sequence[str] = (),
+    pending: Collection[str] = (),
 ) -> list[NewSeason]:
     """Give the NEW seasons of the league, oldest first.
 
@@ -97,9 +105,13 @@ def new_seasons(
         submission: The folder of the submission files (the branch).
         only:       If not empty, only these file names. A name that is not
                     a NEW season of the league is an error.
+        pending:    The paths in openfootball/world that a pull request or
+                    a branch has already, for example
+                    'africa/ghana/2016_gh1.txt'. These seasons are not taken.
 
     Raises:
-        ValueError: A name of 'only' is not a NEW season of the league.
+        ValueError: A name of 'only' is not a NEW season of the league, or
+            is pending.
     """
     code = league.submission_code
     folder = submission / league.country / league.code
@@ -118,6 +130,17 @@ def new_seasons(
                 "Refer to COMPARISON.md on the branch submission-files."
             )
         found = set(only)
+
+    pending_paths = set(pending)
+    submitted = {
+        name for name in found if f"africa/{league.country}/{name}" in pending_paths
+    }
+    if only and submitted:
+        raise ValueError(
+            f"Submitted already (an open pull request or a branch of the fork): "
+            f"{', '.join(sorted(submitted))}."
+        )
+    found -= submitted
 
     seasons = []
     for name in sorted(found):
@@ -186,15 +209,21 @@ def prepare(
     world: Path,
     out: Path,
     only: Sequence[str] = (),
+    pending: Collection[str] = (),
+    max_files: int = 0,
 ) -> str | None:
     """Copy the NEW seasons to the clone and write the pull request text.
 
-    Writes out/title.txt, out/body.md and out/branch.txt.
+    Writes out/title.txt, out/body.md, out/branch.txt and out/files.txt (the
+    paths of the copied files in openfootball/world). With max_files > 0,
+    only the oldest max_files seasons.
 
     Returns:
         The branch name, or None if the league has no NEW season.
     """
-    seasons = new_seasons(league, comparison, submission, only)
+    seasons = new_seasons(league, comparison, submission, only, pending)
+    if max_files > 0:
+        seasons = seasons[:max_files]
     if not seasons:
         return None
     target = world / "africa" / league.country
@@ -207,6 +236,10 @@ def prepare(
     (out / "title.txt").write_text(pr_title(league, seasons) + "\n", encoding="utf-8")
     (out / "body.md").write_text(pr_body(league, seasons), encoding="utf-8")
     (out / "branch.txt").write_text(branch + "\n", encoding="utf-8")
+    (out / "files.txt").write_text(
+        "".join(f"africa/{league.country}/{s.name}\n" for s in seasons),
+        encoding="utf-8",
+    )
     return branch
 
 
@@ -225,6 +258,17 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
         "--submission", type=Path, required=True, help="the branch submission-files"
     )
     parser.add_argument(
+        "--pending",
+        type=Path,
+        help="a file with the submitted paths (africa/<country>/<file>), one a line",
+    )
+    parser.add_argument(
+        "--max",
+        type=int,
+        default=0,
+        help="at most this number of seasons in the pull request (0: all)",
+    )
+    parser.add_argument(
         "--world", type=Path, required=True, help="the clone of openfootball/world"
     )
     parser.add_argument(
@@ -241,6 +285,9 @@ def main(argv: Sequence[str] | None = None) -> int:
         comparison = json.loads(
             (args.submission / "COMPARISON.json").read_text(encoding="utf-8")
         )
+        pending: set[str] = set()
+        if args.pending is not None and args.pending.exists():
+            pending = set(args.pending.read_text(encoding="utf-8").split())
         branch = prepare(
             league,
             comparison,
@@ -248,6 +295,8 @@ def main(argv: Sequence[str] | None = None) -> int:
             args.world,
             args.out,
             args.seasons.split(),
+            pending,
+            args.max,
         )
     except (ValueError, FileNotFoundError) as e:
         sys.exit(str(e))

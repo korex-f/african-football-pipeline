@@ -1,6 +1,6 @@
 # 50. A manual workflow prepares the OpenFootball pull request; a person opens it
 
-*Status: accepted (December 2026). Roadmap step 6, the last part of the OpenFootball submission. Follows decisions 47 to 49. [All decisions](README.md)*
+*Status: accepted (December 2026), changed by [decision 51](0051-openfootball-auto-prepare.md): the weekly run calls the workflow for all the leagues, and submitted seasons are not taken again. Roadmap step 6, the last part of the OpenFootball submission. Follows decisions 47 to 49. [All decisions](README.md)*
 
 - **What:** The workflow `Prepare OpenFootball PR` (`.github/workflows/openfootball-pr.yml`) puts the NEW seasons of one league on a branch of the fork of openfootball/world:
   - It starts by hand, with a league code and, optionally, a list of file names.

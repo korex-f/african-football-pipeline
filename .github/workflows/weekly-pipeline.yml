@@ -259,6 +259,19 @@ jobs:
           CODES: ${{ needs.prepare.outputs.codes }}
         run: uv run python -m african_football.pipeline.scheduled report summaries --codes "$CODES"
 
+  # Decision 51: branches for the NEW seasons that are not submitted, on the
+  # fork of openfootball/world. A person opens the pull requests.
+  openfootball-prs:
+    needs: [report]
+    if: needs.report.result == 'success'
+    permissions:
+      contents: read
+    uses: ./.github/workflows/openfootball-pr.yml
+    with:
+      league: all
+    secrets:
+      OPENFOOTBALL_TOKEN: ${{ secrets.OPENFOOTBALL_TOKEN }}
+
   keep-cache:
     needs: prepare
     if: github.event.schedule == '0 2 * * 4'

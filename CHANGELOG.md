@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: The weekly run prepares the OpenFootball branches
+
+**What happened:** After each good weekly run, the workflow `Prepare OpenFootball PR` makes a branch in the fork of openfootball/world for each league with NEW seasons, at most 15 seasons for each branch. A season in an open pull request of the owner, or on a branch `add-*` of the fork, is not taken again. Without the secret `OPENFOOTBALL_TOKEN`, the workflow does nothing. A person still opens each pull request. See [decision 51](docs/decisions/0051-openfootball-auto-prepare.md).
+
+**Why it was necessary:** The comparison knows only the merged files of openfootball/world. A season in an open pull request was still NEW, and a second preparation could send it again. A manual start for each league was work that the pipeline can do.
+
+**How the project did it:** The workflow reads the open pull requests and the branches of the fork with `gh api` and gives their files to `openfootball_prepare.py` (`--pending`, `--max`). It loops over the leagues and parts. The weekly run calls it with `workflow_call`.
+
+**Verification:** With the real submitted files (43), no branch; with none, 4 branches (Egypt divided into 15 and 8). 4 new unit tests. `actionlint` is clean. All CI checks pass.
+
+**Trade-offs:** A branch of a closed pull request keeps its seasons "submitted" until it is deleted.
+
 ## December 2026: An awarded Soccerway match keeps its date
 
 **What happened:** A Soccerway results row without the year (`03.04. 15:00`, the form of the rows of the current season) now gives a date and a time. The year comes from the season label; in a season over two years, it is the year that puts the date nearest to the row above.
