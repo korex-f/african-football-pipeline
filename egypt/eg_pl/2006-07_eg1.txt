@@ -1,0 +1,376 @@
+= 2006/2007
+# Teams      16
+# Matches    240
+
+» Matchday 1
+  03.08.2006
+    Olympic Club (Alexandria) v ENPPI SC                 0-1
+    Petrol Assiut SC         v Haras El Hodoud SC       0-2
+    Al Mokawloon Al Arab SC  v Al Ittihad Alexandria Club 1-1
+    Tala'ea El Gaish SC      v Petrojet SC              2-3
+    Al Ahly SC               v Tanta SC                 2-0
+  04.08.2006
+    Suez Cement SC           v El Tersana SC            2-1
+    Ismaily SC               v Al Masry SC              3-0
+    Zamalek SC               v Ghazl El Mahalla SC      0-1
+
+» Matchday 2
+  07.08.2006
+    Al Ahly SC               v Al Mokawloon Al Arab SC  0-0
+  10.08.2006
+    Ghazl El Mahalla SC      v Ismaily SC               0-1
+    Haras El Hodoud SC       v Suez Cement SC           1-1
+    ENPPI SC                 v Zamalek SC               0-3
+  11.08.2006
+    El Tersana SC            v Tala'ea El Gaish SC      1-1
+    Petrojet SC              v Olympic Club (Alexandria) 3-1
+    Al Masry SC              v Tanta SC                 3-1
+    Al Ittihad Alexandria Club v Petrol Assiut SC         2-1
+
+» Matchday 3
+  20.08.2006
+    Suez Cement SC           v Al Ittihad Alexandria Club 1-1
+    Al Mokawloon Al Arab SC  v Al Masry SC              1-0
+    Olympic Club (Alexandria) v Tala'ea El Gaish SC      2-4
+    Zamalek SC               v Petrojet SC              2-0
+  21.08.2006
+    Tanta SC                 v Ghazl El Mahalla SC      1-3
+    Petrol Assiut SC         v Al Ahly SC               1-3
+    Haras El Hodoud SC       v El Tersana SC            1-0
+    Ismaily SC               v ENPPI SC                 1-1
+
+» Matchday 4
+  25.08.2006
+    Al Ittihad Alexandria Club v Haras El Hodoud SC       3-2
+    Tala'ea El Gaish SC      v Zamalek SC               2-0
+  26.08.2006
+    El Tersana SC            v Olympic Club (Alexandria) 0-0
+    Petrojet SC              v Ismaily SC               1-2
+    ENPPI SC                 v Tanta SC                 0-0
+    Ghazl El Mahalla SC      v Al Mokawloon Al Arab SC  0-1
+    Al Masry SC              v Petrol Assiut SC         1-1
+  27.11.2006
+    Al Ahly SC               v Suez Cement SC           3-1
+
+» Matchday 5
+  08.09.2006
+    Petrol Assiut SC         v Ghazl El Mahalla SC      0-3
+    Ismaily SC               v Tala'ea El Gaish SC      3-1
+    Al Ittihad Alexandria Club v El Tersana SC            2-1
+    Zamalek SC               v Olympic Club (Alexandria) 1-1
+  09.09.2006
+    Tanta SC                 v Petrojet SC              1-2
+    Suez Cement SC           v Al Masry SC              1-0
+    Al Mokawloon Al Arab SC  v ENPPI SC                 2-1
+  22.12.2006
+    Haras El Hodoud SC       v Al Ahly SC               0-2
+
+» Matchday 6
+  13.09.2006
+    ENPPI SC                 v Petrol Assiut SC         4-1
+    El Tersana SC            v Zamalek SC               1-4
+    Olympic Club (Alexandria) v Ismaily SC               1-3
+  21.09.2006
+    Petrojet SC              v Al Mokawloon Al Arab SC  0-0
+    Tala'ea El Gaish SC      v Tanta SC                 1-1
+    Al Masry SC              v Haras El Hodoud SC       1-1
+    Ghazl El Mahalla SC      v Suez Cement SC           2-0
+    Al Ahly SC               v Al Ittihad Alexandria Club 4-0
+
+» Matchday 7
+  25.09.2006
+    Suez Cement SC           v ENPPI SC                 1-0
+    Haras El Hodoud SC       v Ghazl El Mahalla SC      1-0
+    Al Ahly SC               v El Tersana SC            1-1
+    Al Ittihad Alexandria Club v Al Masry SC              4-0
+  26.09.2006
+    Tanta SC                 v Olympic Club (Alexandria) 1-0
+    Ismaily SC               v Zamalek SC               0-1
+    Petrol Assiut SC         v Petrojet SC              2-3
+    Al Mokawloon Al Arab SC  v Tala'ea El Gaish SC      0-3
+
+» Matchday 8
+  02.11.2006
+    Al Masry SC              v Al Ahly SC               0-2
+  12.10.2006
+    Olympic Club (Alexandria) v Al Mokawloon Al Arab SC  0-2
+    Tala'ea El Gaish SC      v Petrol Assiut SC         2-0
+    Petrojet SC              v Suez Cement SC           1-2
+    Ghazl El Mahalla SC      v Al Ittihad Alexandria Club 3-1
+  13.10.2006
+    El Tersana SC            v Ismaily SC               1-1
+    Zamalek SC               v Tanta SC                 4-0
+    ENPPI SC                 v Haras El Hodoud SC       2-0
+
+» Matchday 9
+  17.10.2006
+    Al Mokawloon Al Arab SC  v Zamalek SC               0-2
+    Al Ittihad Alexandria Club v ENPPI SC                 0-0
+    Ismaily SC               v Tanta SC                 3-0
+  19.10.2006
+    Haras El Hodoud SC       v Petrojet SC              2-2
+    Suez Cement SC           v Tala'ea El Gaish SC      0-1
+    Petrol Assiut SC         v Olympic Club (Alexandria) 1-2
+    Al Masry SC              v El Tersana SC            1-0
+    Al Ahly SC               v Ghazl El Mahalla SC      2-0
+
+» Matchday 10
+  05.11.2006
+    Tala'ea El Gaish SC      v Haras El Hodoud SC       2-2
+    Olympic Club (Alexandria) v Suez Cement SC           0-0
+    Ismaily SC               v Al Mokawloon Al Arab SC  0-0
+    Zamalek SC               v Petrol Assiut SC         1-1
+  06.11.2006
+    Petrojet SC              v Al Ittihad Alexandria Club 1-1
+    Ghazl El Mahalla SC      v Al Masry SC              3-0
+    El Tersana SC            v Tanta SC                 1-0
+  26.12.2006
+    ENPPI SC                 v Al Ahly SC               1-2
+
+» Matchday 11
+  10.11.2006
+    Petrol Assiut SC         v Ismaily SC               0-3
+    Haras El Hodoud SC       v Olympic Club (Alexandria) 2-1
+    Suez Cement SC           v Zamalek SC               1-2
+    Ghazl El Mahalla SC      v El Tersana SC            2-1
+    Al Mokawloon Al Arab SC  v Tanta SC                 2-1
+    Al Ittihad Alexandria Club v Tala'ea El Gaish SC      1-0
+    Al Masry SC              v ENPPI SC                 1-1
+  19.11.2006
+    Al Ahly SC               v Petrojet SC              4-0
+
+» Matchday 12
+  23.11.2006
+    El Tersana SC            v Al Mokawloon Al Arab SC  1-0
+    Tanta SC                 v Petrol Assiut SC         0-1
+    Ismaily SC               v Suez Cement SC           1-0
+    Olympic Club (Alexandria) v Al Ittihad Alexandria Club 3-1
+    Tala'ea El Gaish SC      v Al Ahly SC               0-4
+    Petrojet SC              v Al Masry SC              2-0
+    ENPPI SC                 v Ghazl El Mahalla SC      1-1
+  26.12.2006
+    Zamalek SC               v Haras El Hodoud SC       3-2
+
+» Matchday 13
+  01.12.2006
+    Ghazl El Mahalla SC      v Petrojet SC              1-1
+    Al Masry SC              v Tala'ea El Gaish SC      0-0
+    Al Ahly SC               v Olympic Club (Alexandria) 5-1
+  02.12.2006
+    Haras El Hodoud SC       v Ismaily SC               2-2
+    Suez Cement SC           v Tanta SC                 2-1
+    Petrol Assiut SC         v Al Mokawloon Al Arab SC  0-1
+  03.12.2006
+    Al Ittihad Alexandria Club v Zamalek SC               1-2
+    ENPPI SC                 v El Tersana SC            0-0
+
+» Matchday 14
+  07.12.2006
+    Petrojet SC              v ENPPI SC                 2-1
+    Ismaily SC               v Al Ittihad Alexandria Club 5-0
+    Tala'ea El Gaish SC      v Ghazl El Mahalla SC      1-0
+  08.12.2006
+    Petrol Assiut SC         v El Tersana SC            1-1
+    Al Mokawloon Al Arab SC  v Suez Cement SC           1-0
+    Tanta SC                 v Haras El Hodoud SC       0-0
+    Olympic Club (Alexandria) v Al Masry SC              0-1
+  30.12.2006
+    Zamalek SC               v Al Ahly SC               1-2
+
+» Matchday 15
+  07.01.2007
+    Al Ahly SC               v Ismaily SC               0-3
+  14.12.2006
+    El Tersana SC            v Petrojet SC              3-3
+    Haras El Hodoud SC       v Al Mokawloon Al Arab SC  0-0
+    Ghazl El Mahalla SC      v Olympic Club (Alexandria) 1-0
+  15.12.2006
+    Suez Cement SC           v Petrol Assiut SC         0-1
+    ENPPI SC                 v Tala'ea El Gaish SC      1-1
+    Al Masry SC              v Zamalek SC               2-0
+    Al Ittihad Alexandria Club v Tanta SC                 1-2
+
+» Matchday 16
+  02.01.2007
+    ENPPI SC                 v Olympic Club (Alexandria) 1-2
+    Al Masry SC              v Ismaily SC               1-1
+    Al Ittihad Alexandria Club v Al Mokawloon Al Arab SC  0-0
+    Petrojet SC              v Tala'ea El Gaish SC      1-0
+    El Tersana SC            v Suez Cement SC           4-0
+  03.01.2007
+    Tanta SC                 v Al Ahly SC               0-1
+    Haras El Hodoud SC       v Petrol Assiut SC         1-0
+    Ghazl El Mahalla SC      v Zamalek SC               0-0
+
+» Matchday 17
+  10.01.2007
+    Tanta SC                 v Al Masry SC              0-0
+    Olympic Club (Alexandria) v Petrojet SC              0-0
+    Petrol Assiut SC         v Al Ittihad Alexandria Club 0-0
+    Tala'ea El Gaish SC      v El Tersana SC            0-0
+    Suez Cement SC           v Haras El Hodoud SC       1-2
+  11.01.2007
+    Al Mokawloon Al Arab SC  v Al Ahly SC               1-5
+    Ismaily SC               v Ghazl El Mahalla SC      3-2
+    Zamalek SC               v ENPPI SC                 2-0
+
+» Matchday 18
+  14.01.2007
+    El Tersana SC            v Haras El Hodoud SC       1-0
+    Tala'ea El Gaish SC      v Olympic Club (Alexandria) 1-0
+    Al Ittihad Alexandria Club v Suez Cement SC           0-0
+  15.01.2007
+    Petrojet SC              v Zamalek SC               1-2
+    Al Masry SC              v Al Mokawloon Al Arab SC  1-0
+    ENPPI SC                 v Ismaily SC               1-0
+    Ghazl El Mahalla SC      v Tanta SC                 2-1
+    Al Ahly SC               v Petrol Assiut SC         1-0
+
+» Matchday 19
+  18.01.2007
+    Olympic Club (Alexandria) v El Tersana SC            1-1
+    Haras El Hodoud SC       v Al Ittihad Alexandria Club 2-1
+  19.01.2007
+    Zamalek SC               v Tala'ea El Gaish SC      3-0
+    Ismaily SC               v Petrojet SC              2-1
+    Tanta SC                 v ENPPI SC                 0-0
+    Al Mokawloon Al Arab SC  v Ghazl El Mahalla SC      0-0
+    Petrol Assiut SC         v Al Masry SC              1-0
+    Suez Cement SC           v Al Ahly SC               0-2
+
+» Matchday 20
+  01.02.2007
+    Petrojet SC              v Tanta SC                 0-0
+    El Tersana SC            v Al Ittihad Alexandria Club 0-1
+  02.02.2007
+    Tala'ea El Gaish SC      v Ismaily SC               2-2
+    Al Ahly SC               v Haras El Hodoud SC       4-0
+    Al Masry SC              v Suez Cement SC           0-0
+    Ghazl El Mahalla SC      v Petrol Assiut SC         0-2
+    ENPPI SC                 v Al Mokawloon Al Arab SC  1-0
+    Olympic Club (Alexandria) v Zamalek SC               0-1
+
+» Matchday 21
+  11.02.2007
+    Tanta SC                 v Tala'ea El Gaish SC      0-0
+    Ismaily SC               v Olympic Club (Alexandria) 6-0
+    Haras El Hodoud SC       v Al Masry SC              1-0
+  12.02.2007
+    Suez Cement SC           v Ghazl El Mahalla SC      1-0
+    Petrol Assiut SC         v ENPPI SC                 0-0
+    Al Ittihad Alexandria Club v Al Ahly SC               0-1
+    Al Mokawloon Al Arab SC  v Petrojet SC              0-0
+  19.02.2007
+    Zamalek SC               v El Tersana SC            0-0
+
+» Matchday 22
+  18.02.2007
+    Al Masry SC              v Al Ittihad Alexandria Club 3-1
+    Olympic Club (Alexandria) v Tanta SC                 0-0
+    Ghazl El Mahalla SC      v Haras El Hodoud SC       1-0
+    ENPPI SC                 v Suez Cement SC           1-0
+  19.02.2007
+    Tala'ea El Gaish SC      v Al Mokawloon Al Arab SC  0-0
+    Petrojet SC              v Petrol Assiut SC         2-2
+  23.02.2007
+    El Tersana SC            v Al Ahly SC               2-3
+  26.04.2007
+    Zamalek SC               v Ismaily SC               2-2
+
+» Matchday 23
+  01.03.2007
+    Al Mokawloon Al Arab SC  v Olympic Club (Alexandria) 0-1
+    Petrol Assiut SC         v Tala'ea El Gaish SC      0-0
+    Suez Cement SC           v Petrojet SC              1-0
+  02.03.2007
+    Al Ittihad Alexandria Club v Ghazl El Mahalla SC      1-0
+  08.04.2007
+    Tanta SC                 v Zamalek SC               0-2
+  14.03.2007
+    Ismaily SC               v El Tersana SC            1-0
+    Al Ahly SC               v Al Masry SC              2-0
+    Haras El Hodoud SC       v ENPPI SC                 1-2
+
+» Matchday 24
+  28.03.2007
+    Tala'ea El Gaish SC      v Suez Cement SC           1-1
+    Petrojet SC              v Haras El Hodoud SC       0-0
+    Tanta SC                 v Ismaily SC               2-1
+    Zamalek SC               v Al Mokawloon Al Arab SC  4-2
+  29.03.2007
+    Olympic Club (Alexandria) v Petrol Assiut SC         2-1
+    El Tersana SC            v Al Masry SC              2-0
+    ENPPI SC                 v Al Ittihad Alexandria Club 1-0
+    Ghazl El Mahalla SC      v Al Ahly SC               0-0
+
+» Matchday 25
+  11.04.2007
+    Al Ittihad Alexandria Club v Petrojet SC              0-0
+    Al Mokawloon Al Arab SC  v Ismaily SC               0-1
+  12.04.2007
+    Suez Cement SC           v Olympic Club (Alexandria) 2-0
+    Haras El Hodoud SC       v Tala'ea El Gaish SC      1-0
+    Petrol Assiut SC         v Zamalek SC               3-4
+  13.04.2007
+    Tanta SC                 v El Tersana SC            0-0
+    Al Masry SC              v Ghazl El Mahalla SC      1-0
+    Al Ahly SC               v ENPPI SC                 2-0
+
+» Matchday 26
+  30.04.2007
+    Olympic Club (Alexandria) v Haras El Hodoud SC       2-4
+    Ismaily SC               v Petrol Assiut SC         4-0
+    Tanta SC                 v Al Mokawloon Al Arab SC  2-1
+    El Tersana SC            v Ghazl El Mahalla SC      3-1
+    Petrojet SC              v Al Ahly SC               2-2
+    Tala'ea El Gaish SC      v Al Ittihad Alexandria Club 1-0
+    Zamalek SC               v Suez Cement SC           3-1
+    ENPPI SC                 v Al Masry SC              0-0
+
+» Matchday 27
+  10.05.2007
+    Suez Cement SC           v Ismaily SC               1-3
+  12.05.2007
+    Haras El Hodoud SC       v Zamalek SC               0-3
+  13.05.2007
+    Al Mokawloon Al Arab SC  v El Tersana SC            1-0
+    Petrol Assiut SC         v Tanta SC                 0-0
+    Al Ittihad Alexandria Club v Olympic Club (Alexandria) 1-1
+    Al Ahly SC               v Tala'ea El Gaish SC      2-0
+    Al Masry SC              v Petrojet SC              4-1
+    Ghazl El Mahalla SC      v ENPPI SC                 1-0
+
+» Matchday 28
+  02.04.2007
+    Ismaily SC               v Haras El Hodoud SC       4-2
+  17.05.2007
+    Petrojet SC              v Ghazl El Mahalla SC      2-2
+    Tala'ea El Gaish SC      v Al Masry SC              1-0
+    Olympic Club (Alexandria) v Al Ahly SC               0-3
+    Zamalek SC               v Al Ittihad Alexandria Club 1-0
+    Tanta SC                 v Suez Cement SC           3-1
+    El Tersana SC            v ENPPI SC                 0-0
+    Al Mokawloon Al Arab SC  v Petrol Assiut SC         1-1
+
+» Matchday 29
+  21.05.2007
+    El Tersana SC            v Petrol Assiut SC         0-0
+    Suez Cement SC           v Al Mokawloon Al Arab SC  3-4
+    Haras El Hodoud SC       v Tanta SC                 2-1
+    Al Ittihad Alexandria Club v Ismaily SC               1-2
+    Al Masry SC              v Olympic Club (Alexandria) 3-0
+    Ghazl El Mahalla SC      v Tala'ea El Gaish SC      1-2
+    ENPPI SC                 v Petrojet SC              0-1
+    Al Ahly SC               v Zamalek SC               0-2
+
+» Matchday 30
+  25.05.2007
+    Petrojet SC              v El Tersana SC            1-0
+    Tala'ea El Gaish SC      v ENPPI SC                 2-0
+    Olympic Club (Alexandria) v Ghazl El Mahalla SC      1-3
+    Zamalek SC               v Al Masry SC              3-0
+    Tanta SC                 v Al Ittihad Alexandria Club 2-2
+    Ismaily SC               v Al Ahly SC               1-0
+    Al Mokawloon Al Arab SC  v Haras El Hodoud SC       0-2
+    Petrol Assiut SC         v Suez Cement SC           0-1
+

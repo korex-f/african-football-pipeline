@@ -1,0 +1,461 @@
+= 2024/2025
+# Teams      18
+# Matches    306
+# Left out   Aduana FC v Medeama SC  27.10.2024 (abandoned)
+
+» Matchday 1
+  07.09.2024
+    Dreams FC                v FC Samartex 1996         0-0
+    Vision FC                v Berekum Chelsea FC       0-0
+  08.09.2024
+    Accra Hearts of Oak SC   v Basake Holy Stars FC     0-1
+    Aduana FC                v Heart of Lions FC        1-1
+    Karela United FC         v Asante Kotoko SC         0-1
+    Bibiani Gold Stars FC    v Legon Cities FC          2-1
+    Nsoatreman FC            v Wenchi Young Apostles FC 2-0
+    Nations FC               v Bechem United FC         0-0
+    Medeama SC               v Accra Lions FC           1-0
+
+» Matchday 2
+  02.10.2024
+    FC Samartex 1996         v Bibiani Gold Stars FC    1-1
+    Asante Kotoko SC         v Nsoatreman FC            1-0
+  14.09.2024
+    Legon Cities FC          v Medeama SC               0-1
+  15.09.2024
+    Basake Holy Stars FC     v Dreams FC                0-0
+    Wenchi Young Apostles FC v Nations FC               0-0
+    Berekum Chelsea FC       v Karela United FC         1-0
+    Bechem United FC         v Aduana FC                0-0
+    Heart of Lions FC        v Accra Hearts of Oak SC   2-0
+  16.09.2024
+    Accra Lions FC           v Vision FC                0-2
+
+» Matchday 3
+  09.10.2024
+    Nsoatreman FC            v Berekum Chelsea FC       0-0
+    Medeama SC               v FC Samartex 1996         0-0
+  21.09.2024
+    Vision FC                v Legon Cities FC          1-1
+  22.09.2024
+    Bibiani Gold Stars FC    v Basake Holy Stars FC     1-0
+    Asante Kotoko SC         v Wenchi Young Apostles FC 1-1
+    Karela United FC         v Accra Lions FC           1-1
+    Aduana FC                v Nations FC               1-2
+    Accra Hearts of Oak SC   v Bechem United FC         2-0
+  23.09.2024
+    Dreams FC                v Heart of Lions FC        2-2
+
+» Matchday 4
+  28.09.2024
+    Accra Lions FC           v Nsoatreman FC            3-1
+  29.09.2024
+    Nations FC               v Accra Hearts of Oak SC   0-0
+    Legon Cities FC          v Karela United FC         0-2
+    Wenchi Young Apostles FC v Aduana FC                3-2
+    Heart of Lions FC        v Bibiani Gold Stars FC    0-0
+    Basake Holy Stars FC     v Medeama SC               1-2
+    FC Samartex 1996         v Vision FC                2-1
+    Berekum Chelsea FC       v Asante Kotoko SC         1-1
+    Bechem United FC         v Dreams FC                1-0
+
+» Matchday 5
+  04.10.2024
+    Accra Hearts of Oak SC   v Aduana FC                0-0
+  05.10.2024
+    Medeama SC               v Heart of Lions FC        0-0
+  06.10.2024
+    Berekum Chelsea FC       v Wenchi Young Apostles FC 1-0
+    Asante Kotoko SC         v Accra Lions FC           1-0
+    Dreams FC                v Nations FC               0-1
+    Karela United FC         v FC Samartex 1996         1-1
+    Vision FC                v Basake Holy Stars FC     1-0
+    Bibiani Gold Stars FC    v Bechem United FC         1-0
+    Nsoatreman FC            v Legon Cities FC          3-1
+
+» Matchday 6
+  12.10.2024
+    Accra Lions FC           v Berekum Chelsea FC       1-1
+    Heart of Lions FC        v Vision FC                0-0
+  13.10.2024
+    Bechem United FC         v Medeama SC               2-0
+    Nations FC               v Bibiani Gold Stars FC    1-1
+    Aduana FC                v Dreams FC                2-0
+    Wenchi Young Apostles FC v Accra Hearts of Oak SC   1-2
+    Basake Holy Stars FC     v Karela United FC         1-0
+  14.10.2024
+    FC Samartex 1996         v Nsoatreman FC            2-0
+  30.10.2024
+    Legon Cities FC          v Asante Kotoko SC         2-1
+
+» Matchday 7
+  19.10.2024
+    Accra Lions FC           v Wenchi Young Apostles FC 0-0
+  20.10.2024
+    Asante Kotoko SC         v FC Samartex 1996         1-0
+    Karela United FC         v Heart of Lions FC        1-0
+    Nsoatreman FC            v Basake Holy Stars FC     2-0
+    Vision FC                v Bechem United FC         1-1
+    Berekum Chelsea FC       v Legon Cities FC          3-1
+    Dreams FC                v Accra Hearts of Oak SC   0-0
+    Bibiani Gold Stars FC    v Aduana FC                2-0
+    Medeama SC               v Nations FC               1-0
+
+» Matchday 8
+  25.10.2024
+    Legon Cities FC          v Accra Lions FC           0-0
+  27.10.2024
+    FC Samartex 1996         v Berekum Chelsea FC       1-0
+    Accra Hearts of Oak SC   v Bibiani Gold Stars FC    0-1
+    Heart of Lions FC        v Nsoatreman FC            1-0
+    Wenchi Young Apostles FC v Dreams FC                1-0
+    Bechem United FC         v Karela United FC         0-0
+    Basake Holy Stars FC     v Asante Kotoko SC         1-1
+    Nations FC               v Vision FC                3-0
+  28.10.2024
+    Aduana FC                v Medeama SC               2-2
+
+» Matchday 9
+  01.11.2024
+    Medeama SC               v Accra Hearts of Oak SC   0-2
+    Accra Lions FC           v FC Samartex 1996         1-1
+  03.11.2024
+    Berekum Chelsea FC       v Basake Holy Stars FC     2-2
+    Asante Kotoko SC         v Heart of Lions FC        0-1
+    Karela United FC         v Nations FC               0-1
+    Vision FC                v Aduana FC                0-0
+    Bibiani Gold Stars FC    v Dreams FC                0-0
+    Nsoatreman FC            v Bechem United FC         2-2
+  04.11.2024
+    Legon Cities FC          v Wenchi Young Apostles FC 2-0
+
+» Matchday 10
+  08.11.2024
+    Accra Hearts of Oak SC   v Vision FC                1-0
+  09.11.2024
+    Dreams FC                v Medeama SC               1-0
+  10.11.2024
+    Bechem United FC         v Asante Kotoko SC         1-0
+    FC Samartex 1996         v Legon Cities FC          1-0
+    Heart of Lions FC        v Berekum Chelsea FC       1-0
+    Aduana FC                v Karela United FC         1-0
+    Wenchi Young Apostles FC v Bibiani Gold Stars FC    0-0
+    Basake Holy Stars FC     v Accra Lions FC           2-1
+    Nations FC               v Nsoatreman FC            3-0
+
+» Matchday 11
+  16.11.2024
+    Nsoatreman FC            v Aduana FC                1-1
+    Accra Lions FC           v Heart of Lions FC        0-0
+  17.11.2024
+    Medeama SC               v Bibiani Gold Stars FC    2-0
+    Legon Cities FC          v Basake Holy Stars FC     2-1
+    Asante Kotoko SC         v Nations FC               0-2
+    FC Samartex 1996         v Wenchi Young Apostles FC 0-1
+    Vision FC                v Dreams FC                0-1
+    Berekum Chelsea FC       v Bechem United FC         1-2
+    Karela United FC         v Accra Hearts of Oak SC   0-1
+
+» Matchday 12
+  23.11.2024
+    Accra Hearts of Oak SC   v Nsoatreman FC            1-1
+  24.11.2024
+    Bibiani Gold Stars FC    v Vision FC                2-0
+    Basake Holy Stars FC     v FC Samartex 1996         1-0
+    Bechem United FC         v Accra Lions FC           1-0
+    Heart of Lions FC        v Legon Cities FC          3-0
+    Nations FC               v Berekum Chelsea FC       0-1
+    Dreams FC                v Karela United FC         0-1
+    Wenchi Young Apostles FC v Medeama SC               0-2
+    Aduana FC                v Asante Kotoko SC         0-2
+
+» Matchday 13
+  14.12.2024
+    Berekum Chelsea FC       v Aduana FC                0-0
+    Accra Lions FC           v Nations FC               1-0
+    Basake Holy Stars FC     v Wenchi Young Apostles FC 3-0
+    Vision FC                v Medeama SC               3-2
+    FC Samartex 1996         v Heart of Lions FC        0-1
+    Karela United FC         v Bibiani Gold Stars FC    1-1
+    Nsoatreman FC            v Dreams FC                1-1
+    Legon Cities FC          v Bechem United FC         0-2
+  15.12.2024
+    Asante Kotoko SC         v Accra Hearts of Oak SC   1-0
+
+» Matchday 14
+  01.01.2025
+    Medeama SC               v Karela United FC         1-0
+  20.12.2024
+    Accra Hearts of Oak SC   v Berekum Chelsea FC       3-1
+  21.12.2024
+    Bechem United FC         v FC Samartex 1996         1-0
+    Heart of Lions FC        v Basake Holy Stars FC     3-1
+    Dreams FC                v Asante Kotoko SC         1-2
+    Bibiani Gold Stars FC    v Nsoatreman FC            2-1
+    Wenchi Young Apostles FC v Vision FC                1-1
+    Nations FC               v Legon Cities FC          3-0
+  23.12.2024
+    Aduana FC                v Accra Lions FC           0-0
+
+» Matchday 15
+  08.01.2025
+    Nsoatreman FC            v Medeama SC               1-1
+  26.12.2024
+    Heart of Lions FC        v Wenchi Young Apostles FC 1-0
+    Legon Cities FC          v Aduana FC                0-1
+    Basake Holy Stars FC     v Bechem United FC         3-0 (awarded)
+  27.12.2024
+    Asante Kotoko SC         v Bibiani Gold Stars FC    2-0
+  29.12.2024
+    FC Samartex 1996         v Nations FC               1-1
+    Accra Lions FC           v Accra Hearts of Oak SC   2-3
+    Karela United FC         v Vision FC                1-1
+    Berekum Chelsea FC       v Dreams FC                0-0
+
+» Matchday 16
+  03.01.2025
+    Accra Hearts of Oak SC   v Legon Cities FC          1-0
+  04.01.2025
+    Bibiani Gold Stars FC    v Berekum Chelsea FC       2-0
+  05.01.2025
+    Bechem United FC         v Heart of Lions FC        3-0
+    Vision FC                v Nsoatreman FC            1-0
+    Nations FC               v Basake Holy Stars FC     3-1
+    Medeama SC               v Asante Kotoko SC         1-1
+    Wenchi Young Apostles FC v Karela United FC         2-0
+    Aduana FC                v FC Samartex 1996         0-1
+    Dreams FC                v Accra Lions FC           1-0
+
+» Matchday 17
+  19.01.2025
+    Accra Lions FC           v Bibiani Gold Stars FC    0-3
+    Berekum Chelsea FC       v Medeama SC               2-1
+    Legon Cities FC          v Dreams FC                3-0
+    Nsoatreman FC            v Karela United FC         1-0
+    Wenchi Young Apostles FC v Bechem United FC         0-0
+    FC Samartex 1996         v Accra Hearts of Oak SC   0-0
+    Basake Holy Stars FC     v Aduana FC                1-1
+    Asante Kotoko SC         v Vision FC                4-1
+    Heart of Lions FC        v Nations FC               0-1
+
+» Matchday 18
+  25.01.2025
+    Accra Lions FC           v Medeama SC               1-0
+  26.01.2025
+    Bechem United FC         v Nations FC               2-0
+    Berekum Chelsea FC       v Vision FC                1-0
+    Heart of Lions FC        v Aduana FC                2-1
+    Legon Cities FC          v Bibiani Gold Stars FC    1-0
+    Wenchi Young Apostles FC v Nsoatreman FC            1-0
+    Basake Holy Stars FC     v Accra Hearts of Oak SC   0-0
+    Asante Kotoko SC         v Karela United FC         1-0
+    FC Samartex 1996         v Dreams FC                1-1
+
+» Matchday 19
+  02.02.2025
+    Nations FC               v Wenchi Young Apostles FC 1-2
+    Bibiani Gold Stars FC    v FC Samartex 1996         0-0
+    Aduana FC                v Bechem United FC         1-0
+    Medeama SC               v Legon Cities FC          1-0
+    Karela United FC         v Berekum Chelsea FC       2-1
+    Vision FC                v Accra Lions FC           2-1
+    Dreams FC                v Basake Holy Stars FC     2-1
+    Nsoatreman FC            v Asante Kotoko SC         1-0
+  31.01.2025
+    Accra Hearts of Oak SC   v Heart of Lions FC        1-0
+
+» Matchday 20
+  19.03.2025
+    FC Samartex 1996         v Medeama SC               2-1
+    Bechem United FC         v Accra Hearts of Oak SC   1-0
+    Wenchi Young Apostles FC v Asante Kotoko SC         0-0
+    Berekum Chelsea FC       v Nsoatreman FC            3-0 (awarded)
+    Basake Holy Stars FC     v Bibiani Gold Stars FC    0-1
+    Heart of Lions FC        v Dreams FC                1-2
+    Nations FC               v Aduana FC                0-1
+    Legon Cities FC          v Vision FC                1-1
+  20.03.2025
+    Accra Lions FC           v Karela United FC         0-0
+
+» Matchday 21
+  01.04.2025
+    Bibiani Gold Stars FC    v Heart of Lions FC        2-1
+    Medeama SC               v Basake Holy Stars FC     2-1
+  02.04.2025
+    Nsoatreman FC            v Accra Lions FC           0-3 (awarded)
+    Karela United FC         v Legon Cities FC          2-0
+    Aduana FC                v Wenchi Young Apostles FC 2-2
+    Vision FC                v FC Samartex 1996         3-2
+    Asante Kotoko SC         v Berekum Chelsea FC       1-0
+    Dreams FC                v Bechem United FC         1-0
+  03.04.2025
+    Accra Hearts of Oak SC   v Nations FC               0-1
+
+» Matchday 22
+  16.04.2025
+    Aduana FC                v Accra Hearts of Oak SC   2-0
+    Heart of Lions FC        v Medeama SC               1-0
+    Wenchi Young Apostles FC v Berekum Chelsea FC       2-1
+    Accra Lions FC           v Asante Kotoko SC         3-0
+    Nations FC               v Dreams FC                1-0
+    FC Samartex 1996         v Karela United FC         2-0
+    Basake Holy Stars FC     v Vision FC                1-0
+    Bechem United FC         v Bibiani Gold Stars FC    0-2
+    Legon Cities FC          v Nsoatreman FC            3-0 (awarded)
+
+» Matchday 23
+  08.03.2025
+    Accra Hearts of Oak SC   v Wenchi Young Apostles FC 2-0
+  09.03.2025
+    Berekum Chelsea FC       v Accra Lions FC           3-1
+    Vision FC                v Heart of Lions FC        1-1
+    Medeama SC               v Bechem United FC         3-1
+    Bibiani Gold Stars FC    v Nations FC               1-0
+    Dreams FC                v Aduana FC                0-0
+    Karela United FC         v Basake Holy Stars FC     1-1
+    Asante Kotoko SC         v Legon Cities FC          2-0
+  10.03.2025
+    Nsoatreman FC            v FC Samartex 1996         0-1
+
+» Matchday 24
+  15.03.2025
+    FC Samartex 1996         v Asante Kotoko SC         1-1
+    Wenchi Young Apostles FC v Accra Lions FC           1-0
+    Accra Hearts of Oak SC   v Dreams FC                0-1
+  16.03.2025
+    Bechem United FC         v Vision FC                2-0
+    Heart of Lions FC        v Karela United FC         1-0
+    Legon Cities FC          v Berekum Chelsea FC       2-1
+    Aduana FC                v Bibiani Gold Stars FC    2-0
+    Nations FC               v Medeama SC               2-1
+    Basake Holy Stars FC     v Nsoatreman FC            3-0 (awarded)
+
+» Matchday 25
+  23.03.2025
+    Accra Lions FC           v Legon Cities FC          2-1
+    Asante Kotoko SC         v Basake Holy Stars FC     1-0
+    Berekum Chelsea FC       v FC Samartex 1996         0-0
+    Bibiani Gold Stars FC    v Accra Hearts of Oak SC   1-1
+    Dreams FC                v Wenchi Young Apostles FC 1-0
+    Karela United FC         v Bechem United FC         2-1
+    Medeama SC               v Aduana FC                2-0
+    Vision FC                v Nations FC               0-0
+  24.03.2025
+    Nsoatreman FC            v Heart of Lions FC        0-3 (awarded)
+
+» Matchday 26
+  06.04.2025
+    Accra Hearts of Oak SC   v Medeama SC               1-0
+    FC Samartex 1996         v Accra Lions FC           2-0
+    Heart of Lions FC        v Asante Kotoko SC         1-1
+    Wenchi Young Apostles FC v Legon Cities FC          0-0
+    Aduana FC                v Vision FC                1-0
+    Bechem United FC         v Nsoatreman FC            3-0 (awarded)
+    Basake Holy Stars FC     v Berekum Chelsea FC       2-1
+    Dreams FC                v Bibiani Gold Stars FC    2-0
+  07.04.2025
+    Nations FC               v Karela United FC         1-0
+
+» Matchday 27
+  11.04.2025
+    Medeama SC               v Dreams FC                4-0
+  12.04.2025
+    Accra Lions FC           v Basake Holy Stars FC     2-1
+  13.04.2025
+    Vision FC                v Accra Hearts of Oak SC   1-1
+    Karela United FC         v Aduana FC                2-0
+    Asante Kotoko SC         v Bechem United FC         1-1
+    Nsoatreman FC            v Nations FC               0-3 (awarded)
+    Legon Cities FC          v FC Samartex 1996         0-2
+    Bibiani Gold Stars FC    v Wenchi Young Apostles FC 1-0
+    Berekum Chelsea FC       v Heart of Lions FC        1-0
+
+» Matchday 28
+  20.04.2025
+    Aduana FC                v Nsoatreman FC            3-0 (awarded)
+    Dreams FC                v Vision FC                1-1
+    Nations FC               v Asante Kotoko SC         2-0
+    Basake Holy Stars FC     v Legon Cities FC          1-0
+    Accra Hearts of Oak SC   v Karela United FC         0-0
+    Bibiani Gold Stars FC    v Medeama SC               1-0
+    Heart of Lions FC        v Accra Lions FC           3-1
+    Wenchi Young Apostles FC v FC Samartex 1996         1-1
+    Bechem United FC         v Berekum Chelsea FC       1-2
+
+» Matchday 29
+  26.04.2025
+    Accra Lions FC           v Bechem United FC         2-0
+    Medeama SC               v Wenchi Young Apostles FC 3-0
+  27.04.2025
+    Karela United FC         v Dreams FC                1-2
+    FC Samartex 1996         v Basake Holy Stars FC     3-0
+    Asante Kotoko SC         v Aduana FC                1-0
+    Vision FC                v Bibiani Gold Stars FC    2-0
+    Nsoatreman FC            v Accra Hearts of Oak SC   0-3 (awarded)
+    Legon Cities FC          v Heart of Lions FC        0-1
+    Berekum Chelsea FC       v Nations FC               1-0
+
+» Matchday 30
+  02.05.2025
+    Medeama SC               v Vision FC                3-1
+  04.05.2025
+    Dreams FC                v Nsoatreman FC            3-0 (awarded)
+    Accra Hearts of Oak SC   v Asante Kotoko SC         0-0
+    Bechem United FC         v Legon Cities FC          1-0
+    Heart of Lions FC        v FC Samartex 1996         2-1
+    Aduana FC                v Berekum Chelsea FC       3-2
+    Bibiani Gold Stars FC    v Karela United FC         0-1
+    Wenchi Young Apostles FC v Basake Holy Stars FC     2-0
+    Nations FC               v Accra Lions FC           1-0
+
+» Matchday 31
+  17.05.2025
+    Accra Lions FC           v Aduana FC                5-3
+  18.05.2025
+    Vision FC                v Wenchi Young Apostles FC 2-0
+    Asante Kotoko SC         v Dreams FC                4-1
+    Berekum Chelsea FC       v Accra Hearts of Oak SC   0-1
+    Basake Holy Stars FC     v Heart of Lions FC        0-0
+    Karela United FC         v Medeama SC               3-1
+    Nsoatreman FC            v Bibiani Gold Stars FC    0-3 (awarded)
+    FC Samartex 1996         v Bechem United FC         2-1
+  19.05.2025
+    Legon Cities FC          v Nations FC               1-4
+
+» Matchday 32
+  23.05.2025
+    Accra Hearts of Oak SC   v Accra Lions FC           3-1
+  25.05.2025
+    Wenchi Young Apostles FC v Heart of Lions FC        3-1
+    Aduana FC                v Legon Cities FC          4-0
+    Bechem United FC         v Basake Holy Stars FC     0-0
+    Bibiani Gold Stars FC    v Asante Kotoko SC         0-0
+    Nations FC               v FC Samartex 1996         3-0
+    Vision FC                v Karela United FC         1-0
+    Dreams FC                v Berekum Chelsea FC       1-0
+    Medeama SC               v Nsoatreman FC            3-0 (awarded)
+
+» Matchday 33
+  01.06.2025
+    Accra Lions FC           v Dreams FC                0-2
+    Asante Kotoko SC         v Medeama SC               3-2
+    Berekum Chelsea FC       v Bibiani Gold Stars FC    2-3
+    Heart of Lions FC        v Bechem United FC         2-1
+    Basake Holy Stars FC     v Nations FC               3-0 (awarded)
+    Karela United FC         v Wenchi Young Apostles FC 3-0
+    Legon Cities FC          v Accra Hearts of Oak SC   0-2
+    Nsoatreman FC            v Vision FC                0-3 (awarded)
+    FC Samartex 1996         v Aduana FC                2-1
+
+» Matchday 34
+  08.06.2025
+    Accra Hearts of Oak SC   v FC Samartex 1996         1-0
+    Aduana FC                v Basake Holy Stars FC     3-1
+    Bechem United FC         v Wenchi Young Apostles FC 1-0
+    Bibiani Gold Stars FC    v Accra Lions FC           4-0
+    Dreams FC                v Legon Cities FC          4-1
+    Karela United FC         v Nsoatreman FC            3-0 (awarded)
+    Medeama SC               v Berekum Chelsea FC       1-2
+    Nations FC               v Heart of Lions FC        0-2
+    Vision FC                v Asante Kotoko SC         3-1
+

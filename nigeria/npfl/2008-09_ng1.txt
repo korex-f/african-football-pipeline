@@ -1,0 +1,557 @@
+= 2008/2009
+# Teams      20
+# Matches    380
+# Left out   Kano Pillars FC v Ocean Boys FC  28.03.2009 (cancelled)
+
+» Matchday 1
+  13.09.2008
+    Gateway United FC        v Warri Wolves FC          1-1
+  14.09.2008
+    Lobi Stars FC            v Akwa United FC           2-1
+    Rangers International FC v JUTH FC                  1-0
+    Gombe United FC          v Sharks FC                1-0
+    Heartland FC             v FC Abuja                 1-1
+    Sunshine Stars FC        v Wikki Tourists FC        0-0
+    Bayelsa United FC        v Niger Tornadoes FC       4-0
+    Kaduna United FC         v Kano Pillars FC          2-1
+    Zamfara United FC        v Nasarawa United FC       2-0
+  28.09.2008
+    Enyimba FC               v Ocean Boys FC            1-0
+
+» Matchday 2
+  08.10.2008
+    JUTH FC                  v Enyimba FC               0-1
+  20.09.2008
+    Wikki Tourists FC        v Bayelsa United FC        1-0
+    Niger Tornadoes FC       v Kaduna United FC         1-2
+    Kano Pillars FC          v Gateway United FC        2-1
+    Sharks FC                v Heartland FC             1-0
+  21.09.2008
+    Warri Wolves FC          v Zamfara United FC        2-0
+    Akwa United FC           v Rangers International FC 0-1
+    Ocean Boys FC            v Gombe United FC          1-1
+    FC Abuja                 v Sunshine Stars FC        1-3
+    Nasarawa United FC       v Lobi Stars FC            2-0
+
+» Matchday 3
+  24.09.2008
+    Gateway United FC        v Niger Tornadoes FC       3-2
+    Warri Wolves FC          v Nasarawa United FC       3-0
+    Rangers International FC v Lobi Stars FC            1-0
+    Heartland FC             v Ocean Boys FC            2-0
+    Sunshine Stars FC        v Sharks FC                2-1
+    Bayelsa United FC        v FC Abuja                 1-0
+    Kaduna United FC         v Wikki Tourists FC        2-1
+    Zamfara United FC        v Kano Pillars FC          3-1
+  25.09.2008
+    Gombe United FC          v JUTH FC                  1-0
+  26.09.2008
+    Enyimba FC               v Akwa United FC           2-0
+
+» Matchday 4
+  04.10.2008
+    JUTH FC                  v Heartland FC             2-1
+    Wikki Tourists FC        v Gateway United FC        2-1
+    Niger Tornadoes FC       v Zamfara United FC        0-0
+    Kano Pillars FC          v Warri Wolves FC          2-0
+    Sharks FC                v Bayelsa United FC        1-1
+  05.10.2008
+    Akwa United FC           v Gombe United FC          3-0
+    FC Abuja                 v Kaduna United FC         0-2
+    Nasarawa United FC       v Rangers International FC 2-0
+    Ocean Boys FC            v Sunshine Stars FC        2-1
+  30.10.2008
+    Lobi Stars FC            v Enyimba FC               1-0
+
+» Matchday 5
+  12.10.2008
+    Kano Pillars FC          v Nasarawa United FC       1-0
+    Warri Wolves FC          v Niger Tornadoes FC       2-0
+    Gateway United FC        v FC Abuja                 1-0
+    Gombe United FC          v Lobi Stars FC            1-0
+    Heartland FC             v Akwa United FC           1-0
+    Sunshine Stars FC        v JUTH FC                  1-0
+    Kaduna United FC         v Sharks FC                0-1
+    Bayelsa United FC        v Ocean Boys FC            1-1
+  12.11.2008
+    Enyimba FC               v Rangers International FC 1-0
+  13.10.2008
+    Zamfara United FC        v Wikki Tourists FC        2-1
+
+» Matchday 6
+  03.12.2008
+    Nasarawa United FC       v Enyimba FC               1-0
+  18.10.2008
+    JUTH FC                  v Bayelsa United FC        1-2
+    Wikki Tourists FC        v Warri Wolves FC          1-0
+    Niger Tornadoes FC       v Kano Pillars FC          1-0
+    Sharks FC                v Gateway United FC        2-0
+  19.10.2008
+    Rangers International FC v Gombe United FC          2-1
+    Lobi Stars FC            v Heartland FC             2-2
+    Akwa United FC           v Sunshine Stars FC        2-1
+    Ocean Boys FC            v Kaduna United FC         1-1
+    FC Abuja                 v Zamfara United FC        1-1
+
+» Matchday 7
+  25.10.2008
+    Gateway United FC        v Ocean Boys FC            0-1
+    Kano Pillars FC          v Wikki Tourists FC        1-0
+    Niger Tornadoes FC       v Nasarawa United FC       1-0
+  26.10.2008
+    Warri Wolves FC          v FC Abuja                 2-0
+    Gombe United FC          v Enyimba FC               2-1
+    Heartland FC             v Rangers International FC 1-0
+    Sunshine Stars FC        v Lobi Stars FC            1-0
+    Bayelsa United FC        v Akwa United FC           3-0
+    Kaduna United FC         v JUTH FC                  0-0
+    Zamfara United FC        v Sharks FC                1-0
+
+» Matchday 8
+  01.11.2008
+    JUTH FC                  v Gateway United FC        0-0
+    Wikki Tourists FC        v Niger Tornadoes FC       1-0
+    Sharks FC                v Warri Wolves FC          3-1
+  02.11.2008
+    Enyimba FC               v Heartland FC             1-1
+    Rangers International FC v Sunshine Stars FC        1-0
+    Lobi Stars FC            v Bayelsa United FC        1-0
+    Akwa United FC           v Kaduna United FC         2-0
+    Ocean Boys FC            v Zamfara United FC        1-0
+    FC Abuja                 v Kano Pillars FC          0-0
+    Nasarawa United FC       v Gombe United FC          1-0
+
+» Matchday 9
+  06.12.2008
+    Sunshine Stars FC        v Enyimba FC               1-0
+  08.11.2008
+    Kano Pillars FC          v Sharks FC                1-1
+    Niger Tornadoes FC       v FC Abuja                 1-1
+    Wikki Tourists FC        v Nasarawa United FC       1-0
+    Gateway United FC        v Akwa United FC           1-1
+  09.11.2008
+    Warri Wolves FC          v Ocean Boys FC            2-0
+    Heartland FC             v Gombe United FC          2-1
+    Bayelsa United FC        v Rangers International FC 1-1
+    Kaduna United FC         v Lobi Stars FC            1-0
+    Zamfara United FC        v JUTH FC                  1-0
+
+» Matchday 10
+  15.11.2008
+    JUTH FC                  v Warri Wolves FC          0-0
+    Sharks FC                v Niger Tornadoes FC       1-0
+  16.11.2008
+    Gombe United FC          v Sunshine Stars FC        0-0
+    Enyimba FC               v Bayelsa United FC        0-2
+    Rangers International FC v Kaduna United FC         1-1
+    Lobi Stars FC            v Gateway United FC        1-0
+    Akwa United FC           v Zamfara United FC        1-0
+    Ocean Boys FC            v Kano Pillars FC          1-1
+    FC Abuja                 v Wikki Tourists FC        2-1
+    Nasarawa United FC       v Heartland FC             0-3
+
+» Matchday 11
+  22.11.2008
+    Gateway United FC        v Rangers International FC 1-0
+    Kano Pillars FC          v JUTH FC                  1-0
+    Niger Tornadoes FC       v Ocean Boys FC            1-0
+    Wikki Tourists FC        v Sharks FC                1-0
+  23.11.2008
+    Warri Wolves FC          v Akwa United FC           1-0
+    Sunshine Stars FC        v Heartland FC             0-1
+    Bayelsa United FC        v Gombe United FC          3-1
+    Kaduna United FC         v Enyimba FC               0-0
+    Zamfara United FC        v Lobi Stars FC            0-0
+    FC Abuja                 v Nasarawa United FC       0-0
+
+» Matchday 12
+  26.11.2008
+    JUTH FC                  v Niger Tornadoes FC       1-0
+    Sharks FC                v FC Abuja                 3-1
+    Heartland FC             v Bayelsa United FC        2-0
+    Gombe United FC          v Kaduna United FC         1-0
+    Enyimba FC               v Gateway United FC        1-0
+    Rangers International FC v Zamfara United FC        1-0
+    Lobi Stars FC            v Warri Wolves FC          1-1
+    Akwa United FC           v Kano Pillars FC          0-0
+    Ocean Boys FC            v Wikki Tourists FC        1-0
+    Nasarawa United FC       v Sunshine Stars FC        1-1
+
+» Matchday 13
+  07.01.2009
+    Wikki Tourists FC        v JUTH FC                  1-0
+  29.11.2008
+    Gateway United FC        v Gombe United FC          1-0
+    Kano Pillars FC          v Lobi Stars FC            1-1
+    Niger Tornadoes FC       v Akwa United FC           1-0
+    Sharks FC                v Nasarawa United FC       2-1
+  30.11.2008
+    Warri Wolves FC          v Rangers International FC 2-0
+    Bayelsa United FC        v Sunshine Stars FC        1-0
+    Kaduna United FC         v Heartland FC             2-1
+    Zamfara United FC        v Enyimba FC               1-1
+    FC Abuja                 v Ocean Boys FC            2-0
+
+» Matchday 14
+  07.01.2009
+    Enyimba FC               v Warri Wolves FC          2-1
+  14.01.2009
+    JUTH FC                  v FC Abuja                 2-0
+  14.12.2008
+    Sunshine Stars FC        v Kaduna United FC         3-2
+    Heartland FC             v Gateway United FC        1-0
+    Gombe United FC          v Zamfara United FC        0-0
+    Rangers International FC v Kano Pillars FC          1-0
+    Lobi Stars FC            v Niger Tornadoes FC       1-1
+    Akwa United FC           v Wikki Tourists FC        3-1
+    Ocean Boys FC            v Sharks FC                2-1
+    Nasarawa United FC       v Bayelsa United FC        0-3 (awarded)
+
+» Matchday 15
+  17.12.2008
+    Gateway United FC        v Sunshine Stars FC        0-0
+    Warri Wolves FC          v Gombe United FC          3-0
+    Kano Pillars FC          v Enyimba FC               2-0
+    Niger Tornadoes FC       v Rangers International FC 0-0
+    Wikki Tourists FC        v Lobi Stars FC            0-0
+    Sharks FC                v JUTH FC                  1-0
+    Kaduna United FC         v Bayelsa United FC        1-3
+    Zamfara United FC        v Heartland FC             0-0
+    FC Abuja                 v Akwa United FC           1-0
+    Ocean Boys FC            v Nasarawa United FC       1-0
+
+» Matchday 16
+  21.01.2009
+    JUTH FC                  v Ocean Boys FC            2-0
+  21.12.2008
+    Bayelsa United FC        v Gateway United FC        1-0
+    Sunshine Stars FC        v Zamfara United FC        1-1
+    Heartland FC             v Warri Wolves FC          2-0
+    Gombe United FC          v Kano Pillars FC          0-1
+    Enyimba FC               v Niger Tornadoes FC       2-1
+    Rangers International FC v Wikki Tourists FC        1-0
+    Lobi Stars FC            v FC Abuja                 0-1
+    Akwa United FC           v Sharks FC                2-2
+    Nasarawa United FC       v Kaduna United FC         2-0
+
+» Matchday 17
+  03.01.2009
+    Gateway United FC        v Kaduna United FC         2-1
+    Kano Pillars FC          v Heartland FC             2-1
+    Niger Tornadoes FC       v Gombe United FC          2-0
+    Wikki Tourists FC        v Enyimba FC               0-0
+    Sharks FC                v Lobi Stars FC            2-1
+    JUTH FC                  v Nasarawa United FC       2-1
+  04.01.2009
+    Warri Wolves FC          v Sunshine Stars FC        1-0
+    Zamfara United FC        v Bayelsa United FC        1-0
+    FC Abuja                 v Rangers International FC 2-0
+    Ocean Boys FC            v Akwa United FC           1-0
+
+» Matchday 18
+  11.01.2009
+    Kaduna United FC         v Zamfara United FC        3-1
+    Bayelsa United FC        v Warri Wolves FC          1-0
+    Sunshine Stars FC        v Kano Pillars FC          0-0
+    Heartland FC             v Niger Tornadoes FC       1-1
+    Gombe United FC          v Wikki Tourists FC        2-0
+    Enyimba FC               v FC Abuja                 2-1
+    Rangers International FC v Sharks FC                2-0
+    Lobi Stars FC            v Ocean Boys FC            2-1
+    Akwa United FC           v JUTH FC                  1-1
+    Nasarawa United FC       v Gateway United FC        0-0
+
+» Matchday 19
+  17.01.2009
+    Kano Pillars FC          v Bayelsa United FC        1-1
+    Niger Tornadoes FC       v Sunshine Stars FC        2-1
+    Wikki Tourists FC        v Heartland FC             1-0
+    Sharks FC                v Enyimba FC               0-0
+    JUTH FC                  v Lobi Stars FC            0-0
+  18.01.2009
+    Warri Wolves FC          v Kaduna United FC         1-1
+    Zamfara United FC        v Gateway United FC        1-2
+    FC Abuja                 v Gombe United FC          1-0
+    Ocean Boys FC            v Rangers International FC 1-0
+    Akwa United FC           v Nasarawa United FC       3-1
+
+» Matchday 20
+  06.05.2009
+    Gateway United FC        v Zamfara United FC        2-1
+  18.03.2009
+    Kaduna United FC         v Warri Wolves FC          2-1
+  25.02.2009
+    Bayelsa United FC        v Kano Pillars FC          2-0
+    Sunshine Stars FC        v Niger Tornadoes FC       1-0
+    Heartland FC             v Wikki Tourists FC        1-0
+    Gombe United FC          v FC Abuja                 1-1
+    Enyimba FC               v Sharks FC                1-0
+    Rangers International FC v Ocean Boys FC            2-0
+    Lobi Stars FC            v JUTH FC                  0-0
+    Nasarawa United FC       v Akwa United FC           2-0
+
+» Matchday 21
+  07.02.2009
+    Wikki Tourists FC        v Sunshine Stars FC        1-1
+    Kano Pillars FC          v Kaduna United FC         1-0
+    Niger Tornadoes FC       v Bayelsa United FC        3-0
+    Sharks FC                v Gombe United FC          0-0
+    JUTH FC                  v Rangers International FC 1-1
+    Ocean Boys FC            v Enyimba FC               1-0
+  08.02.2009
+    Warri Wolves FC          v Gateway United FC        2-1
+    Akwa United FC           v Lobi Stars FC            4-1
+    FC Abuja                 v Heartland FC             1-1
+    Nasarawa United FC       v Zamfara United FC        2-1
+
+» Matchday 22
+  11.02.2009
+    Rangers International FC v Akwa United FC           1-1
+    Enyimba FC               v JUTH FC                  2-0
+    Gombe United FC          v Ocean Boys FC            1-0
+    Sunshine Stars FC        v FC Abuja                 1-0
+    Bayelsa United FC        v Wikki Tourists FC        2-0
+    Kaduna United FC         v Niger Tornadoes FC       0-0
+    Zamfara United FC        v Warri Wolves FC          0-0
+    Lobi Stars FC            v Nasarawa United FC       2-2
+  19.02.2009
+    Gateway United FC        v Kano Pillars FC          0-0
+    Heartland FC             v Sharks FC                1-0
+
+» Matchday 23
+  07.05.2009
+    Ocean Boys FC            v Heartland FC             1-0
+  08.04.2009
+    Kano Pillars FC          v Zamfara United FC        2-1
+  14.02.2009
+    Sharks FC                v Sunshine Stars FC        2-1
+    JUTH FC                  v Gombe United FC          0-0
+    Wikki Tourists FC        v Kaduna United FC         0-0
+    Niger Tornadoes FC       v Gateway United FC        2-0
+  15.02.2009
+    Lobi Stars FC            v Rangers International FC 3-0 (awarded)
+    Akwa United FC           v Enyimba FC               1-0
+    FC Abuja                 v Bayelsa United FC        0-0
+    Nasarawa United FC       v Warri Wolves FC          2-1
+
+» Matchday 24
+  04.03.2009
+    Bayelsa United FC        v Sharks FC                3-0
+    Kaduna United FC         v FC Abuja                 0-0
+  11.03.2009
+    Gateway United FC        v Wikki Tourists FC        2-0
+  13.05.2009
+    Warri Wolves FC          v Kano Pillars FC          3-1
+  18.02.2009
+    Enyimba FC               v Lobi Stars FC            3-1
+    Gombe United FC          v Akwa United FC           1-0
+    Sunshine Stars FC        v Ocean Boys FC            2-0
+    Zamfara United FC        v Niger Tornadoes FC       2-2
+    Rangers International FC v Nasarawa United FC       3-0
+  27.03.2009
+    Heartland FC             v JUTH FC                  1-0
+
+» Matchday 25
+  21.02.2009
+    JUTH FC                  v Sunshine Stars FC        2-0
+    Niger Tornadoes FC       v Warri Wolves FC          2-0
+    Ocean Boys FC            v Bayelsa United FC        1-0
+  22.02.2009
+    Sharks FC                v Kaduna United FC         1-0
+    Rangers International FC v Enyimba FC               2-0
+    Lobi Stars FC            v Gombe United FC          1-0
+    Akwa United FC           v Heartland FC             0-1
+    FC Abuja                 v Gateway United FC        0-0
+    Nasarawa United FC       v Kano Pillars FC          0-0
+  27.03.2009
+    Wikki Tourists FC        v Zamfara United FC        3-1
+
+» Matchday 26
+  01.03.2009
+    Gateway United FC        v Sharks FC                2-1
+    Warri Wolves FC          v Wikki Tourists FC        2-0
+    Gombe United FC          v Rangers International FC 1-0
+    Heartland FC             v Lobi Stars FC            3-1
+    Sunshine Stars FC        v Akwa United FC           1-0
+    Bayelsa United FC        v JUTH FC                  1-0
+    Kaduna United FC         v Ocean Boys FC            2-1
+    Enyimba FC               v Nasarawa United FC       2-0
+  11.03.2009
+    Zamfara United FC        v FC Abuja                 1-0
+  28.02.2009
+    Kano Pillars FC          v Niger Tornadoes FC       0-0
+
+» Matchday 27
+  07.03.2009
+    JUTH FC                  v Kaduna United FC         1-0
+    Wikki Tourists FC        v Kano Pillars FC          1-0
+    Rangers International FC v Heartland FC             1-3
+    Ocean Boys FC            v Gateway United FC        2-0
+  08.03.2009
+    Enyimba FC               v Gombe United FC          2-0
+    Lobi Stars FC            v Sunshine Stars FC        3-0 (awarded)
+    Akwa United FC           v Bayelsa United FC        3-2
+    FC Abuja                 v Warri Wolves FC          1-0
+    Nasarawa United FC       v Niger Tornadoes FC       1-1
+  27.05.2009
+    Sharks FC                v Zamfara United FC        3-1
+
+» Matchday 28
+  14.03.2009
+    Niger Tornadoes FC       v Wikki Tourists FC        3-1
+  15.03.2009
+    Gateway United FC        v JUTH FC                  3-1
+    Warri Wolves FC          v Sharks FC                1-0
+    Sunshine Stars FC        v Rangers International FC 1-1
+    Kaduna United FC         v Akwa United FC           1-0
+    Gombe United FC          v Nasarawa United FC       2-1
+  18.03.2009
+    Heartland FC             v Enyimba FC               0-0
+  19.03.2009
+    Bayelsa United FC        v Lobi Stars FC            1-0
+    Zamfara United FC        v Ocean Boys FC            2-0
+    Kano Pillars FC          v FC Abuja                 1-0
+
+» Matchday 29
+  22.03.2009
+    JUTH FC                  v Zamfara United FC        2-0
+    Sharks FC                v Kano Pillars FC          1-0
+    Gombe United FC          v Heartland FC             2-0
+    Enyimba FC               v Sunshine Stars FC        2-1
+    Rangers International FC v Bayelsa United FC        1-1
+    Lobi Stars FC            v Kaduna United FC         2-0
+    Akwa United FC           v Gateway United FC        1-0
+    FC Abuja                 v Niger Tornadoes FC       1-0
+    Nasarawa United FC       v Wikki Tourists FC        0-1
+    Ocean Boys FC            v Warri Wolves FC          1-1
+
+» Matchday 30
+  15.04.2009
+    Kano Pillars FC          v Ocean Boys FC            0-0
+  22.04.2009
+    Heartland FC             v Nasarawa United FC       3-0
+  28.03.2009
+    Niger Tornadoes FC       v Sharks FC                2-1
+  29.03.2009
+    Gateway United FC        v Lobi Stars FC            1-0
+    Warri Wolves FC          v JUTH FC                  2-0
+    Wikki Tourists FC        v FC Abuja                 2-0
+    Sunshine Stars FC        v Gombe United FC          2-0
+    Kaduna United FC         v Rangers International FC 1-0
+    Zamfara United FC        v Akwa United FC           3-0
+    Bayelsa United FC        v Enyimba FC               1-0
+
+» Matchday 31
+  04.04.2009
+    Sharks FC                v Wikki Tourists FC        6-1
+    Rangers International FC v Gateway United FC        3-0
+  05.04.2009
+    Enyimba FC               v Kaduna United FC         1-0
+    Lobi Stars FC            v Zamfara United FC        1-0
+    Akwa United FC           v Warri Wolves FC          2-0
+    Nasarawa United FC       v FC Abuja                 1-1
+  08.04.2009
+    Ocean Boys FC            v Niger Tornadoes FC       1-1
+  17.05.2009
+    Heartland FC             v Sunshine Stars FC        1-0
+  21.05.2009
+    Gombe United FC          v Bayelsa United FC        1-0
+  22.04.2009
+    JUTH FC                  v Kano Pillars FC          2-1
+
+» Matchday 32
+  11.04.2009
+    Kano Pillars FC          v Akwa United FC           2-1
+    Wikki Tourists FC        v Ocean Boys FC            1-0
+  12.04.2009
+    Warri Wolves FC          v Lobi Stars FC            2-0
+    Niger Tornadoes FC       v JUTH FC                  1-0
+    Gateway United FC        v Enyimba FC               1-1
+    Bayelsa United FC        v Heartland FC             2-0
+    Kaduna United FC         v Gombe United FC          1-0
+    Zamfara United FC        v Rangers International FC 2-1
+    FC Abuja                 v Sharks FC                0-0
+    Sunshine Stars FC        v Nasarawa United FC       0-0
+
+» Matchday 33
+  24.05.2009
+    JUTH FC                  v Wikki Tourists FC        1-0
+    Sunshine Stars FC        v Bayelsa United FC        2-0
+    Heartland FC             v Kaduna United FC         3-0
+    Gombe United FC          v Gateway United FC        1-0
+    Enyimba FC               v Zamfara United FC        3-1
+    Lobi Stars FC            v Kano Pillars FC          3-1
+    Akwa United FC           v Niger Tornadoes FC       1-0
+    Ocean Boys FC            v FC Abuja                 2-0
+    Nasarawa United FC       v Sharks FC                2-0
+    Rangers International FC v Warri Wolves FC          3-0
+
+» Matchday 34
+  25.04.2009
+    Kano Pillars FC          v Rangers International FC 1-1
+    Niger Tornadoes FC       v Lobi Stars FC            2-0
+    Wikki Tourists FC        v Akwa United FC           1-1
+    Sharks FC                v Ocean Boys FC            0-0
+  26.04.2009
+    Gateway United FC        v Heartland FC             1-0
+    Warri Wolves FC          v Enyimba FC               2-0
+    Kaduna United FC         v Sunshine Stars FC        1-0
+    Zamfara United FC        v Gombe United FC          2-1
+    FC Abuja                 v JUTH FC                  0-1
+    Bayelsa United FC        v Nasarawa United FC       2-0
+
+» Matchday 35
+  02.05.2009
+    JUTH FC                  v Sharks FC                2-1
+    Rangers International FC v Niger Tornadoes FC       0-0
+  03.05.2009
+    Sunshine Stars FC        v Gateway United FC        0-0
+    Gombe United FC          v Warri Wolves FC          1-0
+    Lobi Stars FC            v Wikki Tourists FC        1-0
+    Akwa United FC           v FC Abuja                 4-2
+    Nasarawa United FC       v Ocean Boys FC            1-1
+  03.06.2009
+    Heartland FC             v Zamfara United FC        3-0
+    Enyimba FC               v Kano Pillars FC          3-1
+    Bayelsa United FC        v Kaduna United FC         1-0
+
+» Matchday 36
+  09.05.2009
+    Kano Pillars FC          v Gombe United FC          3-2
+    Niger Tornadoes FC       v Enyimba FC               2-0
+    Wikki Tourists FC        v Rangers International FC 0-0
+    Sharks FC                v Akwa United FC           2-0
+    Ocean Boys FC            v JUTH FC                  1-0
+  10.05.2009
+    Gateway United FC        v Bayelsa United FC        2-0
+    Warri Wolves FC          v Heartland FC             2-1
+    Zamfara United FC        v Sunshine Stars FC        2-1
+    FC Abuja                 v Lobi Stars FC            0-0
+    Kaduna United FC         v Nasarawa United FC       1-0
+
+» Matchday 37
+  06.06.2009
+    Kaduna United FC         v Gateway United FC        2-0
+    Bayelsa United FC        v Zamfara United FC        2-0
+    Sunshine Stars FC        v Warri Wolves FC          3-1
+    Heartland FC             v Kano Pillars FC          2-1
+    Gombe United FC          v Niger Tornadoes FC       2-0
+    Enyimba FC               v Wikki Tourists FC        1-0
+    Rangers International FC v FC Abuja                 1-0
+    Lobi Stars FC            v Sharks FC                3-1
+    Akwa United FC           v Ocean Boys FC            3-0
+    Nasarawa United FC       v JUTH FC                  1-0
+
+» Matchday 38
+  14.06.2009
+    Warri Wolves FC          v Bayelsa United FC        2-2
+    Kano Pillars FC          v Sunshine Stars FC        2-0
+    Niger Tornadoes FC       v Heartland FC             1-0
+    Wikki Tourists FC        v Gombe United FC          1-0
+    Sharks FC                v Rangers International FC 0-0
+    JUTH FC                  v Akwa United FC           2-0
+    Gateway United FC        v Nasarawa United FC       3-0
+    Zamfara United FC        v Kaduna United FC         9-0
+    FC Abuja                 v Enyimba FC               1-2
+    Ocean Boys FC            v Lobi Stars FC            1-0
+

@@ -1,0 +1,560 @@
+= 2023/2024
+# Teams      20
+# Matches    380
+# Left out   Bayelsa United FC v Rivers United FC  29.04.2024 (abandoned)
+
+» Matchday 1
+  02.10.2023
+    Sporting Lagos FC        v Gombe United FC          2-0
+  12.10.2023
+    Rivers United FC         v Remo Stars FC            2-0
+  22.11.2023
+    Enyimba FC               v Bendel FC                2-1
+  30.09.2023
+    Bayelsa United FC        v Akwa United FC           5-3
+    Rangers International FC v Doma United FC           2-1
+    Heartland FC             v Lobi Stars FC            2-2
+    Abia Warriors FC         v Niger Tornadoes FC       1-0
+    Shooting Stars SC        v Plateau United FC        2-1
+    Sunshine Stars FC        v Kano Pillars FC          1-0
+    Katsina United FC        v Kwara United FC          1-0
+
+» Matchday 2
+  07.10.2023
+    Doma United FC           v Bayelsa United FC        2-0
+    Kano Pillars FC          v Katsina United FC        1-0
+    Bendel FC                v Shooting Stars SC        2-0
+  08.10.2023
+    Plateau United FC        v Heartland FC             1-0
+    Lobi Stars FC            v Sunshine Stars FC        3-2
+    Niger Tornadoes FC       v Rivers United FC         1-0
+    Akwa United FC           v Sporting Lagos FC        0-0
+    Kwara United FC          v Abia Warriors FC         1-0
+    Gombe United FC          v Enyimba FC               2-0
+    Remo Stars FC            v Rangers International FC 2-1
+
+» Matchday 3
+  14.10.2023
+    Sunshine Stars FC        v Heartland FC             1-1
+    Katsina United FC        v Lobi Stars FC            0-0
+    Bendel FC                v Plateau United FC        1-0
+  15.10.2023
+    Enyimba FC               v Akwa United FC           3-2
+    Abia Warriors FC         v Kano Pillars FC          1-0
+    Rivers United FC         v Kwara United FC          0-0
+    Rangers International FC v Niger Tornadoes FC       2-1
+    Bayelsa United FC        v Remo Stars FC            1-2
+    Sporting Lagos FC        v Doma United FC           0-0
+    Shooting Stars SC        v Gombe United FC          2-1
+
+» Matchday 4
+  15.11.2023
+    Doma United FC           v Enyimba FC               1-0
+  21.10.2023
+    Niger Tornadoes FC       v Bayelsa United FC        1-0
+  22.10.2023
+    Heartland FC             v Katsina United FC        1-1
+    Kano Pillars FC          v Rivers United FC         1-0
+    Kwara United FC          v Rangers International FC 1-1
+    Akwa United FC           v Shooting Stars SC        0-0
+    Gombe United FC          v Bendel FC                1-0
+    Plateau United FC        v Sunshine Stars FC        1-0
+    Lobi Stars FC            v Abia Warriors FC         2-0
+    Remo Stars FC            v Sporting Lagos FC        2-1
+
+» Matchday 5
+  28.10.2023
+    Bendel FC                v Akwa United FC           0-0
+    Rangers International FC v Kano Pillars FC          4-1
+    Gombe United FC          v Plateau United FC        1-0
+  29.10.2023
+    Katsina United FC        v Sunshine Stars FC        3-2
+    Abia Warriors FC         v Heartland FC             1-0
+    Rivers United FC         v Lobi Stars FC            1-0
+    Bayelsa United FC        v Kwara United FC          2-1
+    Shooting Stars SC        v Doma United FC           3-1
+    Sporting Lagos FC        v Niger Tornadoes FC       2-1
+  29.11.2023
+    Enyimba FC               v Remo Stars FC            0-1
+
+» Matchday 6
+  01.11.2023
+    Akwa United FC           v Gombe United FC          1-0
+    Niger Tornadoes FC       v Enyimba FC               0-0
+    Plateau United FC        v Katsina United FC        1-0
+    Kwara United FC          v Sporting Lagos FC        2-1
+    Remo Stars FC            v Shooting Stars SC        3-0
+    Heartland FC             v Rivers United FC         1-1
+    Sunshine Stars FC        v Abia Warriors FC         2-1
+    Kano Pillars FC          v Bayelsa United FC        3-0
+  02.11.2023
+    Lobi Stars FC            v Rangers International FC 2-1
+  08.11.2023
+    Doma United FC           v Bendel FC                0-0
+
+» Matchday 7
+  05.11.2023
+    Gombe United FC          v Doma United FC           0-3
+    Akwa United FC           v Plateau United FC        0-0
+    Bendel FC                v Remo Stars FC            1-0
+    Shooting Stars SC        v Niger Tornadoes FC       4-1
+    Enyimba FC               v Kwara United FC          1-0
+    Rangers International FC v Heartland FC             2-0
+    Rivers United FC         v Sunshine Stars FC        1-1
+    Abia Warriors FC         v Katsina United FC        2-1
+  06.11.2023
+    Sporting Lagos FC        v Kano Pillars FC          3-0
+    Bayelsa United FC        v Lobi Stars FC            1-2
+
+» Matchday 8
+  11.11.2023
+    Doma United FC           v Akwa United FC           1-0
+  12.11.2023
+    Katsina United FC        v Rivers United FC         1-0
+    Sunshine Stars FC        v Rangers International FC 2-2
+    Lobi Stars FC            v Sporting Lagos FC        1-0
+    Kano Pillars FC          v Enyimba FC               1-0
+    Kwara United FC          v Shooting Stars SC        1-1
+    Niger Tornadoes FC       v Bendel FC                0-0
+    Remo Stars FC            v Gombe United FC          4-0
+    Plateau United FC        v Abia Warriors FC         3-1
+  15.11.2023
+    Heartland FC             v Bayelsa United FC        2-2
+
+» Matchday 9
+  18.11.2023
+    Doma United FC           v Plateau United FC        1-0
+    Bendel FC                v Kwara United FC          2-2
+  19.11.2023
+    Gombe United FC          v Niger Tornadoes FC       1-0
+    Rivers United FC         v Abia Warriors FC         2-1
+    Rangers International FC v Katsina United FC        0-0
+    Bayelsa United FC        v Sunshine Stars FC        1-1
+    Sporting Lagos FC        v Heartland FC             1-1
+    Enyimba FC               v Lobi Stars FC            1-0
+    Shooting Stars SC        v Kano Pillars FC          1-0
+    Akwa United FC           v Remo Stars FC            3-2
+
+» Matchday 10
+  10.01.2024
+    Plateau United FC        v Rivers United FC         3-2
+  25.11.2023
+    Remo Stars FC            v Doma United FC           0-0
+    Heartland FC             v Enyimba FC               0-1
+  26.11.2023
+    Kano Pillars FC          v Bendel FC                0-0
+    Sunshine Stars FC        v Sporting Lagos FC        1-0
+    Abia Warriors FC         v Rangers International FC 1-0
+    Niger Tornadoes FC       v Akwa United FC           1-0
+    Kwara United FC          v Gombe United FC          2-0
+    Lobi Stars FC            v Shooting Stars SC        2-1
+    Katsina United FC        v Bayelsa United FC        1-1
+
+» Matchday 11
+  02.12.2023
+    Bendel FC                v Lobi Stars FC            1-0
+    Doma United FC           v Niger Tornadoes FC       1-0
+    Enyimba FC               v Sunshine Stars FC        1-0
+    Akwa United FC           v Kwara United FC          1-1
+  03.12.2023
+    Gombe United FC          v Kano Pillars FC          2-5
+    Shooting Stars SC        v Heartland FC             0-0
+    Remo Stars FC            v Plateau United FC        1-0
+    Sporting Lagos FC        v Katsina United FC        1-0
+    Bayelsa United FC        v Abia Warriors FC         2-2
+  24.01.2024
+    Rangers International FC v Rivers United FC         1-0
+
+» Matchday 12
+  06.12.2023
+    Heartland FC             v Bendel FC                1-0
+    Plateau United FC        v Rangers International FC 2-1
+    Sunshine Stars FC        v Shooting Stars SC        1-0
+    Kano Pillars FC          v Akwa United FC           1-0
+    Kwara United FC          v Doma United FC           0-0
+    Lobi Stars FC            v Gombe United FC          1-0
+    Niger Tornadoes FC       v Remo Stars FC            0-0
+    Abia Warriors FC         v Sporting Lagos FC        1-1
+  14.12.2023
+    Rivers United FC         v Bayelsa United FC        2-0
+  17.01.2024
+    Katsina United FC        v Enyimba FC               2-1
+
+» Matchday 13
+  09.12.2023
+    Doma United FC           v Kano Pillars FC          1-0
+  10.12.2023
+    Gombe United FC          v Heartland FC             2-0
+    Bendel FC                v Sunshine Stars FC        1-0
+    Enyimba FC               v Abia Warriors FC         2-1
+    Akwa United FC           v Lobi Stars FC            1-0
+    Shooting Stars SC        v Katsina United FC        1-1
+    Bayelsa United FC        v Rangers International FC 2-0
+    Remo Stars FC            v Kwara United FC          2-0
+    Niger Tornadoes FC       v Plateau United FC        2-3
+  14.02.2024
+    Sporting Lagos FC        v Rivers United FC         1-0
+
+» Matchday 14
+  16.12.2023
+    Katsina United FC        v Bendel FC                1-0
+  17.12.2023
+    Rangers International FC v Sporting Lagos FC        2-0
+    Kano Pillars FC          v Remo Stars FC            2-1
+    Kwara United FC          v Niger Tornadoes FC       0-0
+    Lobi Stars FC            v Doma United FC           2-1
+    Heartland FC             v Akwa United FC           1-0
+    Abia Warriors FC         v Shooting Stars SC        3-2
+    Plateau United FC        v Bayelsa United FC        5-1
+    Sunshine Stars FC        v Gombe United FC          1-1
+  30.01.2024
+    Rivers United FC         v Enyimba FC               2-0
+
+» Matchday 15
+  10.02.2024
+    Shooting Stars SC        v Rivers United FC         1-0
+  20.12.2023
+    Doma United FC           v Heartland FC             1-0
+    Enyimba FC               v Rangers International FC 1-1
+  21.12.2023
+    Gombe United FC          v Katsina United FC        1-0
+    Bendel FC                v Abia Warriors FC         1-0
+    Akwa United FC           v Sunshine Stars FC        0-0
+    Sporting Lagos FC        v Bayelsa United FC        1-1
+    Kwara United FC          v Plateau United FC        2-1
+    Remo Stars FC            v Lobi Stars FC            2-0
+    Niger Tornadoes FC       v Kano Pillars FC          1-0
+
+» Matchday 16
+  27.12.2023
+    Sunshine Stars FC        v Doma United FC           2-0
+  28.12.2023
+    Plateau United FC        v Sporting Lagos FC        1-0
+    Rangers International FC v Shooting Stars SC        2-0
+    Kano Pillars FC          v Kwara United FC          2-1
+    Katsina United FC        v Akwa United FC           1-0
+    Lobi Stars FC            v Niger Tornadoes FC       1-0
+    Heartland FC             v Remo Stars FC            3-1
+    Abia Warriors FC         v Gombe United FC          3-1
+    Bayelsa United FC        v Enyimba FC               1-2
+    Rivers United FC         v Bendel FC                1-1
+
+» Matchday 17
+  06.01.2024
+    Doma United FC           v Katsina United FC        2-0
+    Bendel FC                v Rangers International FC 2-0
+  07.01.2024
+    Gombe United FC          v Rivers United FC         1-1
+    Enyimba FC               v Sporting Lagos FC        2-0
+    Akwa United FC           v Abia Warriors FC         3-1
+    Remo Stars FC            v Sunshine Stars FC        2-0
+    Kano Pillars FC          v Plateau United FC        2-1
+    Kwara United FC          v Lobi Stars FC            0-2
+    Niger Tornadoes FC       v Heartland FC             3-2
+    Shooting Stars SC        v Bayelsa United FC        1-0
+
+» Matchday 18
+  13.01.2024
+    Abia Warriors FC         v Doma United FC           3-0
+    Sunshine Stars FC        v Niger Tornadoes FC       0-0
+    Rangers International FC v Gombe United FC          4-1
+    Plateau United FC        v Enyimba FC               1-0
+  15.01.2024
+    Bayelsa United FC        v Bendel FC                2-0
+    Katsina United FC        v Remo Stars FC            2-0
+    Lobi Stars FC            v Kano Pillars FC          1-1
+    Sporting Lagos FC        v Shooting Stars SC        2-2
+  16.01.2024
+    Rivers United FC         v Akwa United FC           2-1
+  25.01.2024
+    Heartland FC             v Kwara United FC          1-1
+
+» Matchday 19
+  20.01.2024
+    Doma United FC           v Rivers United FC         1-1
+    Bendel FC                v Sporting Lagos FC        3-1
+    Kwara United FC          v Sunshine Stars FC        1-0
+  21.01.2024
+    Gombe United FC          v Bayelsa United FC        1-1
+    Shooting Stars SC        v Enyimba FC               1-2
+    Akwa United FC           v Rangers International FC 1-0
+    Remo Stars FC            v Abia Warriors FC         2-1
+    Kano Pillars FC          v Heartland FC             2-1
+    Niger Tornadoes FC       v Katsina United FC        0-0
+    Lobi Stars FC            v Plateau United FC        1-0
+
+» Matchday 20
+  17.02.2024
+    Heartland FC             v Kano Pillars FC          1-1
+    Enyimba FC               v Shooting Stars SC        1-0
+  18.02.2024
+    Katsina United FC        v Niger Tornadoes FC       1-0
+    Sunshine Stars FC        v Kwara United FC          1-1
+    Sporting Lagos FC        v Bendel FC                1-0
+    Rangers International FC v Akwa United FC           1-0
+    Abia Warriors FC         v Remo Stars FC            0-0
+    Rivers United FC         v Doma United FC           3-2
+    Bayelsa United FC        v Gombe United FC          2-0
+    Plateau United FC        v Lobi Stars FC            2-1
+
+» Matchday 21
+  06.05.2024
+    Remo Stars FC            v Rivers United FC         2-1
+  24.02.2024
+    Doma United FC           v Rangers International FC 0-1
+    Kwara United FC          v Katsina United FC        1-1
+    Bendel FC                v Enyimba FC               0-0
+  25.02.2024
+    Plateau United FC        v Shooting Stars SC        0-0
+    Kano Pillars FC          v Sunshine Stars FC        5-1
+    Lobi Stars FC            v Heartland FC             1-0
+    Niger Tornadoes FC       v Abia Warriors FC         1-0
+    Akwa United FC           v Bayelsa United FC        0-1
+    Gombe United FC          v Sporting Lagos FC        2-0
+
+» Matchday 22
+  19.05.2024
+    Rivers United FC         v Niger Tornadoes FC       3-2
+  28.02.2024
+    Sunshine Stars FC        v Lobi Stars FC            2-0
+    Katsina United FC        v Kano Pillars FC          3-2
+    Sporting Lagos FC        v Akwa United FC           2-1
+    Rangers International FC v Remo Stars FC            1-0
+    Bayelsa United FC        v Doma United FC           2-0
+    Heartland FC             v Plateau United FC        1-5
+  29.02.2024
+    Enyimba FC               v Gombe United FC          4-0
+    Shooting Stars SC        v Bendel FC                1-0
+    Abia Warriors FC         v Kwara United FC          1-0
+
+» Matchday 23
+  02.03.2024
+    Remo Stars FC            v Bayelsa United FC        1-0
+  03.03.2024
+    Heartland FC             v Sunshine Stars FC        1-1
+    Niger Tornadoes FC       v Rangers International FC 0-2
+    Lobi Stars FC            v Katsina United FC        2-0
+    Plateau United FC        v Bendel FC                2-0
+  04.03.2024
+    Doma United FC           v Sporting Lagos FC        0-0
+    Akwa United FC           v Enyimba FC               3-1
+    Kano Pillars FC          v Abia Warriors FC         0-1
+  05.03.2024
+    Gombe United FC          v Shooting Stars SC        1-1
+  09.05.2024
+    Kwara United FC          v Rivers United FC         0-0
+
+» Matchday 24
+  08.03.2024
+    Bendel FC                v Gombe United FC          2-0
+  09.03.2024
+    Katsina United FC        v Heartland FC             1-1
+    Sunshine Stars FC        v Plateau United FC        3-1
+    Bayelsa United FC        v Niger Tornadoes FC       0-1
+    Rivers United FC         v Kano Pillars FC          1-1
+  10.03.2024
+    Rangers International FC v Kwara United FC          0-0
+    Abia Warriors FC         v Lobi Stars FC            1-1
+    Enyimba FC               v Doma United FC           0-0
+    Sporting Lagos FC        v Remo Stars FC            4-1
+    Shooting Stars SC        v Akwa United FC           3-0
+
+» Matchday 25
+  13.03.2024
+    Plateau United FC        v Gombe United FC          4-0
+    Remo Stars FC            v Enyimba FC               1-0
+    Heartland FC             v Abia Warriors FC         2-0
+    Niger Tornadoes FC       v Sporting Lagos FC        1-0
+    Lobi Stars FC            v Rivers United FC         3-2
+    Doma United FC           v Shooting Stars SC        0-1
+    Akwa United FC           v Bendel FC                3-1
+    Kano Pillars FC          v Rangers International FC 1-1
+    Sunshine Stars FC        v Katsina United FC        1-0
+    Kwara United FC          v Bayelsa United FC        1-0
+
+» Matchday 26
+  17.03.2024
+    Rivers United FC         v Heartland FC             1-0
+    Abia Warriors FC         v Sunshine Stars FC        0-0
+    Gombe United FC          v Akwa United FC           1-1
+    Katsina United FC        v Plateau United FC        2-1
+    Sporting Lagos FC        v Kwara United FC          2-0
+    Rangers International FC v Lobi Stars FC            2-1
+    Bendel FC                v Doma United FC           4-0
+    Bayelsa United FC        v Kano Pillars FC          2-1
+    Enyimba FC               v Niger Tornadoes FC       3-1
+    Shooting Stars SC        v Remo Stars FC            2-0
+
+» Matchday 27
+  12.05.2024
+    Sunshine Stars FC        v Rivers United FC         1-0
+  23.03.2024
+    Doma United FC           v Gombe United FC          1-1
+    Kano Pillars FC          v Sporting Lagos FC        1-0
+  24.03.2024
+    Kwara United FC          v Enyimba FC               2-1
+    Lobi Stars FC            v Bayelsa United FC        1-1
+    Katsina United FC        v Abia Warriors FC         2-1
+    Heartland FC             v Rangers International FC 1-2
+    Plateau United FC        v Akwa United FC           1-2
+    Remo Stars FC            v Bendel FC                2-0
+  25.03.2024
+    Niger Tornadoes FC       v Shooting Stars SC        2-1
+
+» Matchday 28
+  02.04.2024
+    Gombe United FC          v Remo Stars FC            0-0
+  03.04.2024
+    Akwa United FC           v Doma United FC           0-1
+    Abia Warriors FC         v Plateau United FC        1-0
+    Sporting Lagos FC        v Lobi Stars FC            1-1
+    Rangers International FC v Sunshine Stars FC        2-0
+    Bayelsa United FC        v Heartland FC             1-0
+    Enyimba FC               v Kano Pillars FC          5-0
+    Shooting Stars SC        v Kwara United FC          2-0
+    Bendel FC                v Niger Tornadoes FC       1-3
+  25.04.2024
+    Rivers United FC         v Katsina United FC        2-0
+
+» Matchday 29
+  06.04.2024
+    Plateau United FC        v Doma United FC           4-0
+    Remo Stars FC            v Akwa United FC           2-1
+  07.04.2024
+    Lobi Stars FC            v Enyimba FC               1-0
+    Katsina United FC        v Rangers International FC 4-3
+    Heartland FC             v Sporting Lagos FC        3-1
+    Kwara United FC          v Bendel FC                1-1
+    Niger Tornadoes FC       v Gombe United FC          5-0
+    Sunshine Stars FC        v Bayelsa United FC        1-1
+  08.04.2024
+    Kano Pillars FC          v Shooting Stars SC        1-2
+  15.05.2024
+    Abia Warriors FC         v Rivers United FC         2-0
+
+» Matchday 30
+  16.04.2024
+    Sporting Lagos FC        v Sunshine Stars FC        1-0
+    Gombe United FC          v Kwara United FC          1-2
+    Enyimba FC               v Heartland FC             1-0
+    Rangers International FC v Abia Warriors FC         3-2
+    Bendel FC                v Kano Pillars FC          2-1
+    Bayelsa United FC        v Katsina United FC        1-1
+    Akwa United FC           v Niger Tornadoes FC       4-1
+    Rivers United FC         v Plateau United FC        3-1
+    Shooting Stars SC        v Lobi Stars FC            2-0
+  17.04.2024
+    Doma United FC           v Remo Stars FC            1-1
+
+» Matchday 31
+  19.04.2024
+    Heartland FC             v Shooting Stars SC        1-0
+  20.04.2024
+    Abia Warriors FC         v Bayelsa United FC        1-0
+  21.04.2024
+    Kwara United FC          v Akwa United FC           1-0
+    Lobi Stars FC            v Bendel FC                0-0
+    Sunshine Stars FC        v Enyimba FC               1-1
+    Katsina United FC        v Sporting Lagos FC        2-0
+    Plateau United FC        v Remo Stars FC            1-0
+    Rivers United FC         v Rangers International FC 2-0
+    Niger Tornadoes FC       v Doma United FC           2-0
+    Kano Pillars FC          v Gombe United FC          4-0
+
+» Matchday 32
+  26.04.2024
+    Remo Stars FC            v Niger Tornadoes FC       3-0
+  27.04.2024
+    Bendel FC                v Heartland FC             1-0
+    Doma United FC           v Kwara United FC          0-0
+  28.04.2024
+    Gombe United FC          v Lobi Stars FC            3-2
+    Sporting Lagos FC        v Abia Warriors FC         4-2
+    Akwa United FC           v Kano Pillars FC          3-0
+    Enyimba FC               v Katsina United FC        1-0
+    Rangers International FC v Plateau United FC        2-0
+    Shooting Stars SC        v Sunshine Stars FC        2-0
+  30.04.2024
+    Bayelsa United FC        v Rivers United FC         2-1
+
+» Matchday 33
+  26.05.2024
+    Plateau United FC        v Niger Tornadoes FC       0-0
+    Heartland FC             v Gombe United FC          3-0
+    Abia Warriors FC         v Enyimba FC               0-1
+    Kwara United FC          v Remo Stars FC            3-2
+    Lobi Stars FC            v Akwa United FC           1-2
+    Sunshine Stars FC        v Bendel FC                0-0
+    Katsina United FC        v Shooting Stars SC        2-2
+    Rivers United FC         v Sporting Lagos FC        4-1
+    Rangers International FC v Bayelsa United FC        3-0
+    Kano Pillars FC          v Doma United FC           3-1
+
+» Matchday 34
+  01.06.2024
+    Remo Stars FC            v Kano Pillars FC          2-1
+    Doma United FC           v Lobi Stars FC            1-0
+    Bendel FC                v Katsina United FC        2-0
+  02.06.2024
+    Enyimba FC               v Rivers United FC         4-1
+    Sporting Lagos FC        v Rangers International FC 0-0
+    Gombe United FC          v Sunshine Stars FC        0-2
+    Niger Tornadoes FC       v Kwara United FC          1-1
+    Bayelsa United FC        v Plateau United FC        3-2
+    Shooting Stars SC        v Abia Warriors FC         4-0
+  03.06.2024
+    Akwa United FC           v Heartland FC             2-0
+
+» Matchday 35
+  08.06.2024
+    Plateau United FC        v Kwara United FC          2-0
+    Katsina United FC        v Gombe United FC          4-0
+    Kano Pillars FC          v Niger Tornadoes FC       1-1
+  09.06.2024
+    Lobi Stars FC            v Remo Stars FC            3-2
+    Abia Warriors FC         v Bendel FC                0-0
+    Sunshine Stars FC        v Akwa United FC           2-0
+    Bayelsa United FC        v Sporting Lagos FC        2-2
+    Heartland FC             v Doma United FC           3-1
+    Rivers United FC         v Shooting Stars SC        1-0
+    Rangers International FC v Enyimba FC               3-0 (awarded)
+  12.06.2024
+    Gombe United FC          v Abia Warriors FC         1-3
+    Sporting Lagos FC        v Plateau United FC        1-2
+    Kwara United FC          v Kano Pillars FC          2-0
+    Remo Stars FC            v Heartland FC             4-1
+    Akwa United FC           v Katsina United FC        3-1
+    Enyimba FC               v Bayelsa United FC        1-1
+    Niger Tornadoes FC       v Lobi Stars FC            3-2
+    Bendel FC                v Rivers United FC         2-1
+    Shooting Stars SC        v Rangers International FC 1-0
+  19.06.2024
+    Doma United FC           v Sunshine Stars FC        0-1
+
+» Matchday 37
+  15.06.2024
+    Heartland FC             v Niger Tornadoes FC       1-0
+    Katsina United FC        v Doma United FC           2-0
+    Lobi Stars FC            v Kwara United FC          4-3
+    Rivers United FC         v Gombe United FC          6-0
+    Plateau United FC        v Kano Pillars FC          1-1
+  16.06.2024
+    Abia Warriors FC         v Akwa United FC           2-0
+    Rangers International FC v Bendel FC                2-0
+    Sunshine Stars FC        v Remo Stars FC            2-1
+    Sporting Lagos FC        v Enyimba FC               2-1
+    Bayelsa United FC        v Shooting Stars SC        2-1
+
+» Matchday 38
+  23.06.2024
+    Gombe United FC          v Rangers International FC 1-2
+    Akwa United FC           v Rivers United FC         3-1
+    Doma United FC           v Abia Warriors FC         1-1
+    Enyimba FC               v Plateau United FC        2-0
+    Bendel FC                v Bayelsa United FC        0-2
+    Kano Pillars FC          v Lobi Stars FC            3-2
+    Kwara United FC          v Heartland FC             4-0
+    Niger Tornadoes FC       v Sunshine Stars FC        2-1
+    Remo Stars FC            v Katsina United FC        2-1
+    Shooting Stars SC        v Sporting Lagos FC        1-0
+

@@ -1,0 +1,537 @@
+= 2015
+# Teams      20
+# Matches    380
+# Left out   Ifeanyi Ubah FC v El-Kanemi Warriors FC  11.10.2015 (cancelled)
+# Left out   Taraba FC v Nasarawa United FC  28.10.2015 (abandoned)
+# Left out   Sunshine Stars FC v Lobi Stars FC  01.11.2015 (abandoned)
+
+» Matchday 1
+  07.03.2015
+    Dolphins FC              v Kwara United FC          0-0
+    Sharks FC                v Sunshine Stars FC        0-0
+  08.03.2015
+    Bayelsa United FC        v Lobi Stars FC            1-1
+    El-Kanemi Warriors FC    v Nasarawa United FC       1-0
+    Enyimba FC               v Akwa United FC           0-0
+    Ifeanyi Ubah FC          v Warri Wolves FC          2-0
+    Giwa FC                  v Abia Warriors FC         0-0
+    Taraba FC                v Rangers International FC 3-2
+    Wikki Tourists FC        v Shooting Stars SC        2-0
+  30.04.2015
+    Heartland FC             v Kano Pillars FC          1-0
+
+» Matchday 2
+  14.03.2015
+    Kano Pillars FC          v Bayelsa United FC        2-0
+    Shooting Stars SC        v Heartland FC             1-2
+  15.03.2015
+    Sunshine Stars FC        v Ifeanyi Ubah FC          2-1
+    Akwa United FC           v Taraba FC                0-1
+    Rangers International FC v Sharks FC                2-1
+    Kwara United FC          v El-Kanemi Warriors FC    2-1
+    Nasarawa United FC       v Wikki Tourists FC        2-0
+  18.03.2015
+    Lobi Stars FC            v Enyimba FC               1-1
+    Warri Wolves FC          v Giwa FC                  3-0
+  25.03.2015
+    Abia Warriors FC         v Dolphins FC              2-1
+
+» Matchday 3
+  06.05.2015
+    Shooting Stars SC        v Kano Pillars FC          1-0
+  07.05.2015
+    Dolphins FC              v Warri Wolves FC          0-0
+  21.03.2015
+    Sharks FC                v Akwa United FC           1-0
+    Wikki Tourists FC        v Kwara United FC          1-1
+  22.03.2015
+    El-Kanemi Warriors FC    v Abia Warriors FC         3-1
+    Enyimba FC               v Bayelsa United FC        1-0
+    Ifeanyi Ubah FC          v Rangers International FC 1-0
+    Giwa FC                  v Sunshine Stars FC        1-0
+    Heartland FC             v Nasarawa United FC       5-2
+    Taraba FC                v Lobi Stars FC            0-0
+
+» Matchday 4
+  19.04.2015
+    Kano Pillars FC          v Enyimba FC               1-0
+    Abia Warriors FC         v Wikki Tourists FC        1-2
+    Akwa United FC           v Ifeanyi Ubah FC          1-0
+    Bayelsa United FC        v Taraba FC                1-0
+    Rangers International FC v Giwa FC                  0-1
+    Kwara United FC          v Heartland FC             1-3
+    Lobi Stars FC            v Sharks FC                2-2
+    Nasarawa United FC       v Shooting Stars SC        0-0
+    Sunshine Stars FC        v Dolphins FC              2-1
+  26.07.2015
+    Warri Wolves FC          v El-Kanemi Warriors FC    5-0
+
+» Matchday 5
+  22.04.2015
+    Dolphins FC              v Rangers International FC 1-0
+    El-Kanemi Warriors FC    v Sunshine Stars FC        1-0
+    Ifeanyi Ubah FC          v Lobi Stars FC            2-0
+    Giwa FC                  v Akwa United FC           4-0
+    Heartland FC             v Abia Warriors FC         0-1
+    Nasarawa United FC       v Kano Pillars FC          2-1
+    Shooting Stars SC        v Kwara United FC          2-0
+    Taraba FC                v Enyimba FC               0-1
+    Wikki Tourists FC        v Warri Wolves FC          1-0
+  23.04.2015
+    Sharks FC                v Bayelsa United FC        0-0
+
+» Matchday 6
+  26.04.2015
+    Abia Warriors FC         v Shooting Stars SC        1-0
+    Akwa United FC           v Dolphins FC              2-0
+    Bayelsa United FC        v Ifeanyi Ubah FC          0-0
+    Rangers International FC v El-Kanemi Warriors FC    3-0
+    Enyimba FC               v Sharks FC                3-2
+    Kano Pillars FC          v Taraba FC                2-1
+    Kwara United FC          v Nasarawa United FC       1-0
+    Lobi Stars FC            v Giwa FC                  1-1
+    Sunshine Stars FC        v Wikki Tourists FC        3-2
+  27.04.2015
+    Warri Wolves FC          v Heartland FC             2-0
+
+» Matchday 7
+  03.05.2015
+    Dolphins FC              v Lobi Stars FC            2-0
+    El-Kanemi Warriors FC    v Akwa United FC           1-0
+    Ifeanyi Ubah FC          v Enyimba FC               2-0
+    Giwa FC                  v Bayelsa United FC        3-1
+    Heartland FC             v Sunshine Stars FC        0-3
+    Kwara United FC          v Kano Pillars FC          1-0
+    Nasarawa United FC       v Abia Warriors FC         2-0
+    Sharks FC                v Taraba FC                2-2
+    Wikki Tourists FC        v Rangers International FC 4-2
+  08.07.2015
+    Shooting Stars SC        v Warri Wolves FC          2-1
+
+» Matchday 8
+  10.05.2015
+    Taraba FC                v Ifeanyi Ubah FC          3-3
+    Enyimba FC               v Giwa FC                  0-0
+    Bayelsa United FC        v Dolphins FC              2-2
+    Lobi Stars FC            v El-Kanemi Warriors FC    0-0
+    Akwa United FC           v Wikki Tourists FC        0-0
+    Rangers International FC v Heartland FC             1-0
+    Sunshine Stars FC        v Shooting Stars SC        2-0
+    Warri Wolves FC          v Nasarawa United FC       4-1
+    Abia Warriors FC         v Kwara United FC          2-0
+    Kano Pillars FC          v Sharks FC                2-0
+
+» Matchday 9
+  17.05.2015
+    Ifeanyi Ubah FC          v Sharks FC                1-0
+    Giwa FC                  v Taraba FC                0-0
+    Dolphins FC              v Enyimba FC               1-2
+    El-Kanemi Warriors FC    v Bayelsa United FC        1-0
+    Wikki Tourists FC        v Lobi Stars FC            1-0
+    Heartland FC             v Akwa United FC           2-0
+    Shooting Stars SC        v Rangers International FC 1-1
+    Nasarawa United FC       v Sunshine Stars FC        1-1
+    Abia Warriors FC         v Kano Pillars FC          0-1
+  29.07.2015
+    Kwara United FC          v Warri Wolves FC          1-1
+
+» Matchday 10
+  20.05.2015
+    Sharks FC                v Giwa FC                  1-1
+    Taraba FC                v Dolphins FC              1-1
+    Enyimba FC               v El-Kanemi Warriors FC    3-1
+    Bayelsa United FC        v Wikki Tourists FC        1-0
+    Lobi Stars FC            v Heartland FC             1-0
+    Akwa United FC           v Shooting Stars SC        2-1
+    Rangers International FC v Nasarawa United FC       0-0
+    Sunshine Stars FC        v Kwara United FC          1-0
+    Warri Wolves FC          v Abia Warriors FC         3-2
+    Kano Pillars FC          v Ifeanyi Ubah FC          2-1
+
+» Matchday 11
+  14.06.2015
+    Abia Warriors FC         v Sunshine Stars FC        3-2
+    Dolphins FC              v Sharks FC                1-1
+    El-Kanemi Warriors FC    v Taraba FC                2-1
+    Giwa FC                  v Ifeanyi Ubah FC          2-0
+    Heartland FC             v Bayelsa United FC        4-1
+    Kwara United FC          v Rangers International FC 3-1
+    Nasarawa United FC       v Akwa United FC           1-0
+    Shooting Stars SC        v Lobi Stars FC            3-0
+    Wikki Tourists FC        v Enyimba FC               0-0
+  15.06.2015
+    Warri Wolves FC          v Kano Pillars FC          1-0
+
+» Matchday 12
+  17.06.2015
+    Akwa United FC           v Kwara United FC          2-1
+    Bayelsa United FC        v Shooting Stars SC        0-0
+    Rangers International FC v Abia Warriors FC         1-0
+    Enyimba FC               v Heartland FC             2-0
+    Ifeanyi Ubah FC          v Dolphins FC              1-0
+    Lobi Stars FC            v Nasarawa United FC       2-1
+    Sharks FC                v El-Kanemi Warriors FC    0-0
+  18.06.2015
+    Kano Pillars FC          v Giwa FC                  4-1
+    Sunshine Stars FC        v Warri Wolves FC          2-1
+    Taraba FC                v Wikki Tourists FC        1-2
+
+» Matchday 13
+  21.06.2015
+    Abia Warriors FC         v Akwa United FC           1-0
+    Dolphins FC              v Giwa FC                  1-1
+    El-Kanemi Warriors FC    v Ifeanyi Ubah FC          1-4
+    Heartland FC             v Taraba FC                2-0
+    Kwara United FC          v Lobi Stars FC            1-1
+    Nasarawa United FC       v Bayelsa United FC        1-0
+    Shooting Stars SC        v Enyimba FC               0-0
+    Sunshine Stars FC        v Kano Pillars FC          3-0
+    Warri Wolves FC          v Rangers International FC 0-1
+    Wikki Tourists FC        v Sharks FC                3-0
+
+» Matchday 14
+  27.06.2015
+    Taraba FC                v Shooting Stars SC        1-1
+  28.06.2015
+    Akwa United FC           v Warri Wolves FC          1-1
+    Bayelsa United FC        v Kwara United FC          2-0
+    Rangers International FC v Sunshine Stars FC        1-0
+    Enyimba FC               v Nasarawa United FC       2-0
+    Ifeanyi Ubah FC          v Wikki Tourists FC        0-1
+    Giwa FC                  v El-Kanemi Warriors FC    3-1
+    Kano Pillars FC          v Dolphins FC              2-2
+    Lobi Stars FC            v Abia Warriors FC         2-0
+    Sharks FC                v Heartland FC             1-1
+
+» Matchday 15
+  01.07.2015
+    El-Kanemi Warriors FC    v Dolphins FC              1-0
+    Wikki Tourists FC        v Giwa FC                  1-1
+    Heartland FC             v Ifeanyi Ubah FC          1-0
+    Shooting Stars SC        v Sharks FC                1-0
+    Nasarawa United FC       v Taraba FC                2-0
+    Kwara United FC          v Enyimba FC               2-3
+    Abia Warriors FC         v Bayelsa United FC        3-1
+    Warri Wolves FC          v Lobi Stars FC            1-0
+    Sunshine Stars FC        v Akwa United FC           3-1
+    Rangers International FC v Kano Pillars FC          2-1
+
+» Matchday 16
+  04.07.2015
+    Taraba FC                v Kwara United FC          0-0
+  05.07.2015
+    Dolphins FC              v Wikki Tourists FC        1-1
+    Giwa FC                  v Heartland FC             2-1
+    Ifeanyi Ubah FC          v Shooting Stars SC        1-0
+    Sharks FC                v Nasarawa United FC       0-0
+    Enyimba FC               v Abia Warriors FC         2-2
+    Bayelsa United FC        v Warri Wolves FC          2-0
+    Lobi Stars FC            v Sunshine Stars FC        1-1
+    Akwa United FC           v Rangers International FC 2-0
+    Kano Pillars FC          v El-Kanemi Warriors FC    1-0
+
+» Matchday 17
+  12.07.2015
+    Wikki Tourists FC        v El-Kanemi Warriors FC    2-1
+    Heartland FC             v Dolphins FC              3-1
+    Shooting Stars SC        v Giwa FC                  3-0
+    Nasarawa United FC       v Ifeanyi Ubah FC          1-1
+    Kwara United FC          v Sharks FC                0-1
+    Abia Warriors FC         v Taraba FC                3-1
+    Warri Wolves FC          v Enyimba FC               2-1
+    Sunshine Stars FC        v Bayelsa United FC        2-0
+    Rangers International FC v Lobi Stars FC            3-1
+    Akwa United FC           v Kano Pillars FC          1-0
+
+» Matchday 18
+  15.07.2015
+    El-Kanemi Warriors FC    v Heartland FC             1-1
+    Kano Pillars FC          v Wikki Tourists FC        1-1
+    Dolphins FC              v Shooting Stars SC        1-0
+    Giwa FC                  v Nasarawa United FC       2-1
+    Ifeanyi Ubah FC          v Kwara United FC          1-2
+    Sharks FC                v Abia Warriors FC         2-0
+    Enyimba FC               v Sunshine Stars FC        3-1
+    Bayelsa United FC        v Rangers International FC 0-0
+    Lobi Stars FC            v Akwa United FC           1-0
+  16.07.2015
+    Taraba FC                v Warri Wolves FC          1-2
+
+» Matchday 19
+  18.07.2015
+    Nasarawa United FC       v Dolphins FC              1-0
+  19.07.2015
+    Lobi Stars FC            v Kano Pillars FC          3-3
+    Heartland FC             v Wikki Tourists FC        4-0
+    Shooting Stars SC        v El-Kanemi Warriors FC    2-1
+    Kwara United FC          v Giwa FC                  3-1
+    Abia Warriors FC         v Ifeanyi Ubah FC          1-0
+    Warri Wolves FC          v Sharks FC                2-1
+    Sunshine Stars FC        v Taraba FC                2-1
+    Rangers International FC v Enyimba FC               1-2
+    Akwa United FC           v Bayelsa United FC        1-0
+
+» Matchday 20
+  01.08.2015
+    Dolphins FC              v Nasarawa United FC       3-1
+    Sharks FC                v Warri Wolves FC          2-1
+  02.08.2015
+    Bayelsa United FC        v Akwa United FC           1-1
+    El-Kanemi Warriors FC    v Shooting Stars SC        1-0
+    Enyimba FC               v Rangers International FC 1-1
+    Ifeanyi Ubah FC          v Abia Warriors FC         1-1
+    Giwa FC                  v Kwara United FC          1-0
+    Kano Pillars FC          v Lobi Stars FC            2-1
+    Taraba FC                v Sunshine Stars FC        1-0
+    Wikki Tourists FC        v Heartland FC             0-0
+
+» Matchday 21
+  05.08.2015
+    Abia Warriors FC         v Giwa FC                  2-0
+    Akwa United FC           v Enyimba FC               2-2
+    Rangers International FC v Taraba FC                1-0
+    Kano Pillars FC          v Heartland FC             2-1
+    Kwara United FC          v Dolphins FC              2-1
+    Lobi Stars FC            v Bayelsa United FC        3-0
+    Nasarawa United FC       v El-Kanemi Warriors FC    4-2
+    Shooting Stars SC        v Wikki Tourists FC        2-1
+    Warri Wolves FC          v Ifeanyi Ubah FC          3-0
+  06.08.2015
+    Sunshine Stars FC        v Sharks FC                2-0
+
+» Matchday 22
+  09.08.2015
+    Enyimba FC               v Lobi Stars FC            2-1
+    Taraba FC                v Akwa United FC           1-0
+    Giwa FC                  v Warri Wolves FC          1-1
+    Dolphins FC              v Abia Warriors FC         1-1
+    El-Kanemi Warriors FC    v Kwara United FC          2-0
+    Wikki Tourists FC        v Nasarawa United FC       0-0
+    Bayelsa United FC        v Kano Pillars FC          1-1
+  10.08.2015
+    Sharks FC                v Rangers International FC 1-1
+    Ifeanyi Ubah FC          v Sunshine Stars FC        0-0
+    Heartland FC             v Shooting Stars SC        1-3
+
+» Matchday 23
+  15.08.2015
+    Bayelsa United FC        v Enyimba FC               1-1
+    Abia Warriors FC         v El-Kanemi Warriors FC    1-0
+  16.08.2015
+    Lobi Stars FC            v Taraba FC                2-1
+    Nasarawa United FC       v Heartland FC             2-0
+    Akwa United FC           v Sharks FC                3-1
+    Rangers International FC v Ifeanyi Ubah FC          2-3
+    Sunshine Stars FC        v Giwa FC                  4-0
+    Warri Wolves FC          v Dolphins FC              1-0
+    Kwara United FC          v Wikki Tourists FC        0-1
+    Kano Pillars FC          v Shooting Stars SC        4-1
+
+» Matchday 24
+  19.08.2015
+    Taraba FC                v Bayelsa United FC        0-0
+    Dolphins FC              v Sunshine Stars FC        1-0
+    El-Kanemi Warriors FC    v Warri Wolves FC          0-0
+    Wikki Tourists FC        v Abia Warriors FC         2-0
+    Heartland FC             v Kwara United FC          1-0
+    Enyimba FC               v Kano Pillars FC          1-0
+  26.08.2015
+    Sharks FC                v Lobi Stars FC            0-0
+    Ifeanyi Ubah FC          v Akwa United FC           2-0
+    Giwa FC                  v Rangers International FC 1-0
+    Shooting Stars SC        v Nasarawa United FC       2-1
+
+» Matchday 25
+  23.08.2015
+    Abia Warriors FC         v Heartland FC             1-0
+    Akwa United FC           v Giwa FC                  2-2
+    Bayelsa United FC        v Sharks FC                0-1
+    Rangers International FC v Dolphins FC              1-1
+    Kano Pillars FC          v Nasarawa United FC       1-2
+    Kwara United FC          v Shooting Stars SC        1-0
+    Lobi Stars FC            v Ifeanyi Ubah FC          1-0
+    Sunshine Stars FC        v El-Kanemi Warriors FC    5-0
+    Warri Wolves FC          v Wikki Tourists FC        1-0
+  24.08.2015
+    Enyimba FC               v Taraba FC                1-0
+
+» Matchday 26
+  30.08.2015
+    Dolphins FC              v Akwa United FC           2-0
+    El-Kanemi Warriors FC    v Rangers International FC 2-2
+    Ifeanyi Ubah FC          v Bayelsa United FC        1-0
+    Giwa FC                  v Lobi Stars FC            2-0
+    Heartland FC             v Warri Wolves FC          1-0
+    Nasarawa United FC       v Kwara United FC          3-0
+    Sharks FC                v Enyimba FC               0-0
+    Shooting Stars SC        v Abia Warriors FC         2-0
+    Taraba FC                v Kano Pillars FC          1-0
+    Wikki Tourists FC        v Sunshine Stars FC        2-1
+
+» Matchday 27
+  02.09.2015
+    Abia Warriors FC         v Nasarawa United FC       1-0
+    Akwa United FC           v El-Kanemi Warriors FC    1-1
+    Bayelsa United FC        v Giwa FC                  1-1
+    Rangers International FC v Wikki Tourists FC        2-0
+    Enyimba FC               v Ifeanyi Ubah FC          4-0
+    Kano Pillars FC          v Kwara United FC          1-0
+    Lobi Stars FC            v Dolphins FC              1-0
+    Sunshine Stars FC        v Heartland FC             0-0
+    Taraba FC                v Sharks FC                2-0
+    Warri Wolves FC          v Shooting Stars SC        4-0
+
+» Matchday 28
+  06.09.2015
+    El-Kanemi Warriors FC    v Lobi Stars FC            2-1
+    Ifeanyi Ubah FC          v Taraba FC                2-0
+    Giwa FC                  v Enyimba FC               1-0
+    Heartland FC             v Rangers International FC 2-0
+    Kwara United FC          v Abia Warriors FC         1-0
+    Nasarawa United FC       v Warri Wolves FC          1-1
+    Shooting Stars SC        v Sunshine Stars FC        2-1
+    Wikki Tourists FC        v Akwa United FC           3-1
+  07.09.2015
+    Dolphins FC              v Bayelsa United FC        2-0
+    Sharks FC                v Kano Pillars FC          1-0
+
+» Matchday 29
+  12.09.2015
+    Bayelsa United FC        v El-Kanemi Warriors FC    4-1
+  13.09.2015
+    Akwa United FC           v Heartland FC             1-0
+    Rangers International FC v Shooting Stars SC        2-1
+    Enyimba FC               v Dolphins FC              2-0
+    Kano Pillars FC          v Abia Warriors FC         3-0
+    Lobi Stars FC            v Wikki Tourists FC        1-1
+    Sharks FC                v Ifeanyi Ubah FC          1-0
+    Sunshine Stars FC        v Nasarawa United FC       2-3
+    Taraba FC                v Giwa FC                  1-0
+    Warri Wolves FC          v Kwara United FC          3-0
+
+» Matchday 30
+  20.09.2015
+    Abia Warriors FC         v Warri Wolves FC          2-1
+    Dolphins FC              v Taraba FC                3-1
+    El-Kanemi Warriors FC    v Enyimba FC               2-1
+    Ifeanyi Ubah FC          v Kano Pillars FC          1-1
+    Giwa FC                  v Sharks FC                1-0
+    Heartland FC             v Lobi Stars FC            0-0
+    Kwara United FC          v Sunshine Stars FC        1-2
+    Nasarawa United FC       v Rangers International FC 1-0
+    Shooting Stars SC        v Akwa United FC           1-0
+    Wikki Tourists FC        v Bayelsa United FC        2-0
+
+» Matchday 31
+  25.09.2015
+    Akwa United FC           v Nasarawa United FC       2-0
+  27.09.2015
+    Rangers International FC v Kwara United FC          2-1
+    Enyimba FC               v Wikki Tourists FC        2-0
+    Ifeanyi Ubah FC          v Giwa FC                  1-1
+    Kano Pillars FC          v Warri Wolves FC          1-1
+    Lobi Stars FC            v Shooting Stars SC        0-0
+    Sharks FC                v Dolphins FC              1-0
+    Sunshine Stars FC        v Abia Warriors FC         1-0
+    Taraba FC                v El-Kanemi Warriors FC    1-1
+  28.09.2015
+    Bayelsa United FC        v Heartland FC             3-1
+
+» Matchday 32
+  04.10.2015
+    Abia Warriors FC         v Rangers International FC 3-3
+    Dolphins FC              v Ifeanyi Ubah FC          0-0
+    El-Kanemi Warriors FC    v Sharks FC                2-0
+    Giwa FC                  v Kano Pillars FC          0-0
+    Heartland FC             v Enyimba FC               2-1
+    Kwara United FC          v Akwa United FC           2-1
+    Nasarawa United FC       v Lobi Stars FC            1-0
+    Shooting Stars SC        v Bayelsa United FC        0-0
+    Warri Wolves FC          v Sunshine Stars FC        3-0
+    Wikki Tourists FC        v Taraba FC                1-0
+
+» Matchday 33
+  04.11.2015
+    Ifeanyi Ubah FC          v El-Kanemi Warriors FC    2-1
+  11.10.2015
+    Akwa United FC           v Abia Warriors FC         1-0
+    Bayelsa United FC        v Nasarawa United FC       1-2
+    Rangers International FC v Warri Wolves FC          1-1
+    Enyimba FC               v Shooting Stars SC        2-1
+    Giwa FC                  v Dolphins FC              1-0
+    Kano Pillars FC          v Sunshine Stars FC        2-1
+    Lobi Stars FC            v Kwara United FC          2-1
+    Sharks FC                v Wikki Tourists FC        2-0
+    Taraba FC                v Heartland FC             1-0
+
+» Matchday 34
+  04.11.2015
+    Sunshine Stars FC        v Rangers International FC 5-1
+  21.10.2015
+    Abia Warriors FC         v Lobi Stars FC            2-0
+    Dolphins FC              v Kano Pillars FC          2-1
+    El-Kanemi Warriors FC    v Giwa FC                  1-2
+    Heartland FC             v Sharks FC                1-0
+    Kwara United FC          v Bayelsa United FC        1-1
+    Nasarawa United FC       v Enyimba FC               0-0
+    Shooting Stars SC        v Taraba FC                1-0
+    Wikki Tourists FC        v Ifeanyi Ubah FC          2-1
+  22.10.2015
+    Warri Wolves FC          v Akwa United FC           3-0
+
+» Matchday 35
+  04.11.2015
+    Taraba FC                v Nasarawa United FC       0-0
+  28.10.2015
+    Akwa United FC           v Sunshine Stars FC        2-1
+    Bayelsa United FC        v Abia Warriors FC         1-0
+    Dolphins FC              v El-Kanemi Warriors FC    2-0
+    Enyimba FC               v Kwara United FC          1-0
+    Ifeanyi Ubah FC          v Heartland FC             1-0
+    Giwa FC                  v Wikki Tourists FC        3-2
+    Kano Pillars FC          v Rangers International FC 2-1
+    Sharks FC                v Shooting Stars SC        2-1
+  29.10.2015
+    Lobi Stars FC            v Warri Wolves FC          1-0
+
+» Matchday 36
+  01.11.2015
+    Abia Warriors FC         v Enyimba FC               0-1
+    El-Kanemi Warriors FC    v Kano Pillars FC          1-0
+    Rangers International FC v Akwa United FC           2-2
+    Heartland FC             v Giwa FC                  3-2
+    Kwara United FC          v Taraba FC                1-0
+    Nasarawa United FC       v Sharks FC                3-0 (awarded)
+    Shooting Stars SC        v Ifeanyi Ubah FC          2-1
+    Warri Wolves FC          v Bayelsa United FC        4-0
+    Wikki Tourists FC        v Dolphins FC              2-0
+  11.11.2015
+    Sunshine Stars FC        v Lobi Stars FC            1-1
+
+» Matchday 37
+  08.11.2015
+    Bayelsa United FC        v Sunshine Stars FC        1-2
+    Dolphins FC              v Heartland FC             2-1
+    El-Kanemi Warriors FC    v Wikki Tourists FC        1-0
+    Enyimba FC               v Warri Wolves FC          0-0
+    Ifeanyi Ubah FC          v Nasarawa United FC       0-2
+    Giwa FC                  v Shooting Stars SC        1-0
+    Kano Pillars FC          v Akwa United FC           1-0
+    Lobi Stars FC            v Rangers International FC 2-0
+    Sharks FC                v Kwara United FC          1-0
+    Taraba FC                v Abia Warriors FC         2-1
+
+» Matchday 38
+  15.11.2015
+    Abia Warriors FC         v Sharks FC                1-0
+    Akwa United FC           v Lobi Stars FC            1-0
+    Rangers International FC v Bayelsa United FC        3-1
+    Heartland FC             v El-Kanemi Warriors FC    2-1
+    Kwara United FC          v Ifeanyi Ubah FC          2-0
+    Nasarawa United FC       v Giwa FC                  3-0 (awarded)
+    Shooting Stars SC        v Dolphins FC              2-2
+    Sunshine Stars FC        v Enyimba FC               0-0
+    Wikki Tourists FC        v Kano Pillars FC          2-0
+  16.11.2015
+    Warri Wolves FC          v Taraba FC                5-1
+

@@ -1,0 +1,354 @@
+= 2008/2009
+# Teams      16
+# Matches    240
+
+» Matchday 1
+  23.11.2008
+    Liberty Professionals FC v Berekum Chelsea FC       2-3
+    King Faisal FC           v Asante Kotoko SC         0-0
+    Medeama SC               v Sekondi Eleven Wise FC   2-0
+    Swedru All Blacks FC     v Tema Youth FC            1-1
+    Sekondi Hasaacas FC      v Legon Cities FC          0-0
+    Berekum Arsenal FC       v Heart of Lions FC        1-0
+    Ashanti Gold SC          v Real Tamale United FC    4-1
+  24.11.2008
+    Saint Mirren FC          v Accra Hearts of Oak SC   0-2
+
+» Matchday 2
+  01.12.2008
+    Sekondi Eleven Wise FC   v Swedru All Blacks FC     2-1
+  03.12.2008
+    Heart of Lions FC        v Medeama SC               2-0
+    Berekum Chelsea FC       v Saint Mirren FC          1-0
+    Legon Cities FC          v Liberty Professionals FC 2-0
+    Real Tamale United FC    v Sekondi Hasaacas FC      2-1
+    Asante Kotoko SC         v Ashanti Gold SC          3-1
+    Tema Youth FC            v King Faisal FC           2-1
+    Accra Hearts of Oak SC   v Berekum Arsenal FC       2-1
+
+» Matchday 3
+  09.12.2008
+    Swedru All Blacks FC     v Heart of Lions FC        0-1
+    Sekondi Hasaacas FC      v Asante Kotoko SC         0-1
+  10.12.2008
+    Medeama SC               v Berekum Arsenal FC       2-2
+    King Faisal FC           v Sekondi Eleven Wise FC   1-1
+    Ashanti Gold SC          v Tema Youth FC            0-1
+    Liberty Professionals FC v Real Tamale United FC    2-1
+    Berekum Chelsea FC       v Accra Hearts of Oak SC   2-0
+  11.12.2008
+    Saint Mirren FC          v Legon Cities FC          1-2
+
+» Matchday 4
+  21.12.2008
+    Heart of Lions FC        v King Faisal FC           3-1
+    Berekum Arsenal FC       v Swedru All Blacks FC     1-0
+    Legon Cities FC          v Berekum Chelsea FC       0-0
+    Real Tamale United FC    v Saint Mirren FC          1-0
+    Asante Kotoko SC         v Liberty Professionals FC 3-1
+    Tema Youth FC            v Sekondi Hasaacas FC      3-1
+    Sekondi Eleven Wise FC   v Ashanti Gold SC          2-0
+  22.12.2008
+    Accra Hearts of Oak SC   v Medeama SC               1-0
+
+» Matchday 5
+  04.01.2009
+    Swedru All Blacks FC     v Medeama SC               1-0
+    King Faisal FC           v Berekum Arsenal FC       1-0
+    Ashanti Gold SC          v Heart of Lions FC        0-0
+    Sekondi Hasaacas FC      v Sekondi Eleven Wise FC   1-1
+    Saint Mirren FC          v Asante Kotoko SC         2-1
+    Berekum Chelsea FC       v Real Tamale United FC    1-3
+    Legon Cities FC          v Accra Hearts of Oak SC   1-1
+  05.01.2009
+    Liberty Professionals FC v Tema Youth FC            1-0
+
+» Matchday 6
+  11.01.2009
+    Real Tamale United FC    v Legon Cities FC          1-0
+    Heart of Lions FC        v Sekondi Hasaacas FC      1-0
+    Berekum Arsenal FC       v Ashanti Gold SC          1-0
+    Medeama SC               v King Faisal FC           0-0
+    Asante Kotoko SC         v Berekum Chelsea FC       1-1
+    Tema Youth FC            v Saint Mirren FC          2-1
+    Sekondi Eleven Wise FC   v Liberty Professionals FC 2-2
+    Accra Hearts of Oak SC   v Swedru All Blacks FC     2-0
+
+» Matchday 7
+  18.01.2009
+    Sekondi Hasaacas FC      v Berekum Arsenal FC       1-0
+    King Faisal FC           v Swedru All Blacks FC     1-0
+    Ashanti Gold SC          v Medeama SC               2-1
+    Liberty Professionals FC v Heart of Lions FC        1-0
+    Berekum Chelsea FC       v Tema Youth FC            0-0
+    Legon Cities FC          v Asante Kotoko SC         1-1
+    Real Tamale United FC    v Accra Hearts of Oak SC   1-2
+  19.01.2009
+    Saint Mirren FC          v Sekondi Eleven Wise FC   1-0
+
+» Matchday 8
+  25.01.2009
+    Heart of Lions FC        v Saint Mirren FC          0-0
+    Berekum Arsenal FC       v Liberty Professionals FC 1-1
+    Medeama SC               v Sekondi Hasaacas FC      2-1
+    Swedru All Blacks FC     v Ashanti Gold SC          2-1
+    Tema Youth FC            v Legon Cities FC          1-1
+    Sekondi Eleven Wise FC   v Berekum Chelsea FC       1-0
+    Accra Hearts of Oak SC   v King Faisal FC           2-1
+  26.01.2009
+    Asante Kotoko SC         v Real Tamale United FC    3-0
+
+» Matchday 9
+  07.02.2009
+    Saint Mirren FC          v Berekum Arsenal FC       1-1
+  08.02.2009
+    Ashanti Gold SC          v King Faisal FC           0-1
+    Sekondi Hasaacas FC      v Swedru All Blacks FC     3-1
+    Berekum Chelsea FC       v Heart of Lions FC        0-0
+    Legon Cities FC          v Sekondi Eleven Wise FC   2-0
+    Real Tamale United FC    v Tema Youth FC            4-0
+    Asante Kotoko SC         v Accra Hearts of Oak SC   1-2
+    Liberty Professionals FC v Medeama SC               1-1
+
+» Matchday 10
+  11.02.2009
+    Sekondi Eleven Wise FC   v Real Tamale United FC    2-0
+    Swedru All Blacks FC     v Liberty Professionals FC 1-0
+    Berekum Arsenal FC       v Berekum Chelsea FC       1-0
+    King Faisal FC           v Sekondi Hasaacas FC      1-1
+    Medeama SC               v Saint Mirren FC          1-0
+    Heart of Lions FC        v Legon Cities FC          1-0
+    Accra Hearts of Oak SC   v Ashanti Gold SC          2-1
+  12.02.2009
+    Tema Youth FC            v Asante Kotoko SC         1-2
+
+» Matchday 11
+  11.03.2009
+    Sekondi Hasaacas FC      v Ashanti Gold SC          1-0
+    Liberty Professionals FC v King Faisal FC           0-1
+    Legon Cities FC          v Berekum Arsenal FC       1-0
+    Real Tamale United FC    v Heart of Lions FC        1-3
+    Asante Kotoko SC         v Sekondi Eleven Wise FC   1-2
+    Tema Youth FC            v Accra Hearts of Oak SC   2-1
+  12.03.2009
+    Saint Mirren FC          v Swedru All Blacks FC     0-0
+    Berekum Chelsea FC       v Medeama SC               1-0
+
+» Matchday 12
+  15.03.2009
+    Ashanti Gold SC          v Liberty Professionals FC 1-2
+    King Faisal FC           v Saint Mirren FC          2-1
+    Swedru All Blacks FC     v Berekum Chelsea FC       0-1
+    Medeama SC               v Legon Cities FC          1-1
+    Berekum Arsenal FC       v Real Tamale United FC    1-0
+    Accra Hearts of Oak SC   v Sekondi Hasaacas FC      1-0
+  25.03.2009
+    Sekondi Eleven Wise FC   v Tema Youth FC            1-0
+    Heart of Lions FC        v Asante Kotoko SC         1-2
+
+» Matchday 13
+  18.03.2009
+    Liberty Professionals FC v Sekondi Hasaacas FC      2-0
+    Sekondi Eleven Wise FC   v Accra Hearts of Oak SC   1-1
+    Tema Youth FC            v Heart of Lions FC        1-1
+    Asante Kotoko SC         v Berekum Arsenal FC       3-0
+    Real Tamale United FC    v Medeama SC               2-3
+    Legon Cities FC          v Swedru All Blacks FC     1-1
+    Berekum Chelsea FC       v King Faisal FC           0-0
+  19.03.2009
+    Saint Mirren FC          v Ashanti Gold SC          0-1
+
+» Matchday 14
+  22.03.2009
+    Accra Hearts of Oak SC   v Liberty Professionals FC 3-1
+    Sekondi Hasaacas FC      v Saint Mirren FC          3-1
+    Ashanti Gold SC          v Berekum Chelsea FC       1-1
+    King Faisal FC           v Legon Cities FC          2-1
+    Swedru All Blacks FC     v Real Tamale United FC    0-0
+    Medeama SC               v Asante Kotoko SC         1-0
+    Berekum Arsenal FC       v Tema Youth FC            2-0
+    Heart of Lions FC        v Sekondi Eleven Wise FC   3-0
+
+» Matchday 15
+  01.04.2009
+    Berekum Chelsea FC       v Sekondi Hasaacas FC      1-0
+    Legon Cities FC          v Ashanti Gold SC          1-0
+    Real Tamale United FC    v King Faisal FC           0-1
+    Asante Kotoko SC         v Swedru All Blacks FC     0-2
+    Tema Youth FC            v Medeama SC               4-1
+    Sekondi Eleven Wise FC   v Berekum Arsenal FC       1-1
+    Accra Hearts of Oak SC   v Heart of Lions FC        1-0
+  02.04.2009
+    Saint Mirren FC          v Liberty Professionals FC 2-2
+
+» Matchday 16
+  03.05.2009
+    Sekondi Hasaacas FC      v Berekum Chelsea FC       2-1
+    Ashanti Gold SC          v Legon Cities FC          0-0
+    King Faisal FC           v Real Tamale United FC    0-0
+    Swedru All Blacks FC     v Asante Kotoko SC         2-1
+    Medeama SC               v Tema Youth FC            3-1
+    Berekum Arsenal FC       v Sekondi Eleven Wise FC   0-0
+    Heart of Lions FC        v Accra Hearts of Oak SC   0-1
+    Liberty Professionals FC v Saint Mirren FC          2-2
+
+» Matchday 17
+  09.05.2009
+    Saint Mirren FC          v Sekondi Hasaacas FC      2-0
+  10.05.2009
+    Liberty Professionals FC v Accra Hearts of Oak SC   0-0
+    Berekum Chelsea FC       v Ashanti Gold SC          1-0
+    Legon Cities FC          v King Faisal FC           1-0
+    Real Tamale United FC    v Swedru All Blacks FC     1-0
+    Asante Kotoko SC         v Medeama SC               1-1
+    Tema Youth FC            v Berekum Arsenal FC       0-3 (awarded)
+    Sekondi Eleven Wise FC   v Heart of Lions FC        2-1
+
+» Matchday 18
+  13.05.2009
+    Accra Hearts of Oak SC   v Sekondi Eleven Wise FC   2-2
+    Heart of Lions FC        v Tema Youth FC            2-0
+    Berekum Arsenal FC       v Asante Kotoko SC         3-1
+    Medeama SC               v Real Tamale United FC    1-1
+    Swedru All Blacks FC     v Legon Cities FC          0-1
+    King Faisal FC           v Berekum Chelsea FC       3-2
+    Ashanti Gold SC          v Saint Mirren FC          1-0
+    Sekondi Hasaacas FC      v Liberty Professionals FC 1-1
+
+» Matchday 19
+  17.05.2009
+    Berekum Chelsea FC       v Swedru All Blacks FC     2-2
+    Legon Cities FC          v Medeama SC               1-0
+    Real Tamale United FC    v Berekum Arsenal FC       2-0
+    Asante Kotoko SC         v Heart of Lions FC        0-1
+    Sekondi Hasaacas FC      v Accra Hearts of Oak SC   1-1
+    Tema Youth FC            v Sekondi Eleven Wise FC   0-3 (awarded)
+    Liberty Professionals FC v Ashanti Gold SC          0-1
+  18.05.2009
+    Saint Mirren FC          v King Faisal FC           0-0
+
+» Matchday 20
+  24.05.2009
+    Heart of Lions FC        v Real Tamale United FC    1-1
+    Berekum Arsenal FC       v Legon Cities FC          1-0
+    Medeama SC               v Berekum Chelsea FC       3-2
+    Swedru All Blacks FC     v Saint Mirren FC          0-1
+    King Faisal FC           v Liberty Professionals FC 1-0
+    Ashanti Gold SC          v Sekondi Hasaacas FC      2-0
+    Accra Hearts of Oak SC   v Tema Youth FC            2-1
+    Sekondi Eleven Wise FC   v Asante Kotoko SC         1-2
+
+» Matchday 21
+  27.05.2009
+    Berekum Chelsea FC       v Berekum Arsenal FC       0-1
+    Legon Cities FC          v Heart of Lions FC        0-2
+    Ashanti Gold SC          v Accra Hearts of Oak SC   1-0
+    Real Tamale United FC    v Sekondi Eleven Wise FC   1-1
+    Asante Kotoko SC         v Tema Youth FC            3-0
+    Sekondi Hasaacas FC      v King Faisal FC           2-1
+    Liberty Professionals FC v Swedru All Blacks FC     0-0
+  28.05.2009
+    Saint Mirren FC          v Medeama SC               1-1
+
+» Matchday 22
+  14.06.2009
+    Accra Hearts of Oak SC   v Asante Kotoko SC         0-1
+    Tema Youth FC            v Real Tamale United FC    3-0
+    Sekondi Eleven Wise FC   v Legon Cities FC          0-3 (awarded)
+    Heart of Lions FC        v Berekum Chelsea FC       0-0
+    Berekum Arsenal FC       v Saint Mirren FC          1-0
+    Medeama SC               v Liberty Professionals FC 2-1
+    Swedru All Blacks FC     v Sekondi Hasaacas FC      2-1
+    King Faisal FC           v Ashanti Gold SC          1-1
+
+» Matchday 23
+  17.06.2009
+    Ashanti Gold SC          v Swedru All Blacks FC     2-1
+    Sekondi Hasaacas FC      v Medeama SC               4-0
+    Liberty Professionals FC v Berekum Arsenal FC       4-2
+    Saint Mirren FC          v Heart of Lions FC        1-2
+    King Faisal FC           v Accra Hearts of Oak SC   1-0
+    Berekum Chelsea FC       v Sekondi Eleven Wise FC   1-0
+    Legon Cities FC          v Tema Youth FC            1-0
+    Real Tamale United FC    v Asante Kotoko SC         1-1
+
+» Matchday 24
+  21.06.2009
+    Accra Hearts of Oak SC   v Real Tamale United FC    1-1
+    Asante Kotoko SC         v Legon Cities FC          1-0
+    Tema Youth FC            v Berekum Chelsea FC       0-1
+    Sekondi Eleven Wise FC   v Saint Mirren FC          2-1
+    Heart of Lions FC        v Liberty Professionals FC 0-1
+    Berekum Arsenal FC       v Sekondi Hasaacas FC      0-0
+    Medeama SC               v Ashanti Gold SC          0-0
+    Swedru All Blacks FC     v King Faisal FC           1-0
+
+» Matchday 25
+  24.06.2009
+    Ashanti Gold SC          v Berekum Arsenal FC       2-0
+    King Faisal FC           v Medeama SC               2-0
+    Legon Cities FC          v Real Tamale United FC    1-2
+    Sekondi Hasaacas FC      v Heart of Lions FC        2-2
+    Berekum Chelsea FC       v Asante Kotoko SC         0-1
+    Saint Mirren FC          v Tema Youth FC            1-2
+    Liberty Professionals FC v Sekondi Eleven Wise FC   2-1
+    Swedru All Blacks FC     v Accra Hearts of Oak SC   3-1
+
+» Matchday 26
+  28.06.2009
+    Real Tamale United FC    v Berekum Chelsea FC       2-0
+    Asante Kotoko SC         v Saint Mirren FC          1-0
+    Tema Youth FC            v Liberty Professionals FC 1-1
+    Sekondi Eleven Wise FC   v Sekondi Hasaacas FC      0-1
+    Heart of Lions FC        v Ashanti Gold SC          1-0
+    Berekum Arsenal FC       v King Faisal FC           1-1
+  29.06.2009
+    Accra Hearts of Oak SC   v Legon Cities FC          1-1
+    Medeama SC               v Swedru All Blacks FC     2-2
+
+» Matchday 27
+  05.07.2009
+    King Faisal FC           v Heart of Lions FC        2-1
+    Swedru All Blacks FC     v Berekum Arsenal FC       2-2
+    Berekum Chelsea FC       v Legon Cities FC          2-1
+    Liberty Professionals FC v Asante Kotoko SC         3-3
+    Sekondi Hasaacas FC      v Tema Youth FC            1-0
+    Ashanti Gold SC          v Sekondi Eleven Wise FC   1-1
+    Medeama SC               v Accra Hearts of Oak SC   0-0
+    Saint Mirren FC          v Real Tamale United FC    0-0
+
+» Matchday 28
+  08.07.2009
+    Heart of Lions FC        v Swedru All Blacks FC     2-1
+    Sekondi Eleven Wise FC   v King Faisal FC           3-2
+    Berekum Arsenal FC       v Medeama SC               1-2
+    Tema Youth FC            v Ashanti Gold SC          1-1
+    Real Tamale United FC    v Liberty Professionals FC 1-1
+    Accra Hearts of Oak SC   v Berekum Chelsea FC       1-1
+    Legon Cities FC          v Saint Mirren FC          3-0
+  09.07.2009
+    Asante Kotoko SC         v Sekondi Hasaacas FC      1-0
+
+» Matchday 29
+  12.07.2009
+    Saint Mirren FC          v Berekum Chelsea FC       1-2
+    Liberty Professionals FC v Legon Cities FC          4-1
+    Medeama SC               v Heart of Lions FC        2-1
+    Sekondi Hasaacas FC      v Real Tamale United FC    3-1
+    Ashanti Gold SC          v Asante Kotoko SC         2-1
+    King Faisal FC           v Tema Youth FC            0-1
+    Berekum Arsenal FC       v Accra Hearts of Oak SC   1-1
+  15.07.2009
+    Swedru All Blacks FC     v Sekondi Eleven Wise FC   1-0
+
+» Matchday 30
+  19.07.2009
+    Berekum Chelsea FC       v Liberty Professionals FC 0-0
+    Asante Kotoko SC         v King Faisal FC           2-2
+    Sekondi Eleven Wise FC   v Medeama SC               4-2
+    Tema Youth FC            v Swedru All Blacks FC     1-1
+    Legon Cities FC          v Sekondi Hasaacas FC      0-1
+    Heart of Lions FC        v Berekum Arsenal FC       1-1
+    Real Tamale United FC    v Ashanti Gold SC          1-0
+    Accra Hearts of Oak SC   v Saint Mirren FC          2-0
+

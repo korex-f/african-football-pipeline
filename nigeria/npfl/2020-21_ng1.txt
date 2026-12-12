@@ -1,0 +1,549 @@
+= 2020/2021
+# Teams      20
+# Matches    380
+
+» Matchday 1
+  27.12.2020
+    Adamawa United FC        v Kano Pillars FC          1-1
+    Ifeanyi Ubah FC          v Lobi Stars FC            1-0
+    Jigawa Golden Stars FC   v Sunshine Stars FC        1-0
+    MFM FC                   v Warri Wolves FC          2-1
+    Nasarawa United FC       v Wikki Tourists FC        2-1
+    Plateau United FC        v Kwara United FC          0-2
+  28.12.2020
+    Akwa United FC           v Dakkada FC               0-0
+    Katsina United FC        v Heartland FC             3-2
+  29.12.2020
+    Enyimba FC               v Abia Warriors FC         1-0
+  30.12.2020
+    Rivers United FC         v Rangers International FC 1-0
+
+» Matchday 2
+  02.01.2021
+    Abia Warriors FC         v Rivers United FC         0-1
+  03.01.2021
+    Heartland FC             v Nasarawa United FC       1-2
+    Warri Wolves FC          v Adamawa United FC        1-0
+    Kano Pillars FC          v Katsina United FC        2-0
+    Rangers International FC v Akwa United FC           1-0
+    Dakkada FC               v Jigawa Golden Stars FC   2-1
+    Sunshine Stars FC        v Ifeanyi Ubah FC          1-0
+    Lobi Stars FC            v MFM FC                   1-0
+  04.01.2021
+    Wikki Tourists FC        v Plateau United FC        0-0
+  20.01.2021
+    Kwara United FC          v Enyimba FC               1-0
+
+» Matchday 3
+  09.01.2021
+    Akwa United FC           v Abia Warriors FC         2-1
+  10.01.2021
+    Enyimba FC               v Wikki Tourists FC        1-0
+    Ifeanyi Ubah FC          v Dakkada FC               0-1
+    Jigawa Golden Stars FC   v Rangers International FC 0-1
+    Katsina United FC        v Adamawa United FC        2-0
+    Lobi Stars FC            v Warri Wolves FC          3-0
+    MFM FC                   v Sunshine Stars FC        1-0
+    Nasarawa United FC       v Kano Pillars FC          1-1
+    Plateau United FC        v Heartland FC             3-0
+    Rivers United FC         v Kwara United FC          3-0
+
+» Matchday 4
+  13.01.2021
+    Abia Warriors FC         v Jigawa Golden Stars FC   1-3
+    Wikki Tourists FC        v Rivers United FC         1-0
+    Kwara United FC          v Akwa United FC           1-1
+    Heartland FC             v Enyimba FC               2-0
+    Dakkada FC               v MFM FC                   1-1
+    Sunshine Stars FC        v Lobi Stars FC            2-2
+    Warri Wolves FC          v Katsina United FC        3-0
+    Rangers International FC v Ifeanyi Ubah FC          2-1
+    Adamawa United FC        v Nasarawa United FC       0-0
+    Kano Pillars FC          v Plateau United FC        1-0
+
+» Matchday 5
+  17.01.2021
+    Nasarawa United FC       v Katsina United FC        1-0
+    Ifeanyi Ubah FC          v Abia Warriors FC         1-1
+    MFM FC                   v Rangers International FC 1-1
+    Rivers United FC         v Heartland FC             3-1
+    Sunshine Stars FC        v Warri Wolves FC          1-0
+    Jigawa Golden Stars FC   v Kwara United FC          0-0
+    Lobi Stars FC            v Dakkada FC               2-1
+    Enyimba FC               v Kano Pillars FC          2-1
+    Plateau United FC        v Adamawa United FC        3-0
+  18.01.2021
+    Akwa United FC           v Wikki Tourists FC        1-1
+
+» Matchday 6
+  23.01.2021
+    Katsina United FC        v Plateau United FC        0-0
+  24.01.2021
+    Dakkada FC               v Sunshine Stars FC        1-2
+    Warri Wolves FC          v Nasarawa United FC       1-2
+    Heartland FC             v Akwa United FC           2-1
+    Kwara United FC          v Ifeanyi Ubah FC          1-0
+    Rangers International FC v Lobi Stars FC            0-0
+    Abia Warriors FC         v MFM FC                   0-0
+  25.01.2021
+    Adamawa United FC        v Enyimba FC               1-2
+    Wikki Tourists FC        v Jigawa Golden Stars FC   2-0
+  27.01.2021
+    Kano Pillars FC          v Rivers United FC         1-0
+
+» Matchday 7
+  29.01.2021
+    Plateau United FC        v Nasarawa United FC       1-0
+  30.01.2021
+    Akwa United FC           v Kano Pillars FC          1-0
+  31.01.2021
+    MFM FC                   v Kwara United FC          0-0
+    Rivers United FC         v Adamawa United FC        1-0
+    Lobi Stars FC            v Abia Warriors FC         0-0
+    Jigawa Golden Stars FC   v Heartland FC             2-1
+    Sunshine Stars FC        v Rangers International FC 3-1
+    Ifeanyi Ubah FC          v Wikki Tourists FC        1-0
+    Enyimba FC               v Katsina United FC        1-0
+    Dakkada FC               v Warri Wolves FC          2-0
+
+» Matchday 8
+  03.02.2021
+    Abia Warriors FC         v Sunshine Stars FC        4-1
+    Adamawa United FC        v Akwa United FC           0-1
+    Rangers International FC v Dakkada FC               3-0
+    Kano Pillars FC          v Jigawa Golden Stars FC   2-0
+    Kwara United FC          v Lobi Stars FC            2-1
+    Nasarawa United FC       v Enyimba FC               1-2
+    Warri Wolves FC          v Plateau United FC        1-0
+    Wikki Tourists FC        v MFM FC                   2-0
+  04.02.2021
+    Heartland FC             v Ifeanyi Ubah FC          1-1
+    Katsina United FC        v Rivers United FC         2-1
+
+» Matchday 9
+  06.02.2021
+    Enyimba FC               v Plateau United FC        2-1
+  07.02.2021
+    Akwa United FC           v Katsina United FC        3-0
+    Dakkada FC               v Abia Warriors FC         2-1
+    Rangers International FC v Warri Wolves FC          1-0
+    Jigawa Golden Stars FC   v Adamawa United FC        1-0
+    Lobi Stars FC            v Wikki Tourists FC        0-0
+    MFM FC                   v Heartland FC             1-2
+    Sunshine Stars FC        v Kwara United FC          1-2
+  08.02.2021
+    Ifeanyi Ubah FC          v Kano Pillars FC          0-1
+    Rivers United FC         v Nasarawa United FC       2-0
+
+» Matchday 10
+  03.03.2021
+    Plateau United FC        v Rivers United FC         1-1
+    Warri Wolves FC          v Enyimba FC               1-1
+  14.02.2021
+    Adamawa United FC        v Ifeanyi Ubah FC          1-1
+    Kano Pillars FC          v MFM FC                   1-0
+    Katsina United FC        v Jigawa Golden Stars FC   1-0
+    Kwara United FC          v Dakkada FC               3-0
+    Nasarawa United FC       v Akwa United FC           2-1
+    Wikki Tourists FC        v Sunshine Stars FC        0-0
+  15.02.2021
+    Abia Warriors FC         v Rangers International FC 1-0
+    Heartland FC             v Lobi Stars FC            2-0
+
+» Matchday 11
+  02.05.2021
+    Rivers United FC         v Enyimba FC               1-0
+  03.03.2021
+    Dakkada FC               v Wikki Tourists FC        2-1
+  20.02.2021
+    Akwa United FC           v Plateau United FC        1-0
+  21.02.2021
+    Abia Warriors FC         v Warri Wolves FC          4-1
+    Rangers International FC v Kwara United FC          1-0
+    Ifeanyi Ubah FC          v Katsina United FC        3-0
+    Jigawa Golden Stars FC   v Nasarawa United FC       1-0
+    Lobi Stars FC            v Kano Pillars FC          1-0
+    MFM FC                   v Adamawa United FC        2-0
+    Sunshine Stars FC        v Heartland FC             1-1
+
+» Matchday 12
+  24.02.2021
+    Enyimba FC               v Akwa United FC           1-1
+    Kano Pillars FC          v Sunshine Stars FC        1-0
+    Kwara United FC          v Abia Warriors FC         1-1
+    Nasarawa United FC       v Ifeanyi Ubah FC          3-0
+    Plateau United FC        v Jigawa Golden Stars FC   3-0
+    Warri Wolves FC          v Rivers United FC         1-0
+    Wikki Tourists FC        v Rangers International FC 2-1
+  25.02.2021
+    Adamawa United FC        v Lobi Stars FC            1-0
+    Heartland FC             v Dakkada FC               2-1
+    Katsina United FC        v MFM FC                   0-0
+
+» Matchday 13
+  01.03.2021
+    MFM FC                   v Nasarawa United FC       1-0
+  28.02.2021
+    Abia Warriors FC         v Wikki Tourists FC        1-0
+    Akwa United FC           v Rivers United FC         3-0
+    Dakkada FC               v Kano Pillars FC          3-2
+    Rangers International FC v Heartland FC             2-0
+    Ifeanyi Ubah FC          v Plateau United FC        0-0
+    Jigawa Golden Stars FC   v Enyimba FC               0-0
+    Kwara United FC          v Warri Wolves FC          2-0
+    Lobi Stars FC            v Katsina United FC        2-1
+    Sunshine Stars FC        v Adamawa United FC        0-0
+
+» Matchday 14
+  05.05.2021
+    Enyimba FC               v Ifeanyi Ubah FC          2-2
+  07.03.2021
+    Adamawa United FC        v Dakkada FC               2-0
+    Heartland FC             v Abia Warriors FC         2-2
+    Kano Pillars FC          v Rangers International FC 1-1
+    Katsina United FC        v Sunshine Stars FC        0-0
+    Nasarawa United FC       v Lobi Stars FC            1-0
+    Plateau United FC        v MFM FC                   3-1
+    Rivers United FC         v Jigawa Golden Stars FC   2-0
+    Wikki Tourists FC        v Kwara United FC          1-1
+  08.03.2021
+    Warri Wolves FC          v Akwa United FC           0-0
+
+» Matchday 15
+  11.04.2021
+    Jigawa Golden Stars FC   v Akwa United FC           1-1
+  14.03.2021
+    Abia Warriors FC         v Kano Pillars FC          4-1
+    Dakkada FC               v Katsina United FC        1-0
+    Rangers International FC v Adamawa United FC        1-0
+    Ifeanyi Ubah FC          v Rivers United FC         0-0
+    Kwara United FC          v Heartland FC             0-0
+    Lobi Stars FC            v Plateau United FC        3-2
+    Wikki Tourists FC        v Warri Wolves FC          1-0
+  15.03.2021
+    Sunshine Stars FC        v Nasarawa United FC       0-0
+  25.03.2021
+    MFM FC                   v Enyimba FC               1-0
+
+» Matchday 16
+  02.06.2021
+    Enyimba FC               v Lobi Stars FC            2-1
+  17.03.2021
+    Adamawa United FC        v Abia Warriors FC         1-1
+    Akwa United FC           v Ifeanyi Ubah FC          1-0
+    Heartland FC             v Wikki Tourists FC        2-0
+    Kano Pillars FC          v Kwara United FC          2-0
+    Rivers United FC         v MFM FC                   2-0
+    Warri Wolves FC          v Jigawa Golden Stars FC   0-0
+  18.03.2021
+    Katsina United FC        v Rangers International FC 2-0
+    Nasarawa United FC       v Dakkada FC               3-0
+    Plateau United FC        v Sunshine Stars FC        3-1
+
+» Matchday 17
+  21.03.2021
+    Abia Warriors FC         v Katsina United FC        3-1
+    Heartland FC             v Warri Wolves FC          1-1
+    Kwara United FC          v Adamawa United FC        5-0
+    Lobi Stars FC            v Rivers United FC         4-1
+    MFM FC                   v Akwa United FC           1-2
+    Wikki Tourists FC        v Kano Pillars FC          1-2
+  22.03.2021
+    Dakkada FC               v Plateau United FC        1-0
+    Rangers International FC v Nasarawa United FC       2-0
+    Sunshine Stars FC        v Enyimba FC               0-1
+  23.03.2021
+    Ifeanyi Ubah FC          v Jigawa Golden Stars FC   2-2
+
+» Matchday 18
+  28.03.2021
+    Adamawa United FC        v Wikki Tourists FC        0-0
+    Akwa United FC           v Lobi Stars FC            3-0
+    Kano Pillars FC          v Heartland FC             2-1
+    Katsina United FC        v Kwara United FC          1-2
+    Nasarawa United FC       v Abia Warriors FC         5-3
+    Plateau United FC        v Rangers International FC 2-1
+    Rivers United FC         v Sunshine Stars FC        1-0
+    Warri Wolves FC          v Ifeanyi Ubah FC          3-1
+  29.03.2021
+    Enyimba FC               v Dakkada FC               1-0
+    Jigawa Golden Stars FC   v MFM FC                   1-0
+
+» Matchday 19
+  03.04.2021
+    Sunshine Stars FC        v Akwa United FC           0-0
+  04.04.2021
+    MFM FC                   v Ifeanyi Ubah FC          1-1
+    Kano Pillars FC          v Warri Wolves FC          1-0
+    Lobi Stars FC            v Jigawa Golden Stars FC   2-1
+    Dakkada FC               v Rivers United FC         4-2
+    Wikki Tourists FC        v Katsina United FC        3-1
+    Kwara United FC          v Nasarawa United FC       2-0
+  05.04.2021
+    Abia Warriors FC         v Plateau United FC        2-1
+    Heartland FC             v Adamawa United FC        2-1
+  17.06.2021
+    Enyimba FC               v Rangers International FC 2-1
+
+» Matchday 20
+  08.05.2021
+    Jigawa Golden Stars FC   v Lobi Stars FC            2-1
+  09.05.2021
+    Nasarawa United FC       v Kwara United FC          2-1
+    Enyimba FC               v Rangers International FC 0-2
+    Adamawa United FC        v Heartland FC             0-1
+    Plateau United FC        v Abia Warriors FC         2-1
+    Katsina United FC        v Wikki Tourists FC        5-1
+    Warri Wolves FC          v Kano Pillars FC          1-1
+    Rivers United FC         v Dakkada FC               2-0
+    Akwa United FC           v Sunshine Stars FC        2-1
+  30.07.2021
+    Ifeanyi Ubah FC          v MFM FC                   0-2
+
+» Matchday 21
+  16.05.2021
+    Sunshine Stars FC        v Jigawa Golden Stars FC   0-0
+    Rangers International FC v Rivers United FC         0-1
+    Wikki Tourists FC        v Nasarawa United FC       1-2
+    Lobi Stars FC            v Ifeanyi Ubah FC          2-0
+    Kano Pillars FC          v Adamawa United FC        1-0
+    Dakkada FC               v Akwa United FC           0-2
+    Kwara United FC          v Plateau United FC        2-0
+    Heartland FC             v Katsina United FC        2-0
+    Warri Wolves FC          v MFM FC                   0-2
+  24.06.2021
+    Abia Warriors FC         v Enyimba FC               0-1
+
+» Matchday 22
+  07.07.2021
+    Enyimba FC               v Kwara United FC          1-0
+  23.05.2021
+    Plateau United FC        v Wikki Tourists FC        4-1
+    Adamawa United FC        v Warri Wolves FC          3-3
+    Ifeanyi Ubah FC          v Sunshine Stars FC        1-0
+    Jigawa Golden Stars FC   v Dakkada FC               1-1
+    MFM FC                   v Lobi Stars FC            1-0
+    Katsina United FC        v Kano Pillars FC          1-1
+    Nasarawa United FC       v Heartland FC             3-1
+    Rivers United FC         v Abia Warriors FC         0-0
+  24.05.2021
+    Akwa United FC           v Rangers International FC 0-0
+
+» Matchday 23
+  26.05.2021
+    Adamawa United FC        v Katsina United FC        1-0
+    Dakkada FC               v Ifeanyi Ubah FC          2-1
+    Kano Pillars FC          v Nasarawa United FC       1-0
+    Kwara United FC          v Rivers United FC         1-1
+    Sunshine Stars FC        v MFM FC                   0-0
+    Warri Wolves FC          v Lobi Stars FC            1-0
+    Wikki Tourists FC        v Enyimba FC               1-2
+    Heartland FC             v Plateau United FC        0-0
+  27.05.2021
+    Abia Warriors FC         v Akwa United FC           0-0
+    Rangers International FC v Jigawa Golden Stars FC   3-0
+
+» Matchday 24
+  30.05.2021
+    Nasarawa United FC       v Adamawa United FC        1-0
+    Ifeanyi Ubah FC          v Rangers International FC 0-0
+    Plateau United FC        v Kano Pillars FC          0-0
+    MFM FC                   v Dakkada FC               1-0
+    Katsina United FC        v Warri Wolves FC          1-0
+    Akwa United FC           v Kwara United FC          2-1
+    Enyimba FC               v Heartland FC             0-0
+    Lobi Stars FC            v Sunshine Stars FC        2-1
+  31.05.2021
+    Jigawa Golden Stars FC   v Abia Warriors FC         0-0
+    Rivers United FC         v Wikki Tourists FC        1-1
+
+» Matchday 25
+  06.06.2021
+    Kano Pillars FC          v Enyimba FC               2-1
+    Kwara United FC          v Jigawa Golden Stars FC   3-0
+    Katsina United FC        v Nasarawa United FC       2-1
+    Heartland FC             v Rivers United FC         2-2
+    Wikki Tourists FC        v Akwa United FC           2-2
+    Dakkada FC               v Lobi Stars FC            0-1
+    Abia Warriors FC         v Ifeanyi Ubah FC          1-1
+    Adamawa United FC        v Plateau United FC        0-2
+    Warri Wolves FC          v Sunshine Stars FC        2-1
+    Rangers International FC v MFM FC                   1-1
+
+» Matchday 26
+  09.06.2021
+    Enyimba FC               v Adamawa United FC        2-1
+    Ifeanyi Ubah FC          v Kwara United FC          2-1
+    Lobi Stars FC            v Rangers International FC 1-0
+    Nasarawa United FC       v Warri Wolves FC          3-1
+    Rivers United FC         v Kano Pillars FC          2-0
+    Sunshine Stars FC        v Dakkada FC               1-0
+    Jigawa Golden Stars FC   v Wikki Tourists FC        1-1
+    Plateau United FC        v Katsina United FC        2-0
+  10.06.2021
+    MFM FC                   v Abia Warriors FC         0-0
+    Akwa United FC           v Heartland FC             3-1
+
+» Matchday 27
+  13.06.2021
+    Wikki Tourists FC        v Ifeanyi Ubah FC          4-3
+    Rangers International FC v Sunshine Stars FC        4-1
+    Heartland FC             v Jigawa Golden Stars FC   2-1
+    Katsina United FC        v Enyimba FC               3-1
+    Kwara United FC          v MFM FC                   1-0
+    Nasarawa United FC       v Plateau United FC        2-0
+    Warri Wolves FC          v Dakkada FC               0-1
+    Adamawa United FC        v Rivers United FC         2-0
+    Abia Warriors FC         v Lobi Stars FC            2-0
+  14.06.2021
+    Kano Pillars FC          v Akwa United FC           0-0
+
+» Matchday 28
+  19.06.2021
+    Akwa United FC           v Adamawa United FC        2-0
+  20.06.2021
+    Enyimba FC               v Nasarawa United FC       0-0
+    Dakkada FC               v Rangers International FC 1-1
+    Ifeanyi Ubah FC          v Heartland FC             2-1
+    Jigawa Golden Stars FC   v Kano Pillars FC          1-0
+    Lobi Stars FC            v Kwara United FC          2-0
+    Sunshine Stars FC        v Abia Warriors FC         2-1
+    Plateau United FC        v Warri Wolves FC          2-0
+    Rivers United FC         v Katsina United FC        1-0
+  21.06.2021
+    MFM FC                   v Wikki Tourists FC        1-0
+
+» Matchday 29
+  27.06.2021
+    Adamawa United FC        v Jigawa Golden Stars FC   2-0
+    Heartland FC             v MFM FC                   2-0
+    Kano Pillars FC          v Ifeanyi Ubah FC          1-0
+    Katsina United FC        v Akwa United FC           1-0
+    Warri Wolves FC          v Rangers International FC 0-1
+    Kwara United FC          v Sunshine Stars FC        1-0
+    Nasarawa United FC       v Rivers United FC         2-1
+    Abia Warriors FC         v Dakkada FC               0-1
+    Plateau United FC        v Enyimba FC               0-0
+    Wikki Tourists FC        v Lobi Stars FC            1-0
+
+» Matchday 30
+  01.07.2021
+    Dakkada FC               v Kwara United FC          2-0
+    Akwa United FC           v Nasarawa United FC       2-1
+  30.06.2021
+    Rangers International FC v Abia Warriors FC         2-1
+    Enyimba FC               v Warri Wolves FC          1-1
+    Ifeanyi Ubah FC          v Adamawa United FC        3-0
+    Jigawa Golden Stars FC   v Katsina United FC        0-1
+    Lobi Stars FC            v Heartland FC             3-0
+    MFM FC                   v Kano Pillars FC          2-1
+    Rivers United FC         v Plateau United FC        3-1
+    Sunshine Stars FC        v Wikki Tourists FC        1-0
+
+» Matchday 31
+  04.07.2021
+    Warri Wolves FC          v Abia Warriors FC         2-0
+    Enyimba FC               v Rivers United FC         1-1
+    Adamawa United FC        v MFM FC                   1-1
+    Plateau United FC        v Akwa United FC           0-0
+    Kwara United FC          v Rangers International FC 2-0
+    Katsina United FC        v Ifeanyi Ubah FC          3-0
+    Wikki Tourists FC        v Dakkada FC               2-1
+    Kano Pillars FC          v Lobi Stars FC            3-0
+    Heartland FC             v Sunshine Stars FC        0-1
+  05.07.2021
+    Nasarawa United FC       v Jigawa Golden Stars FC   3-1
+
+» Matchday 32
+  11.07.2021
+    Rangers International FC v Wikki Tourists FC        2-1
+    Abia Warriors FC         v Kwara United FC          2-1
+    MFM FC                   v Katsina United FC        0-0
+    Lobi Stars FC            v Adamawa United FC        1-0
+    Sunshine Stars FC        v Kano Pillars FC          1-0
+    Rivers United FC         v Warri Wolves FC          2-1
+    Jigawa Golden Stars FC   v Plateau United FC        1-0
+    Ifeanyi Ubah FC          v Nasarawa United FC       2-1
+    Akwa United FC           v Enyimba FC               1-0
+    Dakkada FC               v Heartland FC             1-0
+
+» Matchday 33
+  18.07.2021
+    Warri Wolves FC          v Kwara United FC          1-0
+    Rivers United FC         v Akwa United FC           1-1
+    Plateau United FC        v Ifeanyi Ubah FC          4-0
+    Nasarawa United FC       v MFM FC                   1-0
+    Katsina United FC        v Lobi Stars FC            1-1
+    Kano Pillars FC          v Dakkada FC               2-0
+    Heartland FC             v Rangers International FC 2-1
+    Enyimba FC               v Jigawa Golden Stars FC   2-1
+    Adamawa United FC        v Sunshine Stars FC        0-0
+    Wikki Tourists FC        v Abia Warriors FC         1-0
+
+» Matchday 34
+  21.07.2021
+    Abia Warriors FC         v Heartland FC             2-1
+    Akwa United FC           v Warri Wolves FC          3-0
+    Rangers International FC v Kano Pillars FC          2-0
+    Jigawa Golden Stars FC   v Rivers United FC         2-1
+    Lobi Stars FC            v Nasarawa United FC       3-2
+    MFM FC                   v Plateau United FC        3-1
+    Sunshine Stars FC        v Katsina United FC        0-0
+  22.07.2021
+    Dakkada FC               v Adamawa United FC        4-0
+    Ifeanyi Ubah FC          v Enyimba FC               1-1
+    Kwara United FC          v Wikki Tourists FC        3-1
+
+» Matchday 35
+  25.07.2021
+    Enyimba FC               v MFM FC                   2-1
+    Kano Pillars FC          v Abia Warriors FC         1-0
+    Katsina United FC        v Dakkada FC               2-0
+    Warri Wolves FC          v Wikki Tourists FC        1-0
+    Akwa United FC           v Jigawa Golden Stars FC   3-0
+    Nasarawa United FC       v Sunshine Stars FC        4-0
+    Heartland FC             v Kwara United FC          0-0
+    Rivers United FC         v Ifeanyi Ubah FC          2-0
+    Plateau United FC        v Lobi Stars FC            0-0
+    Adamawa United FC        v Rangers International FC 1-1
+
+» Matchday 36
+  28.07.2021
+    Lobi Stars FC            v Enyimba FC               1-1
+    Dakkada FC               v Nasarawa United FC       0-0
+    Jigawa Golden Stars FC   v Warri Wolves FC          1-1
+    Rangers International FC v Katsina United FC        1-0
+    Kwara United FC          v Kano Pillars FC          1-0
+    Sunshine Stars FC        v Plateau United FC        3-2
+    Ifeanyi Ubah FC          v Akwa United FC           1-1
+    Wikki Tourists FC        v Heartland FC             4-2
+    Abia Warriors FC         v Adamawa United FC        5-1
+    MFM FC                   v Rivers United FC         2-2
+
+» Matchday 37
+  01.08.2021
+    Akwa United FC           v MFM FC                   5-2
+    Katsina United FC        v Abia Warriors FC         1-0
+    Plateau United FC        v Dakkada FC               2-0
+    Warri Wolves FC          v Heartland FC             1-0
+  02.08.2021
+    Adamawa United FC        v Kwara United FC          0-2
+    Enyimba FC               v Sunshine Stars FC        1-1
+    Jigawa Golden Stars FC   v Ifeanyi Ubah FC          3-0
+    Kano Pillars FC          v Wikki Tourists FC        1-0
+    Nasarawa United FC       v Rangers International FC 3-0
+    Rivers United FC         v Lobi Stars FC            3-1
+
+» Matchday 38
+  05.08.2021
+    Abia Warriors FC         v Nasarawa United FC       3-1
+    Dakkada FC               v Enyimba FC               1-3
+    Rangers International FC v Plateau United FC        2-0
+    Ifeanyi Ubah FC          v Warri Wolves FC          1-0
+    Heartland FC             v Kano Pillars FC          1-0
+    Kwara United FC          v Katsina United FC        3-0
+    Lobi Stars FC            v Akwa United FC           2-1
+    MFM FC                   v Jigawa Golden Stars FC   2-0
+    Sunshine Stars FC        v Rivers United FC         1-0
+    Wikki Tourists FC        v Adamawa United FC        2-0
+

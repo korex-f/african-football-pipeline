@@ -1,0 +1,568 @@
+= 2009/2010
+# Teams      20
+# Matches    380
+
+» Matchday 1
+  14.10.2009
+    Kano Pillars FC          v Shooting Stars SC        1-0
+  15.10.2009
+    Niger Tornadoes FC       v Heartland FC             1-0
+  20.09.2009
+    Dolphins FC              v Ocean Boys FC            1-1
+    Enyimba FC               v Lobi Stars FC            0-0
+    Gateway United FC        v Kwara United FC          1-1
+    Sunshine Stars FC        v Rangers International FC 2-1
+    Warri Wolves FC          v Zamfara United FC        5-0
+    Wikki Tourists FC        v Kaduna United FC         2-1
+  25.11.2009
+    Bayelsa United FC        v Sharks FC                2-1
+  30.09.2009
+    Ranchers Bees FC         v Gombe United FC          0-0
+
+» Matchday 2
+  26.09.2009
+    Gombe United FC          v Niger Tornadoes FC       1-2
+    Sharks FC                v Warri Wolves FC          0-0
+    Ocean Boys FC            v Enyimba FC               1-1
+    Shooting Stars SC        v Dolphins FC              1-1
+  27.09.2009
+    Kwara United FC          v Kano Pillars FC          0-0
+    Lobi Stars FC            v Wikki Tourists FC        1-0
+    Rangers International FC v Ranchers Bees FC         2-0
+    Heartland FC             v Bayelsa United FC        2-1
+    Zamfara United FC        v Gateway United FC        1-0
+  28.09.2009
+    Kaduna United FC         v Sunshine Stars FC        1-1
+
+» Matchday 3
+  03.10.2009
+    Niger Tornadoes FC       v Ranchers Bees FC         0-0
+    Dolphins FC              v Kwara United FC          1-0
+    Gateway United FC        v Sharks FC                4-1
+    Wikki Tourists FC        v Ocean Boys FC            1-0
+  04.10.2009
+    Enyimba FC               v Shooting Stars SC        1-0
+    Kaduna United FC         v Rangers International FC 1-1
+    Sunshine Stars FC        v Lobi Stars FC            0-0
+  07.10.2009
+    Bayelsa United FC        v Gombe United FC          2-0
+  25.11.2009
+    Kano Pillars FC          v Zamfara United FC        3-0
+    Warri Wolves FC          v Heartland FC             3-2
+
+» Matchday 4
+  10.10.2009
+    Kwara United FC          v Enyimba FC               0-0
+    Lobi Stars FC            v Kaduna United FC         1-1
+    Zamfara United FC        v Dolphins FC              3-2
+    Ranchers Bees FC         v Bayelsa United FC        2-1
+    Ocean Boys FC            v Sunshine Stars FC        1-0
+    Rangers International FC v Niger Tornadoes FC       1-0
+    Shooting Stars SC        v Wikki Tourists FC        1-0
+  12.11.2009
+    Gombe United FC          v Warri Wolves FC          1-0
+  23.12.2009
+    Sharks FC                v Kano Pillars FC          2-0
+    Heartland FC             v Gateway United FC        2-0
+
+» Matchday 5
+  17.10.2009
+    Dolphins FC              v Sharks FC                1-1
+    Gateway United FC        v Gombe United FC          2-1
+    Wikki Tourists FC        v Kwara United FC          3-4
+  18.10.2009
+    Sunshine Stars FC        v Shooting Stars SC        1-0
+    Kaduna United FC         v Ocean Boys FC            2-0
+    Warri Wolves FC          v Ranchers Bees FC         1-0
+    Lobi Stars FC            v Rangers International FC 2-1
+    Enyimba FC               v Zamfara United FC        1-0
+    Kano Pillars FC          v Heartland FC             4-0
+  23.12.2009
+    Bayelsa United FC        v Niger Tornadoes FC       1-1
+
+» Matchday 6
+  18.11.2009
+    Rangers International FC v Bayelsa United FC        1-0
+    Shooting Stars SC        v Kaduna United FC         3-1
+    Niger Tornadoes FC       v Warri Wolves FC          2-1
+    Ranchers Bees FC         v Gateway United FC        0-0
+    Gombe United FC          v Kano Pillars FC          2-0
+    Sharks FC                v Enyimba FC               2-3
+    Ocean Boys FC            v Lobi Stars FC            1-0
+    Heartland FC             v Dolphins FC              1-0
+    Zamfara United FC        v Wikki Tourists FC        0-0
+    Kwara United FC          v Sunshine Stars FC        2-0
+
+» Matchday 7
+  21.11.2009
+    Wikki Tourists FC        v Sharks FC                1-1
+    Dolphins FC              v Gombe United FC          1-0
+    Kano Pillars FC          v Ranchers Bees FC         2-1
+    Gateway United FC        v Niger Tornadoes FC       1-0
+    Ocean Boys FC            v Rangers International FC 1-0
+  22.11.2009
+    Kaduna United FC         v Kwara United FC          1-2
+    Sunshine Stars FC        v Zamfara United FC        2-0
+    Enyimba FC               v Heartland FC             0-0
+    Warri Wolves FC          v Bayelsa United FC        2-0
+    Lobi Stars FC            v Shooting Stars SC        2-0
+
+» Matchday 8
+  28.11.2009
+    Kwara United FC          v Lobi Stars FC            2-0
+    Sharks FC                v Sunshine Stars FC        0-1
+    Gombe United FC          v Enyimba FC               1-1
+    Shooting Stars SC        v Ocean Boys FC            0-0
+    Ranchers Bees FC         v Dolphins FC              2-0
+    Niger Tornadoes FC       v Kano Pillars FC          1-1
+  29.11.2009
+    Bayelsa United FC        v Gateway United FC        2-1
+    Rangers International FC v Warri Wolves FC          1-1
+    Zamfara United FC        v Kaduna United FC         1-1
+    Heartland FC             v Wikki Tourists FC        0-0
+
+» Matchday 9
+  05.12.2009
+    Gateway United FC        v Warri Wolves FC          2-2
+    Wikki Tourists FC        v Gombe United FC          2-0
+    Kano Pillars FC          v Bayelsa United FC        1-1
+    Dolphins FC              v Niger Tornadoes FC       2-1
+    Ocean Boys FC            v Kwara United FC          1-1
+    Shooting Stars SC        v Rangers International FC 0-0
+  06.12.2009
+    Enyimba FC               v Ranchers Bees FC         4-0
+    Sunshine Stars FC        v Heartland FC             0-0
+    Kaduna United FC         v Sharks FC                1-0
+    Lobi Stars FC            v Zamfara United FC        1-1
+
+» Matchday 10
+  12.12.2009
+    Ranchers Bees FC         v Wikki Tourists FC        2-1
+    Sharks FC                v Lobi Stars FC            3-1
+    Kwara United FC          v Shooting Stars SC        0-0
+    Gombe United FC          v Sunshine Stars FC        2-1
+    Bayelsa United FC        v Dolphins FC              1-1
+  13.12.2009
+    Warri Wolves FC          v Kano Pillars FC          3-0
+    Zamfara United FC        v Ocean Boys FC            1-1
+    Rangers International FC v Gateway United FC        4-0
+    Niger Tornadoes FC       v Enyimba FC               3-2
+    Heartland FC             v Kaduna United FC         2-0
+
+» Matchday 11
+  09.01.2010
+    Kano Pillars FC          v Gateway United FC        1-0
+    Wikki Tourists FC        v Niger Tornadoes FC       2-0
+    Kwara United FC          v Rangers International FC 0-0
+    Shooting Stars SC        v Zamfara United FC        2-0
+    Dolphins FC              v Warri Wolves FC          1-1
+  10.01.2010
+    Sunshine Stars FC        v Ranchers Bees FC         1-0
+    Lobi Stars FC            v Heartland FC             1-1
+    Ocean Boys FC            v Sharks FC                1-0
+    Kaduna United FC         v Gombe United FC          2-1
+  11.01.2010
+    Enyimba FC               v Bayelsa United FC        2-0
+
+» Matchday 12
+  19.12.2009
+    Gateway United FC        v Dolphins FC              1-1
+    Niger Tornadoes FC       v Sunshine Stars FC        1-0
+    Sharks FC                v Shooting Stars SC        2-0
+    Gombe United FC          v Lobi Stars FC            2-0
+    Ranchers Bees FC         v Kaduna United FC         1-0
+  20.12.2009
+    Bayelsa United FC        v Wikki Tourists FC        1-1
+    Warri Wolves FC          v Enyimba FC               0-1
+    Zamfara United FC        v Kwara United FC          1-0
+    Heartland FC             v Ocean Boys FC            2-0
+    Rangers International FC v Kano Pillars FC          1-0
+
+» Matchday 13
+  13.01.2010
+    Wikki Tourists FC        v Warri Wolves FC          3-1
+    Kwara United FC          v Sharks FC                1-0
+    Zamfara United FC        v Rangers International FC 1-0
+    Shooting Stars SC        v Heartland FC             1-0
+    Dolphins FC              v Kano Pillars FC          3-1
+    Ocean Boys FC            v Gombe United FC          2-0
+    Lobi Stars FC            v Ranchers Bees FC         2-0
+    Kaduna United FC         v Niger Tornadoes FC       1-0
+  14.01.2010
+    Enyimba FC               v Gateway United FC        2-0
+    Sunshine Stars FC        v Bayelsa United FC        1-0
+
+» Matchday 14
+  17.01.2010
+    Gombe United FC          v Shooting Stars SC        2-0
+    Kano Pillars FC          v Enyimba FC               2-0
+    Warri Wolves FC          v Sunshine Stars FC        2-0
+    Rangers International FC v Dolphins FC              2-0
+    Heartland FC             v Kwara United FC          3-1
+    Bayelsa United FC        v Kaduna United FC         3-1
+    Sharks FC                v Zamfara United FC        4-2
+    Ranchers Bees FC         v Ocean Boys FC            1-0
+    Niger Tornadoes FC       v Lobi Stars FC            2-0
+    Gateway United FC        v Wikki Tourists FC        2-1
+
+» Matchday 15
+  23.01.2010
+    Sharks FC                v Rangers International FC 0-1
+    Shooting Stars SC        v Ranchers Bees FC         0-0
+    Kwara United FC          v Gombe United FC          2-0
+  24.01.2010
+    Ocean Boys FC            v Niger Tornadoes FC       1-1
+    Enyimba FC               v Dolphins FC              1-0
+    Sunshine Stars FC        v Gateway United FC        2-1
+    Lobi Stars FC            v Bayelsa United FC        0-0
+    Zamfara United FC        v Heartland FC             1-0
+    Wikki Tourists FC        v Kano Pillars FC          0-1
+    Kaduna United FC         v Warri Wolves FC          1-0
+
+» Matchday 16
+  03.02.2010
+    Warri Wolves FC          v Lobi Stars FC            1-0
+  27.01.2010
+    Dolphins FC              v Wikki Tourists FC        2-1
+    Gateway United FC        v Kaduna United FC         1-0
+    Gombe United FC          v Zamfara United FC        3-0
+    Rangers International FC v Enyimba FC               0-0
+    Kano Pillars FC          v Sunshine Stars FC        1-0
+    Ranchers Bees FC         v Kwara United FC          2-0
+    Bayelsa United FC        v Ocean Boys FC            2-1
+    Niger Tornadoes FC       v Shooting Stars SC        2-0
+  28.01.2010
+    Heartland FC             v Sharks FC                0-1
+
+» Matchday 17
+  30.01.2010
+    Sharks FC                v Gombe United FC          1-1
+    Kwara United FC          v Niger Tornadoes FC       2-0
+    Wikki Tourists FC        v Enyimba FC               1-0
+    Shooting Stars SC        v Bayelsa United FC        2-0
+  31.01.2010
+    Ocean Boys FC            v Warri Wolves FC          1-1
+    Sunshine Stars FC        v Dolphins FC              1-0
+    Kaduna United FC         v Kano Pillars FC          0-0
+    Lobi Stars FC            v Gateway United FC        2-1
+    Heartland FC             v Rangers International FC 1-0
+    Zamfara United FC        v Ranchers Bees FC         2-0
+
+» Matchday 18
+  06.02.2010
+    Gateway United FC        v Ocean Boys FC            2-0
+    Ranchers Bees FC         v Sharks FC                2-1
+    Dolphins FC              v Kaduna United FC         2-1
+    Kano Pillars FC          v Lobi Stars FC            2-0
+    Niger Tornadoes FC       v Zamfara United FC        3-1
+    Gombe United FC          v Heartland FC             2-1
+  07.02.2010
+    Enyimba FC               v Sunshine Stars FC        2-1
+    Bayelsa United FC        v Kwara United FC          1-2
+    Warri Wolves FC          v Shooting Stars SC        2-0
+    Rangers International FC v Wikki Tourists FC        1-0
+
+» Matchday 19
+  13.02.2010
+    Sharks FC                v Niger Tornadoes FC       2-0
+    Shooting Stars SC        v Gateway United FC        1-0
+    Gombe United FC          v Rangers International FC 0-0
+  14.02.2010
+    Ocean Boys FC            v Kano Pillars FC          1-0
+    Sunshine Stars FC        v Wikki Tourists FC        4-0
+    Kaduna United FC         v Enyimba FC               1-0
+    Lobi Stars FC            v Dolphins FC              2-1
+    Heartland FC             v Ranchers Bees FC         2-0
+  17.02.2010
+    Kwara United FC          v Warri Wolves FC          2-0
+  18.02.2010
+    Zamfara United FC        v Bayelsa United FC        1-0
+
+» Matchday 20
+  20.02.2010
+    Ranchers Bees FC         v Heartland FC             1-0
+    Niger Tornadoes FC       v Sharks FC                2-1
+    Gateway United FC        v Shooting Stars SC        1-2
+    Kano Pillars FC          v Ocean Boys FC            5-1
+    Dolphins FC              v Lobi Stars FC            1-0
+    Wikki Tourists FC        v Sunshine Stars FC        1-1
+  21.02.2010
+    Rangers International FC v Gombe United FC          2-0
+    Warri Wolves FC          v Kwara United FC          3-1
+    Enyimba FC               v Kaduna United FC         1-1
+  23.02.2010
+    Bayelsa United FC        v Zamfara United FC        1-0
+
+» Matchday 21
+  01.03.2010
+    Ocean Boys FC            v Dolphins FC              2-0
+  04.03.2010
+    Zamfara United FC        v Warri Wolves FC          2-0
+  27.02.2010
+    Shooting Stars SC        v Kano Pillars FC          0-0
+    Kwara United FC          v Gateway United FC        2-0
+    Gombe United FC          v Ranchers Bees FC         2-0
+  28.02.2010
+    Lobi Stars FC            v Enyimba FC               0-1
+    Heartland FC             v Niger Tornadoes FC       1-1
+    Rangers International FC v Sunshine Stars FC        0-0
+    Kaduna United FC         v Wikki Tourists FC        1-0
+  31.03.2010
+    Sharks FC                v Bayelsa United FC        2-1
+
+» Matchday 22
+  06.03.2010
+    Ranchers Bees FC         v Rangers International FC 1-1
+    Kano Pillars FC          v Kwara United FC          3-0
+    Dolphins FC              v Shooting Stars SC        2-0
+    Niger Tornadoes FC       v Gombe United FC          1-0
+  07.03.2010
+    Warri Wolves FC          v Sharks FC                1-0
+    Enyimba FC               v Ocean Boys FC            2-1
+    Wikki Tourists FC        v Lobi Stars FC            1-0
+    Bayelsa United FC        v Heartland FC             1-0
+    Gateway United FC        v Zamfara United FC        1-0
+    Sunshine Stars FC        v Kaduna United FC         2-1
+
+» Matchday 23
+  10.03.2010
+    Heartland FC             v Warri Wolves FC          2-0
+    Rangers International FC v Kaduna United FC         1-0
+    Sharks FC                v Gateway United FC        2-1
+    Ocean Boys FC            v Wikki Tourists FC        1-1
+    Lobi Stars FC            v Sunshine Stars FC        2-0
+    Shooting Stars SC        v Enyimba FC               0-0
+    Ranchers Bees FC         v Niger Tornadoes FC       2-1
+    Kwara United FC          v Dolphins FC              1-0
+  11.03.2010
+    Zamfara United FC        v Kano Pillars FC          0-0
+    Gombe United FC          v Bayelsa United FC        1-0
+
+» Matchday 24
+  13.03.2010
+    Gateway United FC        v Heartland FC             0-0
+    Niger Tornadoes FC       v Rangers International FC 2-0
+  14.03.2010
+    Kano Pillars FC          v Sharks FC                2-1
+    Enyimba FC               v Kwara United FC          2-0
+    Kaduna United FC         v Lobi Stars FC            2-0
+    Bayelsa United FC        v Ranchers Bees FC         3-1
+    Dolphins FC              v Zamfara United FC        2-1
+    Sunshine Stars FC        v Ocean Boys FC            1-0
+    Warri Wolves FC          v Gombe United FC          1-0
+    Wikki Tourists FC        v Shooting Stars SC        0-0
+
+» Matchday 25
+  20.03.2010
+    Gombe United FC          v Gateway United FC        1-0
+    Shooting Stars SC        v Sunshine Stars FC        2-0
+    Niger Tornadoes FC       v Bayelsa United FC        0-0
+    Sharks FC                v Dolphins FC              0-0
+  21.03.2010
+    Ocean Boys FC            v Kaduna United FC         1-2
+    Rangers International FC v Lobi Stars FC            0-0
+    Kwara United FC          v Wikki Tourists FC        1-0
+  24.03.2010
+    Zamfara United FC        v Enyimba FC               1-0
+  25.03.2010
+    Ranchers Bees FC         v Warri Wolves FC          3-1
+  31.03.2010
+    Heartland FC             v Kano Pillars FC          2-0
+
+» Matchday 26
+  15.04.2010
+    Dolphins FC              v Heartland FC             1-0
+  27.03.2010
+    Kano Pillars FC          v Gombe United FC          2-1
+    Wikki Tourists FC        v Zamfara United FC        3-1
+  28.03.2010
+    Gateway United FC        v Ranchers Bees FC         4-0
+    Bayelsa United FC        v Rangers International FC 1-0
+    Sunshine Stars FC        v Kwara United FC          1-0
+    Warri Wolves FC          v Niger Tornadoes FC       2-1
+    Kaduna United FC         v Shooting Stars SC        3-0
+    Enyimba FC               v Sharks FC                2-1
+    Lobi Stars FC            v Ocean Boys FC            2-0
+
+» Matchday 27
+  03.04.2010
+    Ranchers Bees FC         v Kano Pillars FC          0-1
+    Sharks FC                v Wikki Tourists FC        2-0
+    Shooting Stars SC        v Lobi Stars FC            0-0
+    Niger Tornadoes FC       v Gateway United FC        2-0
+    Gombe United FC          v Dolphins FC              2-0
+    Kwara United FC          v Kaduna United FC         2-1
+  04.04.2010
+    Rangers International FC v Ocean Boys FC            1-0
+    Zamfara United FC        v Sunshine Stars FC        1-0
+  08.04.2010
+    Bayelsa United FC        v Warri Wolves FC          2-2
+  12.05.2010
+    Heartland FC             v Enyimba FC               1-0
+
+» Matchday 28
+  10.04.2010
+    Kano Pillars FC          v Niger Tornadoes FC       2-0
+    Dolphins FC              v Ranchers Bees FC         2-0
+  11.04.2010
+    Kaduna United FC         v Zamfara United FC        0-0
+    Warri Wolves FC          v Rangers International FC 1-1
+    Sunshine Stars FC        v Sharks FC                3-1
+    Lobi Stars FC            v Kwara United FC          2-1
+    Ocean Boys FC            v Shooting Stars SC        3-0
+    Enyimba FC               v Gombe United FC          1-0
+  12.04.2010
+    Gateway United FC        v Bayelsa United FC        2-0
+    Wikki Tourists FC        v Heartland FC             3-0 (awarded)
+
+» Matchday 29
+  20.05.2010
+    Ranchers Bees FC         v Enyimba FC               0-1
+  24.04.2010
+    Kwara United FC          v Ocean Boys FC            1-0
+    Sharks FC                v Kaduna United FC         5-0
+    Niger Tornadoes FC       v Dolphins FC              1-0
+  25.04.2010
+    Zamfara United FC        v Lobi Stars FC            2-1
+    Bayelsa United FC        v Kano Pillars FC          2-1
+    Rangers International FC v Shooting Stars SC        1-0
+    Gombe United FC          v Wikki Tourists FC        1-0
+  29.04.2010
+    Warri Wolves FC          v Gateway United FC        2-1
+    Heartland FC             v Sunshine Stars FC        3-0
+
+» Matchday 30
+  01.05.2010
+    Wikki Tourists FC        v Ranchers Bees FC         4-0
+    Dolphins FC              v Bayelsa United FC        3-1
+    Shooting Stars SC        v Kwara United FC          1-0
+  02.05.2010
+    Lobi Stars FC            v Sharks FC                1-0
+    Kaduna United FC         v Heartland FC             3-2
+    Sunshine Stars FC        v Gombe United FC          2-0
+    Gateway United FC        v Rangers International FC 0-0
+    Ocean Boys FC            v Zamfara United FC        2-0
+    Kano Pillars FC          v Warri Wolves FC          4-0
+    Enyimba FC               v Niger Tornadoes FC       3-1
+
+» Matchday 31
+  10.06.2010
+    Bayelsa United FC        v Enyimba FC               1-1
+  12.05.2010
+    Zamfara United FC        v Shooting Stars SC        1-1
+    Niger Tornadoes FC       v Wikki Tourists FC        3-1
+    Gombe United FC          v Kaduna United FC         1-0
+    Rangers International FC v Kwara United FC          2-0
+    Gateway United FC        v Kano Pillars FC          1-1
+    Ranchers Bees FC         v Sunshine Stars FC        0-0
+    Sharks FC                v Ocean Boys FC            1-0
+  13.05.2010
+    Warri Wolves FC          v Dolphins FC              2-1
+  19.05.2010
+    Heartland FC             v Lobi Stars FC            1-0
+
+» Matchday 32
+  10.06.2010
+    Lobi Stars FC            v Gombe United FC          2-1
+  15.05.2010
+    Dolphins FC              v Gateway United FC        3-0
+  16.05.2010
+    Ocean Boys FC            v Heartland FC             1-0
+    Kwara United FC          v Zamfara United FC        3-0
+    Kano Pillars FC          v Rangers International FC 1-0
+    Enyimba FC               v Warri Wolves FC          1-0
+    Sunshine Stars FC        v Niger Tornadoes FC       1-0
+    Kaduna United FC         v Ranchers Bees FC         2-1
+  19.05.2010
+    Shooting Stars SC        v Sharks FC                1-0
+  21.06.2010
+    Wikki Tourists FC        v Bayelsa United FC        3-0
+
+» Matchday 33
+  22.05.2010
+    Kano Pillars FC          v Dolphins FC              1-1
+    Niger Tornadoes FC       v Kaduna United FC         3-0
+    Sharks FC                v Kwara United FC          1-0
+  23.05.2010
+    Gombe United FC          v Ocean Boys FC            2-0
+    Gateway United FC        v Enyimba FC               1-0
+    Ranchers Bees FC         v Lobi Stars FC            1-2
+    Rangers International FC v Zamfara United FC        1-1
+    Heartland FC             v Shooting Stars SC        2-1
+    Bayelsa United FC        v Sunshine Stars FC        1-0
+    Warri Wolves FC          v Wikki Tourists FC        1-0
+
+» Matchday 34
+  03.07.2010
+    Lobi Stars FC            v Kano Pillars FC          1-1
+  10.06.2010
+    Sharks FC                v Ranchers Bees FC         4-0
+  25.06.2010
+    Sunshine Stars FC        v Enyimba FC               3-1
+  29.05.2010
+    Wikki Tourists FC        v Rangers International FC 2-1
+  30.05.2010
+    Kaduna United FC         v Dolphins FC              3-0
+    Kwara United FC          v Bayelsa United FC        2-1
+    Ocean Boys FC            v Gateway United FC        1-0
+    Shooting Stars SC        v Warri Wolves FC          2-1
+    Heartland FC             v Gombe United FC          1-0
+    Zamfara United FC        v Niger Tornadoes FC       1-1
+
+» Matchday 35
+  03.07.2010
+    Rangers International FC v Heartland FC             2-1
+  05.06.2010
+    Ranchers Bees FC         v Zamfara United FC        0-1
+  06.06.2010
+    Gombe United FC          v Sharks FC                2-0
+    Gateway United FC        v Lobi Stars FC            1-0
+    Kano Pillars FC          v Kaduna United FC         1-0
+    Dolphins FC              v Sunshine Stars FC        1-1
+    Warri Wolves FC          v Ocean Boys FC            2-0
+    Enyimba FC               v Wikki Tourists FC        2-0
+    Bayelsa United FC        v Shooting Stars SC        3-1
+    Niger Tornadoes FC       v Kwara United FC          2-0
+
+» Matchday 36
+  13.06.2010
+    Kwara United FC          v Ranchers Bees FC         6-0
+    Ocean Boys FC            v Bayelsa United FC        1-0
+    Wikki Tourists FC        v Dolphins FC              0-0
+    Zamfara United FC        v Gombe United FC          1-0
+    Lobi Stars FC            v Warri Wolves FC          3-1
+    Kaduna United FC         v Gateway United FC        2-0
+    Sunshine Stars FC        v Kano Pillars FC          2-1
+    Enyimba FC               v Rangers International FC 1-0
+    Shooting Stars SC        v Niger Tornadoes FC       2-1
+    Sharks FC                v Heartland FC             1-0
+
+» Matchday 37
+  03.07.2010
+    Niger Tornadoes FC       v Ocean Boys FC            0-1
+  27.06.2010
+    Ranchers Bees FC         v Shooting Stars SC        0-2
+  29.06.2010
+    Warri Wolves FC          v Kaduna United FC         4-0
+    Kano Pillars FC          v Wikki Tourists FC        1-0
+    Bayelsa United FC        v Lobi Stars FC            4-1
+    Rangers International FC v Sharks FC                3-1
+    Gateway United FC        v Sunshine Stars FC        1-2
+    Gombe United FC          v Kwara United FC          1-0
+    Heartland FC             v Zamfara United FC        2-1
+  30.06.2010
+    Dolphins FC              v Enyimba FC               1-1
+
+» Matchday 38
+  07.07.2010
+    Wikki Tourists FC        v Gateway United FC        2-0
+    Ocean Boys FC            v Ranchers Bees FC         3-0
+    Kwara United FC          v Heartland FC             1-0
+    Dolphins FC              v Rangers International FC 1-1
+    Zamfara United FC        v Sharks FC                0-0
+    Sunshine Stars FC        v Warri Wolves FC          2-0
+    Kaduna United FC         v Bayelsa United FC        2-0
+    Lobi Stars FC            v Niger Tornadoes FC       2-0
+    Enyimba FC               v Kano Pillars FC          2-1
+    Shooting Stars SC        v Gombe United FC          1-0
+

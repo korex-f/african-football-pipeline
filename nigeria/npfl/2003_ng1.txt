@@ -1,0 +1,457 @@
+= 2003
+# Teams      18
+# Matches    306
+# Left out   Enyimba FC v Delta Force FC  02.03.2003 (abandoned)
+# Left out   Kano Pillars FC v Lobi Stars FC  12.03.2003 (abandoned)
+# Left out   Enyimba FC v Gombe United FC  15.06.2003 (postponed)
+# Left out   Plateau United FC v Kwara United FC  12.07.2003 (abandoned)
+# Left out   Heartland FC v Lobi Stars FC  10.09.2003 (cancelled)
+
+» Matchday 1
+  01.02.2003
+    Jigawa Golden Stars FC   v Bendel FC                1-0
+    Wikki Tourists FC        v Sunshine Stars FC        1-1
+    Kwara United FC          v Kano Pillars FC          4-2
+    Bridge FC                v Gombe United FC          3-0
+    Plateau United FC        v Dolphins FC              1-0
+    Niger Tornadoes FC       v Rangers International FC 3-0
+  02.02.2003
+    Ifeanyi Ubah FC          v Enyimba FC               2-1
+    Sharks FC                v Lobi Stars FC            1-1
+    Heartland FC             v Delta Force FC           1-0
+
+» Matchday 2
+  05.02.2003
+    Delta Force FC           v Kwara United FC          0-1
+    Gombe United FC          v Jigawa Golden Stars FC   1-0
+    Kano Pillars FC          v Wikki Tourists FC        2-0
+    Bendel FC                v Ifeanyi Ubah FC          2-1
+    Lobi Stars FC            v Plateau United FC        1-0
+    Dolphins FC              v Bridge FC                1-0
+    Sunshine Stars FC        v Sharks FC                2-0
+    Enyimba FC               v Niger Tornadoes FC       2-0
+    Rangers International FC v Heartland FC             2-1
+
+» Matchday 3
+  08.02.2003
+    Plateau United FC        v Sunshine Stars FC        1-0
+    Bridge FC                v Lobi Stars FC            1-0
+    Wikki Tourists FC        v Delta Force FC           2-1
+    Jigawa Golden Stars FC   v Dolphins FC              2-1
+    Kwara United FC          v Rangers International FC 1-0
+    Niger Tornadoes FC       v Heartland FC             1-0
+  09.02.2003
+    Enyimba FC               v Bendel FC                1-0
+    Sharks FC                v Kano Pillars FC          2-1
+    Ifeanyi Ubah FC          v Gombe United FC          1-2
+
+» Matchday 4
+  12.02.2003
+    Kano Pillars FC          v Plateau United FC        2-0
+    Sunshine Stars FC        v Bridge FC                1-0
+    Bendel FC                v Niger Tornadoes FC       2-1
+    Gombe United FC          v Enyimba FC               0-0
+    Heartland FC             v Kwara United FC          3-0
+    Lobi Stars FC            v Jigawa Golden Stars FC   2-1
+    Rangers International FC v Wikki Tourists FC        2-1
+    Dolphins FC              v Ifeanyi Ubah FC          0-0
+    Delta Force FC           v Sharks FC                1-2
+
+» Matchday 5
+  15.02.2003
+    Bridge FC                v Kano Pillars FC          2-1
+    Niger Tornadoes FC       v Kwara United FC          0-0
+    Bendel FC                v Gombe United FC          2-1
+    Wikki Tourists FC        v Heartland FC             2-1
+    Plateau United FC        v Delta Force FC           2-1
+  16.02.2003
+    Enyimba FC               v Dolphins FC              1-0
+    Ifeanyi Ubah FC          v Lobi Stars FC            1-0
+    Sharks FC                v Rangers International FC 1-0
+    Jigawa Golden Stars FC   v Sunshine Stars FC        1-0
+
+» Matchday 6
+  19.02.2003
+    Gombe United FC          v Niger Tornadoes FC       2-0
+    Kwara United FC          v Wikki Tourists FC        1-0
+    Delta Force FC           v Bridge FC                1-0
+    Kano Pillars FC          v Jigawa Golden Stars FC   1-0
+    Dolphins FC              v Bendel FC                1-1
+    Rangers International FC v Plateau United FC        1-0
+    Sunshine Stars FC        v Ifeanyi Ubah FC          1-0
+    Lobi Stars FC            v Enyimba FC               0-1
+    Heartland FC             v Sharks FC                2-1
+
+» Matchday 7
+  22.02.2003
+    Niger Tornadoes FC       v Wikki Tourists FC        1-0
+    Bendel FC                v Lobi Stars FC            3-0
+    Bridge FC                v Rangers International FC 0-0
+    Plateau United FC        v Heartland FC             0-0
+  23.02.2003
+    Jigawa Golden Stars FC   v Delta Force FC           2-0
+    Gombe United FC          v Dolphins FC              2-1
+    Sharks FC                v Kwara United FC          1-0
+    Ifeanyi Ubah FC          v Kano Pillars FC          2-0
+    Enyimba FC               v Sunshine Stars FC        1-0
+
+» Matchday 8
+  26.02.2003
+    Kwara United FC          v Plateau United FC        1-0
+    Sunshine Stars FC        v Bendel FC                0-0
+    Wikki Tourists FC        v Sharks FC                2-0
+    Kano Pillars FC          v Enyimba FC               1-0
+    Rangers International FC v Jigawa Golden Stars FC   2-0
+    Lobi Stars FC            v Gombe United FC          1-3
+    Dolphins FC              v Niger Tornadoes FC       2-0
+    Delta Force FC           v Ifeanyi Ubah FC          2-0
+    Heartland FC             v Bridge FC                3-2
+
+» Matchday 9
+  01.03.2003
+    Gombe United FC          v Sunshine Stars FC        2-0
+    Bendel FC                v Kano Pillars FC          2-0
+    Bridge FC                v Kwara United FC          3-1
+    Plateau United FC        v Wikki Tourists FC        1-0
+    Niger Tornadoes FC       v Sharks FC                3-0
+  02.03.2003
+    Jigawa Golden Stars FC   v Heartland FC             0-0
+    Ifeanyi Ubah FC          v Rangers International FC 0-1
+    Dolphins FC              v Lobi Stars FC            3-0 (awarded)
+  03.03.2003
+    Enyimba FC               v Delta Force FC           4-0
+
+» Matchday 10
+  05.03.2003
+    Wikki Tourists FC        v Bridge FC                1-1
+    Kwara United FC          v Jigawa Golden Stars FC   1-0
+    Kano Pillars FC          v Gombe United FC          1-0
+    Lobi Stars FC            v Niger Tornadoes FC       1-0
+    Sharks FC                v Plateau United FC        0-1
+    Heartland FC             v Ifeanyi Ubah FC          2-3
+    Sunshine Stars FC        v Dolphins FC              1-1
+  06.03.2003
+    Delta Force FC           v Bendel FC                1-2
+    Rangers International FC v Enyimba FC               0-0
+
+» Matchday 11
+  08.03.2003
+    Niger Tornadoes FC       v Plateau United FC        2-0
+    Jigawa Golden Stars FC   v Wikki Tourists FC        2-0
+    Bridge FC                v Sharks FC                2-0
+  09.03.2003
+    Gombe United FC          v Delta Force FC           0-0
+    Bendel FC                v Rangers International FC 1-0
+    Dolphins FC              v Kano Pillars FC          3-1
+    Ifeanyi Ubah FC          v Kwara United FC          1-0
+    Enyimba FC               v Heartland FC             1-0
+    Lobi Stars FC            v Sunshine Stars FC        3-0
+
+» Matchday 12
+  12.03.2003
+    Plateau United FC        v Bridge FC                1-1
+    Sunshine Stars FC        v Niger Tornadoes FC       2-1
+    Wikki Tourists FC        v Ifeanyi Ubah FC          0-0
+    Kwara United FC          v Enyimba FC               0-1
+    Heartland FC             v Bendel FC                1-0
+    Sharks FC                v Jigawa Golden Stars FC   1-2
+    Rangers International FC v Gombe United FC          2-1
+    Delta Force FC           v Dolphins FC              1-0
+  27.04.2003
+    Kano Pillars FC          v Lobi Stars FC            1-0
+
+» Matchday 13
+  15.03.2003
+    Niger Tornadoes FC       v Bridge FC                2-0
+    Bendel FC                v Kwara United FC          2-1
+    Jigawa Golden Stars FC   v Plateau United FC        2-1
+  16.03.2003
+    Gombe United FC          v Heartland FC             1-1
+    Sunshine Stars FC        v Kano Pillars FC          0-0
+    Enyimba FC               v Wikki Tourists FC        1-0
+    Lobi Stars FC            v Delta Force FC           1-0
+    Dolphins FC              v Rangers International FC 0-1
+    Ifeanyi Ubah FC          v Sharks FC                0-0
+
+» Matchday 14
+  19.03.2003
+    Wikki Tourists FC        v Bendel FC                1-0
+    Kano Pillars FC          v Niger Tornadoes FC       1-0
+    Kwara United FC          v Gombe United FC          2-0
+    Bridge FC                v Jigawa Golden Stars FC   1-0
+    Plateau United FC        v Ifeanyi Ubah FC          0-0
+    Heartland FC             v Dolphins FC              2-0
+    Rangers International FC v Lobi Stars FC            2-0
+    Sharks FC                v Enyimba FC               1-1
+    Delta Force FC           v Sunshine Stars FC        2-0
+
+» Matchday 15
+  22.03.2003
+    Kano Pillars FC          v Delta Force FC           1-1
+    Niger Tornadoes FC       v Jigawa Golden Stars FC   2-0
+    Gombe United FC          v Wikki Tourists FC        1-0
+    Bendel FC                v Sharks FC                1-1
+  23.03.2003
+    Dolphins FC              v Kwara United FC          1-0
+    Enyimba FC               v Plateau United FC        1-0
+    Ifeanyi Ubah FC          v Bridge FC                2-0
+    Sunshine Stars FC        v Rangers International FC 1-2
+    Lobi Stars FC            v Heartland FC             1-1
+
+» Matchday 16
+  26.03.2003
+    Plateau United FC        v Bendel FC                1-0
+    Delta Force FC           v Niger Tornadoes FC       1-1
+    Wikki Tourists FC        v Dolphins FC              2-1
+    Kwara United FC          v Lobi Stars FC            2-0
+    Jigawa Golden Stars FC   v Ifeanyi Ubah FC          0-1
+    Rangers International FC v Kano Pillars FC          1-0
+    Sharks FC                v Gombe United FC          1-1
+    Bridge FC                v Enyimba FC               1-0
+    Heartland FC             v Sunshine Stars FC        2-0
+
+» Matchday 17
+  29.03.2003
+    Gombe United FC          v Plateau United FC        1-1
+    Sunshine Stars FC        v Kwara United FC          1-0
+  30.03.2003
+    Bendel FC                v Bridge FC                2-0
+    Kano Pillars FC          v Heartland FC             1-0
+    Enyimba FC               v Jigawa Golden Stars FC   1-0
+    Ifeanyi Ubah FC          v Niger Tornadoes FC       2-1
+    Delta Force FC           v Rangers International FC 1-0
+    Dolphins FC              v Sharks FC                0-0
+    Lobi Stars FC            v Wikki Tourists FC        1-0
+
+» Matchday 18
+  05.06.2003
+    Bridge FC                v Bendel FC                2-0
+  11.06.2003
+    Jigawa Golden Stars FC   v Enyimba FC               3-0 (awarded)
+  17.05.2003
+    Plateau United FC        v Gombe United FC          2-1
+    Kwara United FC          v Sunshine Stars FC        1-1
+    Niger Tornadoes FC       v Ifeanyi Ubah FC          1-0
+    Wikki Tourists FC        v Lobi Stars FC            1-0
+  18.05.2003
+    Heartland FC             v Kano Pillars FC          1-0
+    Sharks FC                v Dolphins FC              1-1
+  21.05.2003
+    Rangers International FC v Delta Force FC           2-1
+
+» Matchday 19
+  18.06.2003
+    Enyimba FC               v Ifeanyi Ubah FC          4-0
+  24.05.2003
+    Bendel FC                v Jigawa Golden Stars FC   1-0
+    Gombe United FC          v Bridge FC                0-0
+    Kano Pillars FC          v Kwara United FC          1-0
+  25.05.2003
+    Sunshine Stars FC        v Wikki Tourists FC        0-1
+    Dolphins FC              v Plateau United FC        3-0
+    Rangers International FC v Niger Tornadoes FC       1-0
+    Lobi Stars FC            v Sharks FC                2-0
+    Delta Force FC           v Heartland FC             3-2
+
+» Matchday 20
+  01.06.2003
+    Sharks FC                v Sunshine Stars FC        2-0
+  02.06.2003
+    Ifeanyi Ubah FC          v Bendel FC                2-0
+  11.06.2003
+    Bridge FC                v Dolphins FC              1-2
+  18.06.2003
+    Heartland FC             v Rangers International FC 2-0
+  25.06.2003
+    Niger Tornadoes FC       v Enyimba FC               1-0
+  31.05.2003
+    Kwara United FC          v Delta Force FC           3-1
+    Jigawa Golden Stars FC   v Gombe United FC          0-0
+    Wikki Tourists FC        v Kano Pillars FC          1-1
+    Plateau United FC        v Lobi Stars FC            1-0
+
+» Matchday 21
+  07.06.2003
+    Sunshine Stars FC        v Plateau United FC        0-0
+    Kano Pillars FC          v Sharks FC                1-1
+    Gombe United FC          v Ifeanyi Ubah FC          2-1
+  08.06.2003
+    Lobi Stars FC            v Bridge FC                2-1
+    Delta Force FC           v Wikki Tourists FC        2-1
+    Dolphins FC              v Jigawa Golden Stars FC   1-0
+    Rangers International FC v Kwara United FC          3-0
+    Heartland FC             v Niger Tornadoes FC       1-0
+    Bendel FC                v Enyimba FC               0-0
+
+» Matchday 22
+  03.07.2003
+    Enyimba FC               v Gombe United FC          1-0
+  14.06.2003
+    Plateau United FC        v Kano Pillars FC          1-0
+    Niger Tornadoes FC       v Bendel FC                1-0
+    Kwara United FC          v Heartland FC             2-0
+    Jigawa Golden Stars FC   v Lobi Stars FC            1-0
+    Wikki Tourists FC        v Rangers International FC 1-0
+  15.06.2003
+    Bridge FC                v Sunshine Stars FC        1-1
+    Ifeanyi Ubah FC          v Dolphins FC              1-0
+    Sharks FC                v Delta Force FC           1-0
+
+» Matchday 23
+  21.06.2003
+    Kano Pillars FC          v Bridge FC                1-2
+    Kwara United FC          v Niger Tornadoes FC       2-0
+    Gombe United FC          v Bendel FC                1-0
+  22.06.2003
+    Dolphins FC              v Enyimba FC               0-3
+    Rangers International FC v Sharks FC                2-1
+    Sunshine Stars FC        v Jigawa Golden Stars FC   1-0
+    Delta Force FC           v Plateau United FC        0-1
+    Lobi Stars FC            v Ifeanyi Ubah FC          2-1
+  23.06.2003
+    Heartland FC             v Wikki Tourists FC        1-0
+
+» Matchday 24
+  16.07.2003
+    Wikki Tourists FC        v Niger Tornadoes FC       1-0
+    Kwara United FC          v Sharks FC                2-0
+    Sunshine Stars FC        v Enyimba FC               1-1
+    Lobi Stars FC            v Bendel FC                2-1
+    Rangers International FC v Bridge FC                1-1
+    Heartland FC             v Plateau United FC        1-0
+    Dolphins FC              v Gombe United FC          2-1
+  17.07.2003
+    Kano Pillars FC          v Ifeanyi Ubah FC          2-1
+    Delta Force FC           v Jigawa Golden Stars FC   1-0
+  28.06.2003
+    Niger Tornadoes FC       v Gombe United FC          2-1
+    Wikki Tourists FC        v Kwara United FC          3-0
+    Jigawa Golden Stars FC   v Kano Pillars FC          0-0
+    Bendel FC                v Dolphins FC              1-0
+    Plateau United FC        v Rangers International FC 2-1
+  29.06.2003
+    Bridge FC                v Delta Force FC           3-0
+    Ifeanyi Ubah FC          v Sunshine Stars FC        2-1
+    Enyimba FC               v Lobi Stars FC            1-0
+    Sharks FC                v Heartland FC             2-1
+
+» Matchday 26
+  12.07.2003
+    Bendel FC                v Sunshine Stars FC        2-1
+    Jigawa Golden Stars FC   v Rangers International FC 2-0
+    Gombe United FC          v Lobi Stars FC            1-0
+    Niger Tornadoes FC       v Dolphins FC              2-2
+    Bridge FC                v Heartland FC             1-0
+  13.07.2003
+    Plateau United FC        v Kwara United FC          3-0 (awarded)
+    Sharks FC                v Wikki Tourists FC        0-1
+    Ifeanyi Ubah FC          v Delta Force FC           1-0
+    Enyimba FC               v Kano Pillars FC          3-0 (awarded)
+
+» Matchday 27
+  19.07.2003
+    Kano Pillars FC          v Bendel FC                3-1
+    Kwara United FC          v Bridge FC                1-1
+    Wikki Tourists FC        v Plateau United FC        3-1
+  20.07.2003
+    Sunshine Stars FC        v Gombe United FC          3-1
+    Sharks FC                v Niger Tornadoes FC       2-0
+    Heartland FC             v Jigawa Golden Stars FC   1-0
+    Delta Force FC           v Enyimba FC               0-0
+    Rangers International FC v Ifeanyi Ubah FC          2-0
+    Lobi Stars FC            v Dolphins FC              2-1
+
+» Matchday 28
+  26.07.2003
+    Bridge FC                v Wikki Tourists FC        3-0
+    Jigawa Golden Stars FC   v Kwara United FC          1-0
+    Gombe United FC          v Kano Pillars FC          1-0
+    Niger Tornadoes FC       v Lobi Stars FC            3-1
+    Plateau United FC        v Sharks FC                2-1
+    Bendel FC                v Delta Force FC           0-0
+  27.07.2003
+    Ifeanyi Ubah FC          v Heartland FC             1-0
+    Dolphins FC              v Sunshine Stars FC        3-0
+    Enyimba FC               v Rangers International FC 2-0
+
+» Matchday 29
+  02.08.2003
+    Plateau United FC        v Niger Tornadoes FC       1-0
+    Kano Pillars FC          v Dolphins FC              2-1
+    Kwara United FC          v Ifeanyi Ubah FC          2-2
+  03.08.2003
+    Wikki Tourists FC        v Jigawa Golden Stars FC   1-0
+    Sunshine Stars FC        v Lobi Stars FC            0-1
+    Sharks FC                v Bridge FC                2-1
+    Delta Force FC           v Gombe United FC          1-0
+    Rangers International FC v Bendel FC                3-0
+    Heartland FC             v Enyimba FC               2-0
+
+» Matchday 30
+  09.08.2003
+    Bridge FC                v Plateau United FC        1-0
+    Niger Tornadoes FC       v Sunshine Stars FC        0-0
+    Bendel FC                v Heartland FC             2-0
+    Jigawa Golden Stars FC   v Sharks FC                0-3 (awarded)
+  10.08.2003
+    Lobi Stars FC            v Kano Pillars FC          2-1
+    Ifeanyi Ubah FC          v Wikki Tourists FC        2-1
+    Dolphins FC              v Delta Force FC           1-0
+  13.08.2003
+    Gombe United FC          v Rangers International FC 1-1
+    Enyimba FC               v Kwara United FC          1-0
+
+» Matchday 31
+  16.08.2003
+    Bridge FC                v Niger Tornadoes FC       2-0
+  17.08.2003
+    Kwara United FC          v Bendel FC                2-1
+    Plateau United FC        v Jigawa Golden Stars FC   2-0
+    Kano Pillars FC          v Sunshine Stars FC        1-0
+    Delta Force FC           v Lobi Stars FC            3-2
+    Rangers International FC v Dolphins FC              1-0
+    Sharks FC                v Ifeanyi Ubah FC          2-0
+  18.08.2003
+    Heartland FC             v Gombe United FC          3-1
+  28.08.2003
+    Wikki Tourists FC        v Enyimba FC               2-1
+
+» Matchday 32
+  02.09.2003
+    Enyimba FC               v Sharks FC                4-2
+  23.08.2003
+    Niger Tornadoes FC       v Kano Pillars FC          1-0
+    Gombe United FC          v Kwara United FC          1-0
+    Jigawa Golden Stars FC   v Bridge FC                0-3
+  24.08.2003
+    Bendel FC                v Wikki Tourists FC        4-1
+    Ifeanyi Ubah FC          v Plateau United FC        2-0
+    Dolphins FC              v Heartland FC             1-0
+    Lobi Stars FC            v Rangers International FC 2-1
+    Sunshine Stars FC        v Delta Force FC           0-3 (awarded)
+
+» Matchday 33
+  10.09.2003
+    Delta Force FC           v Kano Pillars FC          2-0
+    Jigawa Golden Stars FC   v Niger Tornadoes FC       0-2
+    Wikki Tourists FC        v Gombe United FC          2-0
+    Sharks FC                v Bendel FC                2-0
+    Kwara United FC          v Dolphins FC              2-0
+    Plateau United FC        v Enyimba FC               2-1
+    Bridge FC                v Ifeanyi Ubah FC          2-0
+    Rangers International FC v Sunshine Stars FC        3-0
+  11.09.2003
+    Heartland FC             v Lobi Stars FC            3-0 (awarded)
+
+» Matchday 34
+  14.09.2003
+    Bendel FC                v Plateau United FC        0-0
+    Niger Tornadoes FC       v Delta Force FC           0-0
+    Dolphins FC              v Wikki Tourists FC        3-0
+    Lobi Stars FC            v Kwara United FC          2-0
+    Ifeanyi Ubah FC          v Jigawa Golden Stars FC   3-0
+    Kano Pillars FC          v Rangers International FC 2-0
+    Gombe United FC          v Sharks FC                3-1
+    Enyimba FC               v Bridge FC                0-1
+    Sunshine Stars FC        v Heartland FC             1-1
+

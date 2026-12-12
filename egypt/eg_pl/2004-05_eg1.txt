@@ -1,0 +1,281 @@
+= 2004/2005
+# Teams      14
+# Matches    182
+
+» Matchday 1
+  16.09.2004
+    Zamalek SC               v Ghazl El Mahalla SC      4-1
+  17.09.2004
+    Suez Cement SC           v Al Ahly SC               0-3
+    El Tersana SC            v Ismaily SC               0-0
+    Baladiyat El Mahalla SC  v Assiut Cement SC         2-1
+    El Mansoura SC           v Haras El Hodoud SC       2-1
+    Al Ittihad Alexandria Club v Tala'ea El Gaish SC      1-2
+    Al Masry SC              v ENPPI SC                 1-1
+
+» Matchday 2
+  24.09.2004
+    ENPPI SC                 v Baladiyat El Mahalla SC  2-2
+    Ghazl El Mahalla SC      v Suez Cement SC           1-1
+    Haras El Hodoud SC       v Al Ittihad Alexandria Club 4-0
+    Assiut Cement SC         v Zamalek SC               1-1
+    Tala'ea El Gaish SC      v Al Masry SC              0-0
+  26.09.2004
+    Ismaily SC               v El Mansoura SC           1-2
+    Al Ahly SC               v El Tersana SC            2-0
+
+» Matchday 3
+  13.10.2004
+    Baladiyat El Mahalla SC  v Tala'ea El Gaish SC      0-0
+    El Tersana SC            v Suez Cement SC           3-1
+    Al Ittihad Alexandria Club v Ismaily SC               1-3
+    El Mansoura SC           v Al Ahly SC               0-1
+    Al Masry SC              v Haras El Hodoud SC       3-1
+    Assiut Cement SC         v Ghazl El Mahalla SC      2-0
+    Zamalek SC               v ENPPI SC                 1-1
+
+» Matchday 4
+  17.10.2004
+    Suez Cement SC           v El Mansoura SC           3-0
+    Al Ahly SC               v Al Ittihad Alexandria Club 3-2
+    Ghazl El Mahalla SC      v El Tersana SC            1-0
+    Ismaily SC               v Al Masry SC              2-1
+    Haras El Hodoud SC       v Baladiyat El Mahalla SC  3-3
+    ENPPI SC                 v Assiut Cement SC         3-0
+  18.10.2004
+    Tala'ea El Gaish SC      v Zamalek SC               1-3
+
+» Matchday 5
+  22.10.2004
+    Baladiyat El Mahalla SC  v Ismaily SC               1-1
+    Al Masry SC              v Al Ahly SC               0-2
+    Al Ittihad Alexandria Club v Suez Cement SC           1-2
+    El Mansoura SC           v El Tersana SC            2-3
+    Zamalek SC               v Haras El Hodoud SC       2-1
+    Assiut Cement SC         v Tala'ea El Gaish SC      0-0
+    ENPPI SC                 v Ghazl El Mahalla SC      2-1
+
+» Matchday 6
+  29.10.2004
+    Suez Cement SC           v Al Masry SC              1-1
+    El Tersana SC            v Al Ittihad Alexandria Club 0-1
+    Haras El Hodoud SC       v Assiut Cement SC         2-1
+    Tala'ea El Gaish SC      v ENPPI SC                 2-3
+  31.10.2004
+    Ghazl El Mahalla SC      v El Mansoura SC           2-1
+    Al Ahly SC               v Baladiyat El Mahalla SC  1-0
+    Ismaily SC               v Zamalek SC               1-2
+
+» Matchday 7
+  04.11.2004
+    Zamalek SC               v Al Ahly SC               2-4
+    Assiut Cement SC         v Ismaily SC               0-4
+    Tala'ea El Gaish SC      v Ghazl El Mahalla SC      2-1
+  05.11.2004
+    Baladiyat El Mahalla SC  v Suez Cement SC           1-3
+    Al Masry SC              v El Tersana SC            0-0
+    Al Ittihad Alexandria Club v El Mansoura SC           1-0
+    ENPPI SC                 v Haras El Hodoud SC       1-1
+
+» Matchday 8
+  11.11.2004
+    El Tersana SC            v Baladiyat El Mahalla SC  1-0
+    El Mansoura SC           v Al Masry SC              0-4
+    Haras El Hodoud SC       v Tala'ea El Gaish SC      3-1
+  12.11.2004
+    Suez Cement SC           v Zamalek SC               2-1
+    Ghazl El Mahalla SC      v Al Ittihad Alexandria Club 2-1
+    Al Ahly SC               v Assiut Cement SC         3-0
+    Ismaily SC               v ENPPI SC                 2-1
+
+» Matchday 9
+  16.11.2004
+    Assiut Cement SC         v Suez Cement SC           0-0
+    Baladiyat El Mahalla SC  v El Mansoura SC           2-0
+    Al Masry SC              v Al Ittihad Alexandria Club 1-1
+    Haras El Hodoud SC       v Ghazl El Mahalla SC      1-0
+    Zamalek SC               v El Tersana SC            3-0
+  17.11.2004
+    Tala'ea El Gaish SC      v Ismaily SC               2-1
+    ENPPI SC                 v Al Ahly SC               1-2
+
+» Matchday 10
+  29.11.2004
+    Suez Cement SC           v ENPPI SC                 0-2
+    El Tersana SC            v Assiut Cement SC         1-3
+    El Mansoura SC           v Zamalek SC               0-1
+    Al Ittihad Alexandria Club v Baladiyat El Mahalla SC  2-0
+    Ghazl El Mahalla SC      v Al Masry SC              1-0
+    Ismaily SC               v Haras El Hodoud SC       2-2
+    Al Ahly SC               v Tala'ea El Gaish SC      1-0
+
+» Matchday 11
+  15.12.2004
+    Haras El Hodoud SC       v Al Ahly SC               1-2
+    Tala'ea El Gaish SC      v Suez Cement SC           0-0
+    ENPPI SC                 v El Tersana SC            3-0
+    Assiut Cement SC         v El Mansoura SC           3-0
+    Zamalek SC               v Al Ittihad Alexandria Club 3-0
+    Baladiyat El Mahalla SC  v Al Masry SC              0-2
+    Ismaily SC               v Ghazl El Mahalla SC      1-0
+
+» Matchday 12
+  19.12.2004
+    Al Ahly SC               v Ismaily SC               1-0
+    Suez Cement SC           v Haras El Hodoud SC       1-0
+    El Tersana SC            v Tala'ea El Gaish SC      1-1
+    El Mansoura SC           v ENPPI SC                 0-0
+    Al Ittihad Alexandria Club v Assiut Cement SC         3-1
+    Al Masry SC              v Zamalek SC               1-1
+    Baladiyat El Mahalla SC  v Ghazl El Mahalla SC      1-1
+
+» Matchday 13
+  23.12.2004
+    Ghazl El Mahalla SC      v Al Ahly SC               1-2
+    Ismaily SC               v Suez Cement SC           3-1
+    Haras El Hodoud SC       v El Tersana SC            4-1
+    Tala'ea El Gaish SC      v El Mansoura SC           2-1
+    ENPPI SC                 v Al Ittihad Alexandria Club 2-1
+    Assiut Cement SC         v Al Masry SC              1-1
+    Zamalek SC               v Baladiyat El Mahalla SC  4-1
+
+» Matchday 14
+  27.12.2004
+    Haras El Hodoud SC       v El Mansoura SC           1-1
+    Tala'ea El Gaish SC      v Al Ittihad Alexandria Club 2-1
+    ENPPI SC                 v Al Masry SC              3-1
+    Assiut Cement SC         v Baladiyat El Mahalla SC  1-0
+    Al Ahly SC               v Suez Cement SC           2-0
+    Ismaily SC               v El Tersana SC            1-0
+    Ghazl El Mahalla SC      v Zamalek SC               0-0
+
+» Matchday 15
+  01.01.2005
+    Zamalek SC               v Assiut Cement SC         0-1
+  31.12.2004
+    El Tersana SC            v Al Ahly SC               0-3
+    El Mansoura SC           v Ismaily SC               1-1
+    Suez Cement SC           v Ghazl El Mahalla SC      2-1
+    Al Ittihad Alexandria Club v Haras El Hodoud SC       0-0
+    Al Masry SC              v Tala'ea El Gaish SC      4-0
+    Baladiyat El Mahalla SC  v ENPPI SC                 1-1
+
+» Matchday 16
+  04.01.2005
+    Suez Cement SC           v El Tersana SC            1-1
+    Haras El Hodoud SC       v Al Masry SC              1-0
+    Tala'ea El Gaish SC      v Baladiyat El Mahalla SC  0-1
+    Ismaily SC               v Al Ittihad Alexandria Club 2-0
+    Al Ahly SC               v El Mansoura SC           1-0
+  05.01.2005
+    Ghazl El Mahalla SC      v Assiut Cement SC         1-0
+    ENPPI SC                 v Zamalek SC               1-1
+
+» Matchday 17
+  14.01.2005
+    Baladiyat El Mahalla SC  v Haras El Hodoud SC       1-4
+    Al Ittihad Alexandria Club v Al Ahly SC               0-4
+    El Mansoura SC           v Suez Cement SC           2-1
+    Assiut Cement SC         v ENPPI SC                 2-2
+  16.01.2005
+    El Tersana SC            v Ghazl El Mahalla SC      1-0
+    Al Masry SC              v Ismaily SC               0-0
+    Zamalek SC               v Tala'ea El Gaish SC      1-1
+
+» Matchday 18
+  20.01.2005
+    Ismaily SC               v Baladiyat El Mahalla SC  1-0
+    Haras El Hodoud SC       v Zamalek SC               1-0
+    Ghazl El Mahalla SC      v ENPPI SC                 1-0
+  21.01.2005
+    Suez Cement SC           v Al Ittihad Alexandria Club 0-1
+    El Tersana SC            v El Mansoura SC           2-2
+    Tala'ea El Gaish SC      v Assiut Cement SC         2-0
+    Al Ahly SC               v Al Masry SC              0-0
+
+» Matchday 19
+  28.01.2005
+    Al Masry SC              v Suez Cement SC           3-1
+    Al Ittihad Alexandria Club v El Tersana SC            2-3
+    Baladiyat El Mahalla SC  v Al Ahly SC               1-2
+    Assiut Cement SC         v Haras El Hodoud SC       2-2
+    ENPPI SC                 v Tala'ea El Gaish SC      3-0
+  30.01.2005
+    El Mansoura SC           v Ghazl El Mahalla SC      0-0
+    Zamalek SC               v Ismaily SC               1-0
+
+» Matchday 20
+  10.02.2005
+    Ghazl El Mahalla SC      v Tala'ea El Gaish SC      3-1
+    Ismaily SC               v Assiut Cement SC         2-0
+  11.02.2005
+    Suez Cement SC           v Baladiyat El Mahalla SC  2-0
+    El Tersana SC            v Al Masry SC              0-2
+    El Mansoura SC           v Al Ittihad Alexandria Club 1-1
+    Haras El Hodoud SC       v ENPPI SC                 2-2
+  12.02.2005
+    Al Ahly SC               v Zamalek SC               3-0
+
+» Matchday 21
+  18.02.2005
+    Baladiyat El Mahalla SC  v El Tersana SC            4-3
+    Al Masry SC              v El Mansoura SC           1-0
+    Tala'ea El Gaish SC      v Haras El Hodoud SC       1-2
+    ENPPI SC                 v Ismaily SC               1-0
+    Assiut Cement SC         v Al Ahly SC               1-3
+    Al Ittihad Alexandria Club v Ghazl El Mahalla SC      1-0
+    Zamalek SC               v Suez Cement SC           0-1
+
+» Matchday 22
+  25.02.2005
+    El Mansoura SC           v Baladiyat El Mahalla SC  1-1
+    Al Ittihad Alexandria Club v Al Masry SC              1-0
+    Al Ahly SC               v ENPPI SC                 1-1
+  26.02.2005
+    Ghazl El Mahalla SC      v Haras El Hodoud SC       1-1
+    Suez Cement SC           v Assiut Cement SC         2-0
+    El Tersana SC            v Zamalek SC               3-3
+    Ismaily SC               v Tala'ea El Gaish SC      0-0
+
+» Matchday 23
+  10.03.2005
+    ENPPI SC                 v Suez Cement SC           5-2
+    Tala'ea El Gaish SC      v Al Ahly SC               1-3
+    Assiut Cement SC         v El Tersana SC            1-0
+    Baladiyat El Mahalla SC  v Al Ittihad Alexandria Club 1-0
+    Al Masry SC              v Ghazl El Mahalla SC      1-1
+  11.03.2005
+    Haras El Hodoud SC       v Ismaily SC               1-1
+    Zamalek SC               v El Mansoura SC           0-1
+
+» Matchday 24
+  30.03.2005
+    Ghazl El Mahalla SC      v Ismaily SC               1-1
+  31.03.2005
+    Al Ahly SC               v Haras El Hodoud SC       2-1
+    Suez Cement SC           v Tala'ea El Gaish SC      0-0
+    El Tersana SC            v ENPPI SC                 1-0
+    El Mansoura SC           v Assiut Cement SC         1-1
+    Al Ittihad Alexandria Club v Zamalek SC               1-0
+    Al Masry SC              v Baladiyat El Mahalla SC  1-2
+
+» Matchday 25
+  14.04.2005
+    Ismaily SC               v Al Ahly SC               0-6
+    Haras El Hodoud SC       v Suez Cement SC           0-2
+    Tala'ea El Gaish SC      v El Tersana SC            0-0
+    ENPPI SC                 v El Mansoura SC           2-0
+    Assiut Cement SC         v Al Ittihad Alexandria Club 1-1
+    Ghazl El Mahalla SC      v Baladiyat El Mahalla SC  3-0
+    Zamalek SC               v Al Masry SC              1-1
+
+» Matchday 26
+  29.04.2005
+    Al Ahly SC               v Ghazl El Mahalla SC      2-1
+    Suez Cement SC           v Ismaily SC               0-0
+    El Tersana SC            v Haras El Hodoud SC       1-2
+    El Mansoura SC           v Tala'ea El Gaish SC      0-2
+    Al Ittihad Alexandria Club v ENPPI SC                 1-0
+    Al Masry SC              v Assiut Cement SC         0-1
+    Baladiyat El Mahalla SC  v Zamalek SC               2-2
+

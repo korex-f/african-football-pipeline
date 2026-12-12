@@ -1,0 +1,449 @@
+= 2013/2014
+# Teams      22
+# Matches    227
+# Stages     Championship Playoff (6)  Relegation Playoff (1)  Group B (110)  Group A (110)
+
+
+======================================================================
+  CHAMPIONSHIP PLAYOFF
+======================================================================
+
+» Matchday 1
+  28.06.2014
+    Al Ahly SC               v Zamalek SC               1-0
+    Smouha SC                v Petrojet SC              4-1
+
+» Matchday 2
+  02.07.2014
+    Al Ahly SC               v Petrojet SC              4-0
+    Zamalek SC               v Smouha SC                1-2
+
+» Matchday 3
+  07.07.2014
+    Al Ahly SC               v Smouha SC                0-0
+    Zamalek SC               v Petrojet SC              2-0
+
+
+======================================================================
+  RELEGATION PLAYOFF
+======================================================================
+
+» Unknown Round
+  26.06.2014
+    El Raja SC (Marsa Matruh) v Telephonat Beni Suef SC  1-0
+
+
+======================================================================
+  GROUP B
+======================================================================
+
+» Matchday 1
+  24.12.2013
+    Petrojet SC              v Tala'ea El Gaish SC      1-1
+  25.12.2013
+    El Qanah FC              v Ismaily SC               1-2
+    Haras El Hodoud SC       v El Minya SC              1-2
+    Ittihad El Shorta SC     v Wadi Degla SC            2-1
+    Zamalek SC               v Al Masry SC              2-0
+
+» Matchday 2
+  29.12.2013
+    Tala'ea El Gaish SC      v El Qanah FC              1-1
+    Al Masry SC              v Ittihad El Shorta SC     1-1
+    Haras El Hodoud SC       v Petrojet SC              0-1
+    Ismaily SC               v Telephonat Beni Suef SC  3-1
+    Wadi Degla SC            v El Minya SC              6-0
+
+» Matchday 3
+  02.01.2014
+    Al Masry SC              v Wadi Degla SC            0-0
+    El Qanah FC              v Haras El Hodoud SC       0-0
+    Telephonat Beni Suef SC  v Tala'ea El Gaish SC      0-0
+    Zamalek SC               v Ismaily SC               0-1
+  04.01.2014
+    Petrojet SC              v El Minya SC              3-0
+
+» Matchday 4
+  07.01.2014
+    Ismaily SC               v Ittihad El Shorta SC     0-0
+    Haras El Hodoud SC       v Telephonat Beni Suef SC  1-1
+    El Minya SC              v El Qanah FC              0-1
+    Tala'ea El Gaish SC      v Zamalek SC               0-1
+  09.01.2014
+    Wadi Degla SC            v Petrojet SC              0-2
+
+» Matchday 5
+  19.01.2014
+    El Qanah FC              v Petrojet SC              1-0
+    Ittihad El Shorta SC     v Tala'ea El Gaish SC      0-0
+    Telephonat Beni Suef SC  v El Minya SC              2-1
+    Zamalek SC               v Haras El Hodoud SC       0-2 (awarded)
+  20.01.2014
+    Al Masry SC              v Ismaily SC               0-2
+
+» Matchday 6
+  28.01.2014
+    Petrojet SC              v Telephonat Beni Suef SC  2-0
+  29.01.2014
+    Tala'ea El Gaish SC      v Al Masry SC              0-2
+    El Minya SC              v Zamalek SC               0-1
+    Haras El Hodoud SC       v Ittihad El Shorta SC     1-0
+    Wadi Degla SC            v El Qanah FC              1-1
+
+» Matchday 7
+  02.02.2014
+    Al Masry SC              v Haras El Hodoud SC       1-0
+    Ismaily SC               v Wadi Degla SC            1-2
+    Ittihad El Shorta SC     v El Minya SC              2-2
+    Telephonat Beni Suef SC  v El Qanah FC              0-0
+    Zamalek SC               v Petrojet SC              2-2
+
+» Matchday 8
+  05.02.2014
+    Tala'ea El Gaish SC      v Ismaily SC               1-1
+    El Qanah FC              v Zamalek SC               0-4
+    Wadi Degla SC            v Telephonat Beni Suef SC  1-0
+  06.02.2014
+    Petrojet SC              v Ittihad El Shorta SC     1-0
+  08.02.2014
+    El Minya SC              v Al Masry SC              1-2
+
+» Matchday 9
+  12.03.2014
+    Zamalek SC               v Telephonat Beni Suef SC  0-0
+  13.02.2014
+    Tala'ea El Gaish SC      v Wadi Degla SC            2-4
+    Al Masry SC              v Petrojet SC              0-1
+    Ismaily SC               v Haras El Hodoud SC       0-0
+    Ittihad El Shorta SC     v El Qanah FC              2-1
+
+» Matchday 10
+  09.04.2014
+    Wadi Degla SC            v Zamalek SC               2-3
+  19.02.2014
+    El Qanah FC              v Al Masry SC              1-1
+    El Minya SC              v Ismaily SC               1-1
+    Haras El Hodoud SC       v Tala'ea El Gaish SC      1-0
+    Telephonat Beni Suef SC  v Ittihad El Shorta SC     0-0
+
+» Matchday 11
+  24.02.2014
+    Ismaily SC               v Petrojet SC              1-0
+    Ittihad El Shorta SC     v Zamalek SC               1-1
+    Wadi Degla SC            v Haras El Hodoud SC       0-1
+  25.02.2014
+    Tala'ea El Gaish SC      v El Minya SC              3-0
+    Al Masry SC              v Telephonat Beni Suef SC  3-3
+
+» Matchday 12
+  10.03.2014
+    Tala'ea El Gaish SC      v Petrojet SC              0-0
+    El Minya SC              v Haras El Hodoud SC       3-0
+  13.03.2014
+    Ismaily SC               v El Qanah FC              0-1
+    Wadi Degla SC            v Ittihad El Shorta SC     0-0
+  17.03.2014
+    Al Masry SC              v Zamalek SC               1-0
+
+» Matchday 13
+  15.03.2014
+    Petrojet SC              v Haras El Hodoud SC       1-1
+  16.03.2014
+    El Minya SC              v Wadi Degla SC            1-3
+  17.03.2014
+    El Qanah FC              v Tala'ea El Gaish SC      1-1
+  18.03.2014
+    Telephonat Beni Suef SC  v Ismaily SC               1-1
+  25.03.2014
+    Ittihad El Shorta SC     v Al Masry SC              1-0
+
+» Matchday 14
+  01.05.2014
+    Wadi Degla SC            v Al Masry SC              2-1
+    Ismaily SC               v Zamalek SC               1-0
+  25.03.2014
+    Tala'ea El Gaish SC      v Telephonat Beni Suef SC  3-0
+    El Minya SC              v Petrojet SC              1-2
+    Haras El Hodoud SC       v El Qanah FC              1-0
+
+» Matchday 15
+  01.04.2014
+    El Qanah FC              v El Minya SC              2-0
+    Telephonat Beni Suef SC  v Haras El Hodoud SC       1-0
+  03.04.2014
+    Zamalek SC               v Tala'ea El Gaish SC      1-1
+  05.04.2014
+    Ittihad El Shorta SC     v Ismaily SC               1-1
+    Petrojet SC              v Wadi Degla SC            1-1
+
+» Matchday 16
+  09.04.2014
+    El Minya SC              v Telephonat Beni Suef SC  0-0
+  10.04.2014
+    Petrojet SC              v El Qanah FC              2-1
+  12.04.2014
+    Tala'ea El Gaish SC      v Ittihad El Shorta SC     0-1
+    Ismaily SC               v Al Masry SC              2-0
+  13.04.2014
+    Haras El Hodoud SC       v Zamalek SC               0-2
+
+» Matchday 17
+  16.04.2014
+    Telephonat Beni Suef SC  v Petrojet SC              1-1
+  17.04.2014
+    Al Masry SC              v Tala'ea El Gaish SC      1-1
+    El Qanah FC              v Wadi Degla SC            2-1
+    Ittihad El Shorta SC     v Haras El Hodoud SC       2-0
+    Zamalek SC               v El Minya SC              4-0
+
+» Matchday 18
+  22.04.2014
+    El Qanah FC              v Telephonat Beni Suef SC  0-1
+    El Minya SC              v Ittihad El Shorta SC     0-1
+    Petrojet SC              v Zamalek SC               4-2
+    Wadi Degla SC            v Ismaily SC               0-2
+  23.04.2014
+    Haras El Hodoud SC       v Al Masry SC              0-0
+
+» Matchday 19
+  26.04.2014
+    Telephonat Beni Suef SC  v Wadi Degla SC            1-0
+  27.04.2014
+    Al Masry SC              v El Minya SC              1-0
+    Ismaily SC               v Tala'ea El Gaish SC      2-3
+    Ittihad El Shorta SC     v Petrojet SC              3-2
+    Zamalek SC               v El Qanah FC              4-0
+
+» Matchday 20
+  05.05.2014
+    El Qanah FC              v Ittihad El Shorta SC     0-3
+    Haras El Hodoud SC       v Ismaily SC               0-0
+    Petrojet SC              v Al Masry SC              1-1
+    Telephonat Beni Suef SC  v Zamalek SC               1-2
+    Wadi Degla SC            v Tala'ea El Gaish SC      0-0
+
+» Matchday 21
+  12.05.2014
+    El Minya SC              v Ismaily SC               3-2
+  13.05.2014
+    Tala'ea El Gaish SC      v Haras El Hodoud SC       1-0
+    Al Masry SC              v El Qanah FC              0-0
+    Ittihad El Shorta SC     v Telephonat Beni Suef SC  2-1
+    Zamalek SC               v Wadi Degla SC            2-2
+
+» Matchday 22
+  14.06.2014
+    El Minya SC              v Tala'ea El Gaish SC      0-1
+    Haras El Hodoud SC       v Wadi Degla SC            2-0
+    Petrojet SC              v Ismaily SC               1-1
+    Telephonat Beni Suef SC  v Al Masry SC              2-2
+    Zamalek SC               v Ittihad El Shorta SC     4-3
+
+
+======================================================================
+  GROUP A
+======================================================================
+
+» Matchday 1
+  25.12.2013
+    ENPPI SC                 v Al Mokawloon Al Arab SC  1-1
+  26.12.2013
+    El Dakhleya SC           v Ghazl El Mahalla SC      2-2
+    El Entag El Harby SC     v Al Ahly SC               0-2
+    El Raja SC (Marsa Matruh) v Al Ittihad Alexandria Club 1-1
+    Misr Lel Makkasa SC      v El Gouna FC              1-0
+
+» Matchday 2
+  03.02.2014
+    Al Ahly SC               v El Dakhleya SC           0-1
+  30.12.2013
+    Al Ittihad Alexandria Club v Misr Lel Makkasa SC      0-0
+    Al Mokawloon Al Arab SC  v El Raja SC (Marsa Matruh) 4-2
+    El Gouna FC              v El Entag El Harby SC     1-0
+    Ghazl El Mahalla SC      v Smouha SC                0-1
+
+» Matchday 3
+  04.01.2014
+    El Dakhleya SC           v El Gouna FC              0-0
+    ENPPI SC                 v Ghazl El Mahalla SC      3-1
+    Smouha SC                v Al Ahly SC               0-2
+  05.01.2014
+    Al Mokawloon Al Arab SC  v Al Ittihad Alexandria Club 0-0
+    El Entag El Harby SC     v Misr Lel Makkasa SC      0-0
+
+» Matchday 4
+  09.01.2014
+    Ghazl El Mahalla SC      v El Raja SC (Marsa Matruh) 4-1
+    Al Ittihad Alexandria Club v El Entag El Harby SC     3-1
+    El Gouna FC              v Smouha SC                0-1
+    Misr Lel Makkasa SC      v El Dakhleya SC           2-0
+    Al Ahly SC               v ENPPI SC                 1-0
+
+» Matchday 5
+  18.01.2014
+    Al Mokawloon Al Arab SC  v Ghazl El Mahalla SC      4-0
+    El Dakhleya SC           v El Entag El Harby SC     2-2
+    El Raja SC (Marsa Matruh) v Al Ahly SC               0-3
+    ENPPI SC                 v El Gouna FC              1-0
+  19.01.2014
+    Smouha SC                v Misr Lel Makkasa SC      2-1
+
+» Matchday 6
+  29.01.2014
+    El Gouna FC              v El Raja SC (Marsa Matruh) 0-2
+  30.01.2014
+    Al Ittihad Alexandria Club v El Dakhleya SC           0-0
+    El Entag El Harby SC     v Smouha SC                1-2
+    Misr Lel Makkasa SC      v ENPPI SC                 0-0
+    Al Ahly SC               v Al Mokawloon Al Arab SC  1-2
+
+» Matchday 7
+  03.02.2014
+    Al Mokawloon Al Arab SC  v El Gouna FC              3-1
+    El Raja SC (Marsa Matruh) v Misr Lel Makkasa SC      0-0
+    Ghazl El Mahalla SC      v Al Ittihad Alexandria Club 1-2
+  04.02.2014
+    ENPPI SC                 v El Entag El Harby SC     0-0
+  27.02.2014
+    Smouha SC                v El Dakhleya SC           2-0
+
+» Matchday 8
+  06.02.2014
+    Al Ahly SC               v Ghazl El Mahalla SC      1-0
+    Al Ittihad Alexandria Club v Smouha SC                1-1
+    Misr Lel Makkasa SC      v Al Mokawloon Al Arab SC  0-0
+  08.02.2014
+    El Dakhleya SC           v ENPPI SC                 0-0
+    El Entag El Harby SC     v El Raja SC (Marsa Matruh) 2-1
+
+» Matchday 9
+  11.02.2014
+    Al Ahly SC               v Al Ittihad Alexandria Club 0-0
+  12.02.2014
+    Al Mokawloon Al Arab SC  v El Entag El Harby SC     1-1
+    El Raja SC (Marsa Matruh) v El Dakhleya SC           1-0
+    ENPPI SC                 v Smouha SC                1-2
+  20.02.2014
+    Ghazl El Mahalla SC      v El Gouna FC              1-0
+
+» Matchday 10
+  15.02.2014
+    El Gouna FC              v Al Ahly SC               1-0
+    Misr Lel Makkasa SC      v Ghazl El Mahalla SC      0-0
+  16.02.2014
+    El Dakhleya SC           v Al Mokawloon Al Arab SC  1-1
+    Smouha SC                v El Raja SC (Marsa Matruh) 2-0
+  17.02.2014
+    Al Ittihad Alexandria Club v ENPPI SC                 2-1
+
+» Matchday 11
+  06.04.2014
+    Al Ahly SC               v Misr Lel Makkasa SC      4-1
+  22.02.2014
+    Al Mokawloon Al Arab SC  v Smouha SC                0-1
+  23.02.2014
+    El Raja SC (Marsa Matruh) v ENPPI SC                 2-2
+  24.02.2014
+    Al Ittihad Alexandria Club v El Gouna FC              1-0
+    Ghazl El Mahalla SC      v El Entag El Harby SC     1-0
+
+» Matchday 12
+  09.03.2014
+    Ghazl El Mahalla SC      v El Dakhleya SC           0-0
+  10.03.2014
+    Al Ittihad Alexandria Club v El Raja SC (Marsa Matruh) 1-0
+    Al Mokawloon Al Arab SC  v ENPPI SC                 1-0
+  13.03.2014
+    Al Ahly SC               v El Entag El Harby SC     3-1
+  22.03.2014
+    El Gouna FC              v Misr Lel Makkasa SC      2-1
+
+» Matchday 13
+  15.03.2014
+    Misr Lel Makkasa SC      v Al Ittihad Alexandria Club 2-1
+    Smouha SC                v Ghazl El Mahalla SC      0-0
+  16.03.2014
+    El Raja SC (Marsa Matruh) v Al Mokawloon Al Arab SC  2-2
+  17.03.2014
+    El Dakhleya SC           v Al Ahly SC               1-0
+    El Entag El Harby SC     v El Gouna FC              2-2
+
+» Matchday 14
+  03.05.2014
+    Al Ahly SC               v Smouha SC                1-1
+  24.03.2014
+    Al Ittihad Alexandria Club v Al Mokawloon Al Arab SC  1-1
+    Ghazl El Mahalla SC      v ENPPI SC                 1-1
+  27.03.2014
+    El Gouna FC              v El Dakhleya SC           0-0
+    Misr Lel Makkasa SC      v El Entag El Harby SC     2-2
+
+» Matchday 15
+  01.04.2014
+    El Dakhleya SC           v Misr Lel Makkasa SC      0-1
+    El Entag El Harby SC     v Al Ittihad Alexandria Club 0-0
+    El Raja SC (Marsa Matruh) v Ghazl El Mahalla SC      0-0
+  02.04.2014
+    ENPPI SC                 v Al Ahly SC               1-1
+    Smouha SC                v El Gouna FC              0-3
+
+» Matchday 16
+  10.04.2014
+    Al Ahly SC               v El Raja SC (Marsa Matruh) 3-0
+    El Entag El Harby SC     v El Dakhleya SC           0-2
+    El Gouna FC              v ENPPI SC                 0-0
+    Ghazl El Mahalla SC      v Al Mokawloon Al Arab SC  0-0
+    Misr Lel Makkasa SC      v Smouha SC                2-3
+
+» Matchday 17
+  14.04.2014
+    El Dakhleya SC           v Al Ittihad Alexandria Club 0-0
+    ENPPI SC                 v Misr Lel Makkasa SC      0-1
+    Smouha SC                v El Entag El Harby SC     0-2
+  15.04.2014
+    Al Ahly SC               v Al Mokawloon Al Arab SC  1-0
+    El Raja SC (Marsa Matruh) v El Gouna FC              1-2
+
+» Matchday 18
+  19.04.2014
+    Al Ittihad Alexandria Club v Ghazl El Mahalla SC      2-1
+    El Dakhleya SC           v Smouha SC                0-3
+    El Entag El Harby SC     v ENPPI SC                 0-1
+    El Gouna FC              v Al Mokawloon Al Arab SC  1-0
+    Misr Lel Makkasa SC      v El Raja SC (Marsa Matruh) 1-1
+
+» Matchday 19
+  11.05.2014
+    Ghazl El Mahalla SC      v Al Ahly SC               1-1
+  23.04.2014
+    Al Mokawloon Al Arab SC  v Misr Lel Makkasa SC      4-2
+    ENPPI SC                 v El Dakhleya SC           2-2
+    Smouha SC                v Al Ittihad Alexandria Club 2-3
+  24.04.2014
+    El Raja SC (Marsa Matruh) v El Entag El Harby SC     3-1
+
+» Matchday 20
+  07.05.2014
+    El Dakhleya SC           v El Raja SC (Marsa Matruh) 5-2
+    El Entag El Harby SC     v Al Mokawloon Al Arab SC  0-2
+    El Gouna FC              v Ghazl El Mahalla SC      3-0
+    Al Ittihad Alexandria Club v Al Ahly SC               0-2
+  08.05.2014
+    Smouha SC                v ENPPI SC                 1-1
+
+» Matchday 21
+  12.06.2014
+    Al Ahly SC               v El Gouna FC              1-0
+    Al Mokawloon Al Arab SC  v El Dakhleya SC           1-2
+    El Raja SC (Marsa Matruh) v Smouha SC                2-0
+    ENPPI SC                 v Al Ittihad Alexandria Club 3-1
+    Ghazl El Mahalla SC      v Misr Lel Makkasa SC      0-0
+
+» Matchday 22
+  16.06.2014
+    El Entag El Harby SC     v Ghazl El Mahalla SC      0-0
+    El Gouna FC              v Al Ittihad Alexandria Club 1-1
+    ENPPI SC                 v El Raja SC (Marsa Matruh) 1-2
+    Misr Lel Makkasa SC      v Al Ahly SC               0-3
+    Smouha SC                v Al Mokawloon Al Arab SC  0-0
+

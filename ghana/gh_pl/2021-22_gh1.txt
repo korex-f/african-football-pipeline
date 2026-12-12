@@ -1,0 +1,480 @@
+= 2021/2022
+# Teams      18
+# Matches    306
+
+» Matchday 1
+  29.10.2021
+    Accra Lions FC           v Elmina Sharks FC         1-1
+  30.10.2021
+    Dreams FC                v Asante Kotoko SC         1-3
+  31.10.2021
+    King Faisal FC           v West African Football Academy 1-0
+    Bechem United FC         v Medeama SC               4-0
+    Real Tamale United FC    v Great Olympics FC        1-1
+    Techiman Eleven Wonders FC v Ashanti Gold SC          0-1
+    Bibiani Gold Stars FC    v Berekum Chelsea FC       1-0
+    Accra Hearts of Oak SC   v Legon Cities FC          0-0
+    Karela United FC         v Aduana FC                1-1
+
+» Matchday 2
+  05.11.2021
+    West African Football Academy v Accra Hearts of Oak SC   1-1
+  06.11.2021
+    Ashanti Gold SC          v Karela United FC         1-1
+    Legon Cities FC          v Real Tamale United FC    3-2
+  07.11.2021
+    Asante Kotoko SC         v Bechem United FC         2-0
+    Great Olympics FC        v Accra Lions FC           3-1
+    Elmina Sharks FC         v Dreams FC                1-3
+    Aduana FC                v King Faisal FC           1-3
+    Berekum Chelsea FC       v Techiman Eleven Wonders FC 0-0
+  09.11.2021
+    Medeama SC               v Bibiani Gold Stars FC    1-1
+
+» Matchday 3
+  12.11.2021
+    Bibiani Gold Stars FC    v Asante Kotoko SC         0-1
+  13.11.2021
+    Dreams FC                v Accra Lions FC           3-1
+    Legon Cities FC          v Great Olympics FC        0-1
+  14.11.2021
+    Accra Hearts of Oak SC   v Aduana FC                1-1
+    Karela United FC         v Berekum Chelsea FC       2-1
+    Bechem United FC         v Elmina Sharks FC         2-0
+    Techiman Eleven Wonders FC v Medeama SC               0-0
+    King Faisal FC           v Ashanti Gold SC          2-0
+    Real Tamale United FC    v West African Football Academy 2-0
+
+» Matchday 4
+  19.11.2021
+    Berekum Chelsea FC       v King Faisal FC           1-0
+  20.11.2021
+    Accra Lions FC           v Bechem United FC         2-1
+    Asante Kotoko SC         v Techiman Eleven Wonders FC 2-0
+  21.11.2021
+    Ashanti Gold SC          v Accra Hearts of Oak SC   2-0
+    Great Olympics FC        v Dreams FC                3-3
+    Aduana FC                v Real Tamale United FC    5-1
+    Elmina Sharks FC         v Bibiani Gold Stars FC    2-1
+    West African Football Academy v Legon Cities FC          2-2
+  22.11.2021
+    Medeama SC               v Karela United FC         2-0
+
+» Matchday 5
+  26.11.2021
+    Legon Cities FC          v Aduana FC                0-1
+  27.11.2021
+    West African Football Academy v Great Olympics FC        1-0
+  28.11.2021
+    Real Tamale United FC    v Ashanti Gold SC          2-0
+    Karela United FC         v Asante Kotoko SC         0-0
+    King Faisal FC           v Medeama SC               0-0
+    Bechem United FC         v Dreams FC                3-1
+    Techiman Eleven Wonders FC v Elmina Sharks FC         3-1
+    Bibiani Gold Stars FC    v Accra Lions FC           2-0
+  29.12.2021
+    Accra Hearts of Oak SC   v Berekum Chelsea FC       2-0
+
+» Matchday 6
+  04.12.2021
+    Aduana FC                v West African Football Academy 3-0
+    Elmina Sharks FC         v Karela United FC         2-1
+    Accra Lions FC           v Techiman Eleven Wonders FC 1-0
+  05.12.2021
+    Ashanti Gold SC          v Legon Cities FC          0-0
+    Great Olympics FC        v Bechem United FC         0-0
+    Dreams FC                v Bibiani Gold Stars FC    2-1
+    Berekum Chelsea FC       v Real Tamale United FC    0-1
+    Asante Kotoko SC         v King Faisal FC           2-3
+  12.01.2022
+    Medeama SC               v Accra Hearts of Oak SC   1-0
+
+» Matchday 7
+  10.12.2021
+    Techiman Eleven Wonders FC v Dreams FC                1-1
+  11.12.2021
+    Aduana FC                v Great Olympics FC        1-0
+  12.12.2021
+    West African Football Academy v Ashanti Gold SC          0-1
+    King Faisal FC           v Elmina Sharks FC         1-0
+    Real Tamale United FC    v Medeama SC               0-1
+    Bibiani Gold Stars FC    v Bechem United FC         1-0
+    Karela United FC         v Accra Lions FC           3-0
+    Legon Cities FC          v Berekum Chelsea FC       0-0
+  20.02.2022
+    Accra Hearts of Oak SC   v Asante Kotoko SC         0-0
+
+» Matchday 8
+  15.12.2021
+    Bechem United FC         v Techiman Eleven Wonders FC 1-0
+    Accra Lions FC           v King Faisal FC           0-0
+    Dreams FC                v Karela United FC         3-1
+    Ashanti Gold SC          v Aduana FC                0-1
+    Elmina Sharks FC         v Accra Hearts of Oak SC   0-1
+    Medeama SC               v Legon Cities FC          1-0
+    Great Olympics FC        v Bibiani Gold Stars FC    2-0
+    Berekum Chelsea FC       v West African Football Academy 2-0
+    Asante Kotoko SC         v Real Tamale United FC    1-1
+
+» Matchday 9
+  19.12.2021
+    West African Football Academy v Medeama SC               1-0
+    Real Tamale United FC    v Elmina Sharks FC         2-0
+    Aduana FC                v Berekum Chelsea FC       3-2
+    Accra Hearts of Oak SC   v Accra Lions FC           2-0
+    Karela United FC         v Bechem United FC         1-1
+    Techiman Eleven Wonders FC v Bibiani Gold Stars FC    2-1
+    Legon Cities FC          v Asante Kotoko SC         1-2
+    Ashanti Gold SC          v Great Olympics FC        0-0
+  21.12.2021
+    King Faisal FC           v Dreams FC                3-2
+
+» Matchday 10
+  25.12.2021
+    Dreams FC                v Accra Hearts of Oak SC   2-2
+  26.12.2021
+    Bechem United FC         v King Faisal FC           1-0
+    Medeama SC               v Aduana FC                1-0
+    Asante Kotoko SC         v West African Football Academy 1-0
+    Great Olympics FC        v Techiman Eleven Wonders FC 2-0
+    Berekum Chelsea FC       v Ashanti Gold SC          1-0
+    Bibiani Gold Stars FC    v Karela United FC         3-1
+  27.12.2021
+    Accra Lions FC           v Real Tamale United FC    2-1
+    Elmina Sharks FC         v Legon Cities FC          0-2
+
+» Matchday 11
+  01.01.2022
+    Aduana FC                v Asante Kotoko SC         0-2
+  02.01.2022
+    Accra Hearts of Oak SC   v Bechem United FC         0-0
+    Real Tamale United FC    v Dreams FC                2-2
+    Karela United FC         v Techiman Eleven Wonders FC 4-2
+    King Faisal FC           v Bibiani Gold Stars FC    2-1
+    West African Football Academy v Elmina Sharks FC         2-0
+  03.01.2022
+    Ashanti Gold SC          v Medeama SC               0-1
+    Legon Cities FC          v Accra Lions FC           0-1
+    Berekum Chelsea FC       v Great Olympics FC        0-0
+
+» Matchday 12
+  07.01.2022
+    Medeama SC               v Berekum Chelsea FC       1-1
+  08.01.2022
+    Bibiani Gold Stars FC    v Accra Hearts of Oak SC   0-1
+    Accra Lions FC           v West African Football Academy 0-0
+  09.01.2022
+    Asante Kotoko SC         v Ashanti Gold SC          3-1
+    Great Olympics FC        v Karela United FC         1-1
+    Techiman Eleven Wonders FC v King Faisal FC           2-0
+    Bechem United FC         v Real Tamale United FC    2-0
+    Elmina Sharks FC         v Aduana FC                0-1
+    Dreams FC                v Legon Cities FC          0-1
+
+» Matchday 13
+  14.01.2022
+    King Faisal FC           v Karela United FC         0-2
+  15.01.2022
+    Berekum Chelsea FC       v Asante Kotoko SC         0-0
+  16.01.2022
+    Aduana FC                v Accra Lions FC           1-1
+    Ashanti Gold SC          v Elmina Sharks FC         4-0
+    West African Football Academy v Dreams FC                1-1
+    Accra Hearts of Oak SC   v Techiman Eleven Wonders FC 4-1
+    Medeama SC               v Great Olympics FC        0-0
+    Real Tamale United FC    v Bibiani Gold Stars FC    2-0
+  17.01.2022
+    Legon Cities FC          v Bechem United FC         0-0
+
+» Matchday 14
+  22.01.2022
+    Accra Lions FC           v Ashanti Gold SC          0-1
+    Karela United FC         v Accra Hearts of Oak SC   1-0
+  23.01.2022
+    Elmina Sharks FC         v Berekum Chelsea FC       0-0
+    Bibiani Gold Stars FC    v Legon Cities FC          2-1
+    Great Olympics FC        v King Faisal FC           2-1
+    Techiman Eleven Wonders FC v Real Tamale United FC    1-0
+    Asante Kotoko SC         v Medeama SC               1-0
+    Bechem United FC         v West African Football Academy 0-0
+  24.01.2022
+    Dreams FC                v Aduana FC                3-1
+
+» Matchday 15
+  28.01.2022
+    Asante Kotoko SC         v Great Olympics FC        2-0
+  29.01.2022
+    Aduana FC                v Bechem United FC         0-1
+  30.01.2022
+    Real Tamale United FC    v Karela United FC         1-1
+    Medeama SC               v Elmina Sharks FC         1-0
+    West African Football Academy v Bibiani Gold Stars FC    1-0
+    Ashanti Gold SC          v Dreams FC                2-1
+    Berekum Chelsea FC       v Accra Lions FC           3-1
+    Accra Hearts of Oak SC   v King Faisal FC           1-0
+    Legon Cities FC          v Techiman Eleven Wonders FC 3-0
+
+» Matchday 16
+  04.02.2022
+    Bechem United FC         v Ashanti Gold SC          2-0
+  05.02.2022
+    King Faisal FC           v Real Tamale United FC    2-0
+    Accra Lions FC           v Medeama SC               1-0
+  06.02.2022
+    Dreams FC                v Berekum Chelsea FC       0-1
+    Bibiani Gold Stars FC    v Aduana FC                1-0
+    Karela United FC         v Legon Cities FC          1-1
+    Techiman Eleven Wonders FC v West African Football Academy 0-0
+    Accra Hearts of Oak SC   v Great Olympics FC        0-1
+  07.02.2022
+    Elmina Sharks FC         v Asante Kotoko SC         2-1
+
+» Matchday 17
+  11.02.2022
+    Berekum Chelsea FC       v Bechem United FC         1-1
+  12.02.2022
+    Asante Kotoko SC         v Accra Lions FC           3-1
+  13.02.2022
+    Aduana FC                v Techiman Eleven Wonders FC 3-0
+    West African Football Academy v Karela United FC         0-1
+    Real Tamale United FC    v Accra Hearts of Oak SC   0-0
+    Great Olympics FC        v Elmina Sharks FC         1-0
+    Ashanti Gold SC          v Bibiani Gold Stars FC    2-2
+  14.02.2022
+    Legon Cities FC          v King Faisal FC           1-0
+    Medeama SC               v Dreams FC                0-1
+
+» Matchday 18
+  25.02.2022
+    West African Football Academy v King Faisal FC           1-2
+  26.02.2022
+    Legon Cities FC          v Accra Hearts of Oak SC   1-1
+  27.02.2022
+    Aduana FC                v Karela United FC         2-0
+    Asante Kotoko SC         v Dreams FC                2-0
+    Ashanti Gold SC          v Techiman Eleven Wonders FC 1-4
+    Berekum Chelsea FC       v Bibiani Gold Stars FC    1-0
+    Elmina Sharks FC         v Accra Lions FC           1-1
+    Medeama SC               v Bechem United FC         1-0
+  28.02.2022
+    Great Olympics FC        v Real Tamale United FC    2-1
+
+» Matchday 19
+  05.03.2022
+    Real Tamale United FC    v Legon Cities FC          1-1
+  06.03.2022
+    Accra Lions FC           v Great Olympics FC        0-0
+    Bibiani Gold Stars FC    v Medeama SC               1-0
+    Dreams FC                v Elmina Sharks FC         2-0
+    Karela United FC         v Ashanti Gold SC          2-1
+    King Faisal FC           v Aduana FC                0-1
+  07.03.2022
+    Techiman Eleven Wonders FC v Berekum Chelsea FC       1-1
+  08.03.2022
+    Bechem United FC         v Asante Kotoko SC         0-0
+  09.03.2022
+    Accra Hearts of Oak SC   v West African Football Academy 2-1
+
+» Matchday 20
+  11.03.2022
+    Ashanti Gold SC          v King Faisal FC           2-0
+  12.03.2022
+    Accra Lions FC           v Dreams FC                1-0
+    Berekum Chelsea FC       v Karela United FC         1-0
+  13.03.2022
+    Great Olympics FC        v Legon Cities FC          1-0
+    Aduana FC                v Accra Hearts of Oak SC   1-0
+    Asante Kotoko SC         v Bibiani Gold Stars FC    5-0
+    Elmina Sharks FC         v Bechem United FC         2-3
+    Medeama SC               v Techiman Eleven Wonders FC 1-0
+    West African Football Academy v Real Tamale United FC    1-0
+
+» Matchday 21
+  07.04.2022
+    King Faisal FC           v Berekum Chelsea FC       0-1
+  18.03.2022
+    Karela United FC         v Medeama SC               1-1
+  20.03.2022
+    Accra Hearts of Oak SC   v Ashanti Gold SC          2-1
+    Bechem United FC         v Accra Lions FC           1-0
+    Bibiani Gold Stars FC    v Elmina Sharks FC         1-0
+    Dreams FC                v Great Olympics FC        5-2
+    Legon Cities FC          v West African Football Academy 2-1
+    Real Tamale United FC    v Aduana FC                1-1
+  21.03.2022
+    Techiman Eleven Wonders FC v Asante Kotoko SC         0-0
+
+» Matchday 22
+  30.03.2022
+    Great Olympics FC        v West African Football Academy 2-2
+    Aduana FC                v Legon Cities FC          1-1
+    Ashanti Gold SC          v Real Tamale United FC    4-0
+    Berekum Chelsea FC       v Accra Hearts of Oak SC   0-0
+    Dreams FC                v Bechem United FC         0-0
+    Elmina Sharks FC         v Techiman Eleven Wonders FC 2-0
+  31.03.2022
+    Accra Lions FC           v Bibiani Gold Stars FC    1-0
+    Asante Kotoko SC         v Karela United FC         1-1
+    Medeama SC               v King Faisal FC           1-0
+
+» Matchday 23
+  02.04.2022
+    Accra Hearts of Oak SC   v Medeama SC               1-0
+  03.04.2022
+    Bibiani Gold Stars FC    v Dreams FC                1-0
+    Karela United FC         v Elmina Sharks FC         3-1
+    King Faisal FC           v Asante Kotoko SC         0-1
+    Legon Cities FC          v Ashanti Gold SC          2-0
+    Techiman Eleven Wonders FC v Accra Lions FC           2-0
+    West African Football Academy v Aduana FC                0-0
+  04.04.2022
+    Bechem United FC         v Great Olympics FC        1-0
+    Real Tamale United FC    v Berekum Chelsea FC       3-2
+
+» Matchday 24
+  09.04.2022
+    Accra Lions FC           v Karela United FC         1-0
+    Ashanti Gold SC          v West African Football Academy 6-0
+  10.04.2022
+    Great Olympics FC        v Aduana FC                2-1
+    Asante Kotoko SC         v Accra Hearts of Oak SC   1-0
+    Bechem United FC         v Bibiani Gold Stars FC    1-0
+    Berekum Chelsea FC       v Legon Cities FC          1-0
+    Dreams FC                v Techiman Eleven Wonders FC 1-1
+    Elmina Sharks FC         v King Faisal FC           1-0
+    Medeama SC               v Real Tamale United FC    2-1
+
+» Matchday 25
+  17.04.2022
+    Accra Hearts of Oak SC   v Elmina Sharks FC         1-1
+    Aduana FC                v Ashanti Gold SC          0-0
+    Bibiani Gold Stars FC    v Great Olympics FC        2-1
+    Karela United FC         v Dreams FC                1-0
+    King Faisal FC           v Accra Lions FC           0-1
+    Legon Cities FC          v Medeama SC               3-1
+    Real Tamale United FC    v Asante Kotoko SC         2-1
+    Techiman Eleven Wonders FC v Bechem United FC         3-2
+    West African Football Academy v Berekum Chelsea FC       3-2
+
+» Matchday 26
+  22.04.2022
+    Accra Lions FC           v Accra Hearts of Oak SC   0-3
+  23.04.2022
+    Great Olympics FC        v Ashanti Gold SC          0-1
+  24.04.2022
+    Asante Kotoko SC         v Legon Cities FC          1-3
+    Berekum Chelsea FC       v Aduana FC                1-0
+    Bibiani Gold Stars FC    v Techiman Eleven Wonders FC 1-0
+    Dreams FC                v King Faisal FC           1-1
+    Elmina Sharks FC         v Real Tamale United FC    1-1
+    Medeama SC               v West African Football Academy 1-0
+  25.04.2022
+    Bechem United FC         v Karela United FC         1-1
+
+» Matchday 27
+  01.05.2022
+    Accra Hearts of Oak SC   v Dreams FC                3-1
+    Ashanti Gold SC          v Berekum Chelsea FC       5-1
+    Karela United FC         v Bibiani Gold Stars FC    2-0
+    King Faisal FC           v Bechem United FC         2-2
+    Legon Cities FC          v Elmina Sharks FC         2-0
+    Real Tamale United FC    v Accra Lions FC           2-0
+  02.05.2022
+    Aduana FC                v Medeama SC               1-1
+  30.04.2022
+    Techiman Eleven Wonders FC v Great Olympics FC        0-0
+    West African Football Academy v Asante Kotoko SC         0-1
+
+» Matchday 28
+  06.05.2022
+    Great Olympics FC        v Berekum Chelsea FC       2-0
+  07.05.2022
+    Bechem United FC         v Accra Hearts of Oak SC   1-1
+  08.05.2022
+    Asante Kotoko SC         v Aduana FC                1-1
+    Bibiani Gold Stars FC    v King Faisal FC           2-1
+    Dreams FC                v Real Tamale United FC    2-2
+    Elmina Sharks FC         v West African Football Academy 2-2
+    Medeama SC               v Ashanti Gold SC          2-0
+    Techiman Eleven Wonders FC v Karela United FC         2-1
+  09.05.2022
+    Accra Lions FC           v Legon Cities FC          1-0
+
+» Matchday 29
+  02.06.2022
+    Ashanti Gold SC          v Asante Kotoko SC         1-1
+  18.05.2022
+    Accra Hearts of Oak SC   v Bibiani Gold Stars FC    1-0
+    Aduana FC                v Elmina Sharks FC         0-0
+    Berekum Chelsea FC       v Medeama SC               0-0
+    Karela United FC         v Great Olympics FC        1-0
+    King Faisal FC           v Techiman Eleven Wonders FC 1-0
+    Legon Cities FC          v Dreams FC                2-1
+    Real Tamale United FC    v Bechem United FC         2-2
+    West African Football Academy v Accra Lions FC           0-1
+
+» Matchday 30
+  08.06.2022
+    Techiman Eleven Wonders FC v Accra Hearts of Oak SC   2-1
+  21.05.2022
+    Great Olympics FC        v Medeama SC               1-2
+  22.05.2022
+    Accra Lions FC           v Aduana FC                0-0
+    Asante Kotoko SC         v Berekum Chelsea FC       0-1
+    Bechem United FC         v Legon Cities FC          0-0
+    Bibiani Gold Stars FC    v Real Tamale United FC    2-0
+    Dreams FC                v West African Football Academy 1-1
+    Elmina Sharks FC         v Ashanti Gold SC          1-3
+    Karela United FC         v King Faisal FC           1-1
+
+» Matchday 31
+  29.05.2022
+    Aduana FC                v Dreams FC                0-0
+    Ashanti Gold SC          v Accra Lions FC           2-2
+    Berekum Chelsea FC       v Elmina Sharks FC         3-0
+    King Faisal FC           v Great Olympics FC        1-1
+    Legon Cities FC          v Bibiani Gold Stars FC    1-1
+    Medeama SC               v Asante Kotoko SC         0-2
+    Real Tamale United FC    v Techiman Eleven Wonders FC 0-0
+    West African Football Academy v Bechem United FC         1-1
+  30.05.2022
+    Accra Hearts of Oak SC   v Karela United FC         1-1
+
+» Matchday 32
+  04.06.2022
+    Accra Lions FC           v Berekum Chelsea FC       2-0
+  05.06.2022
+    Great Olympics FC        v Asante Kotoko SC         0-1
+    Bechem United FC         v Aduana FC                1-0
+    Bibiani Gold Stars FC    v West African Football Academy 3-4
+    Dreams FC                v Ashanti Gold SC          1-0
+    Elmina Sharks FC         v Medeama SC               1-3
+    Karela United FC         v Real Tamale United FC    5-1
+    King Faisal FC           v Accra Hearts of Oak SC   1-0
+    Techiman Eleven Wonders FC v Legon Cities FC          0-0
+
+» Matchday 33
+  12.06.2022
+    Aduana FC                v Bibiani Gold Stars FC    0-1
+    Ashanti Gold SC          v Bechem United FC         2-1
+    Berekum Chelsea FC       v Dreams FC                0-1
+    Legon Cities FC          v Karela United FC         0-0
+    Real Tamale United FC    v King Faisal FC           1-0
+    Great Olympics FC        v Accra Hearts of Oak SC   3-0
+    Medeama SC               v Accra Lions FC           2-1
+    West African Football Academy v Techiman Eleven Wonders FC 1-0
+    Asante Kotoko SC         v Elmina Sharks FC         3-0
+
+» Matchday 34
+  18.06.2022
+    Accra Lions FC           v Asante Kotoko SC         1-1
+  19.06.2022
+    Karela United FC         v West African Football Academy 1-0
+    Accra Hearts of Oak SC   v Real Tamale United FC    1-4
+    Bechem United FC         v Berekum Chelsea FC       1-1
+    Bibiani Gold Stars FC    v Ashanti Gold SC          2-2
+    Dreams FC                v Medeama SC               2-0
+    Elmina Sharks FC         v Great Olympics FC        2-2
+    King Faisal FC           v Legon Cities FC          2-1
+    Techiman Eleven Wonders FC v Aduana FC                2-1
+

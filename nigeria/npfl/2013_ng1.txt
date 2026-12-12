@@ -1,0 +1,530 @@
+= 2013
+# Teams      20
+# Matches    380
+# Left out   Kano Pillars FC v Heartland FC  24.04.2013 (abandoned)
+# Left out   Akwa United FC v Warri Wolves FC  05.06.2013 (abandoned)
+# Left out   Kano Pillars FC v Enyimba FC  11.09.2013 (abandoned)
+
+» Matchday 1
+  09.03.2013
+    Rangers International FC v Enyimba FC               1-0
+  10.03.2013
+    ABS FC                   v Kwara United FC          0-0
+    Akwa United FC           v Dolphins FC              1-0
+    Bayelsa United FC        v Lobi Stars FC            1-0
+    Heartland FC             v Nembe City FC            1-2
+    Nasarawa United FC       v El-Kanemi Warriors FC    0-0
+    Sharks FC                v Warri Wolves FC          2-1
+    Shooting Stars SC        v Gombe United FC          2-0
+    Sunshine Stars FC        v Kaduna United FC         1-0
+    Wikki Tourists FC        v Kano Pillars FC          0-1
+
+» Matchday 2
+  20.03.2013
+    El-Kanemi Warriors FC    v Wikki Tourists FC        0-0
+    Kano Pillars FC          v Bayelsa United FC        1-0
+    Kwara United FC          v Sunshine Stars FC        1-1
+  21.03.2013
+    Dolphins FC              v Shooting Stars SC        1-0
+    Enyimba FC               v Nasarawa United FC       1-0
+    Gombe United FC          v ABS FC                   1-0
+    Kaduna United FC         v Sharks FC                2-0
+    Lobi Stars FC            v Akwa United FC           2-1
+    Warri Wolves FC          v Heartland FC             1-1
+  22.03.2013
+    Nembe City FC            v Rangers International FC 1-2
+
+» Matchday 3
+  24.03.2013
+    ABS FC                   v Dolphins FC              1-0
+    Akwa United FC           v Kano Pillars FC          1-0
+    Bayelsa United FC        v Wikki Tourists FC        2-0
+    Enyimba FC               v El-Kanemi Warriors FC    2-0
+    Heartland FC             v Kaduna United FC         4-1
+    Sharks FC                v Kwara United FC          0-1
+    Shooting Stars SC        v Lobi Stars FC            3-1
+    Sunshine Stars FC        v Gombe United FC          3-2
+  25.03.2013
+    Rangers International FC v Warri Wolves FC          0-0
+    Nasarawa United FC       v Nembe City FC            2-1
+
+» Matchday 4
+  27.03.2013
+    Kwara United FC          v Heartland FC             1-0
+    Wikki Tourists FC        v Akwa United FC           2-0
+  28.03.2013
+    Dolphins FC              v Sunshine Stars FC        1-1
+    El-Kanemi Warriors FC    v Bayelsa United FC        2-2
+    Gombe United FC          v Sharks FC                2-0
+    Kaduna United FC         v Rangers International FC 1-1
+    Kano Pillars FC          v Shooting Stars SC        2-0
+    Lobi Stars FC            v ABS FC                   1-0
+    Nembe City FC            v Enyimba FC               1-1
+    Warri Wolves FC          v Nasarawa United FC       0-0
+
+» Matchday 5
+  17.04.2013
+    Sunshine Stars FC        v Lobi Stars FC            2-0
+  31.03.2013
+    ABS FC                   v Kano Pillars FC          2-3
+    Akwa United FC           v Bayelsa United FC        3-0
+    Rangers International FC v Kwara United FC          3-1
+    Enyimba FC               v Warri Wolves FC          0-0
+    Heartland FC             v Gombe United FC          4-0
+    Nasarawa United FC       v Kaduna United FC         3-1
+    Nembe City FC            v El-Kanemi Warriors FC    2-1
+    Sharks FC                v Dolphins FC              0-0
+    Shooting Stars SC        v Wikki Tourists FC        3-2
+
+» Matchday 6
+  10.04.2013
+    El-Kanemi Warriors FC    v Akwa United FC           2-1
+    Kano Pillars FC          v Sunshine Stars FC        1-0
+    Kwara United FC          v Nasarawa United FC       0-1
+    Wikki Tourists FC        v ABS FC                   1-0
+    Gombe United FC          v Rangers International FC 2-1
+  11.04.2013
+    Bayelsa United FC        v Shooting Stars SC        3-1
+    Lobi Stars FC            v Sharks FC                2-0
+    Dolphins FC              v Heartland FC             2-1
+    Kaduna United FC         v Enyimba FC               1-0
+    Warri Wolves FC          v Nembe City FC            1-1
+
+» Matchday 7
+  14.04.2013
+    Shooting Stars SC        v Akwa United FC           4-1
+    ABS FC                   v Bayelsa United FC        2-0
+    Sunshine Stars FC        v Wikki Tourists FC        3-0
+    Sharks FC                v Kano Pillars FC          0-0
+    Heartland FC             v Lobi Stars FC            3-0
+    Rangers International FC v Dolphins FC              3-0
+    Nasarawa United FC       v Gombe United FC          2-0
+    Enyimba FC               v Kwara United FC          0-0
+    Nembe City FC            v Kaduna United FC         1-0
+    Warri Wolves FC          v El-Kanemi Warriors FC    4-1
+
+» Matchday 8
+  01.06.2013
+    Kano Pillars FC          v Heartland FC             1-0
+  24.04.2013
+    El-Kanemi Warriors FC    v Shooting Stars SC        2-0
+    Kwara United FC          v Nembe City FC            2-0
+    Wikki Tourists FC        v Sharks FC                1-1
+  25.04.2013
+    Akwa United FC           v ABS FC                   2-2
+    Bayelsa United FC        v Sunshine Stars FC        1-0
+    Dolphins FC              v Nasarawa United FC       3-0
+    Gombe United FC          v Enyimba FC               1-0
+    Kaduna United FC         v Warri Wolves FC          1-1
+    Lobi Stars FC            v Rangers International FC 2-1
+
+» Matchday 9
+  28.04.2013
+    ABS FC                   v Shooting Stars SC        1-0
+    Rangers International FC v Kano Pillars FC          4-0
+    Enyimba FC               v Dolphins FC              2-0
+    Heartland FC             v Wikki Tourists FC        3-0
+    Kaduna United FC         v El-Kanemi Warriors FC    1-0
+    Nasarawa United FC       v Lobi Stars FC            1-1
+    Nembe City FC            v Gombe United FC          2-0
+    Sharks FC                v Bayelsa United FC        2-1
+    Sunshine Stars FC        v Akwa United FC           3-0
+    Warri Wolves FC          v Kwara United FC          2-1
+
+» Matchday 10
+  08.05.2013
+    Shooting Stars SC        v Sunshine Stars FC        1-0
+    Kano Pillars FC          v Nasarawa United FC       2-0
+    Dolphins FC              v Nembe City FC            2-0
+    Kwara United FC          v Kaduna United FC         2-0
+    Akwa United FC           v Sharks FC                3-0
+    Bayelsa United FC        v Heartland FC             1-0
+    Lobi Stars FC            v Enyimba FC               0-0
+    Gombe United FC          v Warri Wolves FC          3-0
+  09.05.2013
+    El-Kanemi Warriors FC    v ABS FC                   4-1
+    Wikki Tourists FC        v Rangers International FC 3-0 (awarded)
+
+» Matchday 11
+  12.05.2013
+    Sunshine Stars FC        v ABS FC                   0-0
+    Sharks FC                v Shooting Stars SC        0-0
+    Heartland FC             v Akwa United FC           2-1
+    Enyimba FC               v Kano Pillars FC          3-0
+    Nembe City FC            v Lobi Stars FC            1-0
+    Warri Wolves FC          v Dolphins FC              2-1
+    Kaduna United FC         v Gombe United FC          1-0
+    Kwara United FC          v El-Kanemi Warriors FC    2-0
+  13.05.2013
+    Nasarawa United FC       v Wikki Tourists FC        2-1
+    Rangers International FC v Bayelsa United FC        1-1
+
+» Matchday 12
+  15.05.2013
+    El-Kanemi Warriors FC    v Sunshine Stars FC        1-0
+    Shooting Stars SC        v Heartland FC             0-2
+    Kano Pillars FC          v Nembe City FC            3-1
+    ABS FC                   v Sharks FC                0-0
+    Lobi Stars FC            v Warri Wolves FC          1-0
+    Dolphins FC              v Kaduna United FC         2-0
+    Gombe United FC          v Kwara United FC          1-0
+    Akwa United FC           v Rangers International FC 1-0
+  16.05.2013
+    Wikki Tourists FC        v Enyimba FC               1-0
+    Bayelsa United FC        v Nasarawa United FC       2-1
+
+» Matchday 13
+  19.05.2013
+    Sharks FC                v Sunshine Stars FC        1-0
+    Heartland FC             v ABS FC                   1-0
+    Nasarawa United FC       v Akwa United FC           0-0
+    Enyimba FC               v Bayelsa United FC        2-0
+    Nembe City FC            v Wikki Tourists FC        2-1
+    Warri Wolves FC          v Kano Pillars FC          2-1
+    Kaduna United FC         v Lobi Stars FC            1-0
+    Kwara United FC          v Dolphins FC              1-1
+    Gombe United FC          v El-Kanemi Warriors FC    1-0
+  19.06.2013
+    Rangers International FC v Shooting Stars SC        2-0
+
+» Matchday 14
+  22.05.2013
+    Shooting Stars SC        v Nasarawa United FC       2-0
+    Wikki Tourists FC        v Warri Wolves FC          2-1
+    Kano Pillars FC          v Kaduna United FC         3-2
+    Sunshine Stars FC        v Heartland FC             2-1
+    ABS FC                   v Rangers International FC 2-1
+    Dolphins FC              v Gombe United FC          1-0
+    Akwa United FC           v Enyimba FC               1-0
+    Bayelsa United FC        v Nembe City FC            2-0
+    Lobi Stars FC            v Kwara United FC          0-1
+  23.05.2013
+    El-Kanemi Warriors FC    v Sharks FC                2-1
+
+» Matchday 15
+  26.05.2013
+    Heartland FC             v Sharks FC                1-0
+    Rangers International FC v Sunshine Stars FC        2-0
+    Nasarawa United FC       v ABS FC                   2-1
+    Enyimba FC               v Shooting Stars SC        1-0
+    Nembe City FC            v Akwa United FC           2-0
+    Warri Wolves FC          v Bayelsa United FC        4-0
+    Kaduna United FC         v Wikki Tourists FC        1-0
+    Kwara United FC          v Kano Pillars FC          3-0
+    Gombe United FC          v Lobi Stars FC            2-2
+    Dolphins FC              v El-Kanemi Warriors FC    1-0
+
+» Matchday 16
+  05.06.2013
+    Shooting Stars SC        v Nembe City FC            3-1
+    Wikki Tourists FC        v Kwara United FC          2-1
+    Kano Pillars FC          v Gombe United FC          4-0
+    ABS FC                   v Enyimba FC               3-0
+    Bayelsa United FC        v Kaduna United FC         2-0
+    El-Kanemi Warriors FC    v Heartland FC             1-0
+    Lobi Stars FC            v Dolphins FC              1-0
+  06.06.2013
+    Sunshine Stars FC        v Nasarawa United FC       3-0
+  07.08.2013
+    Akwa United FC           v Warri Wolves FC          1-0
+  23.06.2013
+    Sharks FC                v Rangers International FC 1-0
+
+» Matchday 17
+  08.06.2013
+    Kwara United FC          v Bayelsa United FC        2-0
+    Gombe United FC          v Wikki Tourists FC        1-0
+    Dolphins FC              v Kano Pillars FC          1-1
+  09.06.2013
+    Rangers International FC v Heartland FC             3-1
+    Nasarawa United FC       v Sharks FC                1-0
+    Enyimba FC               v Sunshine Stars FC        1-0
+    Nembe City FC            v ABS FC                   0-1
+    Warri Wolves FC          v Shooting Stars SC        2-1
+    Kaduna United FC         v Akwa United FC           2-1
+    Lobi Stars FC            v El-Kanemi Warriors FC    1-1
+
+» Matchday 18
+  12.06.2013
+    Sharks FC                v Enyimba FC               1-0
+    Shooting Stars SC        v Kaduna United FC         2-0
+    Wikki Tourists FC        v Dolphins FC              1-0
+    Kano Pillars FC          v Lobi Stars FC            1-1
+    Heartland FC             v Nasarawa United FC       2-0
+    Sunshine Stars FC        v Nembe City FC            2-0
+    ABS FC                   v Warri Wolves FC          0-2
+    Bayelsa United FC        v Gombe United FC          1-0
+    El-Kanemi Warriors FC    v Rangers International FC 3-0
+  13.06.2013
+    Akwa United FC           v Kwara United FC          0-0
+
+» Matchday 19
+  16.06.2013
+    Dolphins FC              v Bayelsa United FC        2-0
+    Enyimba FC               v Heartland FC             1-0
+    Gombe United FC          v Akwa United FC           4-1
+    Kaduna United FC         v ABS FC                   3-0
+    Kano Pillars FC          v El-Kanemi Warriors FC    2-0
+    Kwara United FC          v Shooting Stars SC        2-0
+    Lobi Stars FC            v Wikki Tourists FC        1-0
+    Nasarawa United FC       v Rangers International FC 2-0
+    Nembe City FC            v Sharks FC                1-0
+    Warri Wolves FC          v Sunshine Stars FC        2-0
+
+» Matchday 20
+  03.07.2013
+    El-Kanemi Warriors FC    v Kano Pillars FC          2-0
+    Wikki Tourists FC        v Lobi Stars FC            4-0
+    Shooting Stars SC        v Kwara United FC          1-1
+    Sharks FC                v Nembe City FC            1-0
+    Bayelsa United FC        v Dolphins FC              2-2
+    Akwa United FC           v Gombe United FC          3-2
+    ABS FC                   v Kaduna United FC         1-0
+    Sunshine Stars FC        v Warri Wolves FC          1-1
+    Heartland FC             v Enyimba FC               0-1
+    Rangers International FC v Nasarawa United FC       2-0
+
+» Matchday 21
+  07.07.2013
+    El-Kanemi Warriors FC    v Nasarawa United FC       3-0
+    Enyimba FC               v Rangers International FC 1-0
+    Gombe United FC          v Shooting Stars SC        3-2
+    Kaduna United FC         v Sunshine Stars FC        2-0
+    Kano Pillars FC          v Wikki Tourists FC        3-1
+    Kwara United FC          v ABS FC                   0-0
+    Lobi Stars FC            v Bayelsa United FC        3-4
+    Nembe City FC            v Heartland FC             2-0
+    Warri Wolves FC          v Sharks FC                1-0
+    Dolphins FC              v Akwa United FC           2-1
+
+» Matchday 22
+  20.07.2013
+    Bayelsa United FC        v Kano Pillars FC          1-0
+  21.07.2013
+    Akwa United FC           v Lobi Stars FC            2-1
+    Shooting Stars SC        v Dolphins FC              0-0
+    ABS FC                   v Gombe United FC          1-0
+    Sunshine Stars FC        v Kwara United FC          3-1
+    Sharks FC                v Kaduna United FC         2-1
+    Heartland FC             v Warri Wolves FC          1-0
+    Rangers International FC v Nembe City FC            2-0
+    Nasarawa United FC       v Enyimba FC               1-1
+    Wikki Tourists FC        v El-Kanemi Warriors FC    0-3 (awarded)
+
+» Matchday 23
+  03.08.2013
+    Kwara United FC          v Sharks FC                0-0
+    Dolphins FC              v ABS FC                   2-0
+  04.08.2013
+    El-Kanemi Warriors FC    v Enyimba FC               2-0
+    Nembe City FC            v Nasarawa United FC       1-0
+    Warri Wolves FC          v Rangers International FC 1-0
+    Kaduna United FC         v Heartland FC             1-0
+    Gombe United FC          v Sunshine Stars FC        2-0
+    Lobi Stars FC            v Shooting Stars SC        1-0
+    Wikki Tourists FC        v Bayelsa United FC        1-0
+  04.09.2013
+    Kano Pillars FC          v Akwa United FC           1-0
+
+» Matchday 24
+  11.08.2013
+    ABS FC                   v Lobi Stars FC            2-1
+    Akwa United FC           v Wikki Tourists FC        1-0
+    Bayelsa United FC        v El-Kanemi Warriors FC    3-0
+    Rangers International FC v Kaduna United FC         2-1
+    Enyimba FC               v Nembe City FC            2-0
+    Heartland FC             v Kwara United FC          0-1
+    Nasarawa United FC       v Warri Wolves FC          1-1
+    Sharks FC                v Gombe United FC          3-0
+    Shooting Stars SC        v Kano Pillars FC          3-1
+    Sunshine Stars FC        v Dolphins FC              3-0
+
+» Matchday 25
+  14.08.2013
+    Bayelsa United FC        v Akwa United FC           4-1
+    Dolphins FC              v Sharks FC                1-2
+    Gombe United FC          v Heartland FC             1-0
+    Kaduna United FC         v Nasarawa United FC       2-1
+    Kano Pillars FC          v ABS FC                   3-0
+    Kwara United FC          v Rangers International FC 1-0
+    Lobi Stars FC            v Sunshine Stars FC        1-0
+    Warri Wolves FC          v Enyimba FC               0-0
+    Wikki Tourists FC        v Shooting Stars SC        2-1
+  15.08.2013
+    El-Kanemi Warriors FC    v Nembe City FC            3-0
+
+» Matchday 26
+  17.08.2013
+    Shooting Stars SC        v Bayelsa United FC        2-0
+  18.08.2013
+    ABS FC                   v Wikki Tourists FC        2-2
+    Akwa United FC           v El-Kanemi Warriors FC    1-1
+    Rangers International FC v Gombe United FC          1-0
+    Enyimba FC               v Kaduna United FC         1-0
+    Heartland FC             v Dolphins FC              1-0
+    Nasarawa United FC       v Kwara United FC          2-1
+    Nembe City FC            v Warri Wolves FC          1-0
+    Sharks FC                v Lobi Stars FC            1-0
+    Sunshine Stars FC        v Kano Pillars FC          2-1
+
+» Matchday 27
+  24.08.2013
+    Bayelsa United FC        v ABS FC                   2-0
+    Gombe United FC          v Nasarawa United FC       2-0
+    Kano Pillars FC          v Sharks FC                1-0
+    Kwara United FC          v Enyimba FC               1-0
+    El-Kanemi Warriors FC    v Warri Wolves FC          3-0
+  25.08.2013
+    Akwa United FC           v Shooting Stars SC        1-0
+    Dolphins FC              v Rangers International FC 2-0
+    Kaduna United FC         v Nembe City FC            2-0
+    Lobi Stars FC            v Heartland FC             1-0
+    Wikki Tourists FC        v Sunshine Stars FC        2-0
+
+» Matchday 28
+  28.08.2013
+    ABS FC                   v Akwa United FC           1-0
+    Rangers International FC v Lobi Stars FC            2-1
+    Enyimba FC               v Gombe United FC          3-0
+    Heartland FC             v Kano Pillars FC          2-0
+    Nasarawa United FC       v Dolphins FC              4-0
+    Nembe City FC            v Kwara United FC          2-0
+    Sharks FC                v Wikki Tourists FC        2-1
+    Shooting Stars SC        v El-Kanemi Warriors FC    2-0
+    Warri Wolves FC          v Kaduna United FC         4-0
+  29.08.2013
+    Sunshine Stars FC        v Bayelsa United FC        0-0
+
+» Matchday 29
+  01.09.2013
+    Akwa United FC           v Sunshine Stars FC        4-0
+    Bayelsa United FC        v Sharks FC                1-0
+    Gombe United FC          v Nembe City FC            1-0
+    Kwara United FC          v Warri Wolves FC          0-3 (awarded)
+    Lobi Stars FC            v Nasarawa United FC       1-0
+    Shooting Stars SC        v ABS FC                   1-1
+    Wikki Tourists FC        v Heartland FC             0-1
+  31.08.2013
+    Dolphins FC              v Enyimba FC               0-0
+    El-Kanemi Warriors FC    v Kaduna United FC         1-0
+    Kano Pillars FC          v Rangers International FC 2-1
+
+» Matchday 30
+  08.09.2013
+    ABS FC                   v El-Kanemi Warriors FC    0-0
+    Heartland FC             v Bayelsa United FC        1-0
+    Kaduna United FC         v Kwara United FC          2-0
+    Nasarawa United FC       v Kano Pillars FC          2-1
+    Nembe City FC            v Dolphins FC              0-0
+    Sharks FC                v Akwa United FC           1-1
+    Sunshine Stars FC        v Shooting Stars SC        3-0 (awarded)
+    Warri Wolves FC          v Gombe United FC          1-0
+    Enyimba FC               v Lobi Stars FC            3-0
+    Rangers International FC v Wikki Tourists FC        1-0
+
+» Matchday 31
+  08.10.2013
+    Kano Pillars FC          v Enyimba FC               1-0
+  11.09.2013
+    ABS FC                   v Sunshine Stars FC        2-1
+    Akwa United FC           v Heartland FC             0-0
+    Bayelsa United FC        v Rangers International FC 1-0
+    Dolphins FC              v Warri Wolves FC          2-1
+    El-Kanemi Warriors FC    v Kwara United FC          1-0
+    Gombe United FC          v Kaduna United FC         3-0
+    Lobi Stars FC            v Nembe City FC            3-0
+    Shooting Stars SC        v Sharks FC                1-1
+    Wikki Tourists FC        v Nasarawa United FC       1-0
+
+» Matchday 32
+  18.09.2013
+    Rangers International FC v Akwa United FC           3-1
+    Enyimba FC               v Wikki Tourists FC        2-0
+    Heartland FC             v Shooting Stars SC        1-1
+    Kaduna United FC         v Dolphins FC              1-0
+    Kwara United FC          v Gombe United FC          2-0
+    Nasarawa United FC       v Bayelsa United FC        2-1
+    Nembe City FC            v Kano Pillars FC          1-0
+    Sharks FC                v ABS FC                   4-0
+    Sunshine Stars FC        v El-Kanemi Warriors FC    1-0
+    Warri Wolves FC          v Lobi Stars FC            0-0
+
+» Matchday 33
+  22.09.2013
+    ABS FC                   v Heartland FC             2-1
+    Akwa United FC           v Nasarawa United FC       1-1
+    Bayelsa United FC        v Enyimba FC               1-0
+    Dolphins FC              v Kwara United FC          1-0
+    El-Kanemi Warriors FC    v Gombe United FC          1-0
+    Kano Pillars FC          v Warri Wolves FC          2-0
+    Lobi Stars FC            v Kaduna United FC         2-1
+    Shooting Stars SC        v Rangers International FC 2-1
+    Sunshine Stars FC        v Sharks FC                1-0
+    Wikki Tourists FC        v Nembe City FC            3-0
+
+» Matchday 34
+  25.09.2013
+    Rangers International FC v ABS FC                   2-0
+    Enyimba FC               v Akwa United FC           1-0
+    Gombe United FC          v Dolphins FC              1-0
+    Heartland FC             v Sunshine Stars FC        0-0
+    Kaduna United FC         v Kano Pillars FC          1-0
+    Kwara United FC          v Lobi Stars FC            0-0
+    Nasarawa United FC       v Shooting Stars SC        3-0
+    Nembe City FC            v Bayelsa United FC        1-0
+    Sharks FC                v El-Kanemi Warriors FC    3-0
+    Warri Wolves FC          v Wikki Tourists FC        3-1
+
+» Matchday 35
+  02.10.2013
+    ABS FC                   v Nasarawa United FC       1-0
+    Akwa United FC           v Nembe City FC            0-0
+    Bayelsa United FC        v Warri Wolves FC          1-0
+    Lobi Stars FC            v Gombe United FC          2-0
+    Sharks FC                v Heartland FC             3-1
+    Shooting Stars SC        v Enyimba FC               1-1
+    Sunshine Stars FC        v Rangers International FC 1-1
+    Wikki Tourists FC        v Kaduna United FC         2-0
+  03.10.2013
+    El-Kanemi Warriors FC    v Dolphins FC              2-0
+    Kano Pillars FC          v Kwara United FC          2-0
+
+» Matchday 36
+  12.10.2013
+    Dolphins FC              v Lobi Stars FC            1-0
+    Rangers International FC v Sharks FC                2-0
+    Enyimba FC               v ABS FC                   1-0
+    Gombe United FC          v Kano Pillars FC          2-1
+    Heartland FC             v El-Kanemi Warriors FC    1-0
+    Kaduna United FC         v Bayelsa United FC        1-0
+    Kwara United FC          v Wikki Tourists FC        1-1
+    Nasarawa United FC       v Sunshine Stars FC        1-0
+    Nembe City FC            v Shooting Stars SC        1-0
+    Warri Wolves FC          v Akwa United FC           0-1
+
+» Matchday 37
+  16.10.2013
+    ABS FC                   v Nembe City FC            6-1
+    Akwa United FC           v Kaduna United FC         3-2
+    Bayelsa United FC        v Kwara United FC          2-1
+    El-Kanemi Warriors FC    v Lobi Stars FC            1-0
+    Heartland FC             v Rangers International FC 2-1
+    Kano Pillars FC          v Dolphins FC              1-0
+    Sharks FC                v Nasarawa United FC       3-1
+    Shooting Stars SC        v Warri Wolves FC          2-0
+    Sunshine Stars FC        v Enyimba FC               2-0
+    Wikki Tourists FC        v Gombe United FC          2-0
+
+» Matchday 38
+  20.10.2013
+    Dolphins FC              v Wikki Tourists FC        1-0
+    Rangers International FC v El-Kanemi Warriors FC    1-0
+    Enyimba FC               v Sharks FC                1-0
+    Gombe United FC          v Bayelsa United FC        1-0
+    Kaduna United FC         v Shooting Stars SC        2-0
+    Kwara United FC          v Akwa United FC           1-1
+    Lobi Stars FC            v Kano Pillars FC          2-0
+    Nasarawa United FC       v Heartland FC             1-0
+    Nembe City FC            v Sunshine Stars FC        2-0
+    Warri Wolves FC          v ABS FC                   1-0
+

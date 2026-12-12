@@ -1,0 +1,559 @@
+= 2018/2019
+# Teams      18
+# Matches    306
+
+» Matchday 1
+  01.08.2018
+    El Dakhleya SC           v Wadi Degla SC            1-1
+    El Entag El Harby SC     v Haras El Hodoud SC       2-1
+    Nogoom El Mostakbal FC   v Tala'ea El Gaish SC      0-0
+  02.08.2018
+    El Gouna FC              v Al Masry SC              0-1
+    Al Ahly SC               v Ismaily SC               1-1
+  03.08.2018
+    Misr Lel Makkasa SC      v Smouha SC                1-2
+    ENPPI SC                 v Pyramids FC              0-1
+  31.07.2019
+    Al Ittihad Alexandria Club v Al Mokawloon Al Arab SC  1-1
+    Petrojet SC              v Zamalek SC               0-0
+
+» Matchday 2
+  04.08.2018
+    Zamalek SC               v Al Ittihad Alexandria Club 5-1
+  06.08.2018
+    Haras El Hodoud SC       v El Dakhleya SC           1-2
+    Ismaily SC               v Petrojet SC              0-0
+    Wadi Degla SC            v El Gouna FC              1-3
+  07.08.2018
+    Al Masry SC              v Al Ahly SC               0-2
+  08.08.2018
+    Pyramids FC              v El Entag El Harby SC     1-1
+    Al Mokawloon Al Arab SC  v Misr Lel Makkasa SC      1-2
+    Smouha SC                v Nogoom El Mostakbal FC   0-0
+    Tala'ea El Gaish SC      v ENPPI SC                 0-3
+
+» Matchday 3
+  14.08.2018
+    El Dakhleya SC           v El Entag El Harby SC     0-1
+    El Gouna FC              v Haras El Hodoud SC       1-1
+    ENPPI SC                 v Smouha SC                2-3
+    Petrojet SC              v Al Masry SC              2-2
+    Tala'ea El Gaish SC      v Pyramids FC              1-2
+  15.08.2018
+    Nogoom El Mostakbal FC   v Al Mokawloon Al Arab SC  0-2
+  16.08.2018
+    Misr Lel Makkasa SC      v Zamalek SC               0-1
+  17.08.2018
+    Al Ittihad Alexandria Club v Ismaily SC               1-0
+  21.08.2018
+    Al Ahly SC               v Wadi Degla SC            1-0
+
+» Matchday 4
+  10.08.2018
+    Wadi Degla SC            v Petrojet SC              0-2
+  24.08.2018
+    Al Mokawloon Al Arab SC  v ENPPI SC                 1-2
+    Ismaily SC               v Misr Lel Makkasa SC      1-0
+    Haras El Hodoud SC       v Al Ahly SC               0-2
+  25.08.2018
+    Al Masry SC              v Al Ittihad Alexandria Club 2-2
+  26.08.2018
+    Smouha SC                v Tala'ea El Gaish SC      0-0
+    Pyramids FC              v El Dakhleya SC           3-1
+    El Entag El Harby SC     v El Gouna FC              0-0
+  27.08.2018
+    Zamalek SC               v Nogoom El Mostakbal FC   0-1
+
+» Matchday 5
+  01.09.2018
+    ENPPI SC                 v Zamalek SC               1-4
+  02.09.2018
+    Smouha SC                v Pyramids FC              1-1
+    Al Ahly SC               v El Entag El Harby SC     0-0
+  03.09.2018
+    Misr Lel Makkasa SC      v Al Masry SC              0-0
+  28.09.2018
+    Al Ittihad Alexandria Club v Wadi Degla SC            2-2
+  31.08.2018
+    Nogoom El Mostakbal FC   v Ismaily SC               1-1
+    Petrojet SC              v Haras El Hodoud SC       0-0
+    El Gouna FC              v El Dakhleya SC           3-2
+    Tala'ea El Gaish SC      v Al Mokawloon Al Arab SC  3-1
+
+» Matchday 6
+  11.09.2018
+    Al Masry SC              v Nogoom El Mostakbal FC   5-3
+  12.09.2018
+    El Entag El Harby SC     v Petrojet SC              2-1
+    Haras El Hodoud SC       v Al Ittihad Alexandria Club 1-1
+    Al Mokawloon Al Arab SC  v Smouha SC                2-1
+    Pyramids FC              v El Gouna FC              1-1
+    Wadi Degla SC            v Misr Lel Makkasa SC      1-2
+  13.09.2018
+    Ismaily SC               v ENPPI SC                 3-2
+    Zamalek SC               v Tala'ea El Gaish SC      3-0
+  29.12.2018
+    El Dakhleya SC           v Al Ahly SC               2-2
+
+» Matchday 7
+  05.12.2018
+    Al Ahly SC               v El Gouna FC              2-1
+  17.09.2018
+    Petrojet SC              v El Dakhleya SC           1-1
+    Al Ittihad Alexandria Club v El Entag El Harby SC     1-1
+    Misr Lel Makkasa SC      v Haras El Hodoud SC       3-0
+    Al Mokawloon Al Arab SC  v Pyramids FC              0-1
+  18.09.2018
+    Tala'ea El Gaish SC      v Ismaily SC               3-0
+    Smouha SC                v Zamalek SC               1-1
+  19.09.2018
+    Nogoom El Mostakbal FC   v Wadi Degla SC            0-1
+  29.11.2018
+    ENPPI SC                 v Al Masry SC              1-3
+
+» Matchday 8
+  04.01.2019
+    Pyramids FC              v Al Ahly SC               2-1
+  21.09.2018
+    El Dakhleya SC           v Al Ittihad Alexandria Club 3-0
+    El Entag El Harby SC     v Misr Lel Makkasa SC      1-2
+  22.09.2018
+    Petrojet SC              v El Gouna FC              1-2
+    Ismaily SC               v Smouha SC                1-3
+  23.09.2018
+    Haras El Hodoud SC       v Nogoom El Mostakbal FC   1-0
+    Zamalek SC               v Al Mokawloon Al Arab SC  2-1
+  24.09.2018
+    Wadi Degla SC            v ENPPI SC                 1-2
+  28.09.2018
+    Al Masry SC              v Tala'ea El Gaish SC      1-1
+
+» Matchday 9
+  01.10.2018
+    ENPPI SC                 v Haras El Hodoud SC       0-0
+  01.12.2018
+    Petrojet SC              v Al Ahly SC               0-1
+  02.01.2019
+    Al Mokawloon Al Arab SC  v Ismaily SC               1-2
+  02.10.2018
+    Al Ittihad Alexandria Club v El Gouna FC              2-1
+  03.10.2018
+    Tala'ea El Gaish SC      v Wadi Degla SC            1-2
+  24.01.2019
+    Zamalek SC               v Pyramids FC              3-3
+  30.09.2018
+    Nogoom El Mostakbal FC   v El Entag El Harby SC     0-1
+    Misr Lel Makkasa SC      v El Dakhleya SC           0-1
+  30.12.2018
+    Smouha SC                v Al Masry SC              0-0
+
+» Matchday 10
+  03.10.2018
+    Pyramids FC              v Petrojet SC              3-3
+  05.10.2018
+    El Dakhleya SC           v Nogoom El Mostakbal FC   1-2
+    El Entag El Harby SC     v ENPPI SC                 2-2
+  06.10.2018
+    El Gouna FC              v Misr Lel Makkasa SC      0-0
+  07.10.2018
+    Haras El Hodoud SC       v Tala'ea El Gaish SC      1-3
+    Wadi Degla SC            v Smouha SC                0-1
+    Al Ahly SC               v Al Ittihad Alexandria Club 3-4
+  18.04.2019
+    Ismaily SC               v Zamalek SC               0-2
+  25.01.2019
+    Al Masry SC              v Al Mokawloon Al Arab SC  1-0
+
+» Matchday 11
+  06.12.2018
+    Zamalek SC               v Al Masry SC              2-0
+  18.10.2018
+    Tala'ea El Gaish SC      v El Entag El Harby SC     0-0
+    Nogoom El Mostakbal FC   v El Gouna FC              0-0
+    Al Mokawloon Al Arab SC  v Wadi Degla SC            0-1
+  19.10.2018
+    Smouha SC                v Haras El Hodoud SC       1-1
+    Ismaily SC               v Pyramids FC              2-0
+    ENPPI SC                 v El Dakhleya SC           1-1
+  20.10.2018
+    Al Ittihad Alexandria Club v Petrojet SC              1-1
+  24.01.2019
+    Misr Lel Makkasa SC      v Al Ahly SC               0-3
+
+» Matchday 12
+  01.11.2018
+    Haras El Hodoud SC       v Al Mokawloon Al Arab SC  0-0
+    Petrojet SC              v Misr Lel Makkasa SC      0-1
+    Wadi Degla SC            v Zamalek SC               2-4
+  02.11.2018
+    El Dakhleya SC           v Tala'ea El Gaish SC      2-1
+    El Gouna FC              v ENPPI SC                 1-1
+    El Entag El Harby SC     v Smouha SC                2-2
+    Pyramids FC              v Al Ittihad Alexandria Club 3-0
+  03.11.2018
+    Ismaily SC               v Al Masry SC              0-0
+  17.12.2018
+    Al Ahly SC               v Nogoom El Mostakbal FC   2-0
+
+» Matchday 13
+  05.02.2019
+    ENPPI SC                 v Al Ahly SC               1-2
+  05.11.2018
+    Zamalek SC               v Haras El Hodoud SC       2-1
+  06.11.2018
+    Nogoom El Mostakbal FC   v Petrojet SC              3-2
+    Smouha SC                v El Dakhleya SC           1-1
+    Tala'ea El Gaish SC      v El Gouna FC              5-0
+    Al Mokawloon Al Arab SC  v El Entag El Harby SC     2-0
+  07.11.2018
+    Ismaily SC               v Wadi Degla SC            1-3
+  08.01.2019
+    Al Masry SC              v Pyramids FC              3-3
+  08.11.2018
+    Misr Lel Makkasa SC      v Al Ittihad Alexandria Club 1-0
+
+» Matchday 14
+  09.12.2018
+    Al Ahly SC               v Tala'ea El Gaish SC      2-0
+  10.11.2018
+    El Entag El Harby SC     v Zamalek SC               1-2
+    El Gouna FC              v Smouha SC                1-1
+  11.11.2018
+    Haras El Hodoud SC       v Ismaily SC               1-0
+    Petrojet SC              v ENPPI SC                 0-0
+    Wadi Degla SC            v Al Masry SC              1-1
+  12.11.2018
+    El Dakhleya SC           v Al Mokawloon Al Arab SC  0-2
+    Al Ittihad Alexandria Club v Nogoom El Mostakbal FC   0-2
+    Pyramids FC              v Misr Lel Makkasa SC      2-0
+
+» Matchday 15
+  08.01.2019
+    Smouha SC                v Al Ahly SC               0-1
+  20.11.2018
+    Al Mokawloon Al Arab SC  v El Gouna FC              4-2
+    ENPPI SC                 v Al Ittihad Alexandria Club 0-1
+  21.11.2018
+    Nogoom El Mostakbal FC   v Misr Lel Makkasa SC      0-2
+    Al Masry SC              v Haras El Hodoud SC       0-3
+    Tala'ea El Gaish SC      v Petrojet SC              3-3
+    Ismaily SC               v El Entag El Harby SC     1-2
+    Wadi Degla SC            v Pyramids FC              1-1
+  22.11.2018
+    Zamalek SC               v El Dakhleya SC           2-1
+
+» Matchday 16
+  05.01.2019
+    El Dakhleya SC           v Ismaily SC               0-0
+  25.11.2018
+    Misr Lel Makkasa SC      v ENPPI SC                 4-3
+    Al Ittihad Alexandria Club v Tala'ea El Gaish SC      1-1
+    El Entag El Harby SC     v Al Masry SC              0-0
+  26.11.2018
+    Haras El Hodoud SC       v Wadi Degla SC            4-1
+    Petrojet SC              v Smouha SC                1-0
+    Zamalek SC               v El Gouna FC              3-0
+  27.11.2018
+    Al Ahly SC               v Al Mokawloon Al Arab SC  0-1
+  28.11.2018
+    Nogoom El Mostakbal FC   v Pyramids FC              0-2
+
+» Matchday 17
+  10.04.2019
+    Ismaily SC               v El Gouna FC              2-2
+  10.12.2018
+    Al Mokawloon Al Arab SC  v Petrojet SC              3-0
+    Al Masry SC              v El Dakhleya SC           1-1
+    Pyramids FC              v Haras El Hodoud SC       3-1
+  11.12.2018
+    Wadi Degla SC            v El Entag El Harby SC     1-2
+  12.12.2018
+    Smouha SC                v Al Ittihad Alexandria Club 1-1
+    ENPPI SC                 v Nogoom El Mostakbal FC   1-1
+  13.12.2018
+    Tala'ea El Gaish SC      v Misr Lel Makkasa SC      1-0
+  30.03.2019
+    Zamalek SC               v Al Ahly SC               0-0
+
+» Matchday 18
+  03.01.2019
+    Al Masry SC              v El Gouna FC              0-2
+  20.12.2018
+    Wadi Degla SC            v El Dakhleya SC           2-2
+  21.12.2018
+    Al Mokawloon Al Arab SC  v Al Ittihad Alexandria Club 2-1
+  22.05.2019
+    Ismaily SC               v Al Ahly SC               1-1
+  22.12.2018
+    Smouha SC                v Misr Lel Makkasa SC      1-1
+    Pyramids FC              v ENPPI SC                 1-1
+  23.12.2018
+    Haras El Hodoud SC       v El Entag El Harby SC     2-1
+    Tala'ea El Gaish SC      v Nogoom El Mostakbal FC   2-1
+  28.12.2018
+    Zamalek SC               v Petrojet SC              2-0
+
+» Matchday 19
+  05.01.2019
+    Al Ittihad Alexandria Club v Zamalek SC               1-3
+  09.01.2019
+    ENPPI SC                 v Tala'ea El Gaish SC      1-0
+  14.01.2019
+    El Dakhleya SC           v Haras El Hodoud SC       0-1
+  15.01.2019
+    El Entag El Harby SC     v Pyramids FC              1-1
+    Misr Lel Makkasa SC      v Al Mokawloon Al Arab SC  2-1
+    Nogoom El Mostakbal FC   v Smouha SC                4-0
+  24.01.2019
+    Petrojet SC              v Ismaily SC               0-1
+  25.04.2019
+    Al Ahly SC               v Al Masry SC              2-0
+  26.12.2018
+    El Gouna FC              v Wadi Degla SC            0-2
+
+» Matchday 20
+  19.01.2019
+    Al Mokawloon Al Arab SC  v Nogoom El Mostakbal FC   2-2
+    Pyramids FC              v Tala'ea El Gaish SC      3-1
+  23.01.2019
+    Haras El Hodoud SC       v El Gouna FC              1-2
+    Smouha SC                v ENPPI SC                 0-0
+    El Entag El Harby SC     v El Dakhleya SC           2-2
+  28.01.2019
+    Ismaily SC               v Al Ittihad Alexandria Club 2-0
+    Wadi Degla SC            v Al Ahly SC               1-2
+  29.01.2019
+    Zamalek SC               v Misr Lel Makkasa SC      4-1
+  30.01.2019
+    Al Masry SC              v Petrojet SC              1-0
+
+» Matchday 21
+  03.02.2019
+    Tala'ea El Gaish SC      v Smouha SC                0-0
+  04.02.2019
+    Al Ittihad Alexandria Club v Al Masry SC              2-2
+    El Dakhleya SC           v Pyramids FC              0-2
+  05.02.2019
+    Petrojet SC              v Wadi Degla SC            1-0
+  07.02.2019
+    El Gouna FC              v El Entag El Harby SC     2-3
+    Misr Lel Makkasa SC      v Ismaily SC               0-0
+  08.02.2019
+    Al Ahly SC               v Haras El Hodoud SC       1-0
+  09.02.2019
+    Nogoom El Mostakbal FC   v Zamalek SC               0-1
+  30.01.2019
+    ENPPI SC                 v Al Mokawloon Al Arab SC  0-0
+
+» Matchday 22
+  10.02.2019
+    Wadi Degla SC            v Al Ittihad Alexandria Club 1-3
+  14.02.2019
+    El Dakhleya SC           v El Gouna FC              2-2
+    Al Masry SC              v Misr Lel Makkasa SC      2-0
+    Pyramids FC              v Smouha SC                4-0
+  15.02.2019
+    Haras El Hodoud SC       v Petrojet SC              2-2
+    Al Mokawloon Al Arab SC  v Tala'ea El Gaish SC      2-0
+  16.02.2019
+    Ismaily SC               v Nogoom El Mostakbal FC   3-2
+    El Entag El Harby SC     v Al Ahly SC               0-1
+  17.02.2019
+    Zamalek SC               v ENPPI SC                 2-1
+
+» Matchday 23
+  17.03.2019
+    Al Ittihad Alexandria Club v Haras El Hodoud SC       1-1
+  18.02.2019
+    Misr Lel Makkasa SC      v Wadi Degla SC            2-1
+  19.02.2019
+    El Gouna FC              v Pyramids FC              2-1
+  20.02.2019
+    Smouha SC                v Al Mokawloon Al Arab SC  1-2
+    Tala'ea El Gaish SC      v Zamalek SC               2-2
+    Al Ahly SC               v El Dakhleya SC           3-1
+  21.02.2019
+    Petrojet SC              v El Entag El Harby SC     1-0
+  22.02.2019
+    Nogoom El Mostakbal FC   v Al Masry SC              0-1
+  29.03.2019
+    ENPPI SC                 v Ismaily SC               0-0
+
+» Matchday 24
+  03.04.2019
+    Zamalek SC               v Smouha SC                1-0
+  07.03.2019
+    El Entag El Harby SC     v Al Ittihad Alexandria Club 2-4
+  22.02.2019
+    Haras El Hodoud SC       v Misr Lel Makkasa SC      0-0
+  24.02.2019
+    El Gouna FC              v Al Ahly SC               1-2
+    Pyramids FC              v Al Mokawloon Al Arab SC  1-0
+  25.02.2019
+    El Dakhleya SC           v Petrojet SC              0-2
+  26.02.2019
+    Ismaily SC               v Tala'ea El Gaish SC      0-0
+    Al Masry SC              v ENPPI SC                 3-1
+    Wadi Degla SC            v Nogoom El Mostakbal FC   2-1
+
+» Matchday 25
+  02.03.2019
+    Nogoom El Mostakbal FC   v Haras El Hodoud SC       0-0
+    Al Ittihad Alexandria Club v El Dakhleya SC           1-1
+  03.03.2019
+    Misr Lel Makkasa SC      v El Entag El Harby SC     3-1
+    Tala'ea El Gaish SC      v Al Masry SC              0-1
+    ENPPI SC                 v Wadi Degla SC            1-2
+  12.03.2019
+    Smouha SC                v Ismaily SC               0-1
+  18.04.2019
+    Al Ahly SC               v Pyramids FC              0-1
+  20.03.2019
+    Al Mokawloon Al Arab SC  v Zamalek SC               2-2
+  28.02.2019
+    El Gouna FC              v Petrojet SC              2-1
+
+» Matchday 26
+  02.04.2019
+    Ismaily SC               v Al Mokawloon Al Arab SC  2-0
+  04.03.2019
+    Al Ahly SC               v Petrojet SC              4-0
+  11.03.2019
+    El Dakhleya SC           v Misr Lel Makkasa SC      0-0
+    Haras El Hodoud SC       v ENPPI SC                 0-0
+    Wadi Degla SC            v Tala'ea El Gaish SC      0-0
+  12.03.2019
+    El Gouna FC              v Al Ittihad Alexandria Club 1-2
+  15.03.2019
+    El Entag El Harby SC     v Nogoom El Mostakbal FC   1-1
+  16.03.2019
+    Al Masry SC              v Smouha SC                4-2
+  23.04.2019
+    Pyramids FC              v Zamalek SC               1-0
+
+» Matchday 27
+  01.04.2019
+    Tala'ea El Gaish SC      v Haras El Hodoud SC       3-0
+    Petrojet SC              v Pyramids FC              0-2
+  02.04.2019
+    ENPPI SC                 v El Entag El Harby SC     1-0
+    Al Ittihad Alexandria Club v Al Ahly SC               0-2
+  24.07.2019
+    Zamalek SC               v Ismaily SC               3-1
+  29.03.2019
+    Al Mokawloon Al Arab SC  v Al Masry SC              2-2
+    Smouha SC                v Wadi Degla SC            2-3
+  31.03.2019
+    Nogoom El Mostakbal FC   v El Dakhleya SC           1-1
+    Misr Lel Makkasa SC      v El Gouna FC              0-0
+
+» Matchday 28
+  06.04.2019
+    El Entag El Harby SC     v Tala'ea El Gaish SC      2-1
+    El Gouna FC              v Nogoom El Mostakbal FC   1-1
+    Wadi Degla SC            v Al Mokawloon Al Arab SC  0-0
+    Pyramids FC              v Ismaily SC               3-1
+  07.04.2019
+    El Dakhleya SC           v ENPPI SC                 1-1
+    Petrojet SC              v Al Ittihad Alexandria Club 1-0
+    Haras El Hodoud SC       v Smouha SC                1-2
+  10.04.2019
+    Al Ahly SC               v Misr Lel Makkasa SC      2-1
+  11.04.2019
+    Al Masry SC              v Zamalek SC               2-1
+
+» Matchday 29
+  05.05.2019
+    Nogoom El Mostakbal FC   v Al Ahly SC               0-2
+  09.05.2019
+    Zamalek SC               v Wadi Degla SC            2-1
+  11.04.2019
+    Tala'ea El Gaish SC      v El Dakhleya SC           2-1
+    Al Ittihad Alexandria Club v Pyramids FC              2-3
+    Al Mokawloon Al Arab SC  v Haras El Hodoud SC       1-0
+  12.04.2019
+    Smouha SC                v El Entag El Harby SC     2-0
+  14.04.2019
+    Al Masry SC              v Ismaily SC               1-1
+  15.04.2019
+    Misr Lel Makkasa SC      v Petrojet SC              1-2
+    ENPPI SC                 v El Gouna FC              4-0
+
+» Matchday 30
+  03.06.2019
+    Haras El Hodoud SC       v Zamalek SC               1-1
+  05.05.2019
+    Pyramids FC              v Al Masry SC              1-1
+  16.05.2019
+    Al Ahly SC               v ENPPI SC                 2-0
+  19.04.2019
+    Al Ittihad Alexandria Club v Misr Lel Makkasa SC      0-0
+    El Entag El Harby SC     v Al Mokawloon Al Arab SC  1-2
+    El Dakhleya SC           v Smouha SC                0-2
+    El Gouna FC              v Tala'ea El Gaish SC      2-0
+  20.04.2019
+    Petrojet SC              v Nogoom El Mostakbal FC   2-1
+  25.04.2019
+    Wadi Degla SC            v Ismaily SC               3-0
+
+» Matchday 31
+  01.05.2019
+    Al Mokawloon Al Arab SC  v El Dakhleya SC           2-2
+    Tala'ea El Gaish SC      v Al Ahly SC               1-2
+  02.05.2019
+    ENPPI SC                 v Petrojet SC              2-1
+  30.04.2019
+    Ismaily SC               v Haras El Hodoud SC       0-1
+    Nogoom El Mostakbal FC   v Al Ittihad Alexandria Club 1-2
+    Smouha SC                v El Gouna FC              0-0
+    Al Masry SC              v Wadi Degla SC            0-0
+    Misr Lel Makkasa SC      v Pyramids FC              1-1
+  30.05.2019
+    Zamalek SC               v El Entag El Harby SC     1-1
+
+» Matchday 32
+  10.05.2019
+    Al Ittihad Alexandria Club v ENPPI SC                 0-1
+    El Entag El Harby SC     v Ismaily SC               0-0
+    El Gouna FC              v Al Mokawloon Al Arab SC  1-4
+    Haras El Hodoud SC       v Al Masry SC              1-0
+    Misr Lel Makkasa SC      v Nogoom El Mostakbal FC   2-1
+  11.05.2019
+    Al Ahly SC               v Smouha SC                1-0
+    Petrojet SC              v Tala'ea El Gaish SC      0-1
+  12.05.2019
+    El Dakhleya SC           v Zamalek SC               1-2
+  14.05.2019
+    Pyramids FC              v Wadi Degla SC            1-1
+
+» Matchday 33
+  17.05.2019
+    Ismaily SC               v El Dakhleya SC           2-0
+  21.05.2019
+    Al Masry SC              v El Entag El Harby SC     2-2
+    ENPPI SC                 v Misr Lel Makkasa SC      2-1
+    Smouha SC                v Petrojet SC              2-0
+    Tala'ea El Gaish SC      v Al Ittihad Alexandria Club 4-0
+    Wadi Degla SC            v Haras El Hodoud SC       1-1
+  21.07.2019
+    El Gouna FC              v Zamalek SC               2-2
+  22.05.2019
+    Pyramids FC              v Nogoom El Mostakbal FC   2-0
+  24.07.2019
+    Al Mokawloon Al Arab SC  v Al Ahly SC               1-3
+
+» Matchday 34
+  03.06.2019
+    Al Ittihad Alexandria Club v Smouha SC                3-1
+    El Entag El Harby SC     v Wadi Degla SC            1-2
+    Petrojet SC              v Al Mokawloon Al Arab SC  0-0
+  27.05.2019
+    El Gouna FC              v Ismaily SC               0-0
+    Nogoom El Mostakbal FC   v ENPPI SC                 1-1
+    Misr Lel Makkasa SC      v Tala'ea El Gaish SC      1-1
+    El Dakhleya SC           v Al Masry SC              0-3
+  28.07.2019
+    Al Ahly SC               v Zamalek SC               1-0
+  30.05.2019
+    Haras El Hodoud SC       v Pyramids FC              1-1
+

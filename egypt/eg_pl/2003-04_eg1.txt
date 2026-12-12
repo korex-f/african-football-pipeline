@@ -1,0 +1,289 @@
+= 2003/2004
+# Teams      14
+# Matches    182
+
+» Matchday 1
+  01.09.2003
+    Zamalek SC               v Ghazl El Mahalla SC      5-0
+    Ismaily SC               v Al Ahly SC               2-1
+  29.08.2003
+    El Mansoura SC           v Haras El Hodoud SC       0-1
+    El Tersana SC            v Al Ittihad Alexandria Club 1-2
+    El Koroum SC             v Al Masry SC              0-1
+    Aswan SC                 v ENPPI SC                 0-2
+    Baladiyat El Mahalla SC  v El Qanah FC              1-0
+
+» Matchday 2
+  03.11.2003
+    Al Ahly SC               v Baladiyat El Mahalla SC  2-1
+  05.09.2003
+    Ghazl El Mahalla SC      v El Mansoura SC           2-2
+    El Qanah FC              v Zamalek SC               1-3
+    Haras El Hodoud SC       v El Tersana SC            2-2
+    Al Ittihad Alexandria Club v El Koroum SC             3-1
+    Al Masry SC              v Aswan SC                 1-0
+  23.09.2003
+    ENPPI SC                 v Ismaily SC               1-1
+
+» Matchday 3
+  12.09.2003
+    El Tersana SC            v Ghazl El Mahalla SC      1-2
+    Baladiyat El Mahalla SC  v ENPPI SC                 0-1
+    Aswan SC                 v Al Ittihad Alexandria Club 1-1
+    El Mansoura SC           v Zamalek SC               0-3
+    El Koroum SC             v Haras El Hodoud SC       1-1
+    Ismaily SC               v Al Masry SC              2-1
+    Al Ahly SC               v El Qanah FC              3-1
+
+» Matchday 4
+  15.09.2003
+    Al Ittihad Alexandria Club v Ismaily SC               1-1
+    Al Masry SC              v Baladiyat El Mahalla SC  3-1
+    ENPPI SC                 v Al Ahly SC               2-1
+  16.09.2003
+    Haras El Hodoud SC       v Aswan SC                 2-0
+    Ghazl El Mahalla SC      v El Koroum SC             2-0
+    Zamalek SC               v El Tersana SC            1-0
+    El Qanah FC              v El Mansoura SC           2-1
+
+» Matchday 5
+  25.10.2003
+    Baladiyat El Mahalla SC  v Al Ittihad Alexandria Club 0-1
+  26.09.2003
+    Aswan SC                 v Ghazl El Mahalla SC      1-1
+    El Koroum SC             v Zamalek SC               1-4
+    Al Ahly SC               v Al Masry SC              3-1
+    Ismaily SC               v Haras El Hodoud SC       1-0
+  27.09.2003
+    ENPPI SC                 v El Qanah FC              2-1
+    El Tersana SC            v El Mansoura SC           1-1
+
+» Matchday 6
+  09.07.2004
+    Ghazl El Mahalla SC      v Ismaily SC               2-0
+  31.10.2003
+    Haras El Hodoud SC       v Baladiyat El Mahalla SC  2-0
+    Zamalek SC               v Aswan SC                 4-0
+    El Mansoura SC           v El Koroum SC             2-0
+    El Qanah FC              v El Tersana SC            1-2
+    Al Masry SC              v ENPPI SC                 0-0
+    Al Ittihad Alexandria Club v Al Ahly SC               3-2
+
+» Matchday 7
+  05.11.2003
+    ENPPI SC                 v Al Ittihad Alexandria Club 1-0
+    Aswan SC                 v El Mansoura SC           4-0
+    El Koroum SC             v El Tersana SC            1-5
+    Al Masry SC              v El Qanah FC              3-0
+  06.11.2003
+    Baladiyat El Mahalla SC  v Ghazl El Mahalla SC      0-3
+    Al Ahly SC               v Haras El Hodoud SC       1-1
+  25.11.2003
+    Ismaily SC               v Zamalek SC               0-1
+
+» Matchday 8
+  09.11.2003
+    El Tersana SC            v Aswan SC                 3-2
+    El Qanah FC              v El Koroum SC             1-0
+    Haras El Hodoud SC       v ENPPI SC                 0-0
+    Zamalek SC               v Baladiyat El Mahalla SC  1-0
+    Al Ittihad Alexandria Club v Al Masry SC              2-0
+  28.12.2003
+    El Mansoura SC           v Ismaily SC               0-1
+    Ghazl El Mahalla SC      v Al Ahly SC               1-4
+
+» Matchday 9
+  20.11.2003
+    Ismaily SC               v El Tersana SC            2-1
+    Baladiyat El Mahalla SC  v El Mansoura SC           2-2
+    Aswan SC                 v El Koroum SC             0-0
+    Al Masry SC              v Haras El Hodoud SC       1-2
+    ENPPI SC                 v Ghazl El Mahalla SC      0-1
+    Al Ittihad Alexandria Club v El Qanah FC              2-1
+  21.11.2003
+    Al Ahly SC               v Zamalek SC               0-1
+
+» Matchday 10
+  14.03.2004
+    El Koroum SC             v Ismaily SC               1-1
+  27.11.2003
+    Ghazl El Mahalla SC      v Al Masry SC              1-0
+    El Mansoura SC           v Al Ahly SC               0-1
+    El Tersana SC            v Baladiyat El Mahalla SC  1-1
+    El Qanah FC              v Aswan SC                 1-2
+    Haras El Hodoud SC       v Al Ittihad Alexandria Club 2-0
+  28.11.2003
+    Zamalek SC               v ENPPI SC                 1-1
+
+» Matchday 11
+  13.02.2004
+    Al Ittihad Alexandria Club v Ghazl El Mahalla SC      1-2
+    Al Masry SC              v Zamalek SC               1-1
+    ENPPI SC                 v El Mansoura SC           0-0
+    Al Ahly SC               v El Tersana SC            2-0
+    Baladiyat El Mahalla SC  v El Koroum SC             2-1
+    Ismaily SC               v Aswan SC                 2-1
+    Haras El Hodoud SC       v El Qanah FC              0-0
+
+» Matchday 12
+  27.02.2004
+    Ghazl El Mahalla SC      v Haras El Hodoud SC       1-0
+    Zamalek SC               v Al Ittihad Alexandria Club 3-2
+    El Mansoura SC           v Al Masry SC              2-1
+    El Tersana SC            v ENPPI SC                 0-3
+    El Koroum SC             v Al Ahly SC               0-2
+    Aswan SC                 v Baladiyat El Mahalla SC  2-0
+    Ismaily SC               v El Qanah FC              1-0
+
+» Matchday 13
+  05.03.2004
+    El Qanah FC              v Ghazl El Mahalla SC      3-0
+    ENPPI SC                 v El Koroum SC             3-2
+    Al Ittihad Alexandria Club v El Mansoura SC           1-0
+    Al Masry SC              v El Tersana SC            1-0
+  07.03.2004
+    Baladiyat El Mahalla SC  v Ismaily SC               1-0
+    Haras El Hodoud SC       v Zamalek SC               0-1
+    Al Ahly SC               v Aswan SC                 3-0
+
+» Matchday 14
+  11.03.2004
+    Al Ahly SC               v Ismaily SC               2-1
+    Al Masry SC              v El Koroum SC             2-0
+  12.03.2004
+    ENPPI SC                 v Aswan SC                 1-0
+    Al Ittihad Alexandria Club v El Tersana SC            1-0
+    El Qanah FC              v Baladiyat El Mahalla SC  0-1
+    Haras El Hodoud SC       v El Mansoura SC           3-1
+  14.03.2004
+    Ghazl El Mahalla SC      v Zamalek SC               0-1
+
+» Matchday 15
+  19.03.2004
+    El Tersana SC            v Haras El Hodoud SC       2-1
+    El Koroum SC             v Al Ittihad Alexandria Club 1-3
+    Aswan SC                 v Al Masry SC              0-1
+    El Mansoura SC           v Ghazl El Mahalla SC      0-0
+  21.03.2004
+    Ismaily SC               v ENPPI SC                 2-1
+    Zamalek SC               v El Qanah FC              1-1
+    Baladiyat El Mahalla SC  v Al Ahly SC               0-3
+
+» Matchday 16
+  25.03.2004
+    Zamalek SC               v El Mansoura SC           2-0
+    El Qanah FC              v Al Ahly SC               0-1
+    ENPPI SC                 v Baladiyat El Mahalla SC  1-2
+    Al Masry SC              v Ismaily SC               1-1
+    Haras El Hodoud SC       v El Koroum SC             0-0
+    Ghazl El Mahalla SC      v El Tersana SC            1-0
+    Al Ittihad Alexandria Club v Aswan SC                 3-1
+
+» Matchday 17
+  29.03.2004
+    Baladiyat El Mahalla SC  v Al Masry SC              5-1
+    Aswan SC                 v Haras El Hodoud SC       3-2
+    El Koroum SC             v Ghazl El Mahalla SC      0-1
+    El Tersana SC            v Zamalek SC               0-2
+    El Mansoura SC           v El Qanah FC              1-0
+    Ismaily SC               v Al Ittihad Alexandria Club 4-1
+    Al Ahly SC               v ENPPI SC                 2-0
+
+» Matchday 18
+  02.04.2004
+    Haras El Hodoud SC       v Ismaily SC               1-1
+  06.04.2004
+    Ghazl El Mahalla SC      v Aswan SC                 3-0
+    El Mansoura SC           v El Tersana SC            1-1
+    Al Ittihad Alexandria Club v Baladiyat El Mahalla SC  1-1
+    El Qanah FC              v ENPPI SC                 0-0
+    Zamalek SC               v El Koroum SC             3-1
+  11.05.2004
+    Al Masry SC              v Al Ahly SC               0-0
+
+» Matchday 19
+  14.04.2004
+    El Tersana SC            v El Qanah FC              1-0
+    Baladiyat El Mahalla SC  v Haras El Hodoud SC       2-1
+    El Koroum SC             v El Mansoura SC           1-2
+  19.04.2004
+    Ismaily SC               v Ghazl El Mahalla SC      2-1
+  20.04.2004
+    Aswan SC                 v Zamalek SC               0-5
+    Al Ahly SC               v Al Ittihad Alexandria Club 2-0
+    ENPPI SC                 v Al Masry SC              1-1
+
+» Matchday 20
+  02.05.2004
+    El Tersana SC            v El Koroum SC             1-1
+    Ghazl El Mahalla SC      v Baladiyat El Mahalla SC  0-0
+    El Mansoura SC           v Aswan SC                 1-0
+    Al Ittihad Alexandria Club v ENPPI SC                 2-1
+    El Qanah FC              v Al Masry SC              1-5
+  04.05.2004
+    Haras El Hodoud SC       v Al Ahly SC               0-2
+  05.05.2004
+    Zamalek SC               v Ismaily SC               2-1
+
+» Matchday 21
+  07.05.2004
+    Aswan SC                 v El Tersana SC            2-1
+    ENPPI SC                 v Haras El Hodoud SC       2-1
+    El Koroum SC             v El Qanah FC              2-0
+    Al Masry SC              v Al Ittihad Alexandria Club 1-1
+    Al Ahly SC               v Ghazl El Mahalla SC      3-0
+  11.05.2004
+    Ismaily SC               v El Mansoura SC           3-2
+    Baladiyat El Mahalla SC  v Zamalek SC               0-3
+
+» Matchday 22
+  14.05.2004
+    Ghazl El Mahalla SC      v ENPPI SC                 0-0
+    El Koroum SC             v Aswan SC                 3-3
+    Haras El Hodoud SC       v Al Masry SC              2-2
+    El Qanah FC              v Al Ittihad Alexandria Club 0-1
+  15.05.2004
+    El Mansoura SC           v Baladiyat El Mahalla SC  0-0
+    El Tersana SC            v Ismaily SC               1-1
+    Zamalek SC               v Al Ahly SC               2-1
+
+» Matchday 23
+  19.05.2004
+    Al Masry SC              v Ghazl El Mahalla SC      1-1
+    ENPPI SC                 v Zamalek SC               2-2
+    Al Ahly SC               v El Mansoura SC           3-0
+    Baladiyat El Mahalla SC  v El Tersana SC            1-1
+    Ismaily SC               v El Koroum SC             1-0
+    Aswan SC                 v El Qanah FC              1-0
+    Al Ittihad Alexandria Club v Haras El Hodoud SC       1-1
+
+» Matchday 24
+  10.06.2004
+    Ghazl El Mahalla SC      v Al Ittihad Alexandria Club 1-1
+    Zamalek SC               v Al Masry SC              2-1
+    El Mansoura SC           v ENPPI SC                 1-0
+    El Tersana SC            v Al Ahly SC               2-4
+    El Koroum SC             v Baladiyat El Mahalla SC  2-1
+    Aswan SC                 v Ismaily SC               1-3
+    El Qanah FC              v Haras El Hodoud SC       1-4
+
+» Matchday 25
+  12.07.2004
+    Haras El Hodoud SC       v Ghazl El Mahalla SC      3-0
+    Al Ittihad Alexandria Club v Zamalek SC               2-4
+    Al Masry SC              v El Mansoura SC           0-1
+    ENPPI SC                 v El Tersana SC            2-2
+    Al Ahly SC               v El Koroum SC             6-1
+    Baladiyat El Mahalla SC  v Aswan SC                 2-0
+    El Qanah FC              v Ismaily SC               1-2
+
+» Matchday 26
+  16.07.2004
+    Ghazl El Mahalla SC      v El Qanah FC              2-0
+    Zamalek SC               v Haras El Hodoud SC       1-1
+    El Mansoura SC           v Al Ittihad Alexandria Club 2-0
+    El Tersana SC            v Al Masry SC              2-1
+    El Koroum SC             v ENPPI SC                 0-1
+    Aswan SC                 v Al Ahly SC               1-2
+    Ismaily SC               v Baladiyat El Mahalla SC  1-0
+

@@ -1,0 +1,483 @@
+= 2025/2026
+# Teams      18
+# Matches    306
+
+» Matchday 1
+  12.09.2025
+    19:00  Accra Hearts of Oak SC   v Hohoe United FC          0-0 (0-0)
+  13.09.2025
+    15:00  Berekum Chelsea FC       v Asante Kotoko SC         0-1 (0-0)
+    15:00  Bibiani Gold Stars FC    v Bechem United FC         2-1 (2-1)
+  14.09.2025
+    15:00  Heart of Lions FC        v Dreams FC                1-0 (1-0)
+    15:00  Basake Holy Stars FC     v Techiman Eleven Wonders FC 0-0 (0-0)
+    15:00  Karela United FC         v Aduana FC                1-0 (1-0)
+    15:00  Nations FC               v Swedru All Blacks FC     2-1 (0-1)
+    15:00  Vision FC                v FC Samartex 1996         0-0 (0-0)
+    15:00  Wenchi Young Apostles FC v Medeama SC               0-2 (0-1)
+
+» Matchday 2
+  08.10.2025
+    19:00  Asante Kotoko SC         v Bibiani Gold Stars FC    2-0 (1-0)
+  19.09.2025
+    17:00  Medeama SC               v Vision FC                4-0 (2-0)
+  20.09.2025
+    15:00  Techiman Eleven Wonders FC v Heart of Lions FC        1-4 (0-2)
+    15:00  Hohoe United FC          v Wenchi Young Apostles FC 1-1 (0-0)
+  21.09.2025
+    15:00  Aduana FC                v Nations FC               1-0 (0-0)
+    15:00  Bechem United FC         v Basake Holy Stars FC     0-0 (0-0)
+    15:00  FC Samartex 1996         v Karela United FC         1-1 (0-1)
+    15:00  Swedru All Blacks FC     v Berekum Chelsea FC       3-0 (2-0)
+  22.09.2025
+    15:00  Dreams FC                v Accra Hearts of Oak SC   0-1 (0-1)
+
+» Matchday 3
+  23.10.2025
+    15:00  Bibiani Gold Stars FC    v Berekum Chelsea FC       1-0 (1-0)
+  26.09.2025
+    17:00  Accra Hearts of Oak SC   v Techiman Eleven Wonders FC 1-0 (1-0)
+  26.11.2025
+    15:00  Basake Holy Stars FC     v Asante Kotoko SC         2-1 (0-0)
+  27.09.2025
+    15:00  Aduana FC                v Swedru All Blacks FC     2-1 (0-1)
+  28.09.2025
+    15:00  Heart of Lions FC        v Bechem United FC         1-0 (0-0)
+    15:00  Karela United FC         v Medeama SC               1-0 (0-0)
+    15:00  Nations FC               v FC Samartex 1996         0-0 (0-0)
+    15:00  Vision FC                v Hohoe United FC          2-0 (0-0)
+  29.09.2025
+    10:00  Wenchi Young Apostles FC v Dreams FC                2-1 (1-0)
+
+» Matchday 4
+  03.10.2025
+    15:00  Bechem United FC         v Accra Hearts of Oak SC   0-0 (0-0)
+  04.10.2025
+    15:00  Swedru All Blacks FC     v Bibiani Gold Stars FC    0-1 (0-0)
+  05.10.2025
+    15:00  Asante Kotoko SC         v Heart of Lions FC        0-0 (0-0)
+    15:00  Berekum Chelsea FC       v Basake Holy Stars FC     2-0 (1-0)
+    15:00  Dreams FC                v Vision FC                1-1 (0-1)
+    15:00  Techiman Eleven Wonders FC v Wenchi Young Apostles FC 0-1 (0-0)
+    15:00  Hohoe United FC          v Karela United FC         4-1 (2-0)
+    15:00  Medeama SC               v Nations FC               2-1 (1-0)
+  06.10.2025
+    09:00  FC Samartex 1996         v Aduana FC                1-0 (1-0)
+
+» Matchday 5
+  10.10.2025
+    16:30  Medeama SC               v Dreams FC                2-1 (1-1)
+  11.10.2025
+    15:00  Nations FC               v Asante Kotoko SC         0-0 (0-0)
+    15:00  Vision FC                v Bibiani Gold Stars FC    3-0 (0-0)
+  12.10.2025
+    15:00  Aduana FC                v Bechem United FC         2-1 (0-1)
+    15:00  Hohoe United FC          v Swedru All Blacks FC     2-0 (2-0)
+    15:00  Karela United FC         v Berekum Chelsea FC       1-1 (1-1)
+    15:00  FC Samartex 1996         v Techiman Eleven Wonders FC 2-1 (1-0)
+    15:00  Wenchi Young Apostles FC v Basake Holy Stars FC     2-0 (1-0)
+  13.10.2025
+    16:00  Accra Hearts of Oak SC   v Heart of Lions FC        0-0 (0-0)
+
+» Matchday 6
+  18.10.2025
+    15:00  Dreams FC                v Nations FC               2-0 (1-0)
+    15:00  Medeama SC               v FC Samartex 1996         1-1 (0-1)
+  19.10.2025
+    15:00  Bechem United FC         v Vision FC                2-0 (0-0)
+    15:00  Berekum Chelsea FC       v Accra Hearts of Oak SC   0-2 (0-0)
+    15:00  Hohoe United FC          v Aduana FC                0-2 (0-0)
+    15:00  Swedru All Blacks FC     v Basake Holy Stars FC     2-0 (1-0)
+  19.11.2025
+    15:00  Asante Kotoko SC         v Wenchi Young Apostles FC 2-1 (0-0)
+  20.10.2025
+    15:00  Bibiani Gold Stars FC    v Heart of Lions FC        3-1 (1-0)
+    15:00  Techiman Eleven Wonders FC v Karela United FC         0-0 (0-0)
+
+» Matchday 7
+  12.11.2025
+    15:00  Vision FC                v Asante Kotoko SC         0-0 (0-0)
+  24.10.2025
+    15:00  Heart of Lions FC        v Basake Holy Stars FC     3-0 (2-0)
+  25.10.2025
+    15:00  Aduana FC                v Dreams FC                1-0 (0-0)
+  26.10.2025
+    15:00  Accra Hearts of Oak SC   v Bibiani Gold Stars FC    2-2 (1-0)
+    15:00  Karela United FC         v Bechem United FC         2-0 (2-0)
+    15:00  Medeama SC               v Swedru All Blacks FC     1-0 (0-0)
+    15:00  Nations FC               v Techiman Eleven Wonders FC 3-2 (2-1)
+    15:00  FC Samartex 1996         v Hohoe United FC          2-0 (0-0)
+    15:00  Wenchi Young Apostles FC v Berekum Chelsea FC       1-1 (0-1)
+
+» Matchday 8
+  01.11.2025
+    15:30  Hohoe United FC          v Medeama SC               1-1 (1-1)
+  02.11.2025
+    15:00  Berekum Chelsea FC       v Vision FC                1-0 (0-0)
+    15:00  Bibiani Gold Stars FC    v Wenchi Young Apostles FC 1-0 (1-0)
+    15:00  Dreams FC                v FC Samartex 1996         2-0 (1-0)
+    15:00  Techiman Eleven Wonders FC v Aduana FC                0-1 (0-0)
+    15:00  Basake Holy Stars FC     v Accra Hearts of Oak SC   1-2 (0-1)
+    15:00  Swedru All Blacks FC     v Heart of Lions FC        1-1 (0-1)
+    15:30  Asante Kotoko SC         v Karela United FC         4-2 (3-1)
+  31.10.2025
+    15:30  Bechem United FC         v Nations FC               0-0 (0-0)
+
+» Matchday 9
+  07.11.2025
+    15:30  Nations FC               v Hohoe United FC          1-1 (0-1)
+  08.11.2025
+    15:00  Aduana FC                v Medeama SC               0-0 (0-0)
+    15:00  Vision FC                v Techiman Eleven Wonders FC 2-1 (1-1)
+  09.11.2025
+    15:00  Heart of Lions FC        v Berekum Chelsea FC       1-0 (0-0)
+    15:00  Basake Holy Stars FC     v Bibiani Gold Stars FC    2-0 (2-0)
+    15:00  Karela United FC         v Dreams FC                1-1 (1-0)
+    15:00  FC Samartex 1996         v Swedru All Blacks FC     1-0 (1-0)
+    15:00  Wenchi Young Apostles FC v Bechem United FC         3-2 (1-1)
+    16:00  Accra Hearts of Oak SC   v Asante Kotoko SC         0-1 (0-1)
+
+» Matchday 10
+  15.11.2025
+    15:00  Swedru All Blacks FC     v Accra Hearts of Oak SC   0-0 (0-0)
+  16.11.2025
+    15:00  Bechem United FC         v FC Samartex 1996         2-0 (1-0)
+    15:00  Berekum Chelsea FC       v Nations FC               2-1 (1-0)
+    15:00  Bibiani Gold Stars FC    v Karela United FC         1-0 (1-0)
+    15:00  Dreams FC                v Hohoe United FC          1-0 (0-0)
+    15:00  Techiman Eleven Wonders FC v Medeama SC               1-2 (0-1)
+    15:00  Heart of Lions FC        v Wenchi Young Apostles FC 2-0 (1-0)
+    15:00  Basake Holy Stars FC     v Vision FC                2-2 (1-1)
+    15:30  Asante Kotoko SC         v Aduana FC                1-1 (1-1)
+
+» Matchday 11
+  22.11.2025
+    15:00  Karela United FC         v Basake Holy Stars FC     3-2 (1-0)
+    15:30  Medeama SC               v Bechem United FC         0-0 (0-0)
+  23.11.2025
+    15:00  Aduana FC                v Berekum Chelsea FC       3-1 (1-0)
+    15:00  Hohoe United FC          v Techiman Eleven Wonders FC 1-1 (1-0)
+    15:00  Nations FC               v Bibiani Gold Stars FC    2-0 (2-0)
+    15:00  FC Samartex 1996         v Asante Kotoko SC         0-0 (0-0)
+    15:00  Vision FC                v Heart of Lions FC        2-2 (0-0)
+    15:00  Wenchi Young Apostles FC v Accra Hearts of Oak SC   0-0 (0-0)
+    15:30  Dreams FC                v Swedru All Blacks FC     2-3 (2-2)
+
+» Matchday 12
+  01.12.2025
+    16:00  Techiman Eleven Wonders FC v Dreams FC                2-0 (1-0)
+  29.11.2025
+    16:00  Accra Hearts of Oak SC   v Vision FC                1-0 (1-0)
+  30.11.2025
+    15:00  Bechem United FC         v Hohoe United FC          1-2 (1-0)
+    15:00  Berekum Chelsea FC       v FC Samartex 1996         0-0 (0-0)
+    15:00  Bibiani Gold Stars FC    v Aduana FC                1-0 (1-0)
+    15:00  Heart of Lions FC        v Karela United FC         0-0 (0-0)
+    15:00  Basake Holy Stars FC     v Nations FC               1-0 (0-0)
+    15:00  Swedru All Blacks FC     v Wenchi Young Apostles FC 0-0 (0-0)
+    16:00  Asante Kotoko SC         v Medeama SC               2-2 (0-2)
+
+» Matchday 13
+  05.12.2025
+    16:00  Techiman Eleven Wonders FC v Swedru All Blacks FC     0-2 (0-1)
+  06.12.2025
+    15:30  Nations FC               v Heart of Lions FC        2-1 (1-1)
+  07.12.2025
+    15:00  Aduana FC                v Basake Holy Stars FC     0-0 (0-0)
+    15:00  Dreams FC                v Bechem United FC         2-1 (2-1)
+    15:00  Karela United FC         v Accra Hearts of Oak SC   2-0 (2-0)
+    15:00  Medeama SC               v Berekum Chelsea FC       2-1 (0-1)
+    15:00  FC Samartex 1996         v Bibiani Gold Stars FC    2-0 (2-0)
+    15:00  Vision FC                v Wenchi Young Apostles FC 0-0 (0-0)
+    15:30  Hohoe United FC          v Asante Kotoko SC         1-0 (1-0)
+
+» Matchday 14
+  12.12.2025
+    15:30  Heart of Lions FC        v Aduana FC                0-1 (0-0)
+  13.12.2025
+    16:00  Accra Hearts of Oak SC   v Nations FC               1-0 (0-0)
+  14.12.2025
+    15:00  Bechem United FC         v Techiman Eleven Wonders FC 1-0 (0-0)
+    15:00  Berekum Chelsea FC       v Hohoe United FC          1-0 (0-0)
+    15:00  Basake Holy Stars FC     v FC Samartex 1996         2-0 (2-0)
+    15:00  Swedru All Blacks FC     v Vision FC                2-0 (1-0)
+    15:00  Wenchi Young Apostles FC v Karela United FC         2-1 (1-1)
+    16:00  Asante Kotoko SC         v Dreams FC                1-0 (0-0)
+  31.12.2025
+    15:00  Bibiani Gold Stars FC    v Medeama SC               0-0 (0-0)
+
+» Matchday 15
+  20.12.2025
+    15:30  Bechem United FC         v Swedru All Blacks FC     2-0 (2-0)
+  21.12.2025
+    15:00  Dreams FC                v Berekum Chelsea FC       3-1 (1-0)
+    15:00  Hohoe United FC          v Bibiani Gold Stars FC    0-1 (0-1)
+    15:00  Karela United FC         v Vision FC                1-0 (0-0)
+    15:00  Nations FC               v Wenchi Young Apostles FC 1-0 (1-0)
+    15:00  FC Samartex 1996         v Heart of Lions FC        1-0 (1-0)
+    15:30  Aduana FC                v Accra Hearts of Oak SC   0-0 (0-0)
+  22.12.2025
+    16:00  Medeama SC               v Basake Holy Stars FC     1-1 (0-1)
+  24.12.2025
+    16:00  Techiman Eleven Wonders FC v Asante Kotoko SC         0-2 (0-1)
+
+» Matchday 16
+  26.12.2025
+    15:30  Accra Hearts of Oak SC   v FC Samartex 1996         1-0 (1-0)
+  27.12.2025
+    15:00  Vision FC                v Nations FC               1-0 (1-0)
+    15:30  Heart of Lions FC        v Medeama SC               0-1 (0-1)
+  28.12.2025
+    15:00  Berekum Chelsea FC       v Techiman Eleven Wonders FC 3-1 (1-1)
+    15:00  Bibiani Gold Stars FC    v Dreams FC                3-2 (0-2)
+    15:00  Basake Holy Stars FC     v Hohoe United FC          2-0 (1-0)
+    15:00  Swedru All Blacks FC     v Karela United FC         1-1 (0-0)
+    15:00  Wenchi Young Apostles FC v Aduana FC                2-2 (1-0)
+    15:30  Asante Kotoko SC         v Bechem United FC         6-0 (3-0)
+
+» Matchday 17
+  02.01.2026
+    15:30  Hohoe United FC          v Heart of Lions FC        0-0 (0-0)
+  04.01.2026
+    15:00  Aduana FC                v Vision FC                0-1 (0-1)
+    15:00  Bechem United FC         v Berekum Chelsea FC       1-0 (0-0)
+    15:00  Dreams FC                v Basake Holy Stars FC     2-0 (0-0)
+    15:00  Techiman Eleven Wonders FC v Bibiani Gold Stars FC    2-3 (2-2)
+    15:00  Nations FC               v Karela United FC         0-0 (0-0)
+    15:00  FC Samartex 1996         v Wenchi Young Apostles FC 2-0 (1-0)
+    15:00  Swedru All Blacks FC     v Asante Kotoko SC         2-1 (2-1)
+    15:30  Medeama SC               v Accra Hearts of Oak SC   1-0 (0-0)
+
+» Matchday 18
+  09.01.2026
+    15:30  Techiman Eleven Wonders FC v Basake Holy Stars FC     2-0 (0-0)
+  10.01.2026
+    15:30  Hohoe United FC          v Accra Hearts of Oak SC   0-1 (0-0)
+  11.01.2026
+    15:00  Aduana FC                v Karela United FC         2-1 (1-1)
+    15:00  Bechem United FC         v Bibiani Gold Stars FC    1-0 (1-0)
+    15:00  Dreams FC                v Heart of Lions FC        3-0 (1-0)
+    15:00  Medeama SC               v Wenchi Young Apostles FC 3-0 (2-0)
+    15:00  FC Samartex 1996         v Vision FC                0-0 (0-0)
+    15:00  Swedru All Blacks FC     v Nations FC               1-1 (0-0)
+    15:30  Asante Kotoko SC         v Berekum Chelsea FC       0-0 (0-0)
+
+» Matchday 19
+  16.01.2026
+    15:30  Accra Hearts of Oak SC   v Dreams FC                0-0 (0-0)
+  17.01.2026
+    15:00  Vision FC                v Medeama SC               1-2 (1-0)
+    15:30  Bibiani Gold Stars FC    v Asante Kotoko SC         0-0 (0-0)
+  18.01.2026
+    15:00  Berekum Chelsea FC       v Swedru All Blacks FC     0-0 (0-0)
+    15:00  Heart of Lions FC        v Techiman Eleven Wonders FC 1-0 (1-0)
+    15:00  Basake Holy Stars FC     v Bechem United FC         2-1 (2-0)
+    15:00  Karela United FC         v FC Samartex 1996         0-1 (0-0)
+    15:00  Wenchi Young Apostles FC v Hohoe United FC          2-2 (1-2)
+    15:30  Nations FC               v Aduana FC                1-0 (1-0)
+
+» Matchday 20
+  24.01.2026
+    15:30  Techiman Eleven Wonders FC v Accra Hearts of Oak SC   0-3 (0-1)
+  25.01.2026
+    15:00  Bechem United FC         v Heart of Lions FC        1-0 (1-0)
+    15:00  Berekum Chelsea FC       v Bibiani Gold Stars FC    2-0 (1-0)
+    15:00  Dreams FC                v Wenchi Young Apostles FC 1-1 (0-0)
+    15:00  Hohoe United FC          v Vision FC                2-2 (1-0)
+    15:00  Medeama SC               v Karela United FC         3-1 (2-1)
+    15:00  FC Samartex 1996         v Nations FC               2-0 (1-0)
+    15:00  Swedru All Blacks FC     v Aduana FC                0-2 (0-1)
+    15:30  Asante Kotoko SC         v Basake Holy Stars FC     3-0 (1-0)
+
+» Matchday 21
+  01.02.2026
+    15:00  Aduana FC                v FC Samartex 1996         0-0 (0-0)
+    15:00  Bibiani Gold Stars FC    v Swedru All Blacks FC     1-0 (0-0)
+    15:00  Accra Hearts of Oak SC   v Bechem United FC         0-0 (0-0)
+    15:00  Basake Holy Stars FC     v Berekum Chelsea FC       2-0 (2-0)
+    15:00  Karela United FC         v Hohoe United FC          1-0 (0-0)
+    15:00  Wenchi Young Apostles FC v Techiman Eleven Wonders FC 3-0 (1-0)
+  30.01.2026
+    15:30  Nations FC               v Medeama SC               2-1 (2-1)
+  31.01.2026
+    15:00  Vision FC                v Dreams FC                2-2 (1-2)
+    15:30  Heart of Lions FC        v Asante Kotoko SC         3-1 (2-0)
+
+» Matchday 22
+  13.02.2026
+    15:00  Techiman Eleven Wonders FC v Vision FC                0-3 (0-2)
+  14.02.2026
+    09:00  Medeama SC               v Aduana FC                1-1 (1-0)
+  15.02.2026
+    15:00  Bechem United FC         v Wenchi Young Apostles FC 1-0 (0-0)
+    15:00  Berekum Chelsea FC       v Heart of Lions FC        2-1 (1-0)
+    15:00  Bibiani Gold Stars FC    v Basake Holy Stars FC     3-0 (2-0)
+    15:00  Dreams FC                v Karela United FC         0-1 (0-0)
+    15:00  Hohoe United FC          v Nations FC               2-1 (2-1)
+    15:00  Swedru All Blacks FC     v FC Samartex 1996         1-0 (0-0)
+    17:00  Asante Kotoko SC         v Accra Hearts of Oak SC   0-1 (0-1)
+
+» Matchday 23
+  21.02.2026
+    15:00  Vision FC                v Bechem United FC         3-2 (2-1)
+  22.02.2026
+    15:00  Aduana FC                v Hohoe United FC          0-0 (0-0)
+    15:00  Heart of Lions FC        v Bibiani Gold Stars FC    1-2 (1-0)
+    15:00  Basake Holy Stars FC     v Swedru All Blacks FC     1-0 (0-0)
+    15:00  Karela United FC         v Techiman Eleven Wonders FC 2-0 (2-0)
+    15:00  Nations FC               v Dreams FC                1-1 (0-0)
+    15:00  FC Samartex 1996         v Medeama SC               0-0 (0-0)
+    15:00  Wenchi Young Apostles FC v Asante Kotoko SC         0-2 (0-2)
+    15:30  Accra Hearts of Oak SC   v Berekum Chelsea FC       0-0 (0-0)
+
+» Matchday 24
+  01.03.2026
+    15:00  Asante Kotoko SC         v Vision FC                0-0 (0-0)
+    15:00  Bechem United FC         v Karela United FC         0-0 (0-0)
+    15:00  Berekum Chelsea FC       v Wenchi Young Apostles FC 1-1 (0-0)
+    15:00  Bibiani Gold Stars FC    v Accra Hearts of Oak SC   2-1 (1-0)
+    15:00  Dreams FC                v Aduana FC                1-0 (0-0)
+    15:00  Hohoe United FC          v FC Samartex 1996         1-0 (0-0)
+    15:00  Basake Holy Stars FC     v Heart of Lions FC        1-0 (1-0)
+    15:00  Swedru All Blacks FC     v Medeama SC               0-0 (0-0)
+  27.02.2026
+    15:00  Techiman Eleven Wonders FC v Nations FC               0-2 (0-1)
+
+» Matchday 25
+  06.03.2026
+    15:00  Nations FC               v Bechem United FC         3-0 (2-0)
+  07.03.2026
+    15:00  FC Samartex 1996         v Dreams FC                0-0 (0-0)
+    15:00  Vision FC                v Berekum Chelsea FC       3-1 (0-0)
+  08.03.2026
+    15:00  Aduana FC                v Techiman Eleven Wonders FC 2-0 (0-0)
+    15:00  Heart of Lions FC        v Swedru All Blacks FC     1-0 (1-0)
+    15:00  Accra Hearts of Oak SC   v Basake Holy Stars FC     0-0 (0-0)
+    15:00  Karela United FC         v Asante Kotoko SC         1-0 (1-0)
+    15:00  Medeama SC               v Hohoe United FC          1-2 (0-0)
+    15:00  Wenchi Young Apostles FC v Bibiani Gold Stars FC    3-1 (2-0)
+
+» Matchday 26
+  20.03.2026
+    15:00  Techiman Eleven Wonders FC v FC Samartex 1996         2-2 (0-1)
+    15:00  Heart of Lions FC        v Accra Hearts of Oak SC   0-0 (0-0)
+  22.03.2026
+    15:00  Asante Kotoko SC         v Nations FC               3-0 (1-0)
+    15:00  Bechem United FC         v Aduana FC                2-1 (2-1)
+    15:00  Berekum Chelsea FC       v Karela United FC         2-0 (2-0)
+    15:00  Bibiani Gold Stars FC    v Vision FC                1-0 (0-0)
+    15:00  Dreams FC                v Medeama SC               2-1 (1-0)
+    15:00  Basake Holy Stars FC     v Wenchi Young Apostles FC 1-0 (1-0)
+    15:00  Swedru All Blacks FC     v Hohoe United FC          1-0 (1-0)
+
+» Matchday 27
+  27.03.2026
+    15:00  Medeama SC               v Techiman Eleven Wonders FC 2-0 (2-0)
+  28.03.2026
+    15:00  Vision FC                v Basake Holy Stars FC     0-0 (0-0)
+  29.03.2026
+    15:00  Aduana FC                v Asante Kotoko SC         0-0 (0-0)
+    15:00  Accra Hearts of Oak SC   v Swedru All Blacks FC     2-2 (0-2)
+    15:00  Hohoe United FC          v Dreams FC                0-3 (0-2)
+    15:00  Karela United FC         v Bibiani Gold Stars FC    2-0 (2-0)
+    15:00  Nations FC               v Berekum Chelsea FC       1-1 (0-0)
+    15:00  FC Samartex 1996         v Bechem United FC         1-2 (1-2)
+    15:00  Wenchi Young Apostles FC v Heart of Lions FC        3-0 (2-0)
+
+» Matchday 28
+  04.04.2026
+    15:00  Bechem United FC         v Medeama SC               1-1 (0-0)
+  05.04.2026
+    15:00  Berekum Chelsea FC       v Aduana FC                1-0 (1-0)
+    15:00  Bibiani Gold Stars FC    v Nations FC               2-1 (2-1)
+    15:00  Heart of Lions FC        v Vision FC                2-0 (2-0)
+    15:00  Accra Hearts of Oak SC   v Wenchi Young Apostles FC 1-0 (1-0)
+    15:00  Basake Holy Stars FC     v Karela United FC         1-0 (0-0)
+    15:00  Swedru All Blacks FC     v Dreams FC                1-0 (0-0)
+  07.04.2026
+    09:00  Asante Kotoko SC         v FC Samartex 1996         1-2 (0-0)
+  Unknown
+    Techiman Eleven Wonders FC v Hohoe United FC          3-0 (awarded)
+
+» Matchday 29
+  10.04.2026
+    15:00  Aduana FC                v Bibiani Gold Stars FC    2-1 (0-0)
+  11.04.2026
+    15:00  Vision FC                v Accra Hearts of Oak SC   1-0 (0-0)
+  12.04.2026
+    15:00  Dreams FC                v Techiman Eleven Wonders FC 5-1 (0-1)
+    15:00  Karela United FC         v Heart of Lions FC        2-2 (1-1)
+    15:00  Medeama SC               v Asante Kotoko SC         4-0 (3-0)
+    15:00  Nations FC               v Basake Holy Stars FC     2-0 (2-0)
+    15:00  FC Samartex 1996         v Berekum Chelsea FC       1-0 (1-0)
+    15:00  Wenchi Young Apostles FC v Swedru All Blacks FC     1-0 (1-0)
+  Unknown
+    Hohoe United FC          v Bechem United FC         0-3 (awarded)
+
+» Matchday 30
+  06.05.2026
+    15:00  Bechem United FC         v Dreams FC                1-2 (1-1)
+    15:00  Berekum Chelsea FC       v Medeama SC               2-1 (1-1)
+    15:00  Bibiani Gold Stars FC    v FC Samartex 1996         2-0 (2-0)
+    15:00  Heart of Lions FC        v Nations FC               0-1 (0-1)
+    15:00  Accra Hearts of Oak SC   v Karela United FC         0-0 (0-0)
+    15:00  Basake Holy Stars FC     v Aduana FC                2-0 (1-0)
+    15:00  Swedru All Blacks FC     v Techiman Eleven Wonders FC 5-2 (2-0)
+    15:00  Wenchi Young Apostles FC v Vision FC                3-1 (2-0)
+  Unknown
+    Asante Kotoko SC         v Hohoe United FC          3-0 (awarded)
+
+» Matchday 31
+  01.05.2026
+    15:00  Techiman Eleven Wonders FC v Bechem United FC         1-3 (0-2)
+  02.05.2026
+    15:00  Vision FC                v Swedru All Blacks FC     1-2 (0-0)
+  03.05.2026
+    15:00  Aduana FC                v Heart of Lions FC        0-0 (0-0)
+    15:00  Dreams FC                v Asante Kotoko SC         2-0 (1-0)
+    15:00  Karela United FC         v Wenchi Young Apostles FC 2-1 (0-0)
+    15:00  Medeama SC               v Bibiani Gold Stars FC    2-0 (2-0)
+    15:00  Nations FC               v Accra Hearts of Oak SC   0-1 (0-1)
+    15:00  FC Samartex 1996         v Basake Holy Stars FC     3-1 (2-1)
+  Unknown
+    Hohoe United FC          v Berekum Chelsea FC       0-3 (awarded)
+
+» Matchday 32
+  10.05.2026
+    15:00  Asante Kotoko SC         v Techiman Eleven Wonders FC 2-0 (1-0)
+    15:00  Berekum Chelsea FC       v Dreams FC                1-0 (1-0)
+    15:00  Heart of Lions FC        v FC Samartex 1996         3-0 (3-0)
+    15:00  Accra Hearts of Oak SC   v Aduana FC                0-0 (0-0)
+    15:00  Basake Holy Stars FC     v Medeama SC               0-1 (0-0)
+    15:00  Swedru All Blacks FC     v Bechem United FC         1-1 (0-0)
+    15:00  Vision FC                v Karela United FC         3-0 (1-0)
+    15:00  Wenchi Young Apostles FC v Nations FC               1-0 (1-0)
+  Unknown
+    Bibiani Gold Stars FC    v Hohoe United FC          3-0 (awarded)
+
+» Matchday 33
+  17.05.2026
+    15:00  Aduana FC                v Wenchi Young Apostles FC 3-1 (1-1)
+    15:00  Bechem United FC         v Asante Kotoko SC         3-1 (3-0)
+    15:00  Dreams FC                v Bibiani Gold Stars FC    3-1 (1-0)
+    15:00  Techiman Eleven Wonders FC v Berekum Chelsea FC       0-2 (0-1)
+    15:00  Karela United FC         v Swedru All Blacks FC     1-0 (0-0)
+    15:00  Nations FC               v Vision FC                0-1 (0-1)
+    15:00  FC Samartex 1996         v Accra Hearts of Oak SC   1-0 (0-0)
+    16:30  Medeama SC               v Heart of Lions FC        5-2 (2-1)
+  Unknown
+    Hohoe United FC          v Basake Holy Stars FC     0-3 (awarded)
+
+» Matchday 34
+  24.05.2026
+    15:00  Asante Kotoko SC         v Swedru All Blacks FC     1-2 (1-0)
+    15:00  Berekum Chelsea FC       v Bechem United FC         3-2 (2-1)
+    15:00  Bibiani Gold Stars FC    v Techiman Eleven Wonders FC 8-3 (2-1)
+    15:00  Accra Hearts of Oak SC   v Medeama SC               4-2 (1-0)
+    15:00  Basake Holy Stars FC     v Dreams FC                1-4 (0-2)
+    15:00  Karela United FC         v Nations FC               0-1 (0-1)
+    15:00  Vision FC                v Aduana FC                3-0 (1-0)
+    15:00  Wenchi Young Apostles FC v FC Samartex 1996         2-0 (2-0)
+  Unknown
+    Heart of Lions FC        v Hohoe United FC          3-0 (awarded)
+

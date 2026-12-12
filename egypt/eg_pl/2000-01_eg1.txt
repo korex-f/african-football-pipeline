@@ -1,0 +1,299 @@
+= 2000/2001
+# Teams      14
+# Matches    182
+
+» Matchday 1
+  15.09.2000
+    Ghazl El Mahalla SC      v Ismaily SC               0-3
+    El Koroum SC             v Zamalek SC               0-2
+    Dina Farms SC            v Al Ahly SC               0-0
+    Al Mokawloon Al Arab SC  v El Qanah FC              1-0
+    El Tersana SC            v Al Ittihad Alexandria Club 2-0
+    Sohag Railways SC        v El Mansoura SC           0-0
+    Goldi SC                 v Al Masry SC              2-2
+
+» Matchday 2
+  20.09.2000
+    Al Ahly SC               v El Qanah FC              1-0
+    Ismaily SC               v El Koroum SC             3-0
+    Al Mokawloon Al Arab SC  v Ghazl El Mahalla SC      0-1
+    Al Masry SC              v Sohag Railways SC        4-0
+    Al Ittihad Alexandria Club v Goldi SC                 1-1
+    El Mansoura SC           v Dina Farms SC            2-0
+  21.09.2000
+    Zamalek SC               v El Tersana SC            3-0
+
+» Matchday 3
+  28.09.2000
+    Zamalek SC               v Goldi SC                 2-1
+    El Tersana SC            v Ismaily SC               3-3
+    Ghazl El Mahalla SC      v Al Ahly SC               0-2
+    El Qanah FC              v El Mansoura SC           2-0
+    Al Ittihad Alexandria Club v Sohag Railways SC        1-0
+    Al Masry SC              v Dina Farms SC            1-0
+    El Koroum SC             v Al Mokawloon Al Arab SC  1-1
+
+» Matchday 4
+  13.10.2000
+    Al Masry SC              v El Qanah FC              3-1
+    El Mansoura SC           v Ghazl El Mahalla SC      1-1
+    Al Ittihad Alexandria Club v Dina Farms SC            1-2
+  15.10.2000
+    Al Mokawloon Al Arab SC  v El Tersana SC            1-0
+  17.10.2000
+    Al Ahly SC               v El Koroum SC             3-1
+  18.10.2000
+    Zamalek SC               v Sohag Railways SC        2-0
+  19.10.2000
+    Goldi SC                 v Ismaily SC               4-1
+
+» Matchday 5
+  20.10.2000
+    Ghazl El Mahalla SC      v Al Masry SC              0-0
+    El Qanah FC              v Al Ittihad Alexandria Club 2-2
+  22.10.2000
+    Goldi SC                 v Al Mokawloon Al Arab SC  1-1
+    El Tersana SC            v Al Ahly SC               0-6
+    El Koroum SC             v El Mansoura SC           1-1
+    Dina Farms SC            v Zamalek SC               1-2
+  25.11.2000
+    Sohag Railways SC        v Ismaily SC               1-0
+
+» Matchday 6
+  02.11.2000
+    Zamalek SC               v El Qanah FC              1-0
+  27.10.2000
+    Al Masry SC              v El Koroum SC             3-1
+    Al Ittihad Alexandria Club v Ghazl El Mahalla SC      1-1
+    El Mansoura SC           v El Tersana SC            1-0
+  29.10.2000
+    Ismaily SC               v Dina Farms SC            2-0
+  30.10.2000
+    Al Mokawloon Al Arab SC  v Sohag Railways SC        3-0
+  31.10.2000
+    Al Ahly SC               v Goldi SC                 2-1
+
+» Matchday 7
+  05.11.2000
+    Al Masry SC              v Al Ittihad Alexandria Club 2-0
+    El Tersana SC            v El Koroum SC             2-0
+    Goldi SC                 v Ghazl El Mahalla SC      1-0
+  06.11.2000
+    El Mansoura SC           v Zamalek SC               0-1
+    Sohag Railways SC        v El Qanah FC              0-1
+    Dina Farms SC            v Al Mokawloon Al Arab SC  1-1
+  29.12.2000
+    Al Ahly SC               v Ismaily SC               0-0
+
+» Matchday 8
+  10.11.2000
+    El Tersana SC            v Al Masry SC              2-2
+    El Koroum SC             v Goldi SC                 2-2
+    Ghazl El Mahalla SC      v Sohag Railways SC        2-2
+    El Qanah FC              v Dina Farms SC            1-0
+  11.11.2000
+    Ismaily SC               v Al Mokawloon Al Arab SC  1-0
+    Al Ittihad Alexandria Club v El Mansoura SC           1-0
+  16.11.2000
+    Zamalek SC               v Al Ahly SC               1-1
+
+» Matchday 9
+  18.11.2000
+    El Mansoura SC           v Al Masry SC              1-1
+    Dina Farms SC            v Ghazl El Mahalla SC      1-0
+    Goldi SC                 v El Tersana SC            3-0
+    Sohag Railways SC        v El Koroum SC             0-0
+    Ismaily SC               v El Qanah FC              0-0
+  22.11.2000
+    Al Ahly SC               v Al Ittihad Alexandria Club 2-1
+  30.12.2000
+    Zamalek SC               v Al Mokawloon Al Arab SC  3-1
+
+» Matchday 10
+  19.12.2000
+    Zamalek SC               v Ismaily SC               2-1
+  21.11.2000
+    El Tersana SC            v Sohag Railways SC        5-1
+  24.11.2000
+    El Mansoura SC           v Goldi SC                 3-4
+    El Koroum SC             v Dina Farms SC            1-1
+  26.11.2000
+    Ghazl El Mahalla SC      v El Qanah FC              0-0
+    Al Masry SC              v Al Ahly SC               1-1
+    Al Ittihad Alexandria Club v Al Mokawloon Al Arab SC  2-1
+
+» Matchday 11
+  01.12.2000
+    Al Ahly SC               v El Mansoura SC           2-1
+    Sohag Railways SC        v Goldi SC                 0-0
+    Al Mokawloon Al Arab SC  v Al Masry SC              0-0
+    Dina Farms SC            v El Tersana SC            1-1
+  04.12.2000
+    Ismaily SC               v Al Ittihad Alexandria Club 1-0
+  30.11.2000
+    Ghazl El Mahalla SC      v Zamalek SC               0-0
+    El Qanah FC              v El Koroum SC             1-0
+
+» Matchday 12
+  07.12.2000
+    Zamalek SC               v Al Ittihad Alexandria Club 4-1
+  08.12.2000
+    Al Ahly SC               v Sohag Railways SC        2-0
+    Goldi SC                 v Dina Farms SC            0-0
+    El Koroum SC             v Ghazl El Mahalla SC      1-1
+    Al Masry SC              v Ismaily SC               0-0
+    El Mansoura SC           v Al Mokawloon Al Arab SC  1-2
+    El Tersana SC            v El Qanah FC              1-1
+
+» Matchday 13
+  15.12.2000
+    Zamalek SC               v Al Masry SC              1-1
+    Ismaily SC               v El Mansoura SC           2-0
+    Ghazl El Mahalla SC      v El Tersana SC            1-1
+    Al Ittihad Alexandria Club v El Koroum SC             2-1
+  16.12.2000
+    El Qanah FC              v Goldi SC                 1-0
+    Sohag Railways SC        v Dina Farms SC            1-1
+  17.12.2000
+    Al Mokawloon Al Arab SC  v Al Ahly SC               0-2
+
+» Matchday 14
+  23.12.2000
+    Al Ahly SC               v Dina Farms SC            1-0
+    Ismaily SC               v Ghazl El Mahalla SC      1-1
+    El Mansoura SC           v Sohag Railways SC        1-0
+    Al Masry SC              v Goldi SC                 3-1
+    Al Ittihad Alexandria Club v El Tersana SC            1-0
+  24.12.2000
+    Zamalek SC               v El Koroum SC             3-0
+    Al Mokawloon Al Arab SC  v El Qanah FC              2-1
+
+» Matchday 15
+  03.01.2001
+    El Tersana SC            v Zamalek SC               1-3
+    Sohag Railways SC        v Al Masry SC              0-0
+    Goldi SC                 v Al Ittihad Alexandria Club 3-3
+    El Koroum SC             v Ismaily SC               1-1
+    Ghazl El Mahalla SC      v Al Mokawloon Al Arab SC  1-0
+    El Qanah FC              v Al Ahly SC               1-1
+    Dina Farms SC            v El Mansoura SC           1-5
+
+» Matchday 16
+  18.01.2001
+    Al Ahly SC               v Ghazl El Mahalla SC      2-1
+    Ismaily SC               v El Tersana SC            2-1
+    El Mansoura SC           v El Qanah FC              1-0
+    Al Mokawloon Al Arab SC  v El Koroum SC             0-0
+    Al Ittihad Alexandria Club v Sohag Railways SC        3-1
+    Al Masry SC              v Dina Farms SC            2-0
+  19.01.2001
+    Zamalek SC               v Goldi SC                 3-1
+
+» Matchday 18
+  05.02.2001
+    El Koroum SC             v Al Ahly SC               0-2
+    El Qanah FC              v Al Masry SC              1-1
+    Ghazl El Mahalla SC      v El Mansoura SC           0-0
+    Dina Farms SC            v Al Ittihad Alexandria Club 1-2
+    El Tersana SC            v Al Mokawloon Al Arab SC  2-2
+  06.02.2001
+    Ismaily SC               v Goldi SC                 0-1
+    Sohag Railways SC        v Zamalek SC               0-2
+  09.02.2001
+    Al Masry SC              v Ghazl El Mahalla SC      1-1
+    Al Ittihad Alexandria Club v El Qanah FC              1-3
+    Al Ahly SC               v El Tersana SC            1-0
+    El Mansoura SC           v El Koroum SC             1-0
+  10.02.2001
+    Al Mokawloon Al Arab SC  v Goldi SC                 3-1
+    Ismaily SC               v Sohag Railways SC        3-1
+  17.04.2001
+    Zamalek SC               v Dina Farms SC            1-2
+
+» Matchday 19
+  14.02.2001
+    El Tersana SC            v El Mansoura SC           2-2
+    El Koroum SC             v Al Masry SC              1-3
+    Ghazl El Mahalla SC      v Al Ittihad Alexandria Club 0-1
+    Sohag Railways SC        v Al Mokawloon Al Arab SC  1-0
+    Dina Farms SC            v Ismaily SC               0-2
+    Goldi SC                 v Al Ahly SC               0-0
+  15.02.2001
+    El Qanah FC              v Zamalek SC               2-2
+
+» Matchday 20
+  18.02.2001
+    Al Mokawloon Al Arab SC  v Dina Farms SC            3-1
+    Ismaily SC               v Al Ahly SC               1-0
+    Ghazl El Mahalla SC      v Goldi SC                 1-0
+    Al Ittihad Alexandria Club v Al Masry SC              0-1
+  19.02.2001
+    El Qanah FC              v Sohag Railways SC        1-0
+    El Koroum SC             v El Tersana SC            2-2
+    Zamalek SC               v El Mansoura SC           2-0
+
+» Matchday 21
+  02.03.2001
+    Al Ahly SC               v Zamalek SC               1-3
+    El Mansoura SC           v Al Ittihad Alexandria Club 2-0
+    Goldi SC                 v El Koroum SC             1-0
+    Dina Farms SC            v El Qanah FC              0-1
+    Al Masry SC              v El Tersana SC            3-0
+    Al Mokawloon Al Arab SC  v Ismaily SC               1-1
+    Sohag Railways SC        v Ghazl El Mahalla SC      1-3
+
+» Matchday 22
+  15.03.2001
+    El Koroum SC             v Sohag Railways SC        2-1
+  16.03.2001
+    El Qanah FC              v Ismaily SC               0-0
+    Al Masry SC              v El Mansoura SC           0-1
+    El Tersana SC            v Goldi SC                 2-1
+    Ghazl El Mahalla SC      v Dina Farms SC            0-0
+    Zamalek SC               v Al Mokawloon Al Arab SC  3-1
+    Al Ittihad Alexandria Club v Al Ahly SC               1-2
+
+» Matchday 23
+  08.04.2001
+    Goldi SC                 v El Mansoura SC           2-0
+    Dina Farms SC            v El Koroum SC             2-1
+  09.04.2001
+    Al Mokawloon Al Arab SC  v Al Ittihad Alexandria Club 1-0
+    Sohag Railways SC        v El Tersana SC            0-3
+    El Qanah FC              v Ghazl El Mahalla SC      1-0
+    Al Ahly SC               v Al Masry SC              0-1
+    Ismaily SC               v Zamalek SC               1-1
+
+» Matchday 24
+  20.04.2001
+    El Mansoura SC           v Al Ahly SC               0-1
+    Al Ittihad Alexandria Club v Ismaily SC               0-3
+    Al Masry SC              v Al Mokawloon Al Arab SC  1-1
+    Goldi SC                 v Sohag Railways SC        3-0
+  21.04.2001
+    El Koroum SC             v El Qanah FC              1-2
+    El Tersana SC            v Dina Farms SC            2-1
+    Zamalek SC               v Ghazl El Mahalla SC      2-1
+
+» Matchday 25
+  29.04.2001
+    Sohag Railways SC        v Al Ahly SC               3-4
+    Ismaily SC               v Al Masry SC              0-0
+    Al Ittihad Alexandria Club v Zamalek SC               1-3
+    Al Mokawloon Al Arab SC  v El Mansoura SC           0-1
+  30.04.2001
+    Ghazl El Mahalla SC      v El Koroum SC             1-0
+    El Qanah FC              v El Tersana SC            3-0
+    Dina Farms SC            v Goldi SC                 2-1
+
+» Matchday 26
+  15.05.2001
+    Al Ahly SC               v Al Mokawloon Al Arab SC  3-0
+    El Mansoura SC           v Ismaily SC               2-0
+    Dina Farms SC            v Sohag Railways SC        5-1
+    Goldi SC                 v El Qanah FC              0-0
+    El Koroum SC             v Al Ittihad Alexandria Club 1-1
+    El Tersana SC            v Ghazl El Mahalla SC      1-1
+  16.05.2001
+    Al Masry SC              v Zamalek SC               0-2
+
