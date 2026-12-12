@@ -10,7 +10,7 @@ Each entry records what changed, why, how, the verification and the trade-offs. 
 
 **How the project did it:** `hold_back()` in `pipeline/submission.py` runs after `choose_sources()`. `write_submission()` returns the files and the held-back seasons. `LeagueConfig` has `incomplete_seasons`; the loader checks it.
 
-**Verification:** 4 unit tests of the rule, 7 loader tests, report and database tests. All 44 small seasons of the survey are held back. An export from the live database: NPFL 16, Ghana 21, Egypt 25 files; 4 seasons held back. All CI checks pass.
+**Verification:** 4 unit tests of the rule, 7 loader tests, report and database tests. All 44 small seasons of the survey are held back. An export from the live database: NPFL 17, Ghana 21, Egypt 25 files; 4 seasons held back. NPFL 2007/2008 (Wikki Tourists against Nasarawa United not played, Kano Pillars champions) gets the override 379 and its file. All CI checks pass.
 
 **Trade-offs:** A real small season (a first league of 6 teams) is held back too, until it gets an `expected_matches` value. A season that stopped after most of its matches needs the list.
 
