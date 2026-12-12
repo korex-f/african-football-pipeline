@@ -20,6 +20,7 @@ from african_football.sources.soccerway.parser import (
     parse_match_page,
     parse_results_page,
     parse_round,
+    row_datetime,
     to_source_match,
 )
 
@@ -170,6 +171,46 @@ def test_date_from_row_when_no_match_page():
     assert m.match_date == date(2024, 6, 23)
     assert m.kickoff_local is None
     assert m.ht_home is None
+
+
+def test_awarded_match_without_match_page_gets_the_short_row_date():
+    # Ghana 2025/2026: the rows of the current season have no year
+    # ('03.04. 15:00'), and an awarded match has no match page.
+    row = _row(indicator="Awrd", home_score="3", away_score="0", date="03.04. 15:00")
+    m = to_source_match(
+        row,
+        None,
+        league_code="gh_pl",
+        season="2025/2026",
+        timezone="Africa/Accra",
+        near=date(2026, 4, 5),
+    )
+    assert m is not None
+    assert m.status is MatchStatus.AWARDED
+    assert m.match_date == date(2026, 4, 3)
+    assert m.kickoff_local == time(15, 0)
+
+
+@pytest.mark.parametrize(
+    ("text", "season", "near", "expected"),
+    [
+        ("23.06.2024", "2023/2024", None, (date(2024, 6, 23), None)),
+        ("23.05. 15:00", "2025/2026", date(2026, 5, 24), (date(2026, 5, 23), time(15))),
+        # A season over two years: the year nearest to the row above.
+        ("20.12. 16:00", "2025/2026", date(2026, 1, 3), (date(2025, 12, 20), time(16))),
+        # Without a row above: a month from July is in the first year.
+        ("20.08.", "2025/2026", None, (date(2025, 8, 20), None)),
+        ("20.03.", "2025/2026", None, (date(2026, 3, 20), None)),
+        # A season in one year.
+        ("20.03. 15:00", "2019", None, (date(2019, 3, 20), time(15))),
+        # 29 February exists only in a leap year.
+        ("29.02.", "2023/2024", None, (date(2024, 2, 29), None)),
+        ("Postp.", "2025/2026", None, (None, None)),
+        (None, "2025/2026", None, (None, None)),
+    ],
+)
+def test_row_datetime(text, season, near, expected):
+    assert row_datetime(text, season, near) == expected
 
 
 def test_penalty_shootout_keeps_goals_and_penalties_apart():
