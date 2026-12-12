@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: An awarded Soccerway match keeps its date
+
+**What happened:** A Soccerway results row without the year (`03.04. 15:00`, the form of the rows of the current season) now gives a date and a time. The year comes from the season label; in a season over two years, it is the year that puts the date nearest to the row above.
+
+**Why it was necessary:** The pipeline gets the date from the match page, and an awarded match has no match page. The fallback read only `dd.mm.yyyy`. Thus the 7 awarded matches against Hohoe United (Ghana 2025/2026, 3-0 each, from round 28) had no date, and the submission file had them only as `# No date` comment lines: OpenFootball would not read them.
+
+**How the project did it:** `row_datetime()` in `sources/soccerway/parser.py` reads both forms. `to_source_match()` uses it if there is no kick-off from a match page, with the new argument `near`. The adapter gives the date of the row above.
+
+**Verification:** The stored results page of Ghana 2025/2026 gives 306 matches with a date (before: 299); the 7 awarded matches get 3 April to 23 May 2026, the same dates as RSSSF (round 34: RSSSF 24 May). 10 new unit tests. All CI checks pass.
+
+**Trade-offs:** The year of a short date is a calculation; RSSSF and the comparison of decision 49 show a wrong year.
+
 ## December 2026: A workflow prepares the OpenFootball pull request
 
 **What happened:** The manual workflow `Prepare OpenFootball PR` puts the NEW seasons of one league on a branch of the fork of openfootball/world, and shows the link, the title and the description of the pull request. A person examines the branch and opens the pull request. See [decision 50](docs/decisions/0050-openfootball-pr-workflow.md).

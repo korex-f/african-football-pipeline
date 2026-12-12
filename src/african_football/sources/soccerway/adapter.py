@@ -29,6 +29,7 @@ Typical usage:
 
 import asyncio
 import random
+from datetime import date
 from typing import Any, Optional
 
 from playwright.async_api import (
@@ -558,6 +559,9 @@ class SoccerwayAdapter:
             raise ValueError(f"No stored results page for {season.season}.")
 
         matches = []
+        # The date of the row above: a row date without the year (an awarded
+        # match has no match page) gets the year nearest to it.
+        near: Optional[date] = None
         for row in parse_results_page(store.load(results)):
             page = None
             raw_documents: tuple[str, ...] = (results.sha256,)
@@ -566,7 +570,11 @@ class SoccerwayAdapter:
                 page = self._match_page(store, match_document)
                 raw_documents += (match_document.sha256,)
 
-            match = self._to_source_match(league, season, row, page, raw_documents)
+            match = self._to_source_match(
+                league, season, row, page, raw_documents, near
+            )
+            if match is not None and match.match_date is not None:
+                near = match.match_date
             if match is None:
                 self.logger.log(
                     f"Skipping unparseable match row {row.match_id}", level="WARNING"
@@ -582,6 +590,7 @@ class SoccerwayAdapter:
         row: ResultRow,
         page: Optional[MatchPage],
         raw_documents: tuple[str, ...],
+        near: Optional[date] = None,
     ) -> Optional[SourceMatch]:
         """Call to_source_match. Return None if the data breaks a rule."""
         try:
@@ -592,6 +601,7 @@ class SoccerwayAdapter:
                 season=season.season,
                 timezone=league.timezone,
                 raw_documents=raw_documents,
+                near=near,
             )
         except ValidationError as e:
             self.logger.log(

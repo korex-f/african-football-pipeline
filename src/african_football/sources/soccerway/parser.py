@@ -54,6 +54,9 @@ AWARDED_INDICATORS = {"awrd", "wo"}
 SCORE_PATTERN = re.compile(r"^(\d+)\s*-\s*(\d+)$")
 KICKOFF_PATTERN = re.compile(r"^\d{2}\.\d{2}\.\d{4} \d{2}:\d{2}$")
 DATE_PATTERN = re.compile(r"^\d{2}\.\d{2}\.\d{4}$")
+# The date of a results row: '23.06.2024', or without the year (the rows of
+# the current season): '23.05. 15:00'. The time is in the browser timezone.
+ROW_DATE_PATTERN = re.compile(r"^(\d{2})\.(\d{2})\.(\d{4})?(?:\s+(\d{2}):(\d{2}))?$")
 
 
 # ---------------------------------------------------------------------------
@@ -354,10 +357,52 @@ def _to_int(value: Optional[str]) -> Optional[int]:
     return int(cleaned) if cleaned is not None else None
 
 
-def _row_date(text: Optional[str]) -> Optional[date]:
-    if text and DATE_PATTERN.match(text.strip()):
-        return datetime.strptime(text.strip(), "%d.%m.%Y").date()
-    return None
+def _season_years(season: str) -> list[int]:
+    """The years of a season label: '2025/2026' gives [2025, 2026]."""
+    return sorted({int(y) for y in re.findall(r"\d{4}", season)})
+
+
+def row_datetime(
+    text: Optional[str], season: str, near: Optional[date] = None
+) -> tuple[Optional[date], Optional[time]]:
+    """Give the date and the time of a results row.
+
+    A row without the year ('03.04. 15:00') gets a year of the season label.
+    In a season over two years, the year is the one that puts the date
+    nearest to 'near' (the date of the row above it on the page). Without
+    'near', a month from July is in the first year.
+
+    Args:
+        text:   The date text of the row, for example '23.05. 15:00'.
+        season: The season label, for example '2025/2026'.
+        near:   The date of a nearby row, or None.
+
+    Returns:
+        The date and the time; None for a part that the text does not give.
+    """
+    found = ROW_DATE_PATTERN.match((text or "").strip())
+    if found is None:
+        return None, None
+    day, month, year, hour, minute = found.groups()
+    kickoff = time(int(hour), int(minute)) if hour is not None else None
+
+    if year is not None:
+        years = [int(year)]
+    else:
+        years = _season_years(season)
+    candidates = []
+    for candidate in years:
+        try:
+            candidates.append(date(candidate, int(month), int(day)))
+        except ValueError:
+            continue
+    if not candidates:
+        return None, None
+    if len(candidates) == 1:
+        return candidates[0], kickoff
+    if near is not None:
+        return min(candidates, key=lambda d: abs((d - near).days)), kickoff
+    return (candidates[0] if int(month) >= 7 else candidates[-1]), kickoff
 
 
 def to_source_match(
@@ -368,6 +413,7 @@ def to_source_match(
     season: str,
     timezone: str,
     raw_documents: tuple[str, ...] = (),
+    near: Optional[date] = None,
 ) -> Optional[SourceMatch]:
     """
     Make a SourceMatch from a results row and its match page.
@@ -379,7 +425,8 @@ def to_source_match(
       - A row that is not awarded and has no score gives None. The old
         scraper has the same rule.
       - The date and the kick-off time come from the match page. If the
-        page has no kick-off, the date comes from the results row.
+        page has no kick-off (or there is no page, as for an awarded match),
+        they come from the results row (row_datetime()).
 
     Args:
         row:           The results row.
@@ -388,6 +435,8 @@ def to_source_match(
         season:        The season label, for example '2023/2024'.
         timezone:      The timezone that the browser used for the pages.
         raw_documents: The sha256 values of the pages that gave the data.
+        near:          The date of the row above on the page, for a row
+                       date without the year (row_datetime()).
 
     Returns:
         A SourceMatch, or None if the row has no usable match.
@@ -418,7 +467,7 @@ def to_source_match(
     if page and page.kickoff:
         match_date, kickoff_local = page.kickoff.date(), page.kickoff.time()
     else:
-        match_date = _row_date(row.date)
+        match_date, kickoff_local = row_datetime(row.date, season, near)
 
     ht_home = ht_away = None
     if page and page.halftime and has_goals:
