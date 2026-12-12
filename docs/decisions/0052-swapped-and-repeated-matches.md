@@ -24,5 +24,5 @@
 
 ## Trade-offs
 
-- **No automatic swap.** A double home fixture shows that one of two matches is wrong, not which one. An entry needs a second source. Other seasons have such pairs, most of them in Egypt (26 in 1997/1998).
+- **No automatic swap.** A double home fixture shows that one of two matches is wrong, not which one. An entry needs a second source. Other seasons have such pairs, most of them in Egypt (25 in 1997/1998).
 - **A change of the page.** If RSSSF corrects the page, the entry finds no match, and the log has a warning. Then remove the entry.
