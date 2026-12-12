@@ -84,19 +84,17 @@ class TestParseSelection:
 
 
 class TestNormalizeTeamNames:
-    """Tests for the team name normalization wrapper."""
+    """main.py uses the shared team-name step (pipeline/submission.py)."""
 
     def test_skips_gracefully_when_no_canonical_file(
         self, nigeria_npfl, completed_season, sample_data, tmp_path
     ):
         """Normalisation should return data unchanged when no file exists."""
-
-        original_dir = main.CANONICAL_TEAMS_DIR
-        main.CANONICAL_TEAMS_DIR = str(tmp_path / "nonexistent")
-        logger = PipelineLogger(log_dir=tmp_path / "logs")
-
         result = normalise_team_names(
-            sample_data, nigeria_npfl, completed_season, logger
+            sample_data,
+            nigeria_npfl,
+            completed_season,
+            canonical_dir=tmp_path / "nonexistent",
         )
 
         assert result["stages"][0]["matches"][0]["home_team"] == "Enyimba"
@@ -104,27 +102,21 @@ class TestNormalizeTeamNames:
             result["stages"][0]["matches"][1]["home_team"] == "Enyimba International FC"
         )
 
-        main.CANONICAL_TEAMS_DIR = original_dir
-
     def test_normalises_when_canonical_file_exists(
         self, nigeria_npfl, completed_season, sample_data, sample_teams, tmp_path
     ):
         """Team names should resolve to canonical forms."""
-
-        # Create canonical file
         canonical_dir = tmp_path / "canonical"
         canonical_dir.mkdir()
-        canonical_file = canonical_dir / "nigeria_npfl.yaml"
-
-        with open(canonical_file, "w") as file:
+        with open(canonical_dir / "nigeria_npfl.yaml", "w") as file:
             yaml.dump({"teams": sample_teams}, file)
 
-        original_dir = main.CANONICAL_TEAMS_DIR
-        main.CANONICAL_TEAMS_DIR = str(canonical_dir)
-        logger = PipelineLogger(log_dir=tmp_path / "logs")
-
         result = normalise_team_names(
-            sample_data, nigeria_npfl, completed_season, logger
+            sample_data,
+            nigeria_npfl,
+            completed_season,
+            canonical_dir=canonical_dir,
+            review_dir=tmp_path / "review",
         )
 
         matches = result["stages"][0]["matches"]
@@ -132,19 +124,14 @@ class TestNormalizeTeamNames:
         assert matches[0]["away_team"] == "Kano Pillars FC"
         assert matches[1]["home_team"] == "Enyimba FC"
         assert matches[1]["away_team"] == "Kano Pillars FC"
-        main.CANONICAL_TEAMS_DIR = original_dir
 
     def test_handles_empty_stages(self, nigeria_npfl, completed_season, tmp_path):
         """Should handle data with no stages gracefully."""
-
-        original_dir = main.CANONICAL_TEAMS_DIR
-        main.CANONICAL_TEAMS_DIR = str(tmp_path / "nonexistent")
-        logger = PipelineLogger(log_dir=tmp_path / "logs")
-
         data: dict = {"stages": []}
-        result = normalise_team_names(data, nigeria_npfl, completed_season, logger)
+        result = normalise_team_names(
+            data, nigeria_npfl, completed_season, canonical_dir=tmp_path / "none"
+        )
         assert result["stages"] == []
-        main.CANONICAL_TEAMS_DIR = original_dir
 
 
 # ----------------------------- parse_args ----------------------------------------

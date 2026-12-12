@@ -10,6 +10,7 @@ These tests need the Playwright Chromium installation.
 """
 
 import asyncio
+import time as clock
 from datetime import time
 from pathlib import Path
 from typing import Any, Optional
@@ -85,10 +86,15 @@ class _FakeSite:
     """Answer the browser requests with fixture pages. Count the requests."""
 
     def __init__(
-        self, no_halftime: Optional[str] = None, has_standings: bool = True
+        self,
+        no_halftime: Optional[str] = None,
+        has_standings: bool = True,
+        empty: Optional[str] = None,
     ) -> None:
         self.no_halftime = no_halftime
         self.has_standings = has_standings
+        # A match ID whose page does not load: no halftime, no kick-off.
+        self.empty = empty
         self.requests: list[str] = []
         self.results = (FIXTURES / "league_results.html").read_text()
         self.match_page = (FIXTURES / "match_page.html").read_text()
@@ -112,6 +118,8 @@ class _FakeSite:
             body = self.match_page
             if self.no_halftime and self.no_halftime in url:
                 body = self.match_page_without_halftime
+            if self.empty and self.empty in url:
+                body = "<html><body></body></html>"
             await route.fulfill(body=body, content_type="text/html")
         else:
             # Images, scripts, fonts: not necessary for the tests.
@@ -217,20 +225,17 @@ def test_second_fetch_uses_the_raw_store(league, season, store):
     assert site.requests == []
 
 
-def test_match_page_without_halftime_is_kept_and_retried(
+def test_loaded_match_page_without_halftime_is_kept_and_not_retried(
     league, season, store, monkeypatch
 ):
     monkeypatch.setattr(adapter_module, "HALFTIME_WAIT_MS", 300)
-    logger = _RecordingLogger()
     site = _FakeSite(no_halftime=AKWA)
 
-    adapter = asyncio.run(_fetch(league, season, store, site, logger))
+    adapter = asyncio.run(_fetch(league, season, store, site))
 
-    # The page was tried in all three passes. The old scraper stopped
-    # after pass 2.
+    # The page loaded (it has the kick-off time), thus one request is enough.
     akwa_requests = [u for u in site.requests if AKWA in u]
-    assert len(akwa_requests) == 3
-    assert any(m.startswith("Halftime pass 3") for m in logger.messages)
+    assert len(akwa_requests) == 1
     akwa_url = akwa_requests[0]
     assert adapter.missing_halftime == [akwa_url]
 
@@ -239,10 +244,70 @@ def test_match_page_without_halftime_is_kept_and_retried(
     assert matches[0].kickoff_local == time(16, 0)
     assert matches[0].ht_home is None
 
+    # The next fetch does not get the page again.
+    site_again = _FakeSite()
+    asyncio.run(_fetch(league, season, store, site_again))
+    assert site_again.requests == []
+
+
+def test_match_page_that_did_not_load_is_retried(league, season, store, monkeypatch):
+    monkeypatch.setattr(adapter_module, "HALFTIME_WAIT_MS", 300)
+    logger = _RecordingLogger()
+    site = _FakeSite(empty=AKWA)
+
+    adapter = asyncio.run(_fetch(league, season, store, site, logger))
+
+    # The page was tried in all three passes.
+    akwa_requests = [u for u in site.requests if AKWA in u]
+    assert len(akwa_requests) == 3
+    assert any(m.startswith("Halftime pass 3") for m in logger.messages)
+    akwa_url = akwa_requests[0]
+    assert adapter.missing_halftime == [akwa_url]
+
     # The next fetch gets only this page again.
     site_again = _FakeSite()
     asyncio.run(_fetch(league, season, store, site_again))
     assert site_again.requests == [akwa_url]
+
+
+def test_season_without_halftime_waits_only_for_the_kick_off(
+    league, season, store, monkeypatch
+):
+    monkeypatch.setattr(adapter_module, "HALFTIME_AFTER_KICKOFF_MS", 3000)
+    monkeypatch.setattr(adapter_module, "NO_HALFTIME_SAMPLE", 1)
+    logger = _RecordingLogger()
+    # No match page has a halftime score.
+    site = _FakeSite(no_halftime="/match/")
+
+    start = clock.monotonic()
+    adapter = asyncio.run(_fetch(league, season, store, site, logger))
+    elapsed = clock.monotonic() - start
+
+    # The first page waits 3 seconds for the halftime score. The second page
+    # waits only for the kick-off time, which is on the page at once.
+    assert elapsed < 5.5
+    assert sum("Wait only for the kick-off time" in m for m in logger.messages) == 1
+    assert len(adapter.missing_halftime) == 2
+    assert len([u for u in site.requests if "/match/" in u]) == 2
+
+
+def test_page_without_halftime_waits_only_a_short_time_after_the_kick_off(
+    league, season, store, monkeypatch
+):
+    # The long wait is 20 seconds. The test does not finish in time if the
+    # adapter waits for the halftime score for this long.
+    monkeypatch.setattr(adapter_module, "HALFTIME_WAIT_MS", 20000)
+    monkeypatch.setattr(adapter_module, "HALFTIME_AFTER_KICKOFF_MS", 1000)
+    # The sample is large, thus the season is never marked "no halftime".
+    site = _FakeSite(no_halftime="/match/")
+
+    start = clock.monotonic()
+    adapter = asyncio.run(_fetch(league, season, store, site))
+    elapsed = clock.monotonic() - start
+
+    # Two pages wait 1 second each for the halftime score.
+    assert elapsed < 8
+    assert len(adapter.missing_halftime) == 2
 
 
 def test_damaged_match_page_is_fetched_again(league, season, store):

@@ -16,7 +16,6 @@ import asyncio
 import os
 import sys
 from datetime import datetime
-from pathlib import Path
 from typing import Any
 
 import psycopg
@@ -25,17 +24,16 @@ from african_football.config.config_loader import load_leagues
 from african_football.db.migrate import pending
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord
+from african_football.pipeline.submission import normalise_team_names
 from african_football.scraping.scraper import SOURCES, FootballScraper
 from african_football.scraping.season_discoverer import SeasonDiscoverer
 from african_football.sources.rsssf.adapter import RsssfAdapter
-from african_football.utils.file_saver import build_season_str, save_json, save_txt
+from african_football.utils.file_saver import save_json, save_txt
 from african_football.utils.logger import PipelineLogger
-from african_football.utils.team_normalizer import TeamNormalizer
 
 # ---------------------------- Constants ----------------------------------------
 
 CONFIG_PATH = "config/leagues.yaml"
-CANONICAL_TEAMS_DIR = "config/canonical_teams"
 MAX_RETRIES = 3
 RETRY_DELAYS = [0, 10, 30]  # seconds before each attempt
 HEADLESS = False  # set True for pipeline use, False for development
@@ -258,57 +256,6 @@ async def retry_scrape(
 # --------------------------- Normalisation ----------------------------------------
 
 
-def normalise_team_names(
-    data: dict[str, Any],
-    league: LeagueConfig,
-    season: SeasonRecord,
-    logger: PipelineLogger,
-) -> dict[str, Any]:
-    """
-    Normalize team names in scraped data using canonical team files.
-
-    Looks for a canonical teams YAML file matching the league code.
-    If the file does not exist, logs a warning and returns the data
-    unchanged — raw data is still valuable without normalised names.
-
-    Args:
-        data:    The scraped match data dictionary.
-        league:  League configuration for path resolution.
-        season:  SeasonRecord for review log naming.
-        logger:  Pipeline logger instance.
-
-    Returns:
-        The data dictionary with team names normalised where possible.
-    """
-    canonical_path = Path(CANONICAL_TEAMS_DIR) / f"{league.country}_{league.code}.yaml"
-
-    if not canonical_path.exists():
-        logger.log(
-            f"No canonical teams file for {league.code} at {canonical_path}. "
-            "skipping normalisation.",
-            level="WARNING",
-        )
-        return data
-
-    season_str = build_season_str(season.start_year, season.end_year)
-    review_log_path = (
-        Path("data/logs/unmatched_teams")
-        / f"{league.country}_{league.code}_{season_str}.txt"
-    )
-
-    normalizer = TeamNormalizer(canonical_path, review_log_path)
-
-    for stage in data.get("stages", []):
-        for match in stage.get("matches", []):
-            match["home_team"] = normalizer.resolve(match["home_team"])
-            match["away_team"] = normalizer.resolve(match["away_team"])
-
-    logger.log(
-        f"Team names normalized for {league.code} {season.season}", level="SUCCESS"
-    )
-    return data
-
-
 # ----------------------------------- Pipeline Run -----------------------------------
 
 
@@ -358,7 +305,7 @@ async def run_single(
         return result
 
     # Normalise team names
-    data = normalise_team_names(data, league, season, logger)
+    data = normalise_team_names(data, league, season)
 
     # Save outputs
     json_path = save_json(

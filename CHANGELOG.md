@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: The Airflow DAG calls the library
+
+**What happened:** A new DAG `african_football_pipeline` runs each Monday at 03:00: it applies the migrations, runs each league (3 at a time) with `run_league()`, and prints a report that fails if a league failed. A manual run can choose leagues with the parameter `leagues`. The old DAG, the test DAG and `airflow/plugins/pipeline_tasks.py` are removed. `main.py` uses the shared team-name code. A Soccerway match page that loaded is complete also without a halftime score, the halftime score gets 5 seconds after the kick-off time (measured: 0.9 to 2.0 seconds), and a season without halftime scores waits only for the kick-off time. See [decision 43](docs/decisions/0043-airflow-dag.md).
+
+**Why it was necessary:** The old DAG had a copy of the pipeline from before step 6 (Soccerway only, no checks, no resume, its own team-name code). The first test run of the DAG showed that each old match page without a halftime score took 17.5 seconds in each of 3 passes, in each run: approximately 3 hours for Ghana 2010/11 only.
+
+**How the project did it:** The task code is in `pipeline/airflow_tasks.py`; the DAG file only connects four tasks. The Dockerfile installs the project before Chromium, thus the browser matches the Playwright version. `DATABASE_URL` of the Airflow stack can be changed with `PIPELINE_DATABASE_URL`, and the pipeline log is in `data/logs/pipeline/`.
+
+**Verification:** 13 new unit tests (the task functions, and the DAG file through `DagBag`). 4 adapter tests for the halftime wait, and a measurement on 50 real match pages. A real run in the Airflow containers. All CI checks pass.
+
+**Trade-offs:** A change of `src/` needs a new image. The migrations run without a person. Airflow runs on the local computer until step 6.6.
+
 ## December 2026: Season count leftovers
 
 **What happened:** Three rules of the RSSSF reader change, and two seasons get an `expected_matches` value. A replayed match replaces the match that it repeats. A play-off heading with a colon is a stage. A final-table row with ` -.` in place of the position is read if the team has a full record.

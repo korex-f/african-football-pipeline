@@ -22,7 +22,11 @@ x-airflow-common:
     AIRFLOW__API_AUTH__JWT_ISSUER: ${AIRFlOW__API_AUTH__JWT_ISSUER:-airflow}
     AIRFLOW__SCHEDULER__ENABLE_HEALTH_CHECK: 'true'
     _PIP_ADDITIONAL_REQUIREMENTS: ${_PIP_ADDITIONAL_REQUIREMENTS:-}
-    DATABASE_URL: postgresql://pipeline:pipeline@pipeline-db:5432/football
+    # The pipeline database. PIPELINE_DATABASE_URL changes it (for example
+    # to a copy of the database for a test run).
+    DATABASE_URL: ${PIPELINE_DATABASE_URL:-postgresql://pipeline:pipeline@pipeline-db:5432/football}
+    # The project folder: the tasks read config/ and write data/ here.
+    PROJECT_DIR: /opt/airflow/project
 
     PYTHONPATH: "/opt/airflow"
 
