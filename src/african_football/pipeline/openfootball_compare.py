@@ -41,7 +41,7 @@ import re
 import sys
 from collections import Counter, defaultdict
 from collections.abc import Sequence
-from dataclasses import dataclass, field
+from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Any
 
@@ -419,6 +419,11 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     parser.add_argument("ours", type=Path, help="JSON of the submission files")
     parser.add_argument("theirs", type=Path, help="JSON of openfootball/world/africa")
     parser.add_argument("--out", type=Path, required=True, help="the Markdown report")
+    parser.add_argument(
+        "--json",
+        type=Path,
+        help="also the results as JSON (for openfootball_prepare, decision 50)",
+    )
     return parser.parse_args(argv)
 
 
@@ -431,6 +436,10 @@ def main(argv: Sequence[str] | None = None) -> int:
     results = compare(ours, theirs)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(render_report(results), encoding="utf-8")
+    if args.json:
+        args.json.write_text(
+            json.dumps([asdict(r) for r in results], indent=2), encoding="utf-8"
+        )
 
     summary = summary_table(results)
     print(summary)

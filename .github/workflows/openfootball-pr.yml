@@ -1,0 +1,126 @@
+name: Prepare OpenFootball PR
+
+# Decision 50: put the NEW seasons of one league (COMPARISON.json of the
+# branch submission-files, decision 49) on a branch of the fork of
+# openfootball/world. A person examines the branch and opens the pull
+# request: this workflow does not open it.
+#
+# Setup (once): a fork of openfootball/world in the account of the owner of
+# this repository, and the repository secret OPENFOOTBALL_TOKEN (a
+# fine-grained token for only that fork, with "Contents: Read and write").
+
+on:
+  workflow_dispatch:
+    inputs:
+      league:
+        description: "League code of config/leagues.yaml, for example gh_pl"
+        required: true
+        type: string
+      seasons:
+        description: "Only these files, space separated (for example 2016_gh1.txt). Empty: all NEW seasons"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: openfootball-pr
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OWNER: ${{ github.repository_owner }}
+      LEAGUE: ${{ inputs.league }}
+      SEASONS: ${{ inputs.seasons }}
+    steps:
+      - name: Check the token
+        env:
+          TOKEN: ${{ secrets.OPENFOOTBALL_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::error::The secret OPENFOOTBALL_TOKEN is not set. Refer to decision 50."
+            exit 1
+          fi
+
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Checkout the submission files
+        uses: actions/checkout@v7
+        with:
+          ref: submission-files
+          path: submission
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --locked
+
+      # A full clone without file contents (blobless): the fork can be behind
+      # openfootball/world, and a push from a shallow clone can fail then.
+      - name: Clone openfootball/world
+        run: git clone --quiet --filter=blob:none https://github.com/openfootball/world world
+
+      - name: Put the NEW seasons into the clone
+        run: |
+          uv run python -m african_football.pipeline.openfootball_prepare \
+            --league "$LEAGUE" --seasons "$SEASONS" \
+            --submission submission --world world --out pr
+
+      - name: Push the branch to the fork
+        env:
+          TOKEN: ${{ secrets.OPENFOOTBALL_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          branch=$(cat pr/branch.txt)
+          name=$(gh api "users/$OWNER" -q '.name // .login')
+          id=$(gh api "users/$OWNER" -q .id)
+          fork="https://x-access-token:${TOKEN}@github.com/${OWNER}/world.git"
+          if git ls-remote --exit-code --heads "$fork" "$branch" >/dev/null; then
+            echo "::error::The fork has the branch $branch already. Delete it, or choose other seasons."
+            exit 1
+          fi
+          cd world
+          git switch --quiet -c "$branch"
+          git add africa
+          git -c user.name="$name" -c user.email="${id}+${OWNER}@users.noreply.github.com" \
+            commit --quiet -F ../pr/title.txt
+          git push --quiet "$fork" "HEAD:refs/heads/$branch"
+          echo "BRANCH=$branch" >> "$GITHUB_ENV"
+
+      - name: Upload the pull request text
+        uses: actions/upload-artifact@v7
+        with:
+          name: openfootball-pr-${{ inputs.league }}
+          path: pr/
+          retention-days: 30
+
+      - name: Show the link to open the pull request
+        run: |
+          link="https://github.com/openfootball/world/compare/master...${OWNER}:world:${BRANCH}?expand=1"
+          {
+            echo "## OpenFootball pull request: $(cat pr/title.txt)"
+            echo
+            echo "The branch \`${BRANCH}\` of \`${OWNER}/world\` has the files."
+            echo "Examine it, then open the pull request: [${link}](${link})"
+            echo
+            echo "Or with the GitHub CLI (the text is in the artifact):"
+            echo
+            echo '```'
+            echo "gh pr create -R openfootball/world --head ${OWNER}:${BRANCH} --title \"\$(cat title.txt)\" --body-file body.md"
+            echo '```'
+            echo
+            echo "### Description"
+            echo
+            cat pr/body.md
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "Open the pull request: $link"
