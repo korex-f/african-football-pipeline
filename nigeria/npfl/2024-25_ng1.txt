@@ -1,561 +1,564 @@
-= 2024/2025
+= Nigeria | Professional Football League 2024/2025
+
+# Date       Sat Aug 31 2024 - Sun May 25 2025 (267d)
 # Teams      20
 # Matches    380
-# Left out   Enyimba FC v Katsina United FC  06.10.2024 (abandoned)
-# Left out   Rivers United FC v Katsina United FC  27.02.2025 (abandoned)
+# Source     https://www.rsssf.org/tablesn/nig2025.html
+# Left out   Enyimba FC v Katsina United FC  2024-10-06 (abandoned)
+# Left out   Rivers United FC v Katsina United FC  2025-02-27 (abandoned)
 
-» Matchday 1
-  08.09.2024
-    Heartland FC             v Enyimba FC               1-3
-    Kano Pillars FC          v Ikorodu City FC          3-0
-    Sunshine Stars FC        v Bayelsa United FC        3-0
-    Kwara United FC          v Niger Tornadoes FC       1-2
-    Nasarawa United FC       v Shooting Stars SC        1-1
-    Bendel FC                v Rivers United FC         0-0
-    Plateau United FC        v Katsina United FC        1-0
-    Abia Warriors FC         v Remo Stars FC            0-2
-  09.09.2024
-    Lobi Stars FC            v Akwa United FC           0-0
-  31.08.2024
-    Rangers International FC v El-Kanemi Warriors FC    0-0
 
-» Matchday 2
-  14.09.2024
-    Rivers United FC         v Heartland FC             3-1
-    Remo Stars FC            v Sunshine Stars FC        1-0
-  15.09.2024
-    Akwa United FC           v Abia Warriors FC         1-1
-    Bayelsa United FC        v Kano Pillars FC          1-1
-    Niger Tornadoes FC       v Nasarawa United FC       0-0
-    Katsina United FC        v Bendel FC                2-1
-    Shooting Stars SC        v Plateau United FC        1-1
-  23.10.2024
-    El-Kanemi Warriors FC    v Kwara United FC          1-1
-  25.09.2024
-    Ikorodu City FC          v Rangers International FC 0-1
-    Enyimba FC               v Lobi Stars FC            2-1
+▪ Matchday 1
+  Sat Aug 31 2024
+           Rangers International FC v El-Kanemi Warriors FC     0-0
+  Sun Sep 8
+           Heartland FC             v Enyimba FC                1-3
+           Kano Pillars FC          v Ikorodu City FC           3-0
+           Sunshine Stars FC        v Bayelsa United FC         3-0
+           Kwara United FC          v Niger Tornadoes FC        1-2
+           Nasarawa United FC       v Shooting Stars SC         1-1
+           Bendel FC                v Rivers United FC          0-0
+           Plateau United FC        v Katsina United FC         1-0
+           Abia Warriors FC         v Remo Stars FC             0-2
+  Mon Sep 9
+           Lobi Stars FC            v Akwa United FC            0-0
 
-» Matchday 3
-  02.10.2024
-    Bendel FC                v Shooting Stars SC        1-0
-    Enyimba FC               v Akwa United FC           1-0
-  03.10.2024
-    Rangers International FC v Bayelsa United FC        1-0
-  21.09.2024
-    Lobi Stars FC            v Rivers United FC         0-1
-    Nasarawa United FC       v El-Kanemi Warriors FC    3-4
-  22.09.2024
-    Plateau United FC        v Niger Tornadoes FC       1-2
-    Kano Pillars FC          v Remo Stars FC            0-2
-    Sunshine Stars FC        v Abia Warriors FC         0-0
-    Heartland FC             v Katsina United FC        0-0
-    Kwara United FC          v Ikorodu City FC          0-0
+▪ Matchday 2
+  Sat Sep 14
+           Rivers United FC         v Heartland FC              3-1
+           Remo Stars FC            v Sunshine Stars FC         1-0
+  Sun Sep 15
+           Akwa United FC           v Abia Warriors FC          1-1
+           Bayelsa United FC        v Kano Pillars FC           1-1
+           Niger Tornadoes FC       v Nasarawa United FC        0-0
+           Katsina United FC        v Bendel FC                 2-1
+           Shooting Stars SC        v Plateau United FC         1-1
+  Wed Sep 25
+           Ikorodu City FC          v Rangers International FC  0-1
+           Enyimba FC               v Lobi Stars FC             2-1
+  Wed Oct 23
+           El-Kanemi Warriors FC    v Kwara United FC           1-1
 
-» Matchday 4
-  28.09.2024
-    Ikorodu City FC          v Nasarawa United FC       1-2
-    Akwa United FC           v Sunshine Stars FC        1-2
-  29.09.2024
-    El-Kanemi Warriors FC    v Plateau United FC        2-2
-    Rivers United FC         v Enyimba FC               2-0
-    Niger Tornadoes FC       v Bendel FC                1-1
-    Bayelsa United FC        v Kwara United FC          1-1
-    Katsina United FC        v Lobi Stars FC            3-0
-    Abia Warriors FC         v Kano Pillars FC          2-0
-    Remo Stars FC            v Rangers International FC 2-1
-    Shooting Stars SC        v Heartland FC             1-0
+▪ Matchday 3
+  Sat Sep 21
+           Lobi Stars FC            v Rivers United FC          0-1
+           Nasarawa United FC       v El-Kanemi Warriors FC     3-4
+  Sun Sep 22
+           Plateau United FC        v Niger Tornadoes FC        1-2
+           Kano Pillars FC          v Remo Stars FC             0-2
+           Sunshine Stars FC        v Abia Warriors FC          0-0
+           Heartland FC             v Katsina United FC         0-0
+           Kwara United FC          v Ikorodu City FC           0-0
+  Wed Oct 2
+           Bendel FC                v Shooting Stars SC         1-0
+           Enyimba FC               v Akwa United FC            1-0
+  Thu Oct 3
+           Rangers International FC v Bayelsa United FC         1-0
 
-» Matchday 5
-  05.10.2024
-    Lobi Stars FC            v Shooting Stars SC        1-0
-    Bendel FC                v El-Kanemi Warriors FC    1-1
-  06.10.2024
-    Nasarawa United FC       v Bayelsa United FC        0-0
-    Kwara United FC          v Remo Stars FC            1-0
-    Kano Pillars FC          v Sunshine Stars FC        2-0
-    Rangers International FC v Abia Warriors FC         1-0
-    Plateau United FC        v Ikorodu City FC          1-0
-    Heartland FC             v Niger Tornadoes FC       2-0
-    Rivers United FC         v Akwa United FC           2-1
-  07.10.2024
-    Enyimba FC               v Katsina United FC        3-0
+▪ Matchday 4
+  Sat Sep 28
+           Ikorodu City FC          v Nasarawa United FC        1-2
+           Akwa United FC           v Sunshine Stars FC         1-2
+  Sun Sep 29
+           El-Kanemi Warriors FC    v Plateau United FC         2-2
+           Rivers United FC         v Enyimba FC                2-0
+           Niger Tornadoes FC       v Bendel FC                 1-1
+           Bayelsa United FC        v Kwara United FC           1-1
+           Katsina United FC        v Lobi Stars FC             3-0
+           Abia Warriors FC         v Kano Pillars FC           2-0
+           Remo Stars FC            v Rangers International FC  2-1
+           Shooting Stars SC        v Heartland FC              1-0
 
-» Matchday 6
-  12.10.2024
-    Ikorodu City FC          v Bendel FC                3-0
-    Sunshine Stars FC        v Rangers International FC 1-0
-  13.10.2024
-    Abia Warriors FC         v Kwara United FC          1-0
-    El-Kanemi Warriors FC    v Heartland FC             0-0
-    Bayelsa United FC        v Plateau United FC        1-0
-    Remo Stars FC            v Nasarawa United FC       3-0
-    Niger Tornadoes FC       v Lobi Stars FC            1-1
-    Katsina United FC        v Rivers United FC         0-0
-    Akwa United FC           v Kano Pillars FC          2-0
-    Shooting Stars SC        v Enyimba FC               0-0
+▪ Matchday 5
+  Sat Oct 5
+           Lobi Stars FC            v Shooting Stars SC         1-0
+           Bendel FC                v El-Kanemi Warriors FC     1-1
+  Sun Oct 6
+           Nasarawa United FC       v Bayelsa United FC         0-0
+           Kwara United FC          v Remo Stars FC             1-0
+           Kano Pillars FC          v Sunshine Stars FC         2-0
+           Rangers International FC v Abia Warriors FC          1-0
+           Plateau United FC        v Ikorodu City FC           1-0
+           Heartland FC             v Niger Tornadoes FC        2-0
+           Rivers United FC         v Akwa United FC            2-1
+  Mon Oct 7
+           Enyimba FC               v Katsina United FC         3-0
 
-» Matchday 7
-  16.10.2024
-    Lobi Stars FC            v El-Kanemi Warriors FC    2-2
-    Rangers International FC v Kano Pillars FC          3-4
-    Enyimba FC               v Niger Tornadoes FC       1-1
-    Kwara United FC          v Sunshine Stars FC        3-0
-    Nasarawa United FC       v Abia Warriors FC         3-0
-  17.10.2024
-    Bendel FC                v Bayelsa United FC        3-0
-    Heartland FC             v Ikorodu City FC          1-1
-    Plateau United FC        v Remo Stars FC            3-1
-    Rivers United FC         v Shooting Stars SC        2-0
-    Katsina United FC        v Akwa United FC           1-0
+▪ Matchday 6
+  Sat Oct 12
+           Ikorodu City FC          v Bendel FC                 3-0
+           Sunshine Stars FC        v Rangers International FC  1-0
+  Sun Oct 13
+           Abia Warriors FC         v Kwara United FC           1-0
+           El-Kanemi Warriors FC    v Heartland FC              0-0
+           Bayelsa United FC        v Plateau United FC         1-0
+           Remo Stars FC            v Nasarawa United FC        3-0
+           Niger Tornadoes FC       v Lobi Stars FC             1-1
+           Katsina United FC        v Rivers United FC          0-0
+           Akwa United FC           v Kano Pillars FC           2-0
+           Shooting Stars SC        v Enyimba FC                0-0
 
-» Matchday 8
-  20.10.2024
-    Bayelsa United FC        v Heartland FC             1-0
-    El-Kanemi Warriors FC    v Enyimba FC               1-0
-    Sunshine Stars FC        v Nasarawa United FC       1-0
-    Kano Pillars FC          v Kwara United FC          1-1
-    Abia Warriors FC         v Plateau United FC        3-1
-    Remo Stars FC            v Bendel FC                1-0
-  21.10.2024
-    Ikorodu City FC          v Lobi Stars FC            4-2
-    Niger Tornadoes FC       v Rivers United FC         0-1
-    Shooting Stars SC        v Katsina United FC        1-0
-    Akwa United FC           v Rangers International FC 0-0
+▪ Matchday 7
+  Wed Oct 16
+           Lobi Stars FC            v El-Kanemi Warriors FC     2-2
+           Rangers International FC v Kano Pillars FC           3-4
+           Enyimba FC               v Niger Tornadoes FC        1-1
+           Kwara United FC          v Sunshine Stars FC         3-0
+           Nasarawa United FC       v Abia Warriors FC          3-0
+  Thu Oct 17
+           Bendel FC                v Bayelsa United FC         3-0
+           Heartland FC             v Ikorodu City FC           1-1
+           Plateau United FC        v Remo Stars FC             3-1
+           Rivers United FC         v Shooting Stars SC         2-0
+           Katsina United FC        v Akwa United FC            1-0
 
-» Matchday 9
-  26.10.2024
-    Katsina United FC        v Niger Tornadoes FC       1-1
-    Bendel FC                v Abia Warriors FC         0-1
-  27.10.2024
-    Heartland FC             v Remo Stars FC            1-0
-    Nasarawa United FC       v Kano Pillars FC          1-0
-    Enyimba FC               v Ikorodu City FC          2-1
-    Plateau United FC        v Sunshine Stars FC        3-0
-    Rivers United FC         v El-Kanemi Warriors FC    1-1
-    Shooting Stars SC        v Akwa United FC           2-1
-  28.10.2024
-    Kwara United FC          v Rangers International FC 1-1
-    Lobi Stars FC            v Bayelsa United FC        2-1
+▪ Matchday 8
+  Sun Oct 20
+           Bayelsa United FC        v Heartland FC              1-0
+           El-Kanemi Warriors FC    v Enyimba FC                1-0
+           Sunshine Stars FC        v Nasarawa United FC        1-0
+           Kano Pillars FC          v Kwara United FC           1-1
+           Abia Warriors FC         v Plateau United FC         3-1
+           Remo Stars FC            v Bendel FC                 1-0
+  Mon Oct 21
+           Ikorodu City FC          v Lobi Stars FC             4-2
+           Niger Tornadoes FC       v Rivers United FC          0-1
+           Shooting Stars SC        v Katsina United FC         1-0
+           Akwa United FC           v Rangers International FC  0-0
 
-» Matchday 10
-  03.11.2024
-    El-Kanemi Warriors FC    v Katsina United FC        1-0
-    Abia Warriors FC         v Heartland FC             0-2
-    Sunshine Stars FC        v Bendel FC                1-2
-    Kano Pillars FC          v Plateau United FC        2-1
-    Bayelsa United FC        v Enyimba FC               1-1
-    Remo Stars FC            v Lobi Stars FC            1-0
-    Ikorodu City FC          v Rivers United FC         2-0
-    Niger Tornadoes FC       v Shooting Stars SC        2-0
-    Rangers International FC v Nasarawa United FC       2-0
-    Akwa United FC           v Kwara United FC          2-1
+▪ Matchday 9
+  Sat Oct 26
+           Katsina United FC        v Niger Tornadoes FC        1-1
+           Bendel FC                v Abia Warriors FC          0-1
+  Sun Oct 27
+           Heartland FC             v Remo Stars FC             1-0
+           Nasarawa United FC       v Kano Pillars FC           1-0
+           Enyimba FC               v Ikorodu City FC           2-1
+           Plateau United FC        v Sunshine Stars FC         3-0
+           Rivers United FC         v El-Kanemi Warriors FC     1-1
+           Shooting Stars SC        v Akwa United FC            2-1
+  Mon Oct 28
+           Kwara United FC          v Rangers International FC  1-1
+           Lobi Stars FC            v Bayelsa United FC         2-1
 
-» Matchday 11
-  09.11.2024
-    Bendel FC                v Kano Pillars FC          0-1
-    Lobi Stars FC            v Abia Warriors FC         3-1
-  10.11.2024
-    Katsina United FC        v Ikorodu City FC          1-2
-    Niger Tornadoes FC       v Akwa United FC           1-0
-    Rivers United FC         v Bayelsa United FC        0-1
-    Enyimba FC               v Remo Stars FC            0-0
-    Nasarawa United FC       v Kwara United FC          0-1
-    Heartland FC             v Sunshine Stars FC        1-0
-    Plateau United FC        v Rangers International FC 0-0
-    Shooting Stars SC        v El-Kanemi Warriors FC    3-0
+▪ Matchday 10
+  Sun Nov 3
+           El-Kanemi Warriors FC    v Katsina United FC         1-0
+           Abia Warriors FC         v Heartland FC              0-2
+           Sunshine Stars FC        v Bendel FC                 1-2
+           Kano Pillars FC          v Plateau United FC         2-1
+           Bayelsa United FC        v Enyimba FC                1-1
+           Remo Stars FC            v Lobi Stars FC             1-0
+           Ikorodu City FC          v Rivers United FC          2-0
+           Niger Tornadoes FC       v Shooting Stars SC         2-0
+           Rangers International FC v Nasarawa United FC        2-0
+           Akwa United FC           v Kwara United FC           2-1
 
-» Matchday 12
-  16.11.2024
-    Akwa United FC           v Nasarawa United FC       1-0
-  17.11.2024
-    El-Kanemi Warriors FC    v Niger Tornadoes FC       1-0
-    Kano Pillars FC          v Heartland FC             2-2
-    Sunshine Stars FC        v Lobi Stars FC            1-0
-    Kwara United FC          v Plateau United FC        2-0
-    Bayelsa United FC        v Katsina United FC        1-1
-    Remo Stars FC            v Rivers United FC         0-0
-    Ikorodu City FC          v Shooting Stars SC        2-1
-    Rangers International FC v Bendel FC                3-2
-    Abia Warriors FC         v Enyimba FC               1-1
+▪ Matchday 11
+  Sat Nov 9
+           Bendel FC                v Kano Pillars FC           0-1
+           Lobi Stars FC            v Abia Warriors FC          3-1
+  Sun Nov 10
+           Katsina United FC        v Ikorodu City FC           1-2
+           Niger Tornadoes FC       v Akwa United FC            1-0
+           Rivers United FC         v Bayelsa United FC         0-1
+           Enyimba FC               v Remo Stars FC             0-0
+           Nasarawa United FC       v Kwara United FC           0-1
+           Heartland FC             v Sunshine Stars FC         1-0
+           Plateau United FC        v Rangers International FC  0-0
+           Shooting Stars SC        v El-Kanemi Warriors FC     3-0
 
-» Matchday 13
-  11.12.2024
-    Enyimba FC               v Sunshine Stars FC        0-0
-  23.11.2024
-    Heartland FC             v Rangers International FC 0-0
-    Bendel FC                v Kwara United FC          3-1
-    Lobi Stars FC            v Kano Pillars FC          2-2
-    Niger Tornadoes FC       v Ikorodu City FC          0-0
-    El-Kanemi Warriors FC    v Akwa United FC           1-0
-  24.11.2024
-    Plateau United FC        v Nasarawa United FC       2-0
-    Katsina United FC        v Remo Stars FC            2-0
-    Rivers United FC         v Abia Warriors FC         1-0
-    Shooting Stars SC        v Bayelsa United FC        1-0
+▪ Matchday 12
+  Sat Nov 16
+           Akwa United FC           v Nasarawa United FC        1-0
+  Sun Nov 17
+           El-Kanemi Warriors FC    v Niger Tornadoes FC        1-0
+           Kano Pillars FC          v Heartland FC              2-2
+           Sunshine Stars FC        v Lobi Stars FC             1-0
+           Kwara United FC          v Plateau United FC         2-0
+           Bayelsa United FC        v Katsina United FC         1-1
+           Remo Stars FC            v Rivers United FC          0-0
+           Ikorodu City FC          v Shooting Stars SC         2-1
+           Rangers International FC v Bendel FC                 3-2
+           Abia Warriors FC         v Enyimba FC                1-1
 
-» Matchday 14
-  23.01.2025
-    Kano Pillars FC          v Enyimba FC               2-0
-  27.11.2024
-    Akwa United FC           v Plateau United FC        1-0
-    Sunshine Stars FC        v Rivers United FC         1-1
-    Kwara United FC          v Heartland FC             1-0
-    Bayelsa United FC        v Niger Tornadoes FC       4-1
-    Nasarawa United FC       v Bendel FC                2-1
-    Remo Stars FC            v Shooting Stars SC        2-0
-    Ikorodu City FC          v El-Kanemi Warriors FC    2-0
-    Rangers International FC v Lobi Stars FC            3-0
-    Abia Warriors FC         v Katsina United FC        2-0
+▪ Matchday 13
+  Sat Nov 23
+           Heartland FC             v Rangers International FC  0-0
+           Bendel FC                v Kwara United FC           3-1
+           Lobi Stars FC            v Kano Pillars FC           2-2
+           Niger Tornadoes FC       v Ikorodu City FC           0-0
+           El-Kanemi Warriors FC    v Akwa United FC            1-0
+  Sun Nov 24
+           Plateau United FC        v Nasarawa United FC        2-0
+           Katsina United FC        v Remo Stars FC             2-0
+           Rivers United FC         v Abia Warriors FC          1-0
+           Shooting Stars SC        v Bayelsa United FC         1-0
+  Wed Dec 11
+           Enyimba FC               v Sunshine Stars FC         0-0
 
-» Matchday 15
-  01.12.2024
-    El-Kanemi Warriors FC    v Bayelsa United FC        0-0
-    Niger Tornadoes FC       v Remo Stars FC            2-1
-    Heartland FC             v Nasarawa United FC       3-2
-    Katsina United FC        v Sunshine Stars FC        1-0
-    Ikorodu City FC          v Akwa United FC           4-1
-    Rivers United FC         v Kano Pillars FC          1-0
-    Shooting Stars SC        v Abia Warriors FC         2-0
-  03.12.2024
-    Enyimba FC               v Rangers International FC 0-0
-  30.11.2024
-    Bendel FC                v Plateau United FC        2-1
-    Lobi Stars FC            v Kwara United FC          1-0
+▪ Matchday 14
+  Wed Nov 27
+           Akwa United FC           v Plateau United FC         1-0
+           Sunshine Stars FC        v Rivers United FC          1-1
+           Kwara United FC          v Heartland FC              1-0
+           Bayelsa United FC        v Niger Tornadoes FC        4-1
+           Nasarawa United FC       v Bendel FC                 2-1
+           Remo Stars FC            v Shooting Stars SC         2-0
+           Ikorodu City FC          v El-Kanemi Warriors FC     2-0
+           Rangers International FC v Lobi Stars FC             3-0
+           Abia Warriors FC         v Katsina United FC         2-0
+  Thu Jan 23 2025
+           Kano Pillars FC          v Enyimba FC                2-0
 
-» Matchday 16
-  07.12.2024
-    Nasarawa United FC       v Lobi Stars FC            1-0
-    Sunshine Stars FC        v Shooting Stars SC        0-1
-  08.12.2024
-    Plateau United FC        v Heartland FC             3-2
-    Bayelsa United FC        v Ikorodu City FC          1-0
-    Abia Warriors FC         v Niger Tornadoes FC       2-1
-    Kano Pillars FC          v Katsina United FC        1-0
-    Rangers International FC v Rivers United FC         1-0
-    Remo Stars FC            v El-Kanemi Warriors FC    2-0
-  09.12.2024
-    Akwa United FC           v Bendel FC                1-1
-  27.01.2025
-    Kwara United FC          v Enyimba FC               2-0
+▪ Matchday 15
+  Sat Nov 30 2024
+           Bendel FC                v Plateau United FC         2-1
+           Lobi Stars FC            v Kwara United FC           1-0
+  Sun Dec 1
+           El-Kanemi Warriors FC    v Bayelsa United FC         0-0
+           Niger Tornadoes FC       v Remo Stars FC             2-1
+           Heartland FC             v Nasarawa United FC        3-2
+           Katsina United FC        v Sunshine Stars FC         1-0
+           Ikorodu City FC          v Akwa United FC            4-1
+           Rivers United FC         v Kano Pillars FC           1-0
+           Shooting Stars SC        v Abia Warriors FC          2-0
+  Tue Dec 3
+           Enyimba FC               v Rangers International FC  0-0
 
-» Matchday 17
-  08.01.2025
-    Enyimba FC               v Nasarawa United FC       2-1
-  14.12.2024
-    Lobi Stars FC            v Plateau United FC        1-0
-    Shooting Stars SC        v Kano Pillars FC          2-0
-  15.12.2024
-    Niger Tornadoes FC       v Sunshine Stars FC        4-1
-    El-Kanemi Warriors FC    v Abia Warriors FC         3-0
-    Katsina United FC        v Rangers International FC 0-0
-    Heartland FC             v Bendel FC                1-1
-    Rivers United FC         v Kwara United FC          2-1
-    Bayelsa United FC        v Akwa United FC           2-1
-    Ikorodu City FC          v Remo Stars FC            1-1
+▪ Matchday 16
+  Sat Dec 7
+           Nasarawa United FC       v Lobi Stars FC             1-0
+           Sunshine Stars FC        v Shooting Stars SC         0-1
+  Sun Dec 8
+           Plateau United FC        v Heartland FC              3-2
+           Bayelsa United FC        v Ikorodu City FC           1-0
+           Abia Warriors FC         v Niger Tornadoes FC        2-1
+           Kano Pillars FC          v Katsina United FC         1-0
+           Rangers International FC v Rivers United FC          1-0
+           Remo Stars FC            v El-Kanemi Warriors FC     2-0
+  Mon Dec 9
+           Akwa United FC           v Bendel FC                 1-1
+  Mon Jan 27 2025
+           Kwara United FC          v Enyimba FC                2-0
 
-» Matchday 18
-  21.12.2024
-    Kano Pillars FC          v Niger Tornadoes FC       2-1
-    Sunshine Stars FC        v El-Kanemi Warriors FC    1-0
-    Bendel FC                v Lobi Stars FC            1-0
-  22.12.2024
-    Remo Stars FC            v Bayelsa United FC        2-0
-    Abia Warriors FC         v Ikorodu City FC          2-0
-    Nasarawa United FC       v Rivers United FC         1-1
-    Rangers International FC v Shooting Stars SC        0-1
-    Kwara United FC          v Katsina United FC        1-0
-  23.12.2024
-    Akwa United FC           v Heartland FC             2-0
-  26.12.2024
-    Plateau United FC        v Enyimba FC               0-0
+▪ Matchday 17
+  Sat Dec 14 2024
+           Lobi Stars FC            v Plateau United FC         1-0
+           Shooting Stars SC        v Kano Pillars FC           2-0
+  Sun Dec 15
+           Niger Tornadoes FC       v Sunshine Stars FC         4-1
+           El-Kanemi Warriors FC    v Abia Warriors FC          3-0
+           Katsina United FC        v Rangers International FC  0-0
+           Heartland FC             v Bendel FC                 1-1
+           Rivers United FC         v Kwara United FC           2-1
+           Bayelsa United FC        v Akwa United FC            2-1
+           Ikorodu City FC          v Remo Stars FC             1-1
+  Wed Jan 8 2025
+           Enyimba FC               v Nasarawa United FC        2-1
 
-» Matchday 19
-  28.12.2024
-    Bayelsa United FC        v Abia Warriors FC         0-1
-  29.12.2024
-    Niger Tornadoes FC       v Rangers International FC 0-1
-    El-Kanemi Warriors FC    v Kano Pillars FC          1-0
-    Lobi Stars FC            v Heartland FC             0-0
-    Katsina United FC        v Nasarawa United FC       1-0
-    Ikorodu City FC          v Sunshine Stars FC        2-1
-    Shooting Stars SC        v Kwara United FC          1-0
-    Remo Stars FC            v Akwa United FC           2-1
-  30.12.2024
-    Rivers United FC         v Plateau United FC        1-1
-  31.12.2024
-    Enyimba FC               v Bendel FC                0-0
+▪ Matchday 18
+  Sat Dec 21 2024
+           Kano Pillars FC          v Niger Tornadoes FC        2-1
+           Sunshine Stars FC        v El-Kanemi Warriors FC     1-0
+           Bendel FC                v Lobi Stars FC             1-0
+  Sun Dec 22
+           Remo Stars FC            v Bayelsa United FC         2-0
+           Abia Warriors FC         v Ikorodu City FC           2-0
+           Nasarawa United FC       v Rivers United FC          1-1
+           Rangers International FC v Shooting Stars SC         0-1
+           Kwara United FC          v Katsina United FC         1-0
+  Mon Dec 23
+           Akwa United FC           v Heartland FC              2-0
+  Thu Dec 26
+           Plateau United FC        v Enyimba FC                0-0
 
-» Matchday 20
-  12.02.2025
-    Kano Pillars FC          v El-Kanemi Warriors FC    2-1
-    Kwara United FC          v Shooting Stars SC        2-0
-    Bendel FC                v Enyimba FC               1-0
-  25.01.2025
-    Nasarawa United FC       v Katsina United FC        1-0
-    Rangers International FC v Niger Tornadoes FC       1-2
-    Sunshine Stars FC        v Ikorodu City FC          4-3
-    Abia Warriors FC         v Bayelsa United FC        1-0
-  26.01.2025
-    Plateau United FC        v Rivers United FC         2-1
-    Heartland FC             v Lobi Stars FC            1-0
-    Akwa United FC           v Remo Stars FC            1-2
+▪ Matchday 19
+  Sat Dec 28
+           Bayelsa United FC        v Abia Warriors FC          0-1
+  Sun Dec 29
+           Niger Tornadoes FC       v Rangers International FC  0-1
+           El-Kanemi Warriors FC    v Kano Pillars FC           1-0
+           Lobi Stars FC            v Heartland FC              0-0
+           Katsina United FC        v Nasarawa United FC        1-0
+           Ikorodu City FC          v Sunshine Stars FC         2-1
+           Shooting Stars SC        v Kwara United FC           1-0
+           Remo Stars FC            v Akwa United FC            2-1
+  Mon Dec 30
+           Rivers United FC         v Plateau United FC         1-1
+  Tue Dec 31
+           Enyimba FC               v Bendel FC                 0-0
 
-» Matchday 21
-  29.01.2025
-    Bayelsa United FC        v Sunshine Stars FC        4-1
-    El-Kanemi Warriors FC    v Rangers International FC 2-1
-    Remo Stars FC            v Abia Warriors FC         3-2
-    Akwa United FC           v Lobi Stars FC            1-1
-    Ikorodu City FC          v Kano Pillars FC          4-1
-    Shooting Stars SC        v Nasarawa United FC       2-0
-  30.01.2025
-    Katsina United FC        v Plateau United FC        1-0
-    Enyimba FC               v Heartland FC             1-1
-    Niger Tornadoes FC       v Kwara United FC          2-1
-    Rivers United FC         v Bendel FC                2-2
+▪ Matchday 20
+  Sat Jan 25 2025
+           Nasarawa United FC       v Katsina United FC         1-0
+           Rangers International FC v Niger Tornadoes FC        1-2
+           Sunshine Stars FC        v Ikorodu City FC           4-3
+           Abia Warriors FC         v Bayelsa United FC         1-0
+  Sun Jan 26
+           Plateau United FC        v Rivers United FC          2-1
+           Heartland FC             v Lobi Stars FC             1-0
+           Akwa United FC           v Remo Stars FC             1-2
+  Wed Feb 12
+           Kano Pillars FC          v El-Kanemi Warriors FC     2-1
+           Kwara United FC          v Shooting Stars SC         2-0
+           Bendel FC                v Enyimba FC                1-0
 
-» Matchday 22
-  01.02.2025
-    Sunshine Stars FC        v Remo Stars FC            1-2
-  02.02.2025
-    Plateau United FC        v Shooting Stars SC        1-1
-    Kano Pillars FC          v Bayelsa United FC        0-0
-    Nasarawa United FC       v Niger Tornadoes FC       2-0
-    Heartland FC             v Rivers United FC         2-0
-    Abia Warriors FC         v Akwa United FC           2-0
-  03.02.2025
-    Lobi Stars FC            v Enyimba FC               0-1
-    Rangers International FC v Ikorodu City FC          2-0
-    Bendel FC                v Katsina United FC        1-0
-    Kwara United FC          v El-Kanemi Warriors FC    2-0
+▪ Matchday 21
+  Wed Jan 29
+           Bayelsa United FC        v Sunshine Stars FC         4-1
+           El-Kanemi Warriors FC    v Rangers International FC  2-1
+           Remo Stars FC            v Abia Warriors FC          3-2
+           Akwa United FC           v Lobi Stars FC             1-1
+           Ikorodu City FC          v Kano Pillars FC           4-1
+           Shooting Stars SC        v Nasarawa United FC        2-0
+  Thu Jan 30
+           Katsina United FC        v Plateau United FC         1-0
+           Enyimba FC               v Heartland FC              1-1
+           Niger Tornadoes FC       v Kwara United FC           2-1
+           Rivers United FC         v Bendel FC                 2-2
 
-» Matchday 23
-  07.02.2025
-    Katsina United FC        v Heartland FC             1-0
-  08.02.2025
-    El-Kanemi Warriors FC    v Nasarawa United FC       1-0
-    Remo Stars FC            v Kano Pillars FC          2-1
-    Shooting Stars SC        v Bendel FC                1-0
-  09.02.2025
-    Niger Tornadoes FC       v Plateau United FC        1-1
-    Abia Warriors FC         v Sunshine Stars FC        3-0
-    Bayelsa United FC        v Rangers International FC 0-0
-    Akwa United FC           v Enyimba FC               2-1
-    Rivers United FC         v Lobi Stars FC            1-0
-    Ikorodu City FC          v Kwara United FC          2-1
+▪ Matchday 22
+  Sat Feb 1
+           Sunshine Stars FC        v Remo Stars FC             1-2
+  Sun Feb 2
+           Plateau United FC        v Shooting Stars SC         1-1
+           Kano Pillars FC          v Bayelsa United FC         0-0
+           Nasarawa United FC       v Niger Tornadoes FC        2-0
+           Heartland FC             v Rivers United FC          2-0
+           Abia Warriors FC         v Akwa United FC            2-0
+  Mon Feb 3
+           Lobi Stars FC            v Enyimba FC                0-1
+           Rangers International FC v Ikorodu City FC           2-0
+           Bendel FC                v Katsina United FC         1-0
+           Kwara United FC          v El-Kanemi Warriors FC     2-0
 
-» Matchday 24
-  15.02.2025
-    Enyimba FC               v Rivers United FC         1-0
-    Kano Pillars FC          v Abia Warriors FC         1-0
-    Nasarawa United FC       v Ikorodu City FC          0-0
-    Kwara United FC          v Bayelsa United FC        1-0
-    Lobi Stars FC            v Katsina United FC        1-1
-    Plateau United FC        v El-Kanemi Warriors FC    2-0
-    Sunshine Stars FC        v Akwa United FC           1-0
-  16.02.2025
-    Rangers International FC v Remo Stars FC            2-1
-    Heartland FC             v Shooting Stars SC        2-1
-    Bendel FC                v Niger Tornadoes FC       3-0
+▪ Matchday 23
+  Fri Feb 7
+           Katsina United FC        v Heartland FC              1-0
+  Sat Feb 8
+           El-Kanemi Warriors FC    v Nasarawa United FC        1-0
+           Remo Stars FC            v Kano Pillars FC           2-1
+           Shooting Stars SC        v Bendel FC                 1-0
+  Sun Feb 9
+           Niger Tornadoes FC       v Plateau United FC         1-1
+           Abia Warriors FC         v Sunshine Stars FC         3-0
+           Bayelsa United FC        v Rangers International FC  0-0
+           Akwa United FC           v Enyimba FC                2-1
+           Rivers United FC         v Lobi Stars FC             1-0
+           Ikorodu City FC          v Kwara United FC           2-1
 
-» Matchday 25
-  19.02.2025
-    El-Kanemi Warriors FC    v Bendel FC                0-0
-    Akwa United FC           v Rivers United FC         1-1
-    Bayelsa United FC        v Nasarawa United FC       2-2
-    Sunshine Stars FC        v Kano Pillars FC          1-1
-    Abia Warriors FC         v Rangers International FC 1-0
-    Niger Tornadoes FC       v Heartland FC             2-1
-    Ikorodu City FC          v Plateau United FC        2-1
-    Shooting Stars SC        v Lobi Stars FC            2-2
-  20.02.2025
-    Katsina United FC        v Enyimba FC               2-1
-    Remo Stars FC            v Kwara United FC          2-0
+▪ Matchday 24
+  Sat Feb 15
+           Enyimba FC               v Rivers United FC          1-0
+           Kano Pillars FC          v Abia Warriors FC          1-0
+           Nasarawa United FC       v Ikorodu City FC           0-0
+           Kwara United FC          v Bayelsa United FC         1-0
+           Lobi Stars FC            v Katsina United FC         1-1
+           Plateau United FC        v El-Kanemi Warriors FC     2-0
+           Sunshine Stars FC        v Akwa United FC            1-0
+  Sun Feb 16
+           Rangers International FC v Remo Stars FC             2-1
+           Heartland FC             v Shooting Stars SC         2-1
+           Bendel FC                v Niger Tornadoes FC        3-0
 
-» Matchday 26
-  26.02.2025
-    Enyimba FC               v Shooting Stars SC        1-1
-    Kano Pillars FC          v Akwa United FC           1-0
-    Nasarawa United FC       v Remo Stars FC            1-0
-    Kwara United FC          v Abia Warriors FC         0-0
-    Lobi Stars FC            v Niger Tornadoes FC       0-2
-    Plateau United FC        v Bayelsa United FC        1-0
-    Heartland FC             v El-Kanemi Warriors FC    0-0
-    Rangers International FC v Sunshine Stars FC        3-0
-  27.02.2025
-    Bendel FC                v Ikorodu City FC          2-1
-  28.02.2025
-    Rivers United FC         v Katsina United FC        1-0
+▪ Matchday 25
+  Wed Feb 19
+           El-Kanemi Warriors FC    v Bendel FC                 0-0
+           Akwa United FC           v Rivers United FC          1-1
+           Bayelsa United FC        v Nasarawa United FC        2-2
+           Sunshine Stars FC        v Kano Pillars FC           1-1
+           Abia Warriors FC         v Rangers International FC  1-0
+           Niger Tornadoes FC       v Heartland FC              2-1
+           Ikorodu City FC          v Plateau United FC         2-1
+           Shooting Stars SC        v Lobi Stars FC             2-2
+  Thu Feb 20
+           Katsina United FC        v Enyimba FC                2-1
+           Remo Stars FC            v Kwara United FC           2-0
 
-» Matchday 27
-  01.03.2025
-    Sunshine Stars FC        v Kwara United FC          4-2
-  02.03.2025
-    Abia Warriors FC         v Nasarawa United FC       1-1
-    Bayelsa United FC        v Bendel FC                2-1
-    Kano Pillars FC          v Rangers International FC 2-1
-    Niger Tornadoes FC       v Enyimba FC               0-1
-    Remo Stars FC            v Plateau United FC        1-0
-    Ikorodu City FC          v Heartland FC             2-0
-  03.03.2025
-    El-Kanemi Warriors FC    v Lobi Stars FC            1-0
-    Akwa United FC           v Katsina United FC        1-0
-    Shooting Stars SC        v Rivers United FC         0-0
+▪ Matchday 26
+  Wed Feb 26
+           Enyimba FC               v Shooting Stars SC         1-1
+           Kano Pillars FC          v Akwa United FC            1-0
+           Nasarawa United FC       v Remo Stars FC             1-0
+           Kwara United FC          v Abia Warriors FC          0-0
+           Lobi Stars FC            v Niger Tornadoes FC        0-2
+           Plateau United FC        v Bayelsa United FC         1-0
+           Heartland FC             v El-Kanemi Warriors FC     0-0
+           Rangers International FC v Sunshine Stars FC         3-0
+  Thu Feb 27
+           Bendel FC                v Ikorodu City FC           2-1
+  Fri Feb 28
+           Rivers United FC         v Katsina United FC         1-0
 
-» Matchday 28
-  07.03.2025
-    Katsina United FC        v Shooting Stars SC        1-0
-  08.03.2025
-    Rivers United FC         v Niger Tornadoes FC       1-0
-    Bendel FC                v Remo Stars FC            2-1
-    Lobi Stars FC            v Ikorodu City FC          0-1
-  09.03.2025
-    Plateau United FC        v Abia Warriors FC         1-0
-    Kwara United FC          v Kano Pillars FC          2-0
-    Enyimba FC               v El-Kanemi Warriors FC    1-0
-    Nasarawa United FC       v Sunshine Stars FC        1-1
-    Rangers International FC v Akwa United FC           1-1
-    Heartland FC             v Bayelsa United FC        1-1
+▪ Matchday 27
+  Sat Mar 1
+           Sunshine Stars FC        v Kwara United FC           4-2
+  Sun Mar 2
+           Abia Warriors FC         v Nasarawa United FC        1-1
+           Bayelsa United FC        v Bendel FC                 2-1
+           Kano Pillars FC          v Rangers International FC  2-1
+           Niger Tornadoes FC       v Enyimba FC                0-1
+           Remo Stars FC            v Plateau United FC         1-0
+           Ikorodu City FC          v Heartland FC              2-0
+  Mon Mar 3
+           El-Kanemi Warriors FC    v Lobi Stars FC             1-0
+           Akwa United FC           v Katsina United FC         1-0
+           Shooting Stars SC        v Rivers United FC          0-0
 
-» Matchday 29
-  14.03.2025
-    Niger Tornadoes FC       v Katsina United FC        1-0
-  15.03.2025
-    Rangers International FC v Kwara United FC          3-0
-  16.03.2025
-    Kano Pillars FC          v Nasarawa United FC       1-1
-    El-Kanemi Warriors FC    v Rivers United FC         1-2
-    Abia Warriors FC         v Bendel FC                1-0
-    Bayelsa United FC        v Lobi Stars FC            1-0
-    Akwa United FC           v Shooting Stars SC        2-0
-    Remo Stars FC            v Heartland FC             2-0
-    Ikorodu City FC          v Enyimba FC               2-2
-  17.03.2025
-    Sunshine Stars FC        v Plateau United FC        2-2
+▪ Matchday 28
+  Fri Mar 7
+           Katsina United FC        v Shooting Stars SC         1-0
+  Sat Mar 8
+           Rivers United FC         v Niger Tornadoes FC        1-0
+           Bendel FC                v Remo Stars FC             2-1
+           Lobi Stars FC            v Ikorodu City FC           0-1
+  Sun Mar 9
+           Plateau United FC        v Abia Warriors FC          1-0
+           Kwara United FC          v Kano Pillars FC           2-0
+           Enyimba FC               v El-Kanemi Warriors FC     1-0
+           Nasarawa United FC       v Sunshine Stars FC         1-1
+           Rangers International FC v Akwa United FC            1-1
+           Heartland FC             v Bayelsa United FC         1-1
 
-» Matchday 30
-  09.04.2025
-    Lobi Stars FC            v Remo Stars FC            2-2
-  21.03.2025
-    Nasarawa United FC       v Rangers International FC 1-0
-  22.03.2025
-    Plateau United FC        v Kano Pillars FC          2-1
-    Bendel FC                v Sunshine Stars FC        1-0
-  23.03.2025
-    Rivers United FC         v Ikorodu City FC          1-0
-    Heartland FC             v Abia Warriors FC         0-1
-    Enyimba FC               v Bayelsa United FC        1-1
-    Katsina United FC        v El-Kanemi Warriors FC    3-0
-    Kwara United FC          v Akwa United FC           0-2
-    Shooting Stars SC        v Niger Tornadoes FC       3-1
+▪ Matchday 29
+  Fri Mar 14
+           Niger Tornadoes FC       v Katsina United FC         1-0
+  Sat Mar 15
+           Rangers International FC v Kwara United FC           3-0
+  Sun Mar 16
+           Kano Pillars FC          v Nasarawa United FC        1-1
+           El-Kanemi Warriors FC    v Rivers United FC          1-2
+           Abia Warriors FC         v Bendel FC                 1-0
+           Bayelsa United FC        v Lobi Stars FC             1-0
+           Akwa United FC           v Shooting Stars SC         2-0
+           Remo Stars FC            v Heartland FC              2-0
+           Ikorodu City FC          v Enyimba FC                2-2
+  Mon Mar 17
+           Sunshine Stars FC        v Plateau United FC         2-2
 
-» Matchday 31
-  10.04.2025
-    Ikorodu City FC          v Katsina United FC        6-0
-  26.03.2025
-    Kano Pillars FC          v Bendel FC                0-0
-    Abia Warriors FC         v Lobi Stars FC            2-0
-    Kwara United FC          v Nasarawa United FC       1-0
-    Sunshine Stars FC        v Heartland FC             0-0
-    Bayelsa United FC        v Rivers United FC         1-0
-  27.03.2025
-    El-Kanemi Warriors FC    v Shooting Stars SC        2-2
-    Remo Stars FC            v Enyimba FC               2-0
-    Rangers International FC v Plateau United FC        0-1
-    Akwa United FC           v Niger Tornadoes FC       2-0
+▪ Matchday 30
+  Fri Mar 21
+           Nasarawa United FC       v Rangers International FC  1-0
+  Sat Mar 22
+           Plateau United FC        v Kano Pillars FC           2-1
+           Bendel FC                v Sunshine Stars FC         1-0
+  Sun Mar 23
+           Rivers United FC         v Ikorodu City FC           1-0
+           Heartland FC             v Abia Warriors FC          0-1
+           Enyimba FC               v Bayelsa United FC         1-1
+           Katsina United FC        v El-Kanemi Warriors FC     3-0
+           Kwara United FC          v Akwa United FC            0-2
+           Shooting Stars SC        v Niger Tornadoes FC        3-1
+  Wed Apr 9
+           Lobi Stars FC            v Remo Stars FC             2-2
 
-» Matchday 32
-  05.04.2025
-    Heartland FC             v Kano Pillars FC          2-0
-    Bendel FC                v Rangers International FC 0-0
-  06.04.2025
-    Lobi Stars FC            v Sunshine Stars FC        1-1
-    Plateau United FC        v Kwara United FC          0-0
-    Rivers United FC         v Remo Stars FC            1-0
-    Katsina United FC        v Bayelsa United FC        1-1
-    Niger Tornadoes FC       v El-Kanemi Warriors FC    2-0
-    Nasarawa United FC       v Akwa United FC           2-0
-    Enyimba FC               v Abia Warriors FC         2-1
-    Shooting Stars SC        v Ikorodu City FC          0-0
+▪ Matchday 31
+  Wed Mar 26
+           Kano Pillars FC          v Bendel FC                 0-0
+           Abia Warriors FC         v Lobi Stars FC             2-0
+           Kwara United FC          v Nasarawa United FC        1-0
+           Sunshine Stars FC        v Heartland FC              0-0
+           Bayelsa United FC        v Rivers United FC          1-0
+  Thu Mar 27
+           El-Kanemi Warriors FC    v Shooting Stars SC         2-2
+           Remo Stars FC            v Enyimba FC                2-0
+           Rangers International FC v Plateau United FC         0-1
+           Akwa United FC           v Niger Tornadoes FC        2-0
+  Thu Apr 10
+           Ikorodu City FC          v Katsina United FC         6-0
 
-» Matchday 33
-  11.04.2025
-    Bayelsa United FC        v Shooting Stars SC        3-0
-  13.04.2025
-    Rangers International FC v Heartland FC             0-2
-    Nasarawa United FC       v Plateau United FC        3-2
-    Kano Pillars FC          v Lobi Stars FC            2-0
-    Sunshine Stars FC        v Enyimba FC               2-1
-    Abia Warriors FC         v Rivers United FC         2-0
-    Remo Stars FC            v Katsina United FC        0-0
-    Akwa United FC           v El-Kanemi Warriors FC    1-1
-    Kwara United FC          v Bendel FC                0-1
-    Ikorodu City FC          v Niger Tornadoes FC       3-0
+▪ Matchday 32
+  Sat Apr 5
+           Heartland FC             v Kano Pillars FC           2-0
+           Bendel FC                v Rangers International FC  0-0
+  Sun Apr 6
+           Lobi Stars FC            v Sunshine Stars FC         1-1
+           Plateau United FC        v Kwara United FC           0-0
+           Rivers United FC         v Remo Stars FC             1-0
+           Katsina United FC        v Bayelsa United FC         1-1
+           Niger Tornadoes FC       v El-Kanemi Warriors FC     2-0
+           Nasarawa United FC       v Akwa United FC            2-0
+           Enyimba FC               v Abia Warriors FC          2-1
+           Shooting Stars SC        v Ikorodu City FC           0-0
 
-» Matchday 34
-  19.04.2025
-    Katsina United FC        v Abia Warriors FC         5-1
-    Enyimba FC               v Kano Pillars FC          2-1
-    Lobi Stars FC            v Rangers International FC 2-4
-  20.04.2025
-    Niger Tornadoes FC       v Bayelsa United FC        1-1
-    El-Kanemi Warriors FC    v Ikorodu City FC          1-1
-    Heartland FC             v Kwara United FC          0-0
-    Rivers United FC         v Sunshine Stars FC        1-0
-    Shooting Stars SC        v Remo Stars FC            0-1
-    Plateau United FC        v Akwa United FC           1-0
-    Bendel FC                v Nasarawa United FC       1-1
+▪ Matchday 33
+  Fri Apr 11
+           Bayelsa United FC        v Shooting Stars SC         3-0
+  Sun Apr 13
+           Rangers International FC v Heartland FC              0-2
+           Nasarawa United FC       v Plateau United FC         3-2
+           Kano Pillars FC          v Lobi Stars FC             2-0
+           Sunshine Stars FC        v Enyimba FC                2-1
+           Abia Warriors FC         v Rivers United FC          2-0
+           Remo Stars FC            v Katsina United FC         0-0
+           Akwa United FC           v El-Kanemi Warriors FC     1-1
+           Kwara United FC          v Bendel FC                 0-1
+           Ikorodu City FC          v Niger Tornadoes FC        3-0
 
-» Matchday 35
-  25.04.2025
-    Kano Pillars FC          v Rivers United FC         2-0
-  27.04.2025
-    Nasarawa United FC       v Heartland FC             1-0
-    Plateau United FC        v Bendel FC                2-1
-    Kwara United FC          v Lobi Stars FC            4-0
-    Rangers International FC v Enyimba FC               1-2
-    Sunshine Stars FC        v Katsina United FC        2-0
-    Abia Warriors FC         v Shooting Stars SC        3-1
-    Bayelsa United FC        v El-Kanemi Warriors FC    2-1
-    Akwa United FC           v Ikorodu City FC          2-1
-    Remo Stars FC            v Niger Tornadoes FC       1-0
+▪ Matchday 34
+  Sat Apr 19
+           Katsina United FC        v Abia Warriors FC          5-1
+           Enyimba FC               v Kano Pillars FC           2-1
+           Lobi Stars FC            v Rangers International FC  2-4
+  Sun Apr 20
+           Niger Tornadoes FC       v Bayelsa United FC         1-1
+           El-Kanemi Warriors FC    v Ikorodu City FC           1-1
+           Heartland FC             v Kwara United FC           0-0
+           Rivers United FC         v Sunshine Stars FC         1-0
+           Shooting Stars SC        v Remo Stars FC             0-1
+           Plateau United FC        v Akwa United FC            1-0
+           Bendel FC                v Nasarawa United FC        1-1
 
-» Matchday 36
-  07.05.2025
-    Lobi Stars FC            v Nasarawa United FC       1-2
-    El-Kanemi Warriors FC    v Remo Stars FC            2-0
-    Shooting Stars SC        v Sunshine Stars FC        1-0
-    Heartland FC             v Plateau United FC        2-0
-    Niger Tornadoes FC       v Abia Warriors FC         1-1
-    Katsina United FC        v Kano Pillars FC          1-0
-    Rivers United FC         v Rangers International FC 1-0
-    Bendel FC                v Akwa United FC           1-0
-    Enyimba FC               v Kwara United FC          2-0
-    Ikorodu City FC          v Bayelsa United FC        3-2
+▪ Matchday 35
+  Fri Apr 25
+           Kano Pillars FC          v Rivers United FC          2-0
+  Sun Apr 27
+           Nasarawa United FC       v Heartland FC              1-0
+           Plateau United FC        v Bendel FC                 2-1
+           Kwara United FC          v Lobi Stars FC             4-0
+           Rangers International FC v Enyimba FC                1-2
+           Sunshine Stars FC        v Katsina United FC         2-0
+           Abia Warriors FC         v Shooting Stars SC         3-1
+           Bayelsa United FC        v El-Kanemi Warriors FC     2-1
+           Akwa United FC           v Ikorodu City FC           2-1
+           Remo Stars FC            v Niger Tornadoes FC        1-0
 
-» Matchday 37
-  11.05.2025
-    Akwa United FC           v Bayelsa United FC        2-0
-    Kano Pillars FC          v Shooting Stars SC        3-1
-    Plateau United FC        v Lobi Stars FC            2-1
-    Abia Warriors FC         v El-Kanemi Warriors FC    2-1
-    Kwara United FC          v Rivers United FC         3-1
-    Remo Stars FC            v Ikorodu City FC          4-1
-    Nasarawa United FC       v Enyimba FC               3-2
-    Rangers International FC v Katsina United FC        4-0
-    Sunshine Stars FC        v Niger Tornadoes FC       1-2
-    Bendel FC                v Heartland FC             1-0
+▪ Matchday 36
+  Wed May 7
+           Lobi Stars FC            v Nasarawa United FC        1-2
+           El-Kanemi Warriors FC    v Remo Stars FC             2-0
+           Shooting Stars SC        v Sunshine Stars FC         1-0
+           Heartland FC             v Plateau United FC         2-0
+           Niger Tornadoes FC       v Abia Warriors FC          1-1
+           Katsina United FC        v Kano Pillars FC           1-0
+           Rivers United FC         v Rangers International FC  1-0
+           Bendel FC                v Akwa United FC            1-0
+           Enyimba FC               v Kwara United FC           2-0
+           Ikorodu City FC          v Bayelsa United FC         3-2
 
-» Matchday 38
-  25.05.2025
-    Shooting Stars SC        v Rangers International FC 5-1
-    Bayelsa United FC        v Remo Stars FC            3-0
-    Heartland FC             v Akwa United FC           2-1
-    Rivers United FC         v Nasarawa United FC       2-1
-    Ikorodu City FC          v Abia Warriors FC         3-2
-    Enyimba FC               v Plateau United FC        0-1
-    Katsina United FC        v Kwara United FC          1-0
-    Niger Tornadoes FC       v Kano Pillars FC          3-2
-    El-Kanemi Warriors FC    v Sunshine Stars FC        1-0
-    Lobi Stars FC            v Bendel FC                2-1
+▪ Matchday 37
+  Sun May 11
+           Akwa United FC           v Bayelsa United FC         2-0
+           Kano Pillars FC          v Shooting Stars SC         3-1
+           Plateau United FC        v Lobi Stars FC             2-1
+           Abia Warriors FC         v El-Kanemi Warriors FC     2-1
+           Kwara United FC          v Rivers United FC          3-1
+           Remo Stars FC            v Ikorodu City FC           4-1
+           Nasarawa United FC       v Enyimba FC                3-2
+           Rangers International FC v Katsina United FC         4-0
+           Sunshine Stars FC        v Niger Tornadoes FC        1-2
+           Bendel FC                v Heartland FC              1-0
 
+▪ Matchday 38
+  Sun May 25
+           Shooting Stars SC        v Rangers International FC  5-1
+           Bayelsa United FC        v Remo Stars FC             3-0
+           Heartland FC             v Akwa United FC            2-1
+           Rivers United FC         v Nasarawa United FC        2-1
+           Ikorodu City FC          v Abia Warriors FC          3-2
+           Enyimba FC               v Plateau United FC         0-1
+           Katsina United FC        v Kwara United FC           1-0
+           Niger Tornadoes FC       v Kano Pillars FC           3-2
+           El-Kanemi Warriors FC    v Sunshine Stars FC         1-0
+           Lobi Stars FC            v Bendel FC                 2-1

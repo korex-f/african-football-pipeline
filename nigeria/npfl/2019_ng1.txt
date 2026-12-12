@@ -1,490 +1,478 @@
-= 2019
+= Nigeria | Professional Football League 2019
+
+# Date       Sun Jan 13 2019 - Wed Jun 12 2019 (150d)
 # Teams      25
 # Matches    279
-# Stages     Playoff Stage (15)  Group B (132)  Group A (132)
-# Left out   Kano Pillars FC v Enyimba FC  06.06.2019 (abandoned)
+# Stages     Group A (132)  Group B (132)  Playoff Stage (15)
+# Source     https://www.rsssf.org/tablesn/nig2019.html
+# Left out   Kano Pillars FC v Enyimba FC  2019-06-06 (abandoned)
 
 
-======================================================================
-  PLAYOFF STAGE
-======================================================================
+▪ Group A, Matchday 1
+  Sun Jan 13 2019
+           Enyimba FC               v MFM FC                    2-0
+           Kwara United FC          v Sunshine Stars FC         1-1
+  Wed Jan 30
+           Rangers International FC v Niger Tornadoes FC        1-0
+           Rivers United FC         v Remo Stars FC             1-0
+           Wikki Tourists FC        v Bendel FC                 1-0
+  Sun Mar 3
+           Lobi Stars FC            v Katsina United FC         1-1
 
-» Matchday 1
-  04.06.2019
-    Kano Pillars FC          v Akwa United FC           2-2
-    Ifeanyi Ubah FC          v Lobi Stars FC            1-3
-    Enyimba FC               v Rangers International FC 1-0
+▪ Group A, Matchday 2
+  Wed Jan 16
+           MFM FC                   v Kwara United FC           2-0
+           Niger Tornadoes FC       v Rivers United FC          1-1
+  Sun Mar 3
+           Bendel FC                v Enyimba FC                0-0
+           Remo Stars FC            v Wikki Tourists FC         2-1
+  Wed Apr 3
+           Katsina United FC        v Rangers International FC  1-1
+  Thu Apr 11
+           Sunshine Stars FC        v Lobi Stars FC             3-0
 
-» Matchday 2
-  06.06.2019
-    Akwa United FC           v Ifeanyi Ubah FC          2-1
-    Rangers International FC v Lobi Stars FC            2-1
-  07.06.2019
-    Kano Pillars FC          v Enyimba FC               2-0
+▪ Group A, Matchday 3
+  Sun Jan 20
+           Wikki Tourists FC        v Niger Tornadoes FC        2-1
+           Kwara United FC          v Enyimba FC                3-2
+           Remo Stars FC            v Bendel FC                 1-1
+  Wed Mar 6
+           Rivers United FC         v Katsina United FC         1-0
+  Wed Mar 13
+           Lobi Stars FC            v MFM FC                    2-1
+  Thu Mar 21
+           Rangers International FC v Sunshine Stars FC         1-0
 
-» Matchday 3
-  08.06.2019
-    Akwa United FC           v Rangers International FC 3-3
-    Kano Pillars FC          v Ifeanyi Ubah FC          2-1
-    Lobi Stars FC            v Enyimba FC               1-3
+▪ Group A, Matchday 4
+  Wed Jan 23
+           MFM FC                   v Rangers International FC  1-0
+           Niger Tornadoes FC       v Remo Stars FC             0-0
+           Bendel FC                v Kwara United FC           0-0
+           Enyimba FC               v Lobi Stars FC             0-0
+           Sunshine Stars FC        v Rivers United FC          1-1
+           Katsina United FC        v Wikki Tourists FC         1-0
 
-» Matchday 4
-  10.06.2019
-    Rangers International FC v Kano Pillars FC          1-1
-    Akwa United FC           v Lobi Stars FC            0-0
-    Enyimba FC               v Ifeanyi Ubah FC          3-1
+▪ Group A, Matchday 5
+  Sun Jan 27
+           Rangers International FC v Enyimba FC                1-0
+           Lobi Stars FC            v Kwara United FC           3-0
+           Niger Tornadoes FC       v Bendel FC                 0-0
+           Remo Stars FC            v Katsina United FC         2-0
+           Rivers United FC         v MFM FC                    1-0
+           Wikki Tourists FC        v Sunshine Stars FC         0-1
 
-» Matchday 5
-  12.06.2019
-    Enyimba FC               v Akwa United FC           3-0
-    Ifeanyi Ubah FC          v Rangers International FC 2-4
-    Lobi Stars FC            v Kano Pillars FC          0-1
+▪ Group A, Matchday 6
+  Sun Feb 3
+           Enyimba FC               v Rivers United FC          2-0
+           Katsina United FC        v Niger Tornadoes FC        3-1
+           MFM FC                   v Wikki Tourists FC         1-0
+           Sunshine Stars FC        v Remo Stars FC             2-1
+  Mon Feb 4
+           Bendel FC                v Lobi Stars FC             1-0
+  Wed Apr 10
+           Kwara United FC          v Rangers International FC  1-2
 
+▪ Group A, Matchday 7
+  Wed Feb 6
+           Remo Stars FC            v MFM FC                    0-1
+           Rivers United FC         v Kwara United FC           0-0
+  Thu Feb 7
+           Niger Tornadoes FC       v Sunshine Stars FC         1-0
+           Wikki Tourists FC        v Enyimba FC                2-1
+  Fri Feb 8
+           Katsina United FC        v Bendel FC                 2-1
+  Wed Apr 17
+           Rangers International FC v Lobi Stars FC             1-1
 
-======================================================================
-  GROUP B
-======================================================================
+▪ Group A, Matchday 8
+  Sun Feb 10
+           Enyimba FC               v Remo Stars FC             1-0
+           Kwara United FC          v Wikki Tourists FC         1-0
+           MFM FC                   v Niger Tornadoes FC        3-2
+  Mon Feb 11
+           Sunshine Stars FC        v Katsina United FC         2-0
+  Wed Mar 20
+           Lobi Stars FC            v Rivers United FC          2-1
+  Thu Apr 25
+           Bendel FC                v Rangers International FC  2-1
 
-» Matchday 1
-  13.01.2019
-    Kano Pillars FC          v Heartland FC             1-0
-    Nasarawa United FC       v Abia Warriors FC         1-0
-    Plateau United FC        v Ifeanyi Ubah FC          0-0
-    Akwa United FC           v El-Kanemi Warriors FC    0-1
-  30.01.2019
-    Yobe Stars FC            v Gombe United FC          1-0
-  31.01.2019
-    Go Round FC              v Kada City FC             0-0
+▪ Group A, Matchday 9
+  Wed Feb 13
+           Niger Tornadoes FC       v Enyimba FC                0-0
+  Thu Feb 14
+           Remo Stars FC            v Kwara United FC           2-1
+           Sunshine Stars FC        v Bendel FC                 1-1
+  Wed Mar 20
+           Katsina United FC        v MFM FC                    1-1
+  Thu Apr 4
+           Wikki Tourists FC        v Lobi Stars FC             1-1
+  Thu May 2
+           Rivers United FC         v Rangers International FC  3-0
 
-» Matchday 2
-  03.03.2019
-    Gombe United FC          v Akwa United FC           2-2
-    Kada City FC             v Yobe Stars FC            2-1
-  16.01.2019
-    Abia Warriors FC         v Go Round FC              1-2
-    Ifeanyi Ubah FC          v Nasarawa United FC       1-0
-    Heartland FC             v Plateau United FC        3-0
-  17.01.2019
-    El-Kanemi Warriors FC    v Kano Pillars FC          2-1
+▪ Group A, Matchday 10
+  Wed Feb 20
+           Rangers International FC v Wikki Tourists FC         2-1
+           Enyimba FC               v Katsina United FC         2-0
+           Bendel FC                v Rivers United FC          1-1
+           Kwara United FC          v Niger Tornadoes FC        2-0
+           Lobi Stars FC            v Remo Stars FC             2-1
+           MFM FC                   v Sunshine Stars FC         2-0
 
-» Matchday 3
-  20.01.2019
-    Go Round FC              v Ifeanyi Ubah FC          0-0
-    Kano Pillars FC          v Akwa United FC           1-1
-    Kada City FC             v Gombe United FC          2-1
-    Nasarawa United FC       v Heartland FC             0-1
-    Plateau United FC        v El-Kanemi Warriors FC    2-0
-  20.03.2019
-    Yobe Stars FC            v Abia Warriors FC         1-3
+▪ Group A, Matchday 11
+  Sun Mar 17
+           Katsina United FC        v Kwara United FC           1-0
+           MFM FC                   v Bendel FC                 2-0
+           Sunshine Stars FC        v Enyimba FC                0-0
+           Wikki Tourists FC        v Rivers United FC          2-0
+  Wed Mar 27
+           Remo Stars FC            v Rangers International FC  0-0
+           Lobi Stars FC            v Niger Tornadoes FC        2-2
 
-» Matchday 4
-  23.01.2019
-    Ifeanyi Ubah FC          v Yobe Stars FC            1-0
-    Abia Warriors FC         v Kada City FC             1-0
-    Gombe United FC          v Kano Pillars FC          2-0
-    Akwa United FC           v Plateau United FC        2-2
-    Heartland FC             v Go Round FC              1-0
-  24.01.2019
-    El-Kanemi Warriors FC    v Nasarawa United FC       1-0
+▪ Group A, Matchday 12
+  Sat Mar 23
+           Bendel FC                v MFM FC                    1-0
+  Sun Mar 24
+           Rangers International FC v Remo Stars FC             5-2
+           Enyimba FC               v Sunshine Stars FC         2-1
+           Rivers United FC         v Wikki Tourists FC         1-2
+           Kwara United FC          v Katsina United FC         1-0
+           Niger Tornadoes FC       v Lobi Stars FC             2-2
 
-» Matchday 5
-  27.01.2019
-    Abia Warriors FC         v Gombe United FC          0-0
-    Kada City FC             v Ifeanyi Ubah FC          0-1
-    Plateau United FC        v Kano Pillars FC          0-0
-    Yobe Stars FC            v Heartland FC             1-0
-  28.01.2019
-    Go Round FC              v El-Kanemi Warriors FC    1-0
-    Nasarawa United FC       v Akwa United FC           2-0
+▪ Group A, Matchday 13
+  Sun Mar 31
+           Bendel FC                v Wikki Tourists FC         2-0
+           Katsina United FC        v Lobi Stars FC             2-0
+           MFM FC                   v Enyimba FC                1-1
+           Niger Tornadoes FC       v Rangers International FC  0-0
+           Remo Stars FC            v Rivers United FC          0-1
+           Sunshine Stars FC        v Kwara United FC           1-0
 
-» Matchday 6
-  03.02.2019
-    Akwa United FC           v Go Round FC              3-0
-    El-Kanemi Warriors FC    v Yobe Stars FC            2-1
-    Ifeanyi Ubah FC          v Abia Warriors FC         1-2
-    Gombe United FC          v Plateau United FC        0-0
-    Heartland FC             v Kada City FC             3-2
-    Kano Pillars FC          v Nasarawa United FC       3-0
+▪ Group A, Matchday 14
+  Sun Apr 7
+           Rangers International FC v Katsina United FC         1-0
+           Enyimba FC               v Bendel FC                 0-0
+           Kwara United FC          v MFM FC                    1-0
+           Rivers United FC         v Niger Tornadoes FC        1-0
+           Wikki Tourists FC        v Remo Stars FC             2-1
+  Mon Apr 8
+           Lobi Stars FC            v Sunshine Stars FC         1-0
 
-» Matchday 7
-  06.02.2019
-    Abia Warriors FC         v Heartland FC             1-0
-    Ifeanyi Ubah FC          v Gombe United FC          2-0
-    Go Round FC              v Kano Pillars FC          2-1
-    Kada City FC             v El-Kanemi Warriors FC    2-1
-  07.02.2019
-    Nasarawa United FC       v Plateau United FC        2-1
-    Yobe Stars FC            v Akwa United FC           0-1
+▪ Group A, Matchday 15
+  Sat Apr 13
+           Bendel FC                v Remo Stars FC             0-0
+  Sun Apr 14
+           Enyimba FC               v Kwara United FC           2-0
+           Katsina United FC        v Rivers United FC          2-1
+           MFM FC                   v Lobi Stars FC             0-0
+           Niger Tornadoes FC       v Wikki Tourists FC         2-0
+           Sunshine Stars FC        v Rangers International FC  1-2
 
-» Matchday 8
-  10.02.2019
-    El-Kanemi Warriors FC    v Abia Warriors FC         1-0
-    Heartland FC             v Ifeanyi Ubah FC          1-1
-    Kano Pillars FC          v Yobe Stars FC            3-1
-    Plateau United FC        v Go Round FC              1-0
-    Akwa United FC           v Kada City FC             4-0
-    Gombe United FC          v Nasarawa United FC       5-2
+▪ Group A, Matchday 16
+  Sun Apr 21
+           Rangers International FC v MFM FC                    1-0
+           Kwara United FC          v Bendel FC                 0-0
+           Lobi Stars FC            v Enyimba FC                0-0
+           Remo Stars FC            v Niger Tornadoes FC        0-0
+           Rivers United FC         v Sunshine Stars FC         1-1
+           Wikki Tourists FC        v Katsina United FC         1-0
 
-» Matchday 9
-  13.02.2019
-    Yobe Stars FC            v Plateau United FC        0-0
-  14.02.2019
-    Abia Warriors FC         v Akwa United FC           1-1
-    Ifeanyi Ubah FC          v El-Kanemi Warriors FC    1-0
-    Go Round FC              v Nasarawa United FC       1-1
-    Heartland FC             v Gombe United FC          1-1
-  20.03.2019
-    Kada City FC             v Kano Pillars FC          0-2
+▪ Group A, Matchday 17
+  Sun May 5
+           Enyimba FC               v Rangers International FC  3-1
+           Bendel FC                v Niger Tornadoes FC        0-0
+           Katsina United FC        v Remo Stars FC             3-2
+           Kwara United FC          v Lobi Stars FC             0-0
+           MFM FC                   v Rivers United FC          1-0
+           Sunshine Stars FC        v Wikki Tourists FC         2-1
 
-» Matchday 10
-  20.02.2019
-    Akwa United FC           v Ifeanyi Ubah FC          1-0
-    El-Kanemi Warriors FC    v Heartland FC             2-0
-    Gombe United FC          v Go Round FC              0-1
-    Kano Pillars FC          v Abia Warriors FC         2-0
-    Nasarawa United FC       v Yobe Stars FC            1-0
-    Plateau United FC        v Kada City FC             0-1
+▪ Group A, Matchday 18
+  Wed May 8
+           Wikki Tourists FC        v MFM FC                    1-1
+           Rivers United FC         v Enyimba FC                1-0
+           Rangers International FC v Kwara United FC           1-0
+           Niger Tornadoes FC       v Katsina United FC         1-0
+  Thu May 9
+           Lobi Stars FC            v Bendel FC                 1-0
+           Remo Stars FC            v Sunshine Stars FC         1-0
 
-» Matchday 11
-  17.03.2019
-    Abia Warriors FC         v Plateau United FC        1-1
-    El-Kanemi Warriors FC    v Gombe United FC          0-0
-    Ifeanyi Ubah FC          v Kano Pillars FC          1-0
-    Heartland FC             v Akwa United FC           1-2
-    Kada City FC             v Nasarawa United FC       2-1
-    Yobe Stars FC            v Go Round FC              2-0
+▪ Group A, Matchday 19
+  Sun May 12
+           Enyimba FC               v Wikki Tourists FC         1-1
+           Bendel FC                v Katsina United FC         2-1
+           Kwara United FC          v Rivers United FC          0-0
+           Lobi Stars FC            v Rangers International FC  1-0
+           MFM FC                   v Remo Stars FC             1-1
+           Sunshine Stars FC        v Niger Tornadoes FC        1-0
 
-» Matchday 12
-  03.04.2019
-    Nasarawa United FC       v Delta Force FC           4-1
-  24.03.2019
-    Plateau United FC        v Abia Warriors FC         1-0
-    Gombe United FC          v El-Kanemi Warriors FC    0-1
-    Akwa United FC           v Heartland FC             1-0
-    Go Round FC              v Yobe Stars FC            1-0
-  27.03.2019
-    Kano Pillars FC          v Ifeanyi Ubah FC          3-0
+▪ Group A, Matchday 20
+  Wed May 15
+           Rangers International FC v Bendel FC                 1-0
+           Niger Tornadoes FC       v MFM FC                    1-0
+  Thu May 16
+           Remo Stars FC            v Enyimba FC                0-0
+           Wikki Tourists FC        v Kwara United FC           2-1
+           Rivers United FC         v Lobi Stars FC             1-1
+           Katsina United FC        v Sunshine Stars FC         3-1
 
-» Matchday 13
-  31.03.2019
-    Abia Warriors FC         v Nasarawa United FC       0-1
-    Delta Force FC           v Go Round FC              1-0
-    El-Kanemi Warriors FC    v Akwa United FC           4-1
-    Ifeanyi Ubah FC          v Plateau United FC        1-0
-    Gombe United FC          v Yobe Stars FC            1-0
-    Heartland FC             v Kano Pillars FC          2-1
+▪ Group A, Matchday 21
+  Mon May 20
+           Lobi Stars FC            v Wikki Tourists FC         2-1
+           MFM FC                   v Katsina United FC         2-1
+           Bendel FC                v Sunshine Stars FC         1-0
+           Enyimba FC               v Niger Tornadoes FC        2-0
+           Rangers International FC v Rivers United FC          1-0
+           Kwara United FC          v Remo Stars FC             2-1
 
-» Matchday 14
-  07.04.2019
-    Akwa United FC           v Gombe United FC          2-0
-    Go Round FC              v Abia Warriors FC         1-0
-    Kano Pillars FC          v El-Kanemi Warriors FC    2-1
-    Nasarawa United FC       v Ifeanyi Ubah FC          1-0
-    Plateau United FC        v Heartland FC             0-0
-    Yobe Stars FC            v Delta Force FC           0-0
+▪ Group A, Matchday 22
+  Sun May 26
+           Katsina United FC        v Enyimba FC                2-1
+           Niger Tornadoes FC       v Kwara United FC           0-1
+           Remo Stars FC            v Lobi Stars FC             0-0
+           Rivers United FC         v Bendel FC                 1-0
+           Sunshine Stars FC        v MFM FC                    4-2
+           Wikki Tourists FC        v Rangers International FC  1-0
 
-» Matchday 15
-  14.04.2019
-    Abia Warriors FC         v Yobe Stars FC            1-0
-    Akwa United FC           v Kano Pillars FC          3-0
-    El-Kanemi Warriors FC    v Plateau United FC        1-0
-    Ifeanyi Ubah FC          v Go Round FC              2-0
-    Gombe United FC          v Delta Force FC           1-0
-    Heartland FC             v Nasarawa United FC       3-1
+▪ Group B, Matchday 1
+  Sun Jan 13
+           Kano Pillars FC          v Heartland FC              1-0
+           Nasarawa United FC       v Abia Warriors FC          1-0
+           Plateau United FC        v Ifeanyi Ubah FC           0-0
+           Akwa United FC           v El-Kanemi Warriors FC     0-1
+  Wed Jan 30
+           Yobe Stars FC            v Gombe United FC           1-0
+  Thu Jan 31
+           Go Round FC              v Kada City FC              0-0
 
-» Matchday 16
-  21.04.2019
-    Delta Force FC           v Abia Warriors FC         1-0
-    Go Round FC              v Heartland FC             2-1
-    Kano Pillars FC          v Gombe United FC          1-1
-    Nasarawa United FC       v El-Kanemi Warriors FC    5-1
-    Plateau United FC        v Akwa United FC           3-0
-    Yobe Stars FC            v Ifeanyi Ubah FC          2-0
+▪ Group B, Matchday 2
+  Wed Jan 16
+           Abia Warriors FC         v Go Round FC               1-2
+           Ifeanyi Ubah FC          v Nasarawa United FC        1-0
+           Heartland FC             v Plateau United FC         3-0
+  Thu Jan 17
+           El-Kanemi Warriors FC    v Kano Pillars FC           2-1
+  Sun Mar 3
+           Gombe United FC          v Akwa United FC            2-2
+           Kada City FC             v Yobe Stars FC             2-1
 
-» Matchday 17
-  04.05.2019
-    El-Kanemi Warriors FC    v Go Round FC              2-2
-  05.05.2019
-    Akwa United FC           v Nasarawa United FC       2-1
-    Ifeanyi Ubah FC          v Delta Force FC           2-1
-    Gombe United FC          v Abia Warriors FC         1-0
-    Heartland FC             v Yobe Stars FC            2-0
-    Kano Pillars FC          v Plateau United FC        1-0
+▪ Group B, Matchday 3
+  Sun Jan 20
+           Go Round FC              v Ifeanyi Ubah FC           0-0
+           Kano Pillars FC          v Akwa United FC            1-1
+           Kada City FC             v Gombe United FC           2-1
+           Nasarawa United FC       v Heartland FC              0-1
+           Plateau United FC        v El-Kanemi Warriors FC     2-0
+  Wed Mar 20
+           Yobe Stars FC            v Abia Warriors FC          1-3
 
-» Matchday 18
-  08.05.2019
-    Yobe Stars FC            v El-Kanemi Warriors FC    0-0
-    Go Round FC              v Akwa United FC           0-1
-    Plateau United FC        v Gombe United FC          2-0
-    Delta Force FC           v Heartland FC             0-0
-  09.05.2019
-    Abia Warriors FC         v Ifeanyi Ubah FC          3-0
-    Nasarawa United FC       v Kano Pillars FC          0-0
+▪ Group B, Matchday 4
+  Wed Jan 23
+           Ifeanyi Ubah FC          v Yobe Stars FC             1-0
+           Abia Warriors FC         v Kada City FC              1-0
+           Gombe United FC          v Kano Pillars FC           2-0
+           Akwa United FC           v Plateau United FC         2-2
+           Heartland FC             v Go Round FC               1-0
+  Thu Jan 24
+           El-Kanemi Warriors FC    v Nasarawa United FC        1-0
 
-» Matchday 19
-  12.05.2019
-    Akwa United FC           v Yobe Stars FC            1-0
-    El-Kanemi Warriors FC    v Delta Force FC           0-2
-    Heartland FC             v Abia Warriors FC         2-4
-    Kano Pillars FC          v Go Round FC              2-0
-    Plateau United FC        v Nasarawa United FC       2-1
-  13.05.2019
-    Gombe United FC          v Ifeanyi Ubah FC          1-0
+▪ Group B, Matchday 5
+  Sun Jan 27
+           Abia Warriors FC         v Gombe United FC           0-0
+           Kada City FC             v Ifeanyi Ubah FC           0-1
+           Plateau United FC        v Kano Pillars FC           0-0
+           Yobe Stars FC            v Heartland FC              1-0
+  Mon Jan 28
+           Go Round FC              v El-Kanemi Warriors FC     1-0
+           Nasarawa United FC       v Akwa United FC            2-0
 
-» Matchday 20
-  15.05.2019
-    Abia Warriors FC         v El-Kanemi Warriors FC    2-1
-  16.05.2019
-    Delta Force FC           v Akwa United FC           2-1
-    Go Round FC              v Plateau United FC        1-1
-    Yobe Stars FC            v Kano Pillars FC          0-1
-    Nasarawa United FC       v Gombe United FC          2-1
-    Ifeanyi Ubah FC          v Heartland FC             1-2
+▪ Group B, Matchday 6
+  Sun Feb 3
+           Akwa United FC           v Go Round FC               3-0
+           El-Kanemi Warriors FC    v Yobe Stars FC             2-1
+           Ifeanyi Ubah FC          v Abia Warriors FC          1-2
+           Gombe United FC          v Plateau United FC         0-0
+           Heartland FC             v Kada City FC              3-2
+           Kano Pillars FC          v Nasarawa United FC        3-0
 
-» Matchday 21
-  20.05.2019
-    Kano Pillars FC          v Delta Force FC           3-0
-    Plateau United FC        v Yobe Stars FC            2-0
-    El-Kanemi Warriors FC    v Ifeanyi Ubah FC          0-1
-    Gombe United FC          v Heartland FC             1-0
-    Akwa United FC           v Abia Warriors FC         2-2
-    Nasarawa United FC       v Go Round FC              2-2
+▪ Group B, Matchday 7
+  Wed Feb 6
+           Abia Warriors FC         v Heartland FC              1-0
+           Ifeanyi Ubah FC          v Gombe United FC           2-0
+           Go Round FC              v Kano Pillars FC           2-1
+           Kada City FC             v El-Kanemi Warriors FC     2-1
+  Thu Feb 7
+           Nasarawa United FC       v Plateau United FC         2-1
+           Yobe Stars FC            v Akwa United FC            0-1
 
-» Matchday 22
-  26.05.2019
-    Abia Warriors FC         v Kano Pillars FC          3-0
-    Delta Force FC           v Plateau United FC        0-0
-    Ifeanyi Ubah FC          v Akwa United FC           2-1
-    Go Round FC              v Gombe United FC          0-1
-    Heartland FC             v El-Kanemi Warriors FC    2-0
-    Yobe Stars FC            v Nasarawa United FC       1-2
+▪ Group B, Matchday 8
+  Sun Feb 10
+           El-Kanemi Warriors FC    v Abia Warriors FC          1-0
+           Heartland FC             v Ifeanyi Ubah FC           1-1
+           Kano Pillars FC          v Yobe Stars FC             3-1
+           Plateau United FC        v Go Round FC               1-0
+           Akwa United FC           v Kada City FC              4-0
+           Gombe United FC          v Nasarawa United FC        5-2
 
+▪ Group B, Matchday 9
+  Wed Feb 13
+           Yobe Stars FC            v Plateau United FC         0-0
+  Thu Feb 14
+           Abia Warriors FC         v Akwa United FC            1-1
+           Ifeanyi Ubah FC          v El-Kanemi Warriors FC     1-0
+           Go Round FC              v Nasarawa United FC        1-1
+           Heartland FC             v Gombe United FC           1-1
+  Wed Mar 20
+           Kada City FC             v Kano Pillars FC           0-2
 
-======================================================================
-  GROUP A
-======================================================================
+▪ Group B, Matchday 10
+  Wed Feb 20
+           Akwa United FC           v Ifeanyi Ubah FC           1-0
+           El-Kanemi Warriors FC    v Heartland FC              2-0
+           Gombe United FC          v Go Round FC               0-1
+           Kano Pillars FC          v Abia Warriors FC          2-0
+           Nasarawa United FC       v Yobe Stars FC             1-0
+           Plateau United FC        v Kada City FC              0-1
 
-» Matchday 1
-  03.03.2019
-    Lobi Stars FC            v Katsina United FC        1-1
-  13.01.2019
-    Enyimba FC               v MFM FC                   2-0
-    Kwara United FC          v Sunshine Stars FC        1-1
-  30.01.2019
-    Rangers International FC v Niger Tornadoes FC       1-0
-    Rivers United FC         v Remo Stars FC            1-0
-    Wikki Tourists FC        v Bendel FC                1-0
+▪ Group B, Matchday 11
+  Sun Mar 17
+           Abia Warriors FC         v Plateau United FC         1-1
+           El-Kanemi Warriors FC    v Gombe United FC           0-0
+           Ifeanyi Ubah FC          v Kano Pillars FC           1-0
+           Heartland FC             v Akwa United FC            1-2
+           Kada City FC             v Nasarawa United FC        2-1
+           Yobe Stars FC            v Go Round FC               2-0
 
-» Matchday 2
-  03.03.2019
-    Bendel FC                v Enyimba FC               0-0
-    Remo Stars FC            v Wikki Tourists FC        2-1
-  03.04.2019
-    Katsina United FC        v Rangers International FC 1-1
-  11.04.2019
-    Sunshine Stars FC        v Lobi Stars FC            3-0
-  16.01.2019
-    MFM FC                   v Kwara United FC          2-0
-    Niger Tornadoes FC       v Rivers United FC         1-1
+▪ Group B, Matchday 12
+  Sun Mar 24
+           Plateau United FC        v Abia Warriors FC          1-0
+           Gombe United FC          v El-Kanemi Warriors FC     0-1
+           Akwa United FC           v Heartland FC              1-0
+           Go Round FC              v Yobe Stars FC             1-0
+  Wed Mar 27
+           Kano Pillars FC          v Ifeanyi Ubah FC           3-0
+  Wed Apr 3
+           Nasarawa United FC       v Delta Force FC            4-1
 
-» Matchday 3
-  06.03.2019
-    Rivers United FC         v Katsina United FC        1-0
-  13.03.2019
-    Lobi Stars FC            v MFM FC                   2-1
-  20.01.2019
-    Wikki Tourists FC        v Niger Tornadoes FC       2-1
-    Kwara United FC          v Enyimba FC               3-2
-    Remo Stars FC            v Bendel FC                1-1
-  21.03.2019
-    Rangers International FC v Sunshine Stars FC        1-0
+▪ Group B, Matchday 13
+  Sun Mar 31
+           Abia Warriors FC         v Nasarawa United FC        0-1
+           Delta Force FC           v Go Round FC               1-0
+           El-Kanemi Warriors FC    v Akwa United FC            4-1
+           Ifeanyi Ubah FC          v Plateau United FC         1-0
+           Gombe United FC          v Yobe Stars FC             1-0
+           Heartland FC             v Kano Pillars FC           2-1
 
-» Matchday 4
-  23.01.2019
-    MFM FC                   v Rangers International FC 1-0
-    Niger Tornadoes FC       v Remo Stars FC            0-0
-    Bendel FC                v Kwara United FC          0-0
-    Enyimba FC               v Lobi Stars FC            0-0
-    Sunshine Stars FC        v Rivers United FC         1-1
-    Katsina United FC        v Wikki Tourists FC        1-0
+▪ Group B, Matchday 14
+  Sun Apr 7
+           Akwa United FC           v Gombe United FC           2-0
+           Go Round FC              v Abia Warriors FC          1-0
+           Kano Pillars FC          v El-Kanemi Warriors FC     2-1
+           Nasarawa United FC       v Ifeanyi Ubah FC           1-0
+           Plateau United FC        v Heartland FC              0-0
+           Yobe Stars FC            v Delta Force FC            0-0
 
-» Matchday 5
-  27.01.2019
-    Rangers International FC v Enyimba FC               1-0
-    Lobi Stars FC            v Kwara United FC          3-0
-    Niger Tornadoes FC       v Bendel FC                0-0
-    Remo Stars FC            v Katsina United FC        2-0
-    Rivers United FC         v MFM FC                   1-0
-    Wikki Tourists FC        v Sunshine Stars FC        0-1
+▪ Group B, Matchday 15
+  Sun Apr 14
+           Abia Warriors FC         v Yobe Stars FC             1-0
+           Akwa United FC           v Kano Pillars FC           3-0
+           El-Kanemi Warriors FC    v Plateau United FC         1-0
+           Ifeanyi Ubah FC          v Go Round FC               2-0
+           Gombe United FC          v Delta Force FC            1-0
+           Heartland FC             v Nasarawa United FC        3-1
 
-» Matchday 6
-  03.02.2019
-    Enyimba FC               v Rivers United FC         2-0
-    Katsina United FC        v Niger Tornadoes FC       3-1
-    MFM FC                   v Wikki Tourists FC        1-0
-    Sunshine Stars FC        v Remo Stars FC            2-1
-  04.02.2019
-    Bendel FC                v Lobi Stars FC            1-0
-  10.04.2019
-    Kwara United FC          v Rangers International FC 1-2
+▪ Group B, Matchday 16
+  Sun Apr 21
+           Delta Force FC           v Abia Warriors FC          1-0
+           Go Round FC              v Heartland FC              2-1
+           Kano Pillars FC          v Gombe United FC           1-1
+           Nasarawa United FC       v El-Kanemi Warriors FC     5-1
+           Plateau United FC        v Akwa United FC            3-0
+           Yobe Stars FC            v Ifeanyi Ubah FC           2-0
 
-» Matchday 7
-  06.02.2019
-    Remo Stars FC            v MFM FC                   0-1
-    Rivers United FC         v Kwara United FC          0-0
-  07.02.2019
-    Niger Tornadoes FC       v Sunshine Stars FC        1-0
-    Wikki Tourists FC        v Enyimba FC               2-1
-  08.02.2019
-    Katsina United FC        v Bendel FC                2-1
-  17.04.2019
-    Rangers International FC v Lobi Stars FC            1-1
+▪ Group B, Matchday 17
+  Sat May 4
+           El-Kanemi Warriors FC    v Go Round FC               2-2
+  Sun May 5
+           Akwa United FC           v Nasarawa United FC        2-1
+           Ifeanyi Ubah FC          v Delta Force FC            2-1
+           Gombe United FC          v Abia Warriors FC          1-0
+           Heartland FC             v Yobe Stars FC             2-0
+           Kano Pillars FC          v Plateau United FC         1-0
 
-» Matchday 8
-  10.02.2019
-    Enyimba FC               v Remo Stars FC            1-0
-    Kwara United FC          v Wikki Tourists FC        1-0
-    MFM FC                   v Niger Tornadoes FC       3-2
-  11.02.2019
-    Sunshine Stars FC        v Katsina United FC        2-0
-  20.03.2019
-    Lobi Stars FC            v Rivers United FC         2-1
-  25.04.2019
-    Bendel FC                v Rangers International FC 2-1
+▪ Group B, Matchday 18
+  Wed May 8
+           Yobe Stars FC            v El-Kanemi Warriors FC     0-0
+           Go Round FC              v Akwa United FC            0-1
+           Plateau United FC        v Gombe United FC           2-0
+           Delta Force FC           v Heartland FC              0-0
+  Thu May 9
+           Abia Warriors FC         v Ifeanyi Ubah FC           3-0
+           Nasarawa United FC       v Kano Pillars FC           0-0
 
-» Matchday 9
-  02.05.2019
-    Rivers United FC         v Rangers International FC 3-0
-  04.04.2019
-    Wikki Tourists FC        v Lobi Stars FC            1-1
-  13.02.2019
-    Niger Tornadoes FC       v Enyimba FC               0-0
-  14.02.2019
-    Remo Stars FC            v Kwara United FC          2-1
-    Sunshine Stars FC        v Bendel FC                1-1
-  20.03.2019
-    Katsina United FC        v MFM FC                   1-1
+▪ Group B, Matchday 19
+  Sun May 12
+           Akwa United FC           v Yobe Stars FC             1-0
+           El-Kanemi Warriors FC    v Delta Force FC            0-2
+           Heartland FC             v Abia Warriors FC          2-4
+           Kano Pillars FC          v Go Round FC               2-0
+           Plateau United FC        v Nasarawa United FC        2-1
+  Mon May 13
+           Gombe United FC          v Ifeanyi Ubah FC           1-0
 
-» Matchday 10
-  20.02.2019
-    Rangers International FC v Wikki Tourists FC        2-1
-    Enyimba FC               v Katsina United FC        2-0
-    Bendel FC                v Rivers United FC         1-1
-    Kwara United FC          v Niger Tornadoes FC       2-0
-    Lobi Stars FC            v Remo Stars FC            2-1
-    MFM FC                   v Sunshine Stars FC        2-0
+▪ Group B, Matchday 20
+  Wed May 15
+           Abia Warriors FC         v El-Kanemi Warriors FC     2-1
+  Thu May 16
+           Delta Force FC           v Akwa United FC            2-1
+           Go Round FC              v Plateau United FC         1-1
+           Yobe Stars FC            v Kano Pillars FC           0-1
+           Nasarawa United FC       v Gombe United FC           2-1
+           Ifeanyi Ubah FC          v Heartland FC              1-2
 
-» Matchday 11
-  17.03.2019
-    Katsina United FC        v Kwara United FC          1-0
-    MFM FC                   v Bendel FC                2-0
-    Sunshine Stars FC        v Enyimba FC               0-0
-    Wikki Tourists FC        v Rivers United FC         2-0
-  27.03.2019
-    Remo Stars FC            v Rangers International FC 0-0
-    Lobi Stars FC            v Niger Tornadoes FC       2-2
+▪ Group B, Matchday 21
+  Mon May 20
+           Kano Pillars FC          v Delta Force FC            3-0
+           Plateau United FC        v Yobe Stars FC             2-0
+           El-Kanemi Warriors FC    v Ifeanyi Ubah FC           0-1
+           Gombe United FC          v Heartland FC              1-0
+           Akwa United FC           v Abia Warriors FC          2-2
+           Nasarawa United FC       v Go Round FC               2-2
 
-» Matchday 12
-  23.03.2019
-    Bendel FC                v MFM FC                   1-0
-  24.03.2019
-    Rangers International FC v Remo Stars FC            5-2
-    Enyimba FC               v Sunshine Stars FC        2-1
-    Rivers United FC         v Wikki Tourists FC        1-2
-    Kwara United FC          v Katsina United FC        1-0
-    Niger Tornadoes FC       v Lobi Stars FC            2-2
+▪ Group B, Matchday 22
+  Sun May 26
+           Abia Warriors FC         v Kano Pillars FC           3-0
+           Delta Force FC           v Plateau United FC         0-0
+           Ifeanyi Ubah FC          v Akwa United FC            2-1
+           Go Round FC              v Gombe United FC           0-1
+           Heartland FC             v El-Kanemi Warriors FC     2-0
+           Yobe Stars FC            v Nasarawa United FC        1-2
 
-» Matchday 13
-  31.03.2019
-    Bendel FC                v Wikki Tourists FC        2-0
-    Katsina United FC        v Lobi Stars FC            2-0
-    MFM FC                   v Enyimba FC               1-1
-    Niger Tornadoes FC       v Rangers International FC 0-0
-    Remo Stars FC            v Rivers United FC         0-1
-    Sunshine Stars FC        v Kwara United FC          1-0
+▪ Playoff Stage, Matchday 1
+  Tue Jun 4
+           Kano Pillars FC          v Akwa United FC            2-2
+           Ifeanyi Ubah FC          v Lobi Stars FC             1-3
+           Enyimba FC               v Rangers International FC  1-0
 
-» Matchday 14
-  07.04.2019
-    Rangers International FC v Katsina United FC        1-0
-    Enyimba FC               v Bendel FC                0-0
-    Kwara United FC          v MFM FC                   1-0
-    Rivers United FC         v Niger Tornadoes FC       1-0
-    Wikki Tourists FC        v Remo Stars FC            2-1
-  08.04.2019
-    Lobi Stars FC            v Sunshine Stars FC        1-0
+▪ Playoff Stage, Matchday 2
+  Thu Jun 6
+           Akwa United FC           v Ifeanyi Ubah FC           2-1
+           Rangers International FC v Lobi Stars FC             2-1
+  Fri Jun 7
+           Kano Pillars FC          v Enyimba FC                2-0
 
-» Matchday 15
-  13.04.2019
-    Bendel FC                v Remo Stars FC            0-0
-  14.04.2019
-    Enyimba FC               v Kwara United FC          2-0
-    Katsina United FC        v Rivers United FC         2-1
-    MFM FC                   v Lobi Stars FC            0-0
-    Niger Tornadoes FC       v Wikki Tourists FC        2-0
-    Sunshine Stars FC        v Rangers International FC 1-2
+▪ Playoff Stage, Matchday 3
+  Sat Jun 8
+           Akwa United FC           v Rangers International FC  3-3
+           Kano Pillars FC          v Ifeanyi Ubah FC           2-1
+           Lobi Stars FC            v Enyimba FC                1-3
 
-» Matchday 16
-  21.04.2019
-    Rangers International FC v MFM FC                   1-0
-    Kwara United FC          v Bendel FC                0-0
-    Lobi Stars FC            v Enyimba FC               0-0
-    Remo Stars FC            v Niger Tornadoes FC       0-0
-    Rivers United FC         v Sunshine Stars FC        1-1
-    Wikki Tourists FC        v Katsina United FC        1-0
+▪ Playoff Stage, Matchday 4
+  Mon Jun 10
+           Rangers International FC v Kano Pillars FC           1-1
+           Akwa United FC           v Lobi Stars FC             0-0
+           Enyimba FC               v Ifeanyi Ubah FC           3-1
 
-» Matchday 17
-  05.05.2019
-    Enyimba FC               v Rangers International FC 3-1
-    Bendel FC                v Niger Tornadoes FC       0-0
-    Katsina United FC        v Remo Stars FC            3-2
-    Kwara United FC          v Lobi Stars FC            0-0
-    MFM FC                   v Rivers United FC         1-0
-    Sunshine Stars FC        v Wikki Tourists FC        2-1
-
-» Matchday 18
-  08.05.2019
-    Wikki Tourists FC        v MFM FC                   1-1
-    Rivers United FC         v Enyimba FC               1-0
-    Rangers International FC v Kwara United FC          1-0
-    Niger Tornadoes FC       v Katsina United FC        1-0
-  09.05.2019
-    Lobi Stars FC            v Bendel FC                1-0
-    Remo Stars FC            v Sunshine Stars FC        1-0
-
-» Matchday 19
-  12.05.2019
-    Enyimba FC               v Wikki Tourists FC        1-1
-    Bendel FC                v Katsina United FC        2-1
-    Kwara United FC          v Rivers United FC         0-0
-    Lobi Stars FC            v Rangers International FC 1-0
-    MFM FC                   v Remo Stars FC            1-1
-    Sunshine Stars FC        v Niger Tornadoes FC       1-0
-
-» Matchday 20
-  15.05.2019
-    Rangers International FC v Bendel FC                1-0
-    Niger Tornadoes FC       v MFM FC                   1-0
-  16.05.2019
-    Remo Stars FC            v Enyimba FC               0-0
-    Wikki Tourists FC        v Kwara United FC          2-1
-    Rivers United FC         v Lobi Stars FC            1-1
-    Katsina United FC        v Sunshine Stars FC        3-1
-
-» Matchday 21
-  20.05.2019
-    Lobi Stars FC            v Wikki Tourists FC        2-1
-    MFM FC                   v Katsina United FC        2-1
-    Bendel FC                v Sunshine Stars FC        1-0
-    Enyimba FC               v Niger Tornadoes FC       2-0
-    Rangers International FC v Rivers United FC         1-0
-    Kwara United FC          v Remo Stars FC            2-1
-
-» Matchday 22
-  26.05.2019
-    Katsina United FC        v Enyimba FC               2-1
-    Niger Tornadoes FC       v Kwara United FC          0-1
-    Remo Stars FC            v Lobi Stars FC            0-0
-    Rivers United FC         v Bendel FC                1-0
-    Sunshine Stars FC        v MFM FC                   4-2
-    Wikki Tourists FC        v Rangers International FC 1-0
-
+▪ Playoff Stage, Matchday 5
+  Wed Jun 12
+           Enyimba FC               v Akwa United FC            3-0
+           Ifeanyi Ubah FC          v Rangers International FC  2-4
+           Lobi Stars FC            v Kano Pillars FC           0-1
