@@ -3,11 +3,11 @@
 # Date       Fri Aug 08 2008 - Sun May 24 2009 (289d)
 # Teams      16
 # Matches    241
-# Stages     Egypt 2008/09 (240)  Championship Playoff (1)
+# Stages     Regular Season (240)  Championship Playoff (1)
 # Source     https://www.rsssf.org/tablese/egy09.html
 
 
-▪ Egypt 2008/09, Matchday 1
+▪ Regular Season, Matchday 1
   Fri Aug 8 2008
            Al Ittihad Alexandria Club v Al Masry SC                 2-5
            Ittihad El Shorta SC       v Telecom Egypt SC            0-1
@@ -19,7 +19,7 @@
            Al Mokawloon Al Arab SC    v Tala'ea El Gaish SC         2-0
            Al Ahly SC                 v Olympic Club Alexandria     3-0
 
-▪ Egypt 2008/09, Matchday 2
+▪ Regular Season, Matchday 2
   Mon Aug 11
            Zamalek SC                 v Al Ittihad Alexandria Club  1-1
   Wed Aug 13
@@ -32,7 +32,7 @@
            Telecom Egypt SC           v Ghazl El Mahalla SC         3-1
            Tala'ea El Gaish SC        v Petrojet SC                 2-6
 
-▪ Egypt 2008/09, Matchday 3
+▪ Regular Season, Matchday 3
   Sat Aug 23
            Petrojet SC                v Olympic Club Alexandria     3-1
            Ghazl El Mahalla SC        v El Tersana SC               4-1
@@ -44,7 +44,7 @@
            Ismaily SC                 v Tala'ea El Gaish SC         3-1
            Zamalek SC                 v Al Masry SC                 2-1
 
-▪ Egypt 2008/09, Matchday 4
+▪ Regular Season, Matchday 4
   Thu Aug 28
            Al Masry SC                v Al Mokawloon Al Arab SC     2-2
            ENPPI SC                   v Ghazl El Mahalla SC         0-0
@@ -58,7 +58,7 @@
   Fri Sep 26
            Telecom Egypt SC           v Zamalek SC                  2-4
 
-▪ Egypt 2008/09, Matchday 5
+▪ Regular Season, Matchday 5
   Fri Sep 12
            Petrol Assiut SC           v Olympic Club Alexandria     2-1
            Al Ittihad Alexandria Club v ENPPI SC                    0-1
@@ -73,7 +73,7 @@
   Sat Jan 3 2009
            Ismaily SC                 v Al Ahly SC                  0-1
 
-▪ Egypt 2008/09, Matchday 6
+▪ Regular Season, Matchday 6
   Fri Sep 19 2008
            Olympic Club Alexandria    v Ittihad El Shorta SC        1-0
            El Tersana SC              v Telecom Egypt SC            2-2
@@ -87,7 +87,7 @@
            Haras El Hodoud SC         v Al Ittihad Alexandria Club  2-0
            Al Ahly SC                 v Petrol Assiut SC            3-0
 
-▪ Egypt 2008/09, Matchday 7
+▪ Regular Season, Matchday 7
   Fri Oct 3
            Petrol Assiut SC           v Al Mokawloon Al Arab SC     3-2
            Al Ittihad Alexandria Club v Tala'ea El Gaish SC         1-0
@@ -101,7 +101,7 @@
   Mon Dec 8
            Zamalek SC                 v Haras El Hodoud SC          0-1
 
-▪ Egypt 2008/09, Matchday 8
+▪ Regular Season, Matchday 8
   Thu Oct 16
            Al Masry SC                v Ismaily SC                  1-2
            Petrojet SC                v Petrol Assiut SC            2-1
@@ -114,7 +114,7 @@
            Al Ahly SC                 v Ghazl El Mahalla SC         1-0
            Haras El Hodoud SC         v Telecom Egypt SC            0-0
 
-▪ Egypt 2008/09, Matchday 9
+▪ Regular Season, Matchday 9
   Sat Oct 25
            Ittihad El Shorta SC       v Petrojet SC                 1-1
            Ghazl El Mahalla SC        v Al Mokawloon Al Arab SC     1-0
@@ -126,7 +126,7 @@
            Telecom Egypt SC           v Tala'ea El Gaish SC         3-2
            Zamalek SC                 v Olympic Club Alexandria     1-3
 
-▪ Egypt 2008/09, Matchday 10
+▪ Regular Season, Matchday 10
   Fri Oct 31
            Petrojet SC                v Ghazl El Mahalla SC         1-0
            Olympic Club Alexandria    v Telecom Egypt SC            2-2
@@ -140,7 +140,7 @@
   Sun Jan 11 2009
            Al Ahly SC                 v Zamalek SC                  1-0
 
-▪ Egypt 2008/09, Matchday 11
+▪ Regular Season, Matchday 11
   Fri Nov 7 2008
            Haras El Hodoud SC         v Al Masry SC                 1-1
            El Tersana SC              v Olympic Club Alexandria     4-0
@@ -152,7 +152,7 @@
            Ghazl El Mahalla SC        v Ismaily SC                  1-1
            Telecom Egypt SC           v Al Ahly SC                  2-3
 
-▪ Egypt 2008/09, Matchday 12
+▪ Regular Season, Matchday 12
   Thu Nov 13
            Al Masry SC                v Ittihad El Shorta SC        2-1
            Al Mokawloon Al Arab SC    v Telecom Egypt SC            2-1
@@ -165,7 +165,7 @@
   Mon Dec 29
            Al Ahly SC                 v El Tersana SC               4-0
 
-▪ Egypt 2008/09, Matchday 13
+▪ Regular Season, Matchday 13
   Sat Nov 29
            Haras El Hodoud SC         v Olympic Club Alexandria     1-0
            Telecom Egypt SC           v Petrojet SC                 1-2
@@ -177,7 +177,7 @@
            Tala'ea El Gaish SC        v Al Masry SC                 0-0
            Zamalek SC                 v Ismaily SC                  0-1
 
-▪ Egypt 2008/09, Matchday 14
+▪ Regular Season, Matchday 14
   Thu Dec 11
            Ismaily SC                 v Telecom Egypt SC            2-1
            Ghazl El Mahalla SC        v Al Masry SC                 0-1
@@ -190,7 +190,7 @@
   Mon Jan 19 2009
            Al Ahly SC                 v Haras El Hodoud SC          1-0
 
-▪ Egypt 2008/09, Matchday 15
+▪ Regular Season, Matchday 15
   Fri Dec 19 2008
            Telecom Egypt SC           v Petrol Assiut SC            1-2
            ENPPI SC                   v Petrojet SC                 1-1
@@ -203,7 +203,7 @@
   Sat Jan 31 2009
            Tala'ea El Gaish SC        v Al Ahly SC                  2-2
 
-▪ Egypt 2008/09, Matchday 16
+▪ Regular Season, Matchday 16
   Wed Feb 4
            El Tersana SC              v Petrol Assiut SC            0-0
            Telecom Egypt SC           v Ittihad El Shorta SC        2-2
@@ -216,7 +216,7 @@
   Tue Mar 10
            Olympic Club Alexandria    v Al Ahly SC                  0-3
 
-▪ Egypt 2008/09, Matchday 17
+▪ Regular Season, Matchday 17
   Thu Feb 12
            Ittihad El Shorta SC       v El Tersana SC               2-1
   Fri Feb 13
@@ -229,7 +229,7 @@
            Al Ittihad Alexandria Club v Zamalek SC                  1-0
            Al Ahly SC                 v Al Masry SC                 2-1
 
-▪ Egypt 2008/09, Matchday 18
+▪ Regular Season, Matchday 18
   Tue Feb 17
            El Tersana SC              v Ghazl El Mahalla SC         1-2
            Olympic Club Alexandria    v Petrojet SC                 3-1
@@ -241,7 +241,7 @@
            Tala'ea El Gaish SC        v Ismaily SC                  1-0
            Al Ahly SC                 v Al Mokawloon Al Arab SC     2-1
 
-▪ Egypt 2008/09, Matchday 19
+▪ Regular Season, Matchday 19
   Sun Feb 22
            Petrol Assiut SC           v Tala'ea El Gaish SC         2-1
            Al Ittihad Alexandria Club v El Tersana SC               0-0
@@ -253,7 +253,7 @@
            Al Mokawloon Al Arab SC    v Al Masry SC                 1-1
            Zamalek SC                 v Telecom Egypt SC            1-1
 
-▪ Egypt 2008/09, Matchday 20
+▪ Regular Season, Matchday 20
   Thu Feb 26
            Haras El Hodoud SC         v Ghazl El Mahalla SC         1-0
            Tala'ea El Gaish SC        v Ittihad El Shorta SC        1-0
@@ -265,7 +265,7 @@
            Al Masry SC                v Telecom Egypt SC            2-1
            El Tersana SC              v Zamalek SC                  0-0
 
-▪ Egypt 2008/09, Matchday 21
+▪ Regular Season, Matchday 21
   Mon Mar 2
            Petrol Assiut SC           v Al Ahly SC                  2-2
            Al Ittihad Alexandria Club v Haras El Hodoud SC          1-0
@@ -278,7 +278,7 @@
   Mon Apr 13
            Ismaily SC                 v Al Mokawloon Al Arab SC     5-1
 
-▪ Egypt 2008/09, Matchday 22
+▪ Regular Season, Matchday 22
   Fri Mar 6
            Olympic Club Alexandria    v Ghazl El Mahalla SC         2-1
            Al Mokawloon Al Arab SC    v Petrol Assiut SC            1-0
@@ -291,7 +291,7 @@
   Mon Mar 9
            Petrojet SC                v Ismaily SC                  1-0
 
-▪ Egypt 2008/09, Matchday 23
+▪ Regular Season, Matchday 23
   Fri Mar 13
            Ismaily SC                 v Al Masry SC                 3-2
   Sat Mar 14
@@ -305,7 +305,7 @@
            Telecom Egypt SC           v Haras El Hodoud SC          2-2
            Ghazl El Mahalla SC        v Al Ahly SC                  0-0
 
-▪ Egypt 2008/09, Matchday 24
+▪ Regular Season, Matchday 24
   Thu Mar 19
            Al Mokawloon Al Arab SC    v Ghazl El Mahalla SC         2-0
            Haras El Hodoud SC         v El Tersana SC               1-0
@@ -318,7 +318,7 @@
   Tue Mar 31
            Ismaily SC                 v Petrol Assiut SC            1-0
 
-▪ Egypt 2008/09, Matchday 25
+▪ Regular Season, Matchday 25
   Fri Apr 3
            Al Ittihad Alexandria Club v Al Mokawloon Al Arab SC     1-0
            Telecom Egypt SC           v Olympic Club Alexandria     2-0
@@ -331,7 +331,7 @@
            Zamalek SC                 v Al Ahly SC                  0-0
            ENPPI SC                   v Haras El Hodoud SC          2-4
 
-▪ Egypt 2008/09, Matchday 26
+▪ Regular Season, Matchday 26
   Wed Apr 8
            Ismaily SC                 v Ghazl El Mahalla SC         2-0
            Tala'ea El Gaish SC        v ENPPI SC                    1-1
@@ -343,7 +343,7 @@
            Petrol Assiut SC           v Ittihad El Shorta SC        0-2
            Al Ahly SC                 v Telecom Egypt SC            2-1
 
-▪ Egypt 2008/09, Matchday 27
+▪ Regular Season, Matchday 27
   Thu Apr 16
            Zamalek SC                 v Petrojet SC                 2-1
   Sat Apr 18
@@ -356,7 +356,7 @@
            Haras El Hodoud SC         v Tala'ea El Gaish SC         1-1
            El Tersana SC              v Al Ahly SC                  2-3
 
-▪ Egypt 2008/09, Matchday 28
+▪ Regular Season, Matchday 28
   Mon Apr 27
            Petrol Assiut SC           v Al Ittihad Alexandria Club  1-0
            Ittihad El Shorta SC       v Ghazl El Mahalla SC         0-0
@@ -368,7 +368,7 @@
            Ismaily SC                 v Zamalek SC                  3-1
            Al Mokawloon Al Arab SC    v El Tersana SC               3-1
 
-▪ Egypt 2008/09, Matchday 29
+▪ Regular Season, Matchday 29
   Sun May 10
            Al Ittihad Alexandria Club v Ittihad El Shorta SC        0-0
   Mon May 11
@@ -380,7 +380,7 @@
            Zamalek SC                 v Petrol Assiut SC            0-0
            ENPPI SC                   v Al Mokawloon Al Arab SC     2-2
 
-▪ Egypt 2008/09, Matchday 30
+▪ Regular Season, Matchday 30
   Wed May 20
            Al Ahly SC                 v Tala'ea El Gaish SC         3-1
            Ismaily SC                 v El Tersana SC               3-0

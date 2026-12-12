@@ -13,8 +13,8 @@ The column Differences then gives the OpenFootball name. A submission must use t
 
 | Status | Seasons |
 |---|---|
-| NEW | 43 |
-| SAME | 8 |
+| NEW | 28 |
+| SAME | 23 |
 | DIFFERENT | 12 |
 | ONLY OPENFOOTBALL | 4 |
 
@@ -45,27 +45,27 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | egypt | 2022-23_eg1.txt | 306 | 0 | NEW |  |
 | egypt | 2023-24_eg1.txt | 306 | 306 | DIFFERENT | 2 date, 1 only OpenFootball, 1 only ours, 3 score |
 | egypt | 2024-25_eg1.txt | 225 | 183 | DIFFERENT | 4 date, 42 only ours, 1 score |
-| ghana | 1999_gh1.txt | 240 | 0 | NEW |  |
-| ghana | 2000_gh1.txt | 240 | 0 | NEW |  |
-| ghana | 2002_gh1.txt | 240 | 0 | NEW |  |
-| ghana | 2003_gh1.txt | 240 | 0 | NEW |  |
-| ghana | 2005_gh1.txt | 240 | 0 | NEW |  |
-| ghana | 2006-07_gh1.txt | 240 | 0 | NEW |  |
-| ghana | 2007-08_gh1.txt | 240 | 0 | NEW |  |
-| ghana | 2008-09_gh1.txt | 240 | 0 | NEW |  |
-| ghana | 2009-10_gh1.txt | 240 | 0 | NEW |  |
-| ghana | 2012-13_gh1.txt | 240 | 0 | NEW |  |
-| ghana | 2013-14_gh1.txt | 240 | 0 | NEW |  |
-| ghana | 2015_gh1.txt | 240 | 0 | NEW |  |
-| ghana | 2016_gh1.txt | 240 | 0 | NEW |  |
+| ghana | 1999_gh1.txt | 240 | 240 | SAME |  |
+| ghana | 2000_gh1.txt | 240 | 240 | SAME |  |
+| ghana | 2002_gh1.txt | 240 | 240 | SAME |  |
+| ghana | 2003_gh1.txt | 240 | 240 | SAME |  |
+| ghana | 2005_gh1.txt | 240 | 240 | SAME |  |
+| ghana | 2006-07_gh1.txt | 240 | 240 | SAME |  |
+| ghana | 2007-08_gh1.txt | 240 | 240 | SAME |  |
+| ghana | 2008-09_gh1.txt | 240 | 240 | SAME |  |
+| ghana | 2009-10_gh1.txt | 240 | 240 | SAME |  |
+| ghana | 2012-13_gh1.txt | 240 | 240 | SAME |  |
+| ghana | 2013-14_gh1.txt | 240 | 240 | SAME |  |
+| ghana | 2015_gh1.txt | 240 | 240 | SAME |  |
+| ghana | 2016_gh1.txt | 240 | 240 | SAME |  |
 | ghana | 2017_gh1.txt | 240 | 240 | DIFFERENT | 1 date, 1 score |
-| ghana | 2019_gh1.txt | 99 | 0 | NEW |  |
+| ghana | 2019_gh1.txt | 99 | 99 | SAME |  |
 | ghana | 2020-21_gh1.txt | 306 | 306 | SAME |  |
 | ghana | 2021-22_gh1.txt | 306 | 306 | SAME |  |
 | ghana | 2022-23_gh1.txt | 306 | 306 | SAME |  |
 | ghana | 2023-24_gh1.txt | 306 | 306 | DIFFERENT | 1 date |
 | ghana | 2024-25_gh1.txt | 306 | 306 | SAME |  |
-| ghana | 2025-26_gh1.txt | 306 | 0 | NEW |  |
+| ghana | 2025-26_gh1.txt | 306 | 306 | SAME |  |
 | nigeria | 2003_ng1.txt | 306 | 0 | NEW |  |
 | nigeria | 2004_ng1.txt | 308 | 0 | NEW |  |
 | nigeria | 2005_ng1.txt | 380 | 0 | NEW |  |
