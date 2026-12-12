@@ -45,6 +45,15 @@ leagues:
       # not played: RSSSF page nig08 has "n/p", and the final table has 37
       # games for these 2 teams. The season finished: Kano Pillars champions.
       "2007/2008": 379
+    swapped_matches:
+      "2020/2021":
+        - date: 2021-05-09
+          home: Enyimba
+          away: Enugu Rangers
+          reason: >-
+            RSSSF page nig2021 gives Enyimba at home two times (also 2021-06-17,
+            2-1). In a double round-robin each team is at home one time:
+            openfootball/world has Rangers 2-0 Enyimba on 2021-05-09.
 
   - code: nnl
     name: Nigeria National League

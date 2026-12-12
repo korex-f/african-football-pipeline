@@ -52,6 +52,7 @@ from african_football.sources.rsssf.parser import (
     parse_page,
     season_part,
     split_competitions,
+    swap_teams,
 )
 from african_football.sources.rsssf.tables import parse_tables
 from african_football.utils.logger import PipelineLogger
@@ -184,6 +185,10 @@ class RsssfAdapter:
             anchor=anchor,
             league_pattern=league.rsssf_league,
         )
+        matches, swap_problems = swap_teams(
+            matches, league.swapped_matches.get(season.season, ())
+        )
+        self.problems = self.problems + swap_problems
         for problem in self.problems:
             self.logger.log(f"RSSSF {season.season}: {problem}", level="WARNING")
         return matches

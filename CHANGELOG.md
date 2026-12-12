@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Wrong home teams and repeated lines of RSSSF
+
+**What happened:** `leagues.yaml` has `swapped_matches`: the matches that RSSSF gives with the wrong home team. The first is NPFL 2020/2021, 9 May 2021: now Enugu Rangers 2-0 Enyimba. A result line that a page gives two times is now one match: Nigeria 2004 has 306 matches, not 308. See [decision 52](docs/decisions/0052-swapped-and-repeated-matches.md).
+
+**Why it was necessary:** A team is at home one time against each opponent in a double round-robin. RSSSF had Enyimba at home two times against Enugu Rangers.
+
+**How the project did it:** `swap_teams()` and `drop_repeated()` in `sources/rsssf/parser.py`. An entry needs a reason, and an entry that finds no match gives a warning.
+
+**Verification:** The 99 stored RSSSF pages, before and after: only these two seasons changed. 7 new unit tests. All CI checks pass.
+
+**Trade-offs:** The swap is not automatic: a double home fixture does not show which of the two matches is wrong.
+
 ## December 2026: "Regular Season" for a stage with the name of the RSSSF page
 
 **What happened:** A stage with the name of the RSSSF page heading (a country and a season, for example `Egypt 2008/09`) is now `Regular Season` in the submission files. See [decision 47](docs/decisions/0047-openfootball-format.md).

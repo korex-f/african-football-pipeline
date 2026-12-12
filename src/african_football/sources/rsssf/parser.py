@@ -44,12 +44,14 @@ year.
 import html
 import re
 import unicodedata
+from collections.abc import Sequence
 from dataclasses import dataclass, field, replace
 from datetime import date
 from typing import Optional
 
 from pydantic import ValidationError
 
+from african_football.models.league_model import SwappedMatch
 from african_football.models.source_match import MatchStatus, SourceMatch
 from african_football.sources.rsssf.index import parse_season_years
 
@@ -1241,12 +1243,82 @@ def supersede_replayed(rows: list[ResultRow]) -> list[ResultRow]:
     return rows
 
 
+def drop_repeated(rows: list[ResultRow]) -> list[ResultRow]:
+    """Remove a result line that the page gives again (decision 52).
+
+    Nigeria 2004, round 34: the page gives 'Pillars 7-1 Gombe' and 'Wikki 3-0
+    Gabros' two times, because a long note is at the right of the lines. A
+    line is a repeat if the stage, the round, the date, the two teams and the
+    score are the same. A line without a date or a score is not removed.
+    """
+    seen: set[tuple[object, ...]] = set()
+    kept = []
+    for row in rows:
+        key = (
+            row.stage,
+            row.round_name,
+            row.match_date,
+            row.home,
+            row.away,
+            row.result,
+        )
+        if row.match_date is not None and _SCORE_RESULT.fullmatch(row.result):
+            if key in seen:
+                continue
+            seen.add(key)
+        kept.append(row)
+    return kept
+
+
+def swap_teams(
+    matches: list[SourceMatch], swaps: Sequence[SwappedMatch]
+) -> tuple[list[SourceMatch], list[str]]:
+    """Correct the matches that the page gives with the wrong home team.
+
+    The two teams and their scores change places. The source_match_id does
+    not change, thus a new run updates the row in the database.
+
+    Returns:
+        The matches, and a problem for each swap that does not agree with
+        exactly one match of the page.
+    """
+    matches = list(matches)
+    problems = []
+    for swap in swaps:
+        found = [
+            i
+            for i, m in enumerate(matches)
+            if (m.match_date, m.home_team_raw, m.away_team_raw)
+            == (swap.match_date, swap.home, swap.away)
+        ]
+        if len(found) != 1:
+            problems.append(
+                f"swapped_matches: {len(found)} matches for {swap.match_date} "
+                f"{swap.home} v {swap.away}, not 1: no change"
+            )
+            continue
+        m = matches[found[0]]
+        matches[found[0]] = m.model_copy(
+            update={
+                "home_team_raw": m.away_team_raw,
+                "away_team_raw": m.home_team_raw,
+                "home_goals": m.away_goals,
+                "away_goals": m.home_goals,
+                "ht_home": m.ht_away,
+                "ht_away": m.ht_home,
+                "pen_home": m.pen_away,
+                "pen_away": m.pen_home,
+            }
+        )
+    return matches, problems
+
+
+_SCORE_RESULT = re.compile(r"\d{1,2}-\d{1,2}\*?")
+
+
 def _has_result(row: ResultRow) -> bool:
     """True if the row is a match with a score or an award."""
-    return (
-        row.result == "awd"
-        or re.fullmatch(r"\d{1,2}-\d{1,2}\*?", row.result) is not None
-    )
+    return row.result == "awd" or _SCORE_RESULT.fullmatch(row.result) is not None
 
 
 def match_ids(rows: list[ResultRow], league_code: str, season: str) -> list[str]:
@@ -1327,7 +1399,7 @@ def parse_page(
     # (decision 29). A page with many seasons has one title for all.
     years = (None if anchor else title_years(page)) or (start_year, end_year)
     parsed = parse_lines(competition, *years)
-    parsed.rows = supersede_replayed(parsed.rows)
+    parsed.rows = supersede_replayed(drop_repeated(parsed.rows))
     problems = [f"not read: {line}" for line in parsed.unparsed]
     if parsed.grid_lines:
         problems.append(
