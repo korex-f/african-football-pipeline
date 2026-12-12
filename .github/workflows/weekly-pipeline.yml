@@ -1,0 +1,248 @@
+# The scheduled pipeline run on GitHub Actions (roadmap step 6.6, decision 46).
+#
+# Monday:   run all the leagues of config/leagues.yaml, then export the
+#           OpenFootball files from the database to an artifact and to the
+#           branch 'submission-files'.
+# Thursday: read the raw-store cache of each league, thus GitHub keeps it
+#           (GitHub removes a cache that nobody reads for 7 days).
+# Manual:   "Run workflow" on the Actions page; the input 'leagues' can
+#           choose leagues (empty: all).
+#
+# The database is Neon (free plan). Its URL is the repository secret
+# DATABASE_URL.
+
+name: Weekly pipeline
+
+on:
+  schedule:
+    - cron: "0 2 * * 1" # Monday 02:00 UTC (03:00 in Lagos): the run
+    - cron: "0 2 * * 4" # Thursday 02:00 UTC: keep the caches
+  workflow_dispatch:
+    inputs:
+      leagues:
+        description: "League codes, separated by spaces (empty: all leagues)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+# One run at a time. A new run waits for the run before it.
+concurrency:
+  group: weekly-pipeline
+  cancel-in-progress: false
+
+env:
+  DATABASE_URL: ${{ secrets.DATABASE_URL }}
+
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      codes: ${{ steps.codes.outputs.codes }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --locked
+
+      - name: Check the secret
+        run: |
+          if [ -z "$DATABASE_URL" ]; then
+            echo "::error::Set the repository secret DATABASE_URL (Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+
+      - name: Apply migrations
+        if: github.event.schedule != '0 2 * * 4'
+        run: uv run python -m african_football.pipeline.scheduled prepare
+
+      - name: League codes
+        id: codes
+        env:
+          LEAGUES: ${{ inputs.leagues }}
+        run: |
+          codes=$(uv run python -m african_football.pipeline.scheduled codes --leagues "$LEAGUES")
+          echo "codes=$codes" >> "$GITHUB_OUTPUT"
+          echo "League codes: $codes"
+
+  league:
+    needs: prepare
+    if: github.event.schedule != '0 2 * * 4'
+    runs-on: ubuntu-24.04
+    # A first load of a league can need many hours. A job stops at 6 hours;
+    # the next run continues (resume, decision 41).
+    timeout-minutes: 340
+    container:
+      # Keep this tag the same as the Playwright version in uv.lock.
+      image: mcr.microsoft.com/playwright/python:v1.65.1-noble
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        code: ${{ fromJSON(needs.prepare.outputs.codes) }}
+    env:
+      CODE: ${{ matrix.code }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --locked
+
+      - name: Install Playwright browsers
+        run: uv run playwright install chromium
+
+      - name: Restore the raw store
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/sources/soccerway/${{ matrix.code }}
+            data/sources/rsssf/${{ matrix.code }}
+          key: raw-${{ matrix.code }}-${{ github.run_id }}
+          restore-keys: raw-${{ matrix.code }}-
+
+      - name: Run the league
+        # Less than the job timeout, thus the next steps still run.
+        timeout-minutes: 320
+        run: uv run python -m african_football.pipeline.scheduled league "$CODE" --summary "summaries/$CODE.json"
+
+      - name: Save the raw store
+        if: always()
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            data/sources/soccerway/${{ matrix.code }}
+            data/sources/rsssf/${{ matrix.code }}
+          key: raw-${{ matrix.code }}-${{ github.run_id }}
+
+      - name: Upload the summary
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: summary-${{ matrix.code }}
+          path: summaries/
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Upload the log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: log-${{ matrix.code }}
+          path: data/logs/
+          if-no-files-found: ignore
+          retention-days: 14
+
+  report:
+    needs: [prepare, league]
+    if: always() && needs.prepare.result == 'success' && github.event.schedule != '0 2 * * 4'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --locked
+
+      - name: Download the summaries
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: summary-*
+          path: summaries
+          merge-multiple: true
+
+      # All the files from the database: also the leagues of earlier runs.
+      - name: Export the submission files
+        run: uv run python -m african_football.pipeline.submission --all
+
+      - name: Upload the submission files
+        uses: actions/upload-artifact@v4
+        with:
+          name: submission-files
+          path: data/submission/
+          if-no-files-found: warn
+          retention-days: 90
+
+      - name: Commit the files to the branch submission-files
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          dir=$(mktemp -d)
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git"
+          if git ls-remote --exit-code --heads "$remote" submission-files >/dev/null; then
+            git clone --quiet --depth 1 --branch submission-files "$remote" "$dir"
+          else
+            git init --quiet -b submission-files "$dir"
+            git -C "$dir" remote add origin "$remote"
+          fi
+          rsync -a --delete --exclude .git data/submission/ "$dir/"
+          printf '%s\n' \
+            "# OpenFootball submission files" \
+            "" \
+            "The weekly pipeline run writes this branch (decision 46). Do not edit it." \
+            "Each complete season has one file: {country}/{league_code}/{season}_{code}.txt." \
+            "The message of each commit has the link to its run." > "$dir/README.md"
+          cd "$dir"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "The submission files did not change."
+          else
+            git commit --quiet -m "Submission files of run ${GITHUB_RUN_ID}" -m "$RUN_URL"
+            git push --quiet origin HEAD:refs/heads/submission-files
+            echo "The branch submission-files has the new files."
+          fi
+
+      # Last: a failed league must not stop the export above.
+      - name: Report
+        env:
+          CODES: ${{ needs.prepare.outputs.codes }}
+        run: uv run python -m african_football.pipeline.scheduled report summaries --codes "$CODES"
+
+  keep-cache:
+    needs: prepare
+    if: github.event.schedule == '0 2 * * 4'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        code: ${{ fromJSON(needs.prepare.outputs.codes) }}
+    steps:
+      - name: Read the raw-store cache
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/sources/soccerway/${{ matrix.code }}
+            data/sources/rsssf/${{ matrix.code }}
+          key: raw-${{ matrix.code }}-keep
+          restore-keys: raw-${{ matrix.code }}-
