@@ -3,7 +3,8 @@ test_file_saver.py — Unit tests for file persistence utilities.
 
 Tests focus on pure helper functions: path building, season string
 formatting, checksum generation, and score formatting.
-save_json and save_txt integration is covered in integration tests.
+save_json and most save_txt checks are in the integration tests; the match
+lines of save_txt are tested here.
 """
 
 from african_football.models.league_model import LeagueConfig
@@ -14,6 +15,7 @@ from african_football.utils.file_saver import (
     _format_round_header,
     _format_score,
     build_season_str,
+    save_txt,
 )
 
 # ------------------------------- Season String --------------------------------------
@@ -116,6 +118,15 @@ class TestFormatScore:
             "half_time_score": None,
         }
         assert _format_score(match) == "2-1"
+
+    def test_legacy_halftime_with_spaces_has_no_spaces(self):
+        match = {
+            "home_score": "2",
+            "away_score": "1",
+            "penalty_shootout": False,
+            "half_time_score": "1 - 0",
+        }
+        assert _format_score(match) == "2-1 (1-0)"
 
     def test_score_with_halftime(self):
         match = {
@@ -226,3 +237,61 @@ class TestSourceFolder:
         assert _build_txt_path(nigeria_npfl, 2023, 2024, tmp_path, "rsssf") == (
             tmp_path / "nigeria" / "npfl" / "rsssf" / "2023-24_ng1.txt"
         )
+
+
+# ------------------------------- TXT match lines -------------------------------------
+
+
+def _txt_data(date: str, left_out: list | None = None) -> dict:
+    match = {
+        "round": "Round 1",
+        "round_number": 1,
+        "date": date,
+        "home_team": "Hearts",
+        "away_team": "Kotoko",
+        "home_score": "2",
+        "away_score": "1",
+        "half_time_score": None,
+        "awarded": False,
+        "penalty_shootout": False,
+        "full_time_score": None,
+    }
+    data = {
+        "season": "2017",
+        "stages": [
+            {"stage_name": "", "total_matches": 1, "matches": [match]},
+        ],
+    }
+    if left_out is not None:
+        data["left_out"] = left_out
+    return data
+
+
+class TestTxtMatchLines:
+    """The match lines show only the data that the source gives."""
+
+    def test_a_match_without_a_kick_off_time_has_no_time(self, ghana_pl, tmp_path):
+        path = save_txt(_txt_data("05.03.2017"), ghana_pl, 2017, 2017, tmp_path)
+        text = path.read_text(encoding="utf-8")
+        assert "15.00" not in text
+        assert "\n    Hearts" in text
+
+    def test_a_match_with_a_kick_off_time_has_the_time(self, ghana_pl, tmp_path):
+        path = save_txt(_txt_data("05.03.2017 16:00"), ghana_pl, 2017, 2017, tmp_path)
+        assert "\n    16:00  Hearts" in path.read_text(encoding="utf-8")
+
+    def test_a_left_out_match_is_a_comment_in_the_header(self, ghana_pl, tmp_path):
+        left_out = [
+            {
+                "date": "06.10.2017",
+                "home_team": "Wikki",
+                "away_team": "Nasarawa",
+                "left_out_reason": "cancelled",
+            }
+        ]
+        data = _txt_data("05.03.2017", left_out)
+        path = save_txt(data, ghana_pl, 2017, 2017, tmp_path)
+        text = path.read_text(encoding="utf-8")
+        assert "# Matches    1\n" in text
+        assert "# Left out   Wikki v Nasarawa  06.10.2017 (cancelled)\n" in text
+        assert "Wikki" not in text.split("\n\n", 1)[1]

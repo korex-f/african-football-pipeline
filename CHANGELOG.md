@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: The submission lines show only what the source gives
+
+**What happened:** A match without a kick-off time from the source has no time in its TXT line (before: `15.00`). A submission file has only the played and awarded matches; each other match is a `# Left out` comment line in the header, with its date and reason. The halftime score has no spaces (`2-1 (1-0)`). See [decision 45](docs/decisions/0045-submission-match-lines.md).
+
+**Why it was necessary:** Each RSSSF match had an invented time of 15.00. Abandoned, cancelled and replayed fixtures were extra lines without a score, and `# Matches` counted them (NPFL 2007/2008: 382, but 379 were played). The halftime kept the spaces of the legacy JSON format.
+
+**How the project did it:** `split_matches()` in `pipeline/submission.py` keeps the played and awarded matches and gives the others to `left_out`. `save_txt()` writes the time only if the source gives it, and writes the `left_out` lines. `_format_score()` removes the spaces of the halftime score.
+
+**Verification:** 5 new unit tests. An export from the live database: NPFL 17, Ghana 21, Egypt 25 files; no `15.00`, no `vs` line, 56 left-out lines. All CI checks pass.
+
+**Trade-offs:** The fixtures of a current season are left out of a submission file; the exports of `main.py` keep them.
+
 ## December 2026: An incomplete season gets no submission file
 
 **What happened:** A season with a complete count of matches can now be held back: it gets no TXT file. The pipeline holds back a season in the new list `incomplete_seasons` of `config/leagues.yaml` (with the reason), and a season with fewer than 4 teams or fewer than half the median of the league (if it has no `expected_matches` value). The run report shows each held-back season with its reason. See [decision 44](docs/decisions/0044-incomplete-seasons.md).

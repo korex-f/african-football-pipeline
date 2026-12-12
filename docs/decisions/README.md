@@ -50,3 +50,4 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 42 | [The submission files: one TXT file for each complete season, from the database](0042-submission-files.md) |
 | 43 | [The Airflow DAG calls the library: one task for each league](0043-airflow-dag.md) |
 | 44 | [An incomplete season gets no submission file, also with a complete count](0044-incomplete-seasons.md) |
+| 45 | [The submission file shows only what the source gives: no invented times, no unplayed fixtures](0045-submission-match-lines.md) |
