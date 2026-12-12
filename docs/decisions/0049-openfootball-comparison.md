@@ -43,5 +43,5 @@
 ## Trade-offs
 
 - **The thresholds (more than half) are a choice.** A season with few matches on one side (a file with only the known results) does not pair and shows as NEW and ONLY OPENFOOTBALL.
-- **The report does not decide which side is correct.** A person examines each DIFFERENT season before a submission.
+- **The report does not decide which side is correct.** A person examines each DIFFERENT season before a submission. For a date that is not the same, the rule is the date of Soccerway: a correction uses it (Soccerway is the first source of `SOURCE_PRIORITY`, decisions 39 and 42).
 - **COMPARISON.md changes when openfootball/world changes.** Then the branch gets a commit, also if the files of the pipeline did not change.

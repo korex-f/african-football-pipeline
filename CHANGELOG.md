@@ -14,6 +14,8 @@ Each entry records what changed, why, how, the verification and the trade-offs. 
 
 **Trade-offs:** The year of a short date is a calculation; RSSSF and the comparison of decision 49 show a wrong year.
 
+**The rule for a date that is not the same in two sources:** the date of Soccerway. A season file has the matches of one source, the first complete source in `SOURCE_PRIORITY` (decisions 39 and 42), and Soccerway is first. Thus a file of a season with a complete Soccerway source has only Soccerway dates (Ghana 2025/2026, round 34: 23 May, not the 24 May of RSSSF). RSSSF dates are only in the files of seasons without a complete Soccerway source. A correction to openfootball/world for a date difference (decision 49) uses the Soccerway date.
+
 ## December 2026: A workflow prepares the OpenFootball pull request
 
 **What happened:** The manual workflow `Prepare OpenFootball PR` puts the NEW seasons of one league on a branch of the fork of openfootball/world, and shows the link, the title and the description of the pull request. A person examines the branch and opens the pull request. See [decision 50](docs/decisions/0050-openfootball-pr-workflow.md).
