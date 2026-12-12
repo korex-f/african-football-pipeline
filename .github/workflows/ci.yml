@@ -84,3 +84,35 @@ jobs:
 
       - name: Check SQL linting
         run: uv run sqlfluff lint src/african_football/db/migrations
+
+  # The submission files must parse with the parser of OpenFootball
+  # (decision 48). The CI has no data, thus it checks sample files.
+  openfootball:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --locked
+
+      - name: Install Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+
+      - name: Install the OpenFootball parser
+        run: gem install --no-document fbtok -v 0.9.1
+
+      - name: Write the sample files
+        run: uv run python scripts/write_football_txt_samples.py samples
+
+      - name: Check the sample files with the parser
+        run: scripts/check_football_txt.sh samples

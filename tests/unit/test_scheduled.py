@@ -108,3 +108,23 @@ def test_the_workflow_has_the_schedule_and_the_jobs() -> None:
     # The run step stops before the job timeout, thus the cache is saved.
     run_step = next(s for s in jobs["league"]["steps"] if s["name"] == "Run the league")
     assert run_step["timeout-minutes"] < jobs["league"]["timeout-minutes"]
+
+
+def test_the_parser_checks_the_files_before_the_branch_gets_them() -> None:
+    # Decision 48: a file that OpenFootball cannot read stays off the branch.
+    steps = yaml.safe_load(WORKFLOW.read_text())["jobs"]["report"]["steps"]
+    names = [step["name"] for step in steps]
+    check = names.index("Check the submission files with the parser")
+    assert names.index("Export the submission files") < check
+    assert check < names.index("Commit the files to the branch submission-files")
+    assert steps[check]["run"] == "scripts/check_football_txt.sh data/submission"
+    # The report runs also after a failed check.
+    assert names[-1] == "Report"
+    assert steps[-1]["if"] == "always()"
+
+
+def test_the_ci_checks_sample_files_with_the_parser() -> None:
+    ci = yaml.safe_load((WORKFLOW.parent / "ci.yml").read_text())
+    runs = [step.get("run", "") for step in ci["jobs"]["openfootball"]["steps"]]
+    assert "uv run python scripts/write_football_txt_samples.py samples" in runs
+    assert "scripts/check_football_txt.sh samples" in runs

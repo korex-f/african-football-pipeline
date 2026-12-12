@@ -186,6 +186,19 @@ jobs:
           if-no-files-found: warn
           retention-days: 90
 
+      # A file that the parser of OpenFootball cannot read must not go to the
+      # branch (decision 48). The artifact above keeps it for the examination.
+      - name: Install Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+
+      - name: Install the OpenFootball parser
+        run: gem install --no-document fbtok -v 0.9.1
+
+      - name: Check the submission files with the parser
+        run: scripts/check_football_txt.sh data/submission
+
       - name: Commit the files to the branch submission-files
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -220,8 +233,10 @@ jobs:
             echo "The branch submission-files has the new files."
           fi
 
-      # Last: a failed league must not stop the export above.
+      # Last: a failed league must not stop the export above. The report
+      # runs also if a step above failed.
       - name: Report
+        if: always()
         env:
           CODES: ${{ needs.prepare.outputs.codes }}
         run: uv run python -m african_football.pipeline.scheduled report summaries --codes "$CODES"
