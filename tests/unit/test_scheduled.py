@@ -1,0 +1,110 @@
+"""
+Tests for the command line of the scheduled run (pipeline/scheduled.py,
+decision 46) and for the structure of its workflow file.
+"""
+
+import json
+from pathlib import Path
+
+import pytest
+import yaml
+
+from african_football.pipeline import scheduled
+from african_football.pipeline.scheduled import main, read_summaries, split_codes
+
+WORKFLOW = Path(__file__).parents[2] / ".github" / "workflows" / "weekly-pipeline.yml"
+
+
+def _summary(code: str, failed: list[str] | None = None) -> dict:
+    return {
+        "league": code,
+        "seasons": 2,
+        "complete": 1,
+        "failed": failed or [],
+        "skipped": 3,
+        "discovery_errors": {},
+        "submission_files": 4,
+        "held_back": {},
+        "checks": {},
+        "report": f"{code}: 2 season(s)",
+    }
+
+
+def test_split_codes_reads_spaces_and_commas() -> None:
+    assert split_codes(" npfl, gh_pl  eg_pl ") == ["npfl", "gh_pl", "eg_pl"]
+    assert split_codes("") == []
+
+
+def test_codes_writes_all_the_leagues_as_json(capsys) -> None:
+    assert main(["codes"]) == 0
+    codes = json.loads(capsys.readouterr().out)
+    assert {"npfl", "gh_pl", "eg_pl"} <= set(codes)
+    assert len(codes) > 3
+
+
+def test_codes_writes_the_chosen_leagues(capsys) -> None:
+    assert main(["codes", "--leagues", "gh_pl npfl"]) == 0
+    assert json.loads(capsys.readouterr().out) == ["npfl", "gh_pl"]
+
+
+def test_codes_refuses_an_unknown_league() -> None:
+    with pytest.raises(ValueError):
+        main(["codes", "--leagues", "xx_pl"])
+
+
+def test_league_writes_the_summary(monkeypatch, tmp_path) -> None:
+    monkeypatch.setattr(scheduled, "run_one_league", lambda code: _summary(code))
+    target = tmp_path / "out" / "gh_pl.json"
+
+    assert main(["league", "gh_pl", "--summary", str(target)]) == 0
+    assert json.loads(target.read_text())["league"] == "gh_pl"
+
+
+def test_read_summaries_reads_subfolders(tmp_path) -> None:
+    (tmp_path / "a").mkdir()
+    (tmp_path / "a" / "npfl.json").write_text(json.dumps(_summary("npfl")))
+    (tmp_path / "gh_pl.json").write_text(json.dumps(_summary("gh_pl")))
+    assert [s["league"] for s in read_summaries(tmp_path)] == ["npfl", "gh_pl"]
+
+
+def test_report_passes_and_writes_the_step_summary(monkeypatch, tmp_path) -> None:
+    (tmp_path / "gh_pl.json").write_text(json.dumps(_summary("gh_pl")))
+    step_summary = tmp_path / "step.md"
+    monkeypatch.setenv("GITHUB_STEP_SUMMARY", str(step_summary))
+
+    assert main(["report", str(tmp_path), "--codes", '["gh_pl"]']) == 0
+    text = step_summary.read_text()
+    assert "Pipeline run: OK" in text
+    assert "TOTAL: 1 league(s)" in text
+
+
+def test_report_fails_for_a_league_without_a_summary(monkeypatch, tmp_path) -> None:
+    (tmp_path / "gh_pl.json").write_text(json.dumps(_summary("gh_pl")))
+    step_summary = tmp_path / "step.md"
+    monkeypatch.setenv("GITHUB_STEP_SUMMARY", str(step_summary))
+
+    assert main(["report", str(tmp_path), "--codes", '["gh_pl", "npfl"]']) == 1
+    assert "Pipeline run: FAILED" in step_summary.read_text()
+
+
+def test_report_fails_for_a_failed_season(tmp_path) -> None:
+    (tmp_path / "gh_pl.json").write_text(json.dumps(_summary("gh_pl", ["2018"])))
+    assert main(["report", str(tmp_path), "--codes", '["gh_pl"]']) == 1
+
+
+def test_the_workflow_has_the_schedule_and_the_jobs() -> None:
+    workflow = yaml.safe_load(WORKFLOW.read_text())
+    # YAML 1.1 reads the key 'on' as True.
+    triggers = workflow[True]
+    crons = [entry["cron"] for entry in triggers["schedule"]]
+    assert crons == ["0 2 * * 1", "0 2 * * 4"]
+    assert "leagues" in triggers["workflow_dispatch"]["inputs"]
+
+    jobs = workflow["jobs"]
+    assert set(jobs) == {"prepare", "league", "report", "keep-cache"}
+    assert jobs["league"]["strategy"]["fail-fast"] is False
+    assert jobs["report"]["permissions"] == {"contents": "write"}
+    assert workflow["permissions"] == {"contents": "read"}
+    # The run step stops before the job timeout, thus the cache is saved.
+    run_step = next(s for s in jobs["league"]["steps"] if s["name"] == "Run the league")
+    assert run_step["timeout-minutes"] < jobs["league"]["timeout-minutes"]

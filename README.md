@@ -2,7 +2,7 @@
 
 This pipeline collects historical football data for African domestic leagues. It collects the match results for each season. It normalises the team names, validates the data, and exports the data as JSON and as OpenFootball text.
 
-The pipeline runs on one local computer. It uses Python, Playwright, Airflow, and PostgreSQL. PostgreSQL is the central store of the pipeline data. Cloud platforms are not in the scope of the project at this time. For the reasons, refer to [decision 1](docs/decisions/0001-no-cloud-platforms.md).
+The pipeline uses Python, Playwright, Airflow, and PostgreSQL. PostgreSQL is the central store of the pipeline data. It runs on a local computer (the Airflow DAG), and each week by itself on GitHub Actions with a free Neon PostgreSQL database ([decision 46](docs/decisions/0046-github-actions-weekly-run.md)). Paid cloud platforms (S3, Snowflake, Databricks) are not in the scope of the project. For the reasons, refer to [decision 1](docs/decisions/0001-no-cloud-platforms.md).
 
 The code uses typed Python, automated tests, and conventional commits. The tests include regression tests that use saved copies of web pages.
 
@@ -72,6 +72,10 @@ airflow/
 ├── dags/african_football_pipeline.py ← Thin DAG: migrations → league codes → run_league (3 at a time) → report
 ├── Dockerfile                    ← Airflow image with the project and Chromium
 └── docker-compose.yaml           ← Local Airflow stack (includes the root docker-compose.yaml)
+
+.github/workflows/
+├── ci.yml                        ← Tests and checks for each pull request
+└── weekly-pipeline.yml           ← The weekly run on GitHub Actions: all leagues → files to the branch submission-files
 
 docker-compose.yaml               ← The pipeline database (pipeline-db, PostgreSQL 18)
 .env.example                      ← DATABASE_URL for local work (copy to .env)
@@ -171,6 +175,8 @@ uv run --env-file .env python main.py --source rsssf   # RSSSF
 ```
 
 `pipeline.run` gets each season from Soccerway, and from RSSSF when Soccerway has no page for the season, fails, or gives fewer matches than expected ([decision 39](docs/decisions/0039-source-manager.md)). Then it runs the season links, the match pairs and the verification, writes the files, and prints a report. Each complete season gets one OpenFootball TXT file in `data/submission/{country}/{league_code}/`, from its first complete source ([decision 42](docs/decisions/0042-submission-files.md)). An incomplete season gets no file, also if its count of matches is complete: a season in `incomplete_seasons` of `config/leagues.yaml`, or a season with very few teams, for example a page with only the final ([decision 44](docs/decisions/0044-incomplete-seasons.md)). A second run skips the seasons that are done: verified, or complete and not in this year ([decision 41](docs/decisions/0041-pipeline-resume.md)). To write the TXT files again without a run: `uv run --env-file .env python -m african_football.pipeline.submission --all`.
+
+**The weekly run.** Each Monday the workflow `weekly-pipeline.yml` runs all the leagues on GitHub Actions, with the Neon database (the repository secret `DATABASE_URL`). The newest submission files are on the branch [`submission-files`](../../tree/submission-files) and in the artifact of each run. To run it now: Actions > Weekly pipeline > Run workflow (the input `leagues` chooses leagues). For the setup (Neon, the first load, the secret), refer to [decision 46](docs/decisions/0046-github-actions-weekly-run.md).
 
 The pipeline writes each run to the database, and makes the JSON and TXT files from the matches in the database. Without `DATABASE_URL`, `main.py` stops with a message. If the database does not have all the migrations, `main.py` stops and gives the command that applies them.
 
@@ -390,7 +396,7 @@ At the end of each step, the pipeline works.
 | 3 | Add the PostgreSQL schema and loading. Make the exports from the database. Add a season coverage table. | ✅ Done |
 | 4 | Add an RSSSF adapter. Start with the NPFL. Read multiple page formats and the final tables. | ✅ Done (`main.py --source rsssf`; the fixes from the Africa survey) |
 | 5 | Add reconciliation between sources, validation rules, and season statuses | ✅ Done (canonical teams, season links, match pairs, verified seasons, Soccerway final tables: decisions 31 to 38) |
-| 6 | Add the Source Manager with fallback and resume. The Airflow DAG calls the library. | 🔄 In progress: 6.1–6.5 done (decisions 39 to 44); 6.6, a free weekly run on GitHub Actions, is next |
+| 6 | Add the Source Manager with fallback and resume. The Airflow DAG calls the library. | 🔄 In progress: 6.1–6.6 built (decisions 39 to 46); the first cloud run needs the Neon setup of decision 46 |
 | 7 | Add more leagues from RSSSF, and federation and league sites | Later |
 
 ## Tech Stack

@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: A free weekly run on GitHub Actions
+
+**What happened:** A new workflow `weekly-pipeline.yml` runs all the leagues of `leagues.yaml` each Monday on GitHub Actions, with a free Neon PostgreSQL database (the secret `DATABASE_URL`). It exports the submission files from the database to an artifact and to the branch `submission-files`, and fails if a league failed. A manual run can choose leagues. See [decision 46](docs/decisions/0046-github-actions-weekly-run.md).
+
+**Why it was necessary:** The goal is a pipeline that runs by itself. The Airflow DAG needs the local computer.
+
+**How the project did it:** `pipeline/scheduled.py` is a command line over the Airflow task functions (`prepare`, `codes`, `league`, `report`). The workflow has a job for each league (4 at a time), keeps the raw store of each league in the Actions cache (a Thursday job keeps the caches), and commits the files only if they changed.
+
+**Verification:** 10 unit tests; `actionlint` with shellcheck; the four commands ran against a copy of the database; the branch script ran against a test repository. All CI checks pass.
+
+**Trade-offs:** Soccerway can refuse the GitHub computers (then RSSSF is used). The first loads of the 45 new leagues take some weekly runs. The free limits of Neon and of the GitHub cache apply.
+
 ## December 2026: The submission lines show only what the source gives
 
 **What happened:** A match without a kick-off time from the source has no time in its TXT line (before: `15.00`). A submission file has only the played and awarded matches; each other match is a `# Left out` comment line in the header, with its date and reason. The halftime score has no spaces (`2-1 (1-0)`). See [decision 45](docs/decisions/0045-submission-match-lines.md).
