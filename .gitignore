@@ -16,3 +16,10 @@ venv/
 .idea/
 
 *.egg-info/
+
+# Neon CLI files (local setup only; the pipeline does not use them)
+.neon
+neon.ts
+package.json
+package-lock.json
+node_modules/
