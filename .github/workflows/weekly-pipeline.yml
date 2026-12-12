@@ -213,7 +213,8 @@ jobs:
           ruby scripts/football_txt_to_json.rb "$RUNNER_TEMP/world/africa" "$RUNNER_TEMP/theirs.json"
           uv run python -m african_football.pipeline.openfootball_compare \
             "$RUNNER_TEMP/ours.json" "$RUNNER_TEMP/theirs.json" \
-            --out data/submission/COMPARISON.md
+            --out data/submission/COMPARISON.md \
+            --json data/submission/COMPARISON.json
 
       - name: Commit the files to the branch submission-files
         env:

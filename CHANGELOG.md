@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: A workflow prepares the OpenFootball pull request
+
+**What happened:** The manual workflow `Prepare OpenFootball PR` puts the NEW seasons of one league on a branch of the fork of openfootball/world, and shows the link, the title and the description of the pull request. A person examines the branch and opens the pull request. See [decision 50](docs/decisions/0050-openfootball-pr-workflow.md).
+
+**Why it was necessary:** The submission must need no hand work, but a pull request to a project of other people needs a person to examine it.
+
+**How the project did it:** `pipeline/openfootball_prepare.py` takes the NEW seasons from `COMPARISON.json` (now also written by the weekly comparison), copies the files and writes the texts in the form of the earlier pull requests. The workflow clones openfootball/world, commits, and pushes to the fork with the secret `OPENFOOTBALL_TOKEN`.
+
+**Verification:** The live data gives Ghana 15, NPFL 5 and Egypt 23 NEW seasons with their texts. The push commands ran against a local fork. 8 new unit tests. `actionlint` is clean. All CI checks pass.
+
+**Trade-offs:** The setup needs a token, which expires. A large pull request can be divided with the input `seasons`.
+
 ## December 2026: The weekly run compares the files with openfootball/world
 
 **What happened:** Each weekly run writes `COMPARISON.md` to the branch `submission-files`. It gives a status for each season: NEW (not in openfootball/world), SAME, DIFFERENT (with the numbers and examples of the differences), or ONLY OPENFOOTBALL. A season with another file name in openfootball/world (`2015_ng1.txt` and `2014-15_ng1.txt`) is paired, and the report gives the OpenFootball name. See [decision 49](docs/decisions/0049-openfootball-comparison.md).

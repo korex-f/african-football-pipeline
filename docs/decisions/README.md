@@ -55,3 +55,4 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 47 | [The submission files have the Football.TXT format of openfootball/world](0047-openfootball-format.md) |
 | 48 | [The parser of OpenFootball checks the submission files in the CI and in the weekly run](0048-openfootball-parser-check.md) |
 | 49 | [The weekly run compares the submission files with openfootball/world](0049-openfootball-comparison.md) |
+| 50 | [A manual workflow prepares the OpenFootball pull request; a person opens it](0050-openfootball-pr-workflow.md) |

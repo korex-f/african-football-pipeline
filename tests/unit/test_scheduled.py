@@ -139,3 +139,28 @@ def test_the_comparison_is_before_the_commit_and_does_not_stop_it() -> None:
     assert compare < names.index("Commit the files to the branch submission-files")
     assert steps[compare]["continue-on-error"] is True
     assert "--out data/submission/COMPARISON.md" in steps[compare]["run"]
+
+
+def test_the_openfootball_pr_workflow_only_prepares_a_branch() -> None:
+    # Decision 50: a person opens the pull request; the workflow only pushes
+    # a branch to the fork, with the secret OPENFOOTBALL_TOKEN.
+    text = (WORKFLOW.parent / "openfootball-pr.yml").read_text()
+    workflow = yaml.safe_load(text)
+    assert set(workflow[True]) == {"workflow_dispatch"}
+    assert workflow[True]["workflow_dispatch"]["inputs"]["league"]["required"] is True
+    assert workflow["permissions"] == {"contents": "read"}
+    assert "OPENFOOTBALL_TOKEN" in text
+    steps = workflow["jobs"]["prepare"]["steps"]
+    # No step opens the pull request (the summary only shows the command).
+    lines = [line.strip() for s in steps for line in s.get("run", "").splitlines()]
+    assert not any(line.startswith("gh pr create") for line in lines)
+    pushes = [s["run"] for s in steps if "git push" in s.get("run", "")]
+    assert len(pushes) == 1 and "x-access-token:${TOKEN}" in pushes[0]
+
+
+def test_the_weekly_comparison_also_writes_json() -> None:
+    steps = yaml.safe_load(WORKFLOW.read_text())["jobs"]["report"]["steps"]
+    compare = next(
+        s for s in steps if s["name"] == "Compare the files with openfootball/world"
+    )
+    assert "--json data/submission/COMPARISON.json" in compare["run"]
