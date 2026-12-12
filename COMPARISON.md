@@ -65,7 +65,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | ghana | 2022-23_gh1.txt | 306 | 306 | SAME |  |
 | ghana | 2023-24_gh1.txt | 306 | 306 | DIFFERENT | 1 date |
 | ghana | 2024-25_gh1.txt | 306 | 306 | SAME |  |
-| ghana | 2025-26_gh1.txt | 299 | 0 | NEW |  |
+| ghana | 2025-26_gh1.txt | 306 | 0 | NEW |  |
 | nigeria | 2003_ng1.txt | 306 | 0 | NEW |  |
 | nigeria | 2004_ng1.txt | 308 | 0 | NEW |  |
 | nigeria | 2005_ng1.txt | 380 | 0 | NEW |  |

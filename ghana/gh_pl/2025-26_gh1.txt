@@ -2,15 +2,8 @@
 
 # Date       Fri Sep 12 2025 - Sun May 24 2026 (254d)
 # Teams      18
-# Matches    299
+# Matches    306
 # Source     https://ng.soccerway.com/ghana/premier-league-2025-2026/results/
-# No date    Heart of Lions FC v Hohoe United FC  3-0 [awarded]
-# No date    Hohoe United FC v Basake Holy Stars FC  0-3 [awarded]
-# No date    Bibiani Gold Stars FC v Hohoe United FC  3-0 [awarded]
-# No date    Asante Kotoko SC v Hohoe United FC  3-0 [awarded]
-# No date    Hohoe United FC v Berekum Chelsea FC  0-3 [awarded]
-# No date    Hohoe United FC v Bechem United FC  0-3 [awarded]
-# No date    Techiman Eleven Wonders FC v Hohoe United FC  3-0 [awarded]
 
 
 ▪ Matchday 1
@@ -396,6 +389,8 @@
     15:00  Wenchi Young Apostles FC   v Heart of Lions FC           3-0 (2-0)
 
 ▪ Matchday 28
+  Fri Apr 3
+    15:00  Techiman Eleven Wonders FC v Hohoe United FC             3-0 [awarded]
   Sat Apr 4
     15:00  Bechem United FC           v Medeama SC                  1-1 (0-0)
   Sun Apr 5
@@ -415,6 +410,7 @@
     15:00  Vision FC                  v Accra Hearts of Oak SC      1-0 (0-0)
   Sun Apr 12
     15:00  Dreams FC                  v Techiman Eleven Wonders FC  5-1 (0-1)
+    15:00  Hohoe United FC            v Bechem United FC            0-3 [awarded]
     15:00  Karela United FC           v Heart of Lions FC           2-2 (1-1)
     15:00  Medeama SC                 v Asante Kotoko SC            4-0 (3-0)
     15:00  Nations FC                 v Basake Holy Stars FC        2-0 (2-0)
@@ -423,6 +419,7 @@
 
 ▪ Matchday 30
   Wed May 6
+    15:00  Asante Kotoko SC           v Hohoe United FC             3-0 [awarded]
     15:00  Bechem United FC           v Dreams FC                   1-2 (1-1)
     15:00  Berekum Chelsea FC         v Medeama SC                  2-1 (1-1)
     15:00  Bibiani Gold Stars FC      v FC Samartex 1996            2-0 (2-0)
@@ -440,6 +437,7 @@
   Sun May 3
     15:00  Aduana FC                  v Heart of Lions FC           0-0 (0-0)
     15:00  Dreams FC                  v Asante Kotoko SC            2-0 (1-0)
+    15:00  Hohoe United FC            v Berekum Chelsea FC          0-3 [awarded]
     15:00  Karela United FC           v Wenchi Young Apostles FC    2-1 (0-0)
     15:00  Medeama SC                 v Bibiani Gold Stars FC       2-0 (2-0)
     15:00  Nations FC                 v Accra Hearts of Oak SC      0-1 (0-1)
@@ -449,6 +447,7 @@
   Sun May 10
     15:00  Asante Kotoko SC           v Techiman Eleven Wonders FC  2-0 (1-0)
     15:00  Berekum Chelsea FC         v Dreams FC                   1-0 (1-0)
+    15:00  Bibiani Gold Stars FC      v Hohoe United FC             3-0 [awarded]
     15:00  Heart of Lions FC          v FC Samartex 1996            3-0 (3-0)
     15:00  Accra Hearts of Oak SC     v Aduana FC                   0-0 (0-0)
     15:00  Basake Holy Stars FC       v Medeama SC                  0-1 (0-0)
@@ -462,12 +461,15 @@
     15:00  Bechem United FC           v Asante Kotoko SC            3-1 (3-0)
     15:00  Dreams FC                  v Bibiani Gold Stars FC       3-1 (1-0)
     15:00  Techiman Eleven Wonders FC v Berekum Chelsea FC          0-2 (0-1)
+    15:00  Hohoe United FC            v Basake Holy Stars FC        0-3 [awarded]
     15:00  Karela United FC           v Swedru All Blacks FC        1-0 (0-0)
     15:00  Nations FC                 v Vision FC                   0-1 (0-1)
     15:00  FC Samartex 1996           v Accra Hearts of Oak SC      1-0 (0-0)
     16:30  Medeama SC                 v Heart of Lions FC           5-2 (2-1)
 
 ▪ Matchday 34
+  Sat May 23
+    15:00  Heart of Lions FC          v Hohoe United FC             3-0 [awarded]
   Sun May 24
     15:00  Asante Kotoko SC           v Swedru All Blacks FC        1-2 (1-0)
     15:00  Berekum Chelsea FC         v Bechem United FC            3-2 (2-1)
