@@ -48,6 +48,7 @@ from african_football.scraping.season_discoverer import SeasonDiscoverer
 from african_football.sources.base import RawDocument
 from african_football.sources.raw_store import RawStore, RawStoreError
 from african_football.sources.soccerway.parser import (
+    KICKOFF_TIME,
     SOURCE_NAME,
     MatchPage,
     ResultRow,
@@ -79,7 +80,7 @@ RESULTS_NAME = "results.html"
 # Maximum time (milliseconds) to wait for the table rows on the standings page.
 STANDINGS_WAIT_MS = 15000
 
-# Number of passes for the match pages that have no halftime score.
+# Number of passes for the match pages that did not load.
 HALFTIME_PASSES = 3
 
 # Write a progress line after this number of match pages.
@@ -87,6 +88,19 @@ HALFTIME_PROGRESS_INTERVAL = 15
 
 # Maximum time (milliseconds) to wait for the halftime score on a match page.
 HALFTIME_WAIT_MS = 15000
+
+# Extra time (milliseconds) to wait for the halftime score after the kick-off
+# time is on the page. Measured on 50 match pages (Ghana, 2023/2024 and
+# 2010/2011): the kick-off time appeared after 0.05 to 0.5 seconds. When a
+# halftime score existed (24 pages), it appeared 0.9 to 2.0 seconds after the
+# kick-off time (median 1.1, p95 1.6). 5 seconds is 2.5 times the maximum.
+HALFTIME_AFTER_KICKOFF_MS = 5000
+
+# Soccerway has no halftime scores for most old seasons. If this number of
+# loaded match pages of a season has no halftime score (and no page has one),
+# the adapter waits only for the kick-off time on the other pages of the
+# season. Each page then takes approximately 3 seconds, not 17.
+NO_HALFTIME_SAMPLE = 20
 
 # Pause (seconds) between two match pages. This decreases the load on the site.
 DEFAULT_DELAY = (1.0, 2.0)
@@ -104,7 +118,9 @@ class SoccerwayAdapter:
         network_errors: The number of page loads that failed with a
                         network error or a timeout during the last fetch.
         missing_halftime: The URLs of the match pages that had no halftime
-                          score after the last fetch.
+                          score after the last fetch: the pages that loaded
+                          without a halftime score and the pages that did
+                          not load.
         missing_standings: The URLs of the standings pages that the last
                           fetch could not get (no table rows or a network
                           error), and the URLs of the stored pages that
@@ -133,6 +149,9 @@ class SoccerwayAdapter:
         self.network_errors = 0
         self.missing_halftime: list[str] = []
         self.missing_standings: list[str] = []
+        # The halftime counts of the match pages that loaded in this fetch.
+        self._with_halftime = 0
+        self._without_halftime: list[str] = []
         self._playwright: Optional[Playwright] = None
         self._browser: Optional[Browser] = None
         # The parsed match pages, by sha256. A real match page has approximately
@@ -201,6 +220,8 @@ class SoccerwayAdapter:
         self.network_errors = 0
         self.missing_halftime = []
         self.missing_standings = []
+        self._with_halftime = 0
+        self._without_halftime = []
         timezone = league.timezone
 
         # Show dates and kick-off times in the local timezone of the league.
@@ -232,7 +253,9 @@ class SoccerwayAdapter:
                     pending = await self._fetch_match_pages(
                         page, store, pending, timezone, pass_num
                     )
-                self.missing_halftime = [url for _, url in pending]
+                self.missing_halftime = self._without_halftime + [
+                    url for _, url in pending
+                ]
         finally:
             await page.close()
 
@@ -379,14 +402,28 @@ class SoccerwayAdapter:
         return targets
 
     def _is_complete(self, store: RawStore, url: str, timezone: str) -> bool:
-        """Return True if the store has the match page with a halftime score."""
+        """
+        Return True if the store has the match page and the page loaded.
+
+        A page loaded if it has a halftime score or a kick-off time. A page
+        that loaded without a halftime score is complete: the source has no
+        halftime score for the match. fetch(refresh=True) gets all pages again.
+        """
         document = store.get(url)
         if document is None or not store.has(url, timezone):
             return False
         try:
-            return self._match_page(store, document).halftime is not None
+            match_page = self._match_page(store, document)
         except RawStoreError:
             return False
+        return match_page.halftime is not None or match_page.kickoff is not None
+
+    def _season_has_no_halftime(self) -> bool:
+        """Return True if the loaded pages show that the season has no halftime."""
+        return (
+            self._with_halftime == 0
+            and len(self._without_halftime) >= NO_HALFTIME_SAMPLE
+        )
 
     def _match_page(self, store: RawStore, document: RawDocument) -> MatchPage:
         """Return the parsed match page. Parse each page content one time only."""
@@ -408,10 +445,17 @@ class SoccerwayAdapter:
         Get the match pages and keep them in the store.
 
         The function keeps a page also if it has no halftime score, because
-        the page can contain the kick-off time.
+        the page can contain the kick-off time. A page that loaded (it has a
+        halftime score or a kick-off time) is not tried again. A page that
+        did not load is tried again in the next pass.
+
+        The function waits for the kick-off time, then for the halftime score
+        for HALFTIME_AFTER_KICKOFF_MS. When the first NO_HALFTIME_SAMPLE
+        loaded pages of the season have no halftime score, the function waits
+        only for the kick-off time on the other pages.
 
         Returns:
-            The targets that have no halftime score after this pass.
+            The targets that did not load in this pass.
         """
         pending = []
         total = len(targets)
@@ -421,17 +465,23 @@ class SoccerwayAdapter:
                 # Do not wait for the full page load. Ads and trackers can keep
                 # the page busy for more than 30 seconds.
                 await page.goto(url, wait_until="domcontentloaded", timeout=30000)
-                try:
-                    await page.locator(HALFTIME_SCORE).first.wait_for(
-                        timeout=HALFTIME_WAIT_MS
-                    )
-                    found = True
-                except PlaywrightTimeoutError:
-                    found = False
-                store.save(
+                await self._wait_for_page(page)
+                document = store.save(
                     url, f"matches/{match_id}.html", await page.content(), timezone
                 )
-                if not found:
+                match_page = self._match_page(store, document)
+                if match_page.halftime is not None:
+                    self._with_halftime += 1
+                elif match_page.kickoff is not None:
+                    had_halftime_wait = not self._season_has_no_halftime()
+                    self._without_halftime.append(url)
+                    if had_halftime_wait and self._season_has_no_halftime():
+                        self.logger.log(
+                            f"No halftime score in the first {NO_HALFTIME_SAMPLE} "
+                            "match pages: the source has no halftime scores for "
+                            "this season. Wait only for the kick-off time."
+                        )
+                else:
                     pending.append((match_id, url))
             except Exception as e:
                 if "timeout" in str(e).lower() or "network" in str(e).lower():
@@ -445,6 +495,36 @@ class SoccerwayAdapter:
                     f"{len(pending)} failed"
                 )
         return pending
+
+    async def _wait_for_page(self, page: Page) -> None:
+        """
+        Wait until the match page shows its content.
+
+        The kick-off time shows that the page loaded. Then the halftime score
+        gets only HALFTIME_AFTER_KICKOFF_MS more, because it appears soon
+        after the kick-off time or not at all. When the season has no
+        halftime scores, the function does not wait for the halftime score.
+        When the kick-off time does not appear, the function waits for the
+        halftime score for HALFTIME_WAIT_MS.
+        """
+        try:
+            await page.locator(KICKOFF_TIME).first.wait_for(timeout=HALFTIME_WAIT_MS)
+        except PlaywrightTimeoutError:
+            try:
+                await page.locator(HALFTIME_SCORE).first.wait_for(
+                    timeout=HALFTIME_WAIT_MS
+                )
+            except PlaywrightTimeoutError:
+                pass
+            return
+        if self._season_has_no_halftime():
+            return
+        try:
+            await page.locator(HALFTIME_SCORE).first.wait_for(
+                timeout=HALFTIME_AFTER_KICKOFF_MS
+            )
+        except PlaywrightTimeoutError:
+            pass
 
     async def _pause(self, factor: float = 1) -> None:
         low, high = self.delay

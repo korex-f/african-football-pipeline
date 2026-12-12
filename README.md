@@ -69,8 +69,8 @@ main.py                           ← CLI orchestrator with batch selection + re
 tools/                            ← Standalone utilities (extract, merge, format teams)
 
 airflow/
-├── dags/scrape_leagues.py        ← Thin DAG: load configs → build jobs → scrape (parallel) → summarise
-├── plugins/pipeline_tasks.py     ← Task logic calling the library
+├── dags/african_football_pipeline.py ← Thin DAG: migrations → league codes → run_league (3 at a time) → report
+├── Dockerfile                    ← Airflow image with the project and Chromium
 └── docker-compose.yaml           ← Local Airflow stack (includes the root docker-compose.yaml)
 
 docker-compose.yaml               ← The pipeline database (pipeline-db, PostgreSQL 18)
@@ -90,7 +90,7 @@ data/
 └── logs/unmatched_teams/         ← Flagged names for manual curation
 ```
 
-> **Why are the modules separate?** The models, config, scraping, and utils modules are independent. Thus, the CLI and Airflow use the same library code. Airflow tasks import `SeasonDiscoverer`, `FootballScraper`, and `file_saver` directly. The DAG files do not contain pipeline logic.
+> **Why are the modules separate?** The models, config, scraping, and utils modules are independent. Thus, the CLI and Airflow use the same library code. The Airflow tasks call `pipeline/airflow_tasks.py`, which calls `run_league()` of `pipeline/run.py`, the function of the command line. The DAG file does not contain pipeline logic ([decision 43](docs/decisions/0043-airflow-dag.md)).
 
 For the early design choices (config-driven leagues, two-phase season records, capability flags, stable selectors), refer to [Design Notes](docs/design.md).
 
@@ -390,7 +390,7 @@ At the end of each step, the pipeline works.
 | 3 | Add the PostgreSQL schema and loading. Make the exports from the database. Add a season coverage table. | ✅ Done |
 | 4 | Add an RSSSF adapter. Start with the NPFL. Read multiple page formats and the final tables. | ✅ Done (`main.py --source rsssf`; the fixes from the Africa survey) |
 | 5 | Add reconciliation between sources, validation rules, and season statuses | ✅ Done (canonical teams, season links, match pairs, verified seasons, Soccerway final tables: decisions 31 to 38) |
-| 6 | Add the Source Manager with fallback and resume. The Airflow DAG calls the library. | Planned |
+| 6 | Add the Source Manager with fallback and resume. The Airflow DAG calls the library. | 🔄 In progress: 6.1–6.5 done (decisions 39 to 43); 6.6, a free weekly run on GitHub Actions, is next |
 | 7 | Add more leagues from RSSSF, and federation and league sites | Later |
 
 ## Tech Stack

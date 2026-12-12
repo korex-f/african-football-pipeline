@@ -22,22 +22,25 @@ RUN apt-get update && apt-get install -y \
     libcairo2 \
     libasound2 \
     libatspi2.0-0 \
+    libatomic1 \
     && rm -rf /var/lib/apt/lists/*
 
 USER airflow
 
-# Install Python dependencies
-COPY pyproject.toml uv.lock README.md /opt/airflow/project/
-RUN pip install --no-cache-dir \
-    playwright \
-    pyyaml \
-    requests
-
-# Install Playwright browser
-RUN playwright install chromium
-
-# Install the project package
-COPY src/ /opt/airflow/project/src/
-COPY config/ /opt/airflow/project/config/
+# The project (decision 43). The DAG imports the package
+# african_football; the tasks read config/ and write data/ in
+# /opt/airflow/project (docker-compose.yaml mounts both folders, thus a change
+# of the config or the data needs no new image). A change of src/ needs a new
+# image: docker compose build.
 WORKDIR /opt/airflow/project
+COPY pyproject.toml uv.lock README.md ./
+COPY src/ ./src/
+COPY config/ ./config/
 RUN pip install --no-cache-dir .
+
+# The browser of the Playwright version that the project installed. The
+# download tries 3 times, because one DNS failure must not stop the build.
+RUN for attempt in 1 2 3; do \
+        playwright install chromium && exit 0; \
+        echo "playwright install failed (attempt $attempt)"; sleep 10; \
+    done; exit 1
