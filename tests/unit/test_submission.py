@@ -121,7 +121,7 @@ def test_only_played_and_awarded_matches_are_in_the_file() -> None:
     ]
     kept, left_out = split_matches(matches)
     assert [m.source_match_id for m in kept] == ["m1", "m2"]
-    assert [(m["home_team"], m["left_out_reason"]) for m in left_out] == [
-        ("Home 3", "cancelled"),
-        ("Home 4", "abandoned"),
+    assert [(m.home_team_raw, m.status) for m in left_out] == [
+        ("Home 3", MatchStatus.CANCELLED),
+        ("Home 4", MatchStatus.ABANDONED),
     ]

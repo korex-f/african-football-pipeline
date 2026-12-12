@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: The submission files have the OpenFootball format
+
+**What happened:** The submission files have the form of the files in openfootball/world: `= Ghana | Premier League 2017`, a `# Date` and `# Source` header, `▪ Matchday 1`, date lines as `Sun Feb 12 2017`, `[awarded]`, and aligned columns. A match without a date is a `# No date` comment line. A team name has no brackets (`Olympic Club Alexandria`). See [decision 47](docs/decisions/0047-openfootball-format.md).
+
+**Why it was necessary:** The submission goes to openfootball/world, and files in another form need a maintainer to change each file. The old form also sorted the dates of a round as text (01.03 before 12.02) and always reversed the stages (Egypt 2024/2025 started with the relegation playoff).
+
+**How the project did it:** A new writer, `exports/football_txt.py`, reads the `SourceMatch` records and gives the text of a season. `pipeline/submission.py` adds the canonical team names and the source pages, and writes the text.
+
+**Verification:** 13 new unit tests. An export from a copy of the live database gave 63 files; Ghana 2017 has the same header as the file in openfootball/world. The OpenFootball parser (`fbtok`) reads all 63 files without errors, with the same match counts and dates. All CI checks pass.
+
+**Trade-offs:** 10 old matches without a date are only comments. The stage names come from the source. The parser check is manual (the CI has no Ruby).
+
 ## December 2026: A free weekly run on GitHub Actions
 
 **What happened:** A new workflow `weekly-pipeline.yml` runs all the leagues of `leagues.yaml` each Monday on GitHub Actions, with a free Neon PostgreSQL database (the secret `DATABASE_URL`). It exports the submission files from the database to an artifact and to the branch `submission-files`, and fails if a league failed. A manual run can choose leagues. See [decision 46](docs/decisions/0046-github-actions-weekly-run.md).

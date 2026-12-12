@@ -22,6 +22,9 @@ are a complete count. Thus a season gets no file (it is held back) if:
     expected_matches override is not held back by this rule: a person
     examined its format.
 
+The files have the Football.TXT format of openfootball/world, the
+repository that gets the submission (exports/football_txt.py, decision 47).
+
 The files come from the database, not from the run in memory. Thus a season
 that a run skipped (decision 41: resume) still gets its file, and a second
 export writes the same text.
@@ -46,12 +49,12 @@ from african_football.config.config_loader import load_leagues, select_leagues
 from african_football.db.coverage import RUN_COUNTS, expected_matches
 from african_football.db.reader import read_season_matches
 from african_football.db.teams import LEAGUES_FILE
-from african_football.exports.legacy import to_legacy_match, to_legacy_stages
+from african_football.exports.football_txt import heading_title, render_season
 from african_football.models.league_model import LeagueConfig
-from african_football.models.season_model import SeasonRecord, SeasonStatus
+from african_football.models.season_model import SeasonRecord
 from african_football.models.source_match import MatchStatus, SourceMatch
 from african_football.pipeline.source_manager import SOURCE_PRIORITY
-from african_football.utils.file_saver import build_season_str, save_txt
+from african_football.utils.file_saver import build_season_str
 from african_football.utils.team_normalizer import TeamNormalizer
 
 SUBMISSION_DIR = Path("data/submission")
@@ -75,6 +78,18 @@ LAST_RUNS = """
     INNER JOIN collection_runs AS r ON s.season_id = r.season_id
     WHERE s.league_code = %s AND r.status = 'succeeded'
     GROUP BY s.label, s.start_year, s.end_year, r.source
+"""
+
+# The pages of a season that are not match pages: the '# Source' lines.
+# The standings page of Soccerway is not a source of the matches.
+SOURCE_PAGES = """
+    SELECT DISTINCT d.url
+    FROM raw_documents AS d
+    INNER JOIN seasons AS s ON d.season_id = s.season_id
+    WHERE
+        s.league_code = %s AND s.label = %s AND d.source = %s
+        AND d.path NOT LIKE 'matches/%%' AND d.path NOT LIKE 'standings%%'
+    ORDER BY d.url
 """
 
 
@@ -228,47 +243,85 @@ def submission_seasons(
 
 def split_matches(
     matches: Sequence[SourceMatch],
-) -> tuple[list[SourceMatch], list[dict[str, Any]]]:
-    """Divide the matches into the matches of the file and the left-out matches.
+) -> tuple[list[SourceMatch], list[SourceMatch]]:
+    """Divide the matches into the matches of the file and the left-out
+    matches (for example a cancelled match).
 
     Returns:
-        The played and awarded matches, and a legacy dict of each other
-        match with the key 'left_out_reason' (its status, for example
-        'cancelled').
+        The played and awarded matches, and the other matches.
     """
     kept = [m for m in matches if m.status in FILE_STATUSES]
-    left_out = []
-    for match in matches:
-        if match.status not in FILE_STATUSES:
-            legacy = to_legacy_match(match)
-            legacy["left_out_reason"] = match.status.value
-            left_out.append(legacy)
+    left_out = [m for m in matches if m.status not in FILE_STATUSES]
     return kept, left_out
 
 
-def season_data(
-    conn: psycopg.Connection, league: LeagueConfig, season: SubmissionSeason
-) -> dict[str, Any]:
-    """Give the data of one season in the form that save_txt() reads.
+def canonical_matches(
+    matches: Sequence[SourceMatch],
+    league: LeagueConfig,
+    season: SubmissionSeason,
+    canonical_dir: Path = CANONICAL_TEAMS_DIR,
+    review_dir: Path = REVIEW_DIR,
+) -> list[SourceMatch]:
+    """Change the team names of the matches to the canonical names.
 
-    The stages have only the played and awarded matches; the other
-    matches are in 'left_out' (split_matches()).
+    The matches of a league without a file of canonical teams do not
+    change. A name without a canonical team stays, and goes to a review
+    file (as in normalise_team_names()).
+    """
+    canonical_path = canonical_dir / f"{league.country}_{league.code}.yaml"
+    if not canonical_path.exists():
+        return list(matches)
+    season_str = build_season_str(season.start_year, season.end_year)
+    review_path = review_dir / f"{league.country}_{league.code}_{season_str}.txt"
+    normalizer = TeamNormalizer(canonical_path, review_path)
+    return [
+        m.model_copy(
+            update={
+                "home_team_raw": normalizer.resolve(m.home_team_raw),
+                "away_team_raw": normalizer.resolve(m.away_team_raw),
+            }
+        )
+        for m in matches
+    ]
+
+
+def submission_path(
+    league: LeagueConfig, season: SubmissionSeason, out_dir: Path
+) -> Path:
+    """Give the path of the file of a season, for example
+    data/submission/ghana/gh_pl/2017_gh1.txt. The name is the same as in
+    openfootball/world."""
+    season_str = build_season_str(season.start_year, season.end_year)
+    name = (
+        f"{season_str}_{league.submission_code}.txt"
+        if league.submission_code
+        else f"{season_str}.txt"
+    )
+    return out_dir / league.country / league.code / name
+
+
+def season_text(
+    conn: psycopg.Connection,
+    league: LeagueConfig,
+    season: SubmissionSeason,
+    canonical_dir: Path = CANONICAL_TEAMS_DIR,
+) -> str:
+    """Give the Football.TXT text of one season (decision 47).
+
+    The team names are the canonical names. The '# Source' lines are the
+    pages of the chosen source.
     """
     matches = read_season_matches(conn, league.code, season.label, season.source)
+    matches = canonical_matches(matches, league, season, canonical_dir)
     kept, left_out = split_matches(matches)
-    stages = to_legacy_stages(kept)
-    return {
-        "league": league.code,
-        "league_name": league.name,
-        "country": league.country,
-        "season": season.label,
-        "start_year": season.start_year,
-        "end_year": season.end_year,
-        "source": season.source,
-        "stages": stages,
-        "total_matches": sum(len(s["matches"]) for s in stages),
-        "left_out": left_out,
-    }
+    sources = [
+        row[0]
+        for row in conn.execute(
+            SOURCE_PAGES, (league.code, season.label, season.source)
+        ).fetchall()
+    ]
+    title = heading_title(league.name, league.country, season.label)
+    return render_season(title, kept, left_out, sources)
 
 
 def write_submission(
@@ -279,9 +332,9 @@ def write_submission(
 ) -> SubmissionResult:
     """Write the submission file of each complete season of the league.
 
-    The team names change to the canonical names (the file of canonical
-    teams of the league), as in the other exports. A held-back season gets
-    no file (hold_back()).
+    The files are in the Football.TXT format of openfootball/world
+    (season_text(), decision 47). A held-back season gets no file
+    (hold_back()).
 
     Returns:
         The files that the function wrote (oldest season first) and the
@@ -291,24 +344,12 @@ def write_submission(
     with psycopg.connect(database_url) as conn:
         seasons, held = submission_seasons(conn, league)
         for season in seasons:
-            data = season_data(conn, league, season)
-            record = SeasonRecord(
-                season=season.label,
-                start_year=season.start_year,
-                end_year=season.end_year,
-                status=SeasonStatus.COMPLETED,
+            path = submission_path(league, season, out_dir)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(
+                season_text(conn, league, season, canonical_dir), encoding="utf-8"
             )
-            data = normalise_team_names(data, league, record, canonical_dir)
-            files.append(
-                save_txt(
-                    data,
-                    league,
-                    season.start_year,
-                    season.end_year,
-                    base_dir=out_dir,
-                    source=None,
-                )
-            )
+            files.append(path)
     return SubmissionResult(files, held)
 
 
