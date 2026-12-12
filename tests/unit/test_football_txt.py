@@ -7,6 +7,7 @@ from african_football.exports.football_txt import (
     match_score,
     render_season,
     round_label,
+    team_name,
 )
 from african_football.models.source_match import MatchStatus, SourceMatch
 
@@ -195,3 +196,15 @@ def test_a_left_out_match_is_a_comment_line() -> None:
     ]
     text = render_season("T", [_match(1, date(2017, 2, 12))], left_out)
     assert "# Left out   Hearts v Kotoko  2017-03-01 (cancelled)\n" in text
+
+
+def test_a_team_name_has_no_brackets() -> None:
+    # The parser of OpenFootball reads brackets after a team as goal scorers.
+    assert team_name("Olympic Club (Alexandria)") == "Olympic Club Alexandria"
+    assert team_name("El Raja SC (Marsa Matruh)") == "El Raja SC Marsa Matruh"
+    assert team_name("Aduana FC") == "Aduana FC"
+    text = render_season(
+        "T", [_match(1, date(2007, 8, 3), "Olympic Club (Alexandria)", "ENPPI SC")]
+    )
+    assert "Olympic Club Alexandria v ENPPI SC" in text
+    assert "(" not in text.split("\n\n\n", 1)[1]

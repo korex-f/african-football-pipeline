@@ -29,8 +29,12 @@ The rules of the format:
       sequence of their first match.
     - A match that is not played or awarded gets a '# Left out' comment
       line in the header (decision 45).
+    - A team name has no brackets: the parser of OpenFootball reads
+      brackets after a team as the goal scorers. 'Olympic Club
+      (Alexandria)' becomes 'Olympic Club Alexandria' (team_name()).
 """
 
+import re
 from collections.abc import Sequence
 from datetime import date
 
@@ -38,6 +42,9 @@ from african_football.models.source_match import MatchStatus, SourceMatch
 
 # The width of the time column: '    15:00  ' or 11 spaces.
 TIME_COLUMN = 11
+
+# The brackets of a team name, with the space in front.
+_BRACKETS = re.compile(r"\s*\(([^()]*)\)")
 
 
 def heading_title(league_name: str, country: str, label: str) -> str:
@@ -58,6 +65,13 @@ def heading_title(league_name: str, country: str, label: str) -> str:
     if name.lower().startswith(prefix.lower()):
         name = name[len(prefix) :]
     return f"{country_name} | {name} {label}"
+
+
+def team_name(name: str) -> str:
+    """Give the team name without brackets: 'Olympic Club (Alexandria)'
+    becomes 'Olympic Club Alexandria'. The canonical name does not change;
+    only the text of the file."""
+    return " ".join(_BRACKETS.sub(r" \1", name).split())
 
 
 def match_score(match: SourceMatch) -> str:
@@ -158,6 +172,24 @@ def render_season(
     Returns:
         The text of the file, with a newline at the end.
     """
+    matches = [
+        m.model_copy(
+            update={
+                "home_team_raw": team_name(m.home_team_raw),
+                "away_team_raw": team_name(m.away_team_raw),
+            }
+        )
+        for m in matches
+    ]
+    left_out = [
+        m.model_copy(
+            update={
+                "home_team_raw": team_name(m.home_team_raw),
+                "away_team_raw": team_name(m.away_team_raw),
+            }
+        )
+        for m in left_out
+    ]
     dated = [m for m in matches if m.match_date is not None]
     undated = [m for m in matches if m.match_date is None]
     stages = _stages(dated)
