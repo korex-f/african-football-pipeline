@@ -124,7 +124,7 @@ def test_write_submission_writes_each_complete_season(
     assert result.held_back == {"2015": "only the known results"}
 
     text = files[1].read_text(encoding="utf-8")
-    assert text.startswith("= 2017\n")
+    assert text.startswith("= Ghana | Premier League 2017\n")
     assert "# Matches    2\n" in text
     assert "Olympics" in text and "2-0" in text
 
