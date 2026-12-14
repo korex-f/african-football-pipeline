@@ -1,0 +1,224 @@
+= Reunion | Réunion Régionale 1 2000
+
+# Date       Sat Apr 08 2000 - Sun Nov 19 2000 (225d)
+# Teams      14
+# Matches    70
+# Source     https://www.rsssf.org/tablesr/reunion00.html
+# No date    JS Saint-Pierroise v La Tamponnaise  1-0
+# No date    JS Sainte-Rosienne v AS Jeanne d'Arc  4-2
+# No date    AS Possession v AS Excelsior  0-1
+# No date    SC Chaudron v SS Dynamo  2-3
+# No date    AS Marsouins v OCSA Léopards  1-2
+# No date    Saint-Pauloise FC v SS Capricorne  3-5
+# No date    SS Dynamo v Saint-Pauloise FC  0-2
+# No date    OCSA Léopards v SC Chaudron  0-0
+# No date    AS Saint-Louisienne v AS Jeanne d'Arc  0-0
+# No date    SS Capricorne v JS Sainte-Rosienne  2-2
+# No date    La Tamponnaise v AS Marsouins  1-2
+# No date    AS Excelsior v US Cambuston  3-1
+# No date    AS Possession v JS Saint-Pierroise  1-1
+# No date    AS Marsouins v Saint-Pauloise FC  3-0
+# No date    AS Excelsior v SC Chaudron  0-0
+# No date    La Tamponnaise v AS Jeanne d'Arc  2-1
+# No date    AS Possession v JS Sainte-Rosienne  2-2
+# No date    AS Saint-Louisienne v SS Dynamo  5-0
+# No date    SS Capricorne v OCSA Léopards  0-1
+# No date    US Cambuston v JS Saint-Pierroise  2-1
+# No date    JS Sainte-Rosienne v AS Saint-Louisienne  0-0
+# No date    Saint-Pauloise FC v La Tamponnaise  0-4
+# No date    OCSA Léopards v AS Possession  1-1
+# No date    AS Jeanne d'Arc v AS Excelsior  1-2
+# No date    JS Saint-Pierroise v AS Marsouins  2-3
+# No date    SC Chaudron v US Cambuston  3-0
+# No date    SS Dynamo v SS Capricorne  1-0
+# No date    AS Possession v AS Jeanne d'Arc  1-1
+# No date    JS Saint-Pierroise v Saint-Pauloise FC  2-2
+# No date    AS Marsouins v SC Chaudron  0-0
+# No date    US Cambuston v JS Sainte-Rosienne  1-0
+# No date    AS Excelsior v SS Dynamo  3-0
+# No date    La Tamponnaise v OCSA Léopards  6-1
+# No date    AS Saint-Louisienne v SS Capricorne  1-2
+# No date    OCSA Léopards v AS Saint-Louisienne  1-1
+# No date    SS Capricorne v La Tamponnaise  2-2
+# No date    SS Dynamo v AS Possession  2-1
+# No date    JS Sainte-Rosienne v AS Excelsior  1-0
+# No date    AS Jeanne d'Arc v AS Marsouins  0-0
+# No date    Saint-Pauloise FC v US Cambuston  0-1
+# No date    SC Chaudron v JS Saint-Pierroise  1-0
+# No date    La Tamponnaise v AS Possession  2-0
+# No date    AS Jeanne d'Arc v Saint-Pauloise FC  2-0
+# No date    JS Sainte-Rosienne v SC Chaudron  2-1
+# No date    SS Dynamo v US Cambuston  3-3
+# No date    OCSA Léopards v JS Saint-Pierroise  0-0
+# No date    SS Capricorne v AS Excelsior  2-2
+# No date    AS Saint-Louisienne v AS Marsouins  0-2
+# No date    La Tamponnaise v JS Saint-Pierroise  2-1
+# No date    AS Saint-Louisienne v US Cambuston  2-0
+# No date    AS Jeanne d'Arc v JS Sainte-Rosienne  1-3
+# No date    AS Excelsior v AS Possession  3-0
+# No date    SS Dynamo v SC Chaudron  0-0
+# No date    OCSA Léopards v AS Marsouins  4-2
+# No date    SS Capricorne v Saint-Pauloise FC  1-2
+# No date    Saint-Pauloise FC v AS Saint-Louisienne  0-1
+# No date    SC Chaudron v La Tamponnaise  1-0
+# No date    AS Jeanne d'Arc v OCSA Léopards  1-1
+# No date    JS Sainte-Rosienne v SS Dynamo  2-1
+# No date    AS Marsouins v AS Excelsior  1-1
+# No date    US Cambuston v AS Possession  1-2
+# No date    JS Saint-Pierroise v SS Capricorne  1-1
+# No date    AS Saint-Louisienne v JS Saint-Pierroise  2-1
+# No date    Saint-Pauloise FC v SS Dynamo  1-1
+# No date    SC Chaudron v OCSA Léopards  1-1
+# No date    AS Jeanne d'Arc v AS Saint-Louisienne  0-1
+# No date    JS Sainte-Rosienne v SS Capricorne  3-1
+# No date    AS Marsouins v La Tamponnaise  2-2
+# No date    US Cambuston v AS Excelsior  0-2
+# No date    JS Saint-Pierroise v AS Possession  1-0
+# No date    AS Saint-Louisienne v SC Chaudron  1-1
+# No date    La Tamponnaise v JS Sainte-Rosienne  6-1
+# No date    AS Possession v Saint-Pauloise FC  3-1
+# No date    AS Excelsior v JS Saint-Pierroise  1-0
+# No date    SS Dynamo v OCSA Léopards  4-1
+# No date    US Cambuston v AS Marsouins  0-0
+# No date    SS Capricorne v AS Jeanne d'Arc  4-1
+# No date    Saint-Pauloise FC v AS Marsouins  1-3
+# No date    SC Chaudron v AS Excelsior  2-2
+# No date    AS Jeanne d'Arc v La Tamponnaise  0-0
+# No date    JS Sainte-Rosienne v AS Possession  3-2
+# No date    SS Dynamo v AS Saint-Louisienne  3-1
+# No date    OCSA Léopards v SS Capricorne  1-2
+# No date    JS Saint-Pierroise v US Cambuston  2-0
+# No date    La Tamponnaise v Saint-Pauloise FC  4-0
+# No date    AS Saint-Louisienne v JS Sainte-Rosienne  0-1
+# No date    AS Possession v OCSA Léopards  4-1
+# No date    AS Excelsior v AS Jeanne d'Arc  2-2
+# No date    AS Marsouins v JS Saint-Pierroise  1-2
+# No date    US Cambuston v SC Chaudron  0-1
+# No date    SS Capricorne v SS Dynamo  1-0
+# No date    SS Capricorne v AS Saint-Louisienne  0-1
+# No date    SC Chaudron v AS Marsouins  0-0
+# No date    SS Dynamo v AS Excelsior  0-0
+# No date    AS Jeanne d'Arc v AS Possession  1-0
+# No date    OCSA Léopards v La Tamponnaise  0-3
+# No date    Saint-Pauloise FC v JS Saint-Pierroise  1-1
+# No date    JS Sainte-Rosienne v US Cambuston  3-2
+# No date    AS Saint-Louisienne v OCSA Léopards  1-0
+# No date    La Tamponnaise v SS Capricorne  1-0
+# No date    AS Possession v SS Dynamo  3-2
+# No date    AS Excelsior v JS Sainte-Rosienne  1-0
+# No date    AS Marsouins v AS Jeanne d'Arc  1-2
+# No date    US Cambuston v Saint-Pauloise FC  2-2
+# No date    JS Saint-Pierroise v SC Chaudron  1-2
+# No date    AS Saint-Louisienne v La Tamponnaise  1-2
+# No date    AS Jeanne d'Arc v US Cambuston  2-0
+# No date    SC Chaudron v AS Possession  1-3
+# No date    JS Sainte-Rosienne v Saint-Pauloise FC  3-2
+# No date    SS Dynamo v JS Saint-Pierroise  3-0
+# No date    OCSA Léopards v AS Excelsior  0-1
+# No date    SS Capricorne v AS Marsouins  0-3
+
+
+▪ Matchday 1
+  Sat Apr 8 2000
+           AS Jeanne d'Arc     v JS Saint-Pierroise   1-3
+  Sat Apr 15
+           SS Dynamo           v La Tamponnaise       3-1
+           SS Capricorne       v AS Possession        1-1
+           AS Saint-Louisienne v AS Excelsior         1-0
+           JS Sainte-Rosienne  v AS Marsouins         0-2
+           OCSA Léopards       v US Cambuston         0-0
+  Wed Apr 26
+           SC Chaudron         v Saint-Pauloise FC    0-0
+
+▪ Matchday 2
+  Sun Apr 23
+           AS Marsouins        v AS Saint-Louisienne  0-2
+           AS Possession       v La Tamponnaise       2-1
+           Saint-Pauloise FC   v AS Jeanne d'Arc      1-4
+           SC Chaudron         v JS Sainte-Rosienne   2-1
+           US Cambuston        v SS Dynamo            0-3
+           JS Saint-Pierroise  v OCSA Léopards        1-1
+           AS Excelsior        v SS Capricorne        5-2
+
+▪ Matchday 3
+  Sun Apr 30
+           OCSA Léopards       v Saint-Pauloise FC    0-0
+           AS Jeanne d'Arc     v SC Chaudron          2-4
+           AS Saint-Louisienne v AS Possession        2-1
+           La Tamponnaise      v AS Excelsior         4-0
+           SS Dynamo           v AS Marsouins         3-5
+           SS Capricorne       v US Cambuston         3-1
+           JS Sainte-Rosienne  v JS Saint-Pierroise   0-1
+
+▪ Matchday 4
+  Sun May 14
+           US Cambuston        v AS Saint-Louisienne  2-2
+
+▪ Matchday 5
+  Sat May 20
+           AS Saint-Louisienne v Saint-Pauloise FC    1-3
+           La Tamponnaise      v SC Chaudron          2-1
+           OCSA Léopards       v AS Jeanne d'Arc      2-0
+           SS Dynamo           v JS Sainte-Rosienne   1-2
+           AS Excelsior        v AS Marsouins         0-3
+           AS Possession       v US Cambuston         2-1
+           SS Capricorne       v JS Saint-Pierroise   3-0
+
+▪ Matchday 6
+  Sun May 28
+           JS Saint-Pierroise  v AS Saint-Louisienne  0-0
+           US Cambuston        v La Tamponnaise       0-3
+           AS Marsouins        v AS Possession        2-1
+           Saint-Pauloise FC   v AS Excelsior         3-1
+           AS Jeanne d'Arc     v SS Dynamo            0-0
+           JS Sainte-Rosienne  v OCSA Léopards        0-1
+           SC Chaudron         v SS Capricorne        2-0
+
+▪ Matchday 8
+  Wed Jun 14
+           SC Chaudron         v AS Saint-Louisienne  0-1
+           JS Saint-Pierroise  v AS Excelsior         2-2
+           JS Sainte-Rosienne  v La Tamponnaise       1-0
+           Saint-Pauloise FC   v AS Possession        2-2
+           OCSA Léopards       v SS Dynamo            3-0
+           AS Marsouins        v US Cambuston         4-2
+           AS Jeanne d'Arc     v SS Capricorne        0-2
+
+▪ Matchday 13
+  Wed Jul 12
+           La Tamponnaise      v AS Saint-Louisienne  0-0
+           US Cambuston        v AS Jeanne d'Arc      0-1
+           AS Possession       v SC Chaudron          1-2
+           Saint-Pauloise FC   v JS Sainte-Rosienne   1-1
+           JS Saint-Pierroise  v SS Dynamo            1-1
+           AS Excelsior        v OCSA Léopards        1-1
+           AS Marsouins        v SS Capricorne        4-1
+
+▪ Matchday 15
+  Sun Jul 30
+           Saint-Pauloise FC   v OCSA Léopards        4-1
+           SC Chaudron         v AS Jeanne d'Arc      1-2
+           AS Possession       v AS Saint-Louisienne  1-0
+           AS Excelsior        v La Tamponnaise       1-0
+           AS Marsouins        v SS Dynamo            2-0
+           US Cambuston        v SS Capricorne        1-1
+           JS Saint-Pierroise  v JS Sainte-Rosienne   0-2
+
+▪ Matchday 18
+  Wed Sep 27
+           La Tamponnaise      v US Cambuston         4-1
+           AS Marsouins        v AS Possession        3-1
+           AS Excelsior        v Saint-Pauloise FC    1-0
+           SS Dynamo           v AS Jeanne d'Arc      3-1
+           OCSA Léopards       v JS Sainte-Rosienne   2-0
+           SS Capricorne       v SC Chaudron          2-2
+
+▪ Matchday 26
+  Sun Nov 19
+           Saint-Pauloise FC   v SC Chaudron          2-1
+           La Tamponnaise      v SS Dynamo            8-0
+           AS Possession       v SS Capricorne        2-3
+           AS Excelsior        v AS Saint-Louisienne  1-1
+           AS Marsouins        v JS Sainte-Rosienne   5-1
+           US Cambuston        v OCSA Léopards        1-3
+           JS Saint-Pierroise  v AS Jeanne d'Arc      1-1

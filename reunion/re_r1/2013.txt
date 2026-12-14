@@ -1,0 +1,224 @@
+= Reunion | Réunion Régionale 1 2013
+
+# Date       Sat Mar 09 2013 - Sat Nov 30 2013 (266d)
+# Teams      12
+# Matches    132
+# Source     https://www.rsssf.org/tablesr/reunion2013.html
+
+
+▪ Matchday 1
+  Sat Mar 9 2013
+           Saint-Denis FC      v AS Saint-Louisienne  1-3
+  Sat Mar 16
+           AJ Petite-Ile       v JS Saint-Pierroise   1-1
+           AS Possession       v La Tamponnaise       0-1
+  Sun Mar 17
+           SS Rivière Sports   v US Sainte-Marienne   1-2
+           US Bénédictins      v AS Excelsior         1-2
+           Saint-Pauloise FC   v AS Jeanne d'Arc      0-0
+
+▪ Matchday 2
+  Sat Mar 23
+           La Tamponnaise      v AJ Petite-Ile        1-1
+           SS Rivière Sports   v US Bénédictins       1-3
+  Sun Mar 24
+           AS Jeanne d'Arc     v AS Saint-Louisienne  1-0
+           US Sainte-Marienne  v Saint-Pauloise FC    2-1
+           AS Excelsior        v Saint-Denis FC       1-0
+           JS Saint-Pierroise  v AS Possession        2-0
+
+▪ Matchday 3
+  Sat Mar 30
+           AJ Petite-Ile       v SS Rivière Sports    3-0
+           AS Saint-Louisienne v US Sainte-Marienne   1-1
+           AS Possession       v US Bénédictins       1-0
+           Saint-Denis FC      v JS Saint-Pierroise   0-1
+           Saint-Pauloise FC   v AS Excelsior         1-0
+  Sun Mar 31
+           AS Jeanne d'Arc     v La Tamponnaise       0-4
+
+▪ Matchday 4
+  Sat Apr 6
+           La Tamponnaise      v Saint-Pauloise FC    0-0
+           SS Rivière Sports   v Saint-Denis FC       1-1
+  Sun Apr 7
+           US Bénédictins      v AJ Petite-Ile        1-0
+           US Sainte-Marienne  v AS Possession        1-0
+           AS Excelsior        v AS Saint-Louisienne  1-1
+           JS Saint-Pierroise  v AS Jeanne d'Arc      4-1
+
+▪ Matchday 5
+  Sat Apr 13
+           AS Saint-Louisienne v JS Saint-Pierroise   0-1
+           Saint-Pauloise FC   v US Bénédictins       3-2
+           AS Possession       v SS Rivière Sports    2-0
+  Sun Apr 14
+           AS Jeanne d'Arc     v US Sainte-Marienne   0-1
+           AJ Petite-Ile       v AS Excelsior         1-1
+           Saint-Denis FC      v La Tamponnaise       2-3
+
+▪ Matchday 6
+  Sat Apr 27
+           La Tamponnaise      v JS Saint-Pierroise   1-0
+           SS Rivière Sports   v AS Saint-Louisienne  0-4
+           AS Possession       v Saint-Pauloise FC    1-1
+  Sun Apr 28
+           US Bénédictins      v Saint-Denis FC       2-0
+           US Sainte-Marienne  v AJ Petite-Ile        3-0
+           AS Excelsior        v AS Jeanne d'Arc      3-2
+
+▪ Matchday 7
+  Sat May 4
+           AJ Petite-Ile       v AS Possession        2-2
+           Saint-Denis FC      v US Sainte-Marienne   1-1
+           Saint-Pauloise FC   v SS Rivière Sports    5-0
+           AS Saint-Louisienne v La Tamponnaise       1-2
+  Sun May 5
+           AS Jeanne d'Arc     v US Bénédictins       1-0
+           JS Saint-Pierroise  v AS Excelsior         0-1
+
+▪ Matchday 8
+  Sat May 11
+           La Tamponnaise      v AS Excelsior         2-1
+           SS Rivière Sports   v AS Jeanne d'Arc      0-3
+           Saint-Pauloise FC   v AJ Petite-Ile        0-1
+           AS Possession       v Saint-Denis FC       2-0
+  Sun May 12
+           US Bénédictins      v AS Saint-Louisienne  1-1
+           US Sainte-Marienne  v JS Saint-Pierroise   0-2
+
+▪ Matchday 9
+  Sat May 18
+           La Tamponnaise      v US Bénédictins       3-0
+           Saint-Denis FC      v AJ Petite-Ile        3-2
+           AS Saint-Louisienne v Saint-Pauloise FC    0-2
+           AS Jeanne d'Arc     v AS Possession        0-0
+  Sun May 19
+           AS Excelsior        v US Sainte-Marienne   0-0
+           JS Saint-Pierroise  v SS Rivière Sports    3-0
+
+▪ Matchday 10
+  Sat May 25
+           AJ Petite-Ile       v AS Jeanne d'Arc      2-1
+           SS Rivière Sports   v AS Excelsior         0-4
+           Saint-Pauloise FC   v Saint-Denis FC       4-0
+           AS Possession       v AS Saint-Louisienne  0-1
+  Sun May 26
+           US Bénédictins      v JS Saint-Pierroise   0-0
+           US Sainte-Marienne  v La Tamponnaise       2-0
+
+▪ Matchday 11
+  Sat Jun 15
+           La Tamponnaise      v SS Rivière Sports    1-0
+           AS Saint-Louisienne v AJ Petite-Ile        2-0
+  Sun Jun 16
+           AS Jeanne d'Arc     v Saint-Denis FC       2-1
+           US Sainte-Marienne  v US Bénédictins       6-1
+           AS Excelsior        v AS Possession        2-0
+           JS Saint-Pierroise  v Saint-Pauloise FC    2-2
+
+▪ Matchday 12
+  Sat Aug 24
+           La Tamponnaise      v AS Possession        2-0
+           AS Jeanne d'Arc     v Saint-Pauloise FC    1-1
+           AS Saint-Louisienne v Saint-Denis FC       4-1
+  Sun Aug 25
+           AS Excelsior        v US Bénédictins       1-0
+           US Sainte-Marienne  v SS Rivière Sports    7-1
+           JS Saint-Pierroise  v AJ Petite-Ile        2-2
+
+▪ Matchday 13
+  Sat Aug 31
+           AJ Petite-Ile       v La Tamponnaise       2-0
+           US Bénédictins      v SS Rivière Sports    3-0
+           AS Saint-Louisienne v AS Jeanne d'Arc      3-0
+           Saint-Pauloise FC   v US Sainte-Marienne   0-2
+           Saint-Denis FC      v AS Excelsior         1-0
+           AS Possession       v JS Saint-Pierroise   0-3
+
+▪ Matchday 14
+  Sat Sep 14
+           SS Rivière Sports   v AJ Petite-Ile        1-2
+           La Tamponnaise      v AS Jeanne d'Arc      2-1
+           US Bénédictins      v AS Possession        2-1
+  Sun Sep 15
+           JS Saint-Pierroise  v Saint-Denis FC       0-1
+           US Sainte-Marienne  v AS Saint-Louisienne  1-2
+           AS Excelsior        v Saint-Pauloise FC    2-4
+
+▪ Matchday 15
+  Sat Sep 21
+           Saint-Pauloise FC   v La Tamponnaise       1-1
+           Saint-Denis FC      v SS Rivière Sports    1-0
+           AJ Petite-Ile       v US Bénédictins       1-1
+           AS Possession       v US Sainte-Marienne   1-2
+           AS Saint-Louisienne v AS Excelsior         1-1
+           AS Jeanne d'Arc     v JS Saint-Pierroise   2-2
+
+▪ Matchday 16
+  Sat Sep 28
+           La Tamponnaise      v Saint-Denis FC       1-1
+           US Bénédictins      v Saint-Pauloise FC    1-2
+           SS Rivière Sports   v AS Possession        0-1
+  Sun Sep 29
+           AS Excelsior        v AJ Petite-Ile        0-0
+           JS Saint-Pierroise  v AS Saint-Louisienne  2-0
+           US Sainte-Marienne  v AS Jeanne d'Arc      1-0
+
+▪ Matchday 17
+  Sat Oct 12
+           AS Saint-Louisienne v SS Rivière Sports    2-1
+           Saint-Denis FC      v US Bénédictins       1-0
+           Saint-Pauloise FC   v AS Possession        1-1
+           AJ Petite-Ile       v US Sainte-Marienne   0-1
+           AS Jeanne d'Arc     v AS Excelsior         3-2
+  Sun Oct 13
+           JS Saint-Pierroise  v La Tamponnaise       0-0
+
+▪ Matchday 18
+  Sat Oct 19
+           AS Possession       v AJ Petite-Ile        0-1
+           La Tamponnaise      v AS Saint-Louisienne  1-1
+           US Bénédictins      v AS Jeanne d'Arc      1-3
+           SS Rivière Sports   v Saint-Pauloise FC    1-1
+  Sun Oct 20
+           US Sainte-Marienne  v Saint-Denis FC       1-0
+           AS Excelsior        v JS Saint-Pierroise   0-1
+  Sat Oct 26
+           AS Jeanne d'Arc     v SS Rivière Sports    3-0
+           AS Saint-Louisienne v US Bénédictins       4-2
+           AJ Petite-Ile       v Saint-Pauloise FC    1-2
+           Saint-Denis FC      v AS Possession        1-1
+  Sun Oct 27
+           AS Excelsior        v La Tamponnaise       1-1
+           JS Saint-Pierroise  v US Sainte-Marienne   2-1
+
+▪ Matchday 20
+  Sat Nov 9
+           US Bénédictins      v La Tamponnaise       3-2
+           AJ Petite-Ile       v Saint-Denis FC       0-0
+           Saint-Pauloise FC   v AS Saint-Louisienne  2-0
+           AS Possession       v AS Jeanne d'Arc      1-1
+           SS Rivière Sports   v JS Saint-Pierroise   1-1
+  Sun Nov 10
+           US Sainte-Marienne  v AS Excelsior         0-0
+
+▪ Matchday 21
+  Fri Nov 22
+           AS Excelsior        v SS Rivière Sports    4-0
+  Sat Nov 23
+           AS Jeanne d'Arc     v AJ Petite-Ile        3-0
+  Sun Nov 24
+           Saint-Denis FC      v Saint-Pauloise FC    1-4
+           AS Saint-Louisienne v AS Possession        0-1
+           La Tamponnaise      v US Sainte-Marienne   1-1
+           JS Saint-Pierroise  v US Bénédictins       0-0
+
+▪ Matchday 22
+  Sat Nov 30
+           SS Rivière Sports   v La Tamponnaise       1-2
+           AJ Petite-Ile       v AS Saint-Louisienne  2-5
+           Saint-Denis FC      v AS Jeanne d'Arc      0-1
+           US Bénédictins      v US Sainte-Marienne   1-1
+           AS Possession       v AS Excelsior         1-0
+           Saint-Pauloise FC   v JS Saint-Pierroise   3-2

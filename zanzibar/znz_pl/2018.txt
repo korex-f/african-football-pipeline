@@ -1,0 +1,116 @@
+= Zanzibar | Premier League 2018
+
+# Date       Mon Jul 24 2017 - Mon Sep 11 2017 (49d)
+# Teams      8
+# Matches    56
+# Source     https://www.rsssf.org/tablesz/zanz2018.html
+
+
+▪ Matchday 1
+  Mon Jul 24 2017
+           JKU       v Zimamoto   2-2
+           Mwenge    v Jamhuri    0-0
+  Tue Jul 25
+           KVZ       v Mafunzo    2-1
+           Opec      v Hard Rock  0-1
+
+▪ Matchday 2
+  Fri Jul 28
+           Mafunzo   v Zimamoto   1-2
+           Mwenge    v Hard Rock  2-0
+  Sat Jul 29
+           Jamhuri   v Opec       3-0
+           JKU       v KVZ        2-2
+
+▪ Matchday 3
+  Tue Aug 1
+           Jamhuri   v KVZ        0-0
+           Mafunzo   v Opec       3-1
+  Wed Aug 2
+           JKU       v Mwenge     1-0
+           Hard Rock v Zimamoto   0-1
+
+▪ Matchday 4
+  Fri Aug 4
+           JKU       v Opec       3-1
+           Mafunzo   v Mwenge     2-0
+           Hard Rock v KVZ        1-1
+           Jamhuri   v Zimamoto   0-1
+
+▪ Matchday 5
+  Sun Aug 6
+           Opec      v Mwenge     2-3
+           Zimamoto  v KVZ        0-1
+  Mon Aug 7
+           Mafunzo   v JKU        0-0
+           Jamhuri   v Hard Rock  2-1
+
+▪ Matchday 6
+  Wed Aug 9
+           KVZ       v Opec       6-0
+           Zimamoto  v Mwenge     2-1
+  Thu Aug 10
+           Hard Rock v JKU        1-4
+           Jamhuri   v Mafunzo    0-2
+
+▪ Matchday 7
+  Sat Aug 12
+           Zimamoto  v Opec       3-0
+           KVZ       v Mwenge     2-1
+           Hard Rock v Mafunzo    1-1
+  Sun Aug 13
+           Jamhuri   v JKU        1-2
+
+▪ Matchday 8
+  Sat Aug 19
+           Mafunzo   v KVZ        0-1
+           Zimamoto  v JKU        0-1
+  Sun Aug 20
+           Jamhuri   v Mwenge     2-2
+  Mon Aug 21
+           Hard Rock v Opec       3-2
+
+▪ Matchday 9
+  Wed Aug 23
+           Zimamoto  v Mafunzo    1-0
+           KVZ       v JKU        0-1
+  Thu Aug 24
+           Hard Rock v Mwenge     1-2
+           Opec      v Jamhuri    3-1
+
+▪ Matchday 10
+  Sun Aug 27
+           Opec      v Mafunzo    1-0
+           Zimamoto  v Hard Rock  2-1
+           KVZ       v Jamhuri    0-0
+           Mwenge    v JKU        3-1
+
+▪ Matchday 11
+  Wed Aug 30
+           Opec      v JKU        3-6
+           Mwenge    v Mafunzo    0-0
+           KVZ       v Hard Rock  3-0
+           Zimamoto  v Jamhuri    3-0
+
+▪ Matchday 12
+  Fri Sep 1
+           JKU       v Mafunzo    3-1
+  Sat Sep 2
+           Mwenge    v Opec       4-2
+           KVZ       v Zimamoto   0-0
+  Tue Sep 5
+           Hard Rock v Jamhuri    1-1
+
+▪ Matchday 13
+  Thu Sep 7
+           Opec      v KVZ        1-3
+           Mwenge    v Zimamoto   1-2
+           JKU       v Hard Rock  4-0
+           Mafunzo   v Jamhuri    1-0
+
+▪ Matchday 14
+  Mon Sep 11
+           Opec      v Zimamoto   1-2
+           JKU       v Jamhuri    3-1
+           Mwenge    v KVZ        0-2
+           Mafunzo   v Hard Rock  0-1

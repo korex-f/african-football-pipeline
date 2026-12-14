@@ -1,0 +1,230 @@
+= Reunion | Réunion Régionale 1 2012
+
+# Date       Sat Mar 24 2012 - Sun Nov 25 2012 (246d)
+# Teams      12
+# Matches    132
+# Source     https://www.rsssf.org/tablesr/reunion2012.html
+
+
+▪ Matchday 1
+  Sat Mar 24 2012
+           SS Rivière Sports   v US Sainte-Marienne   1-2
+           Saint-Denis FC      v AS Saint-Louisienne  1-1
+           JS Saint-Pierroise  v FC Les Avirons       1-0
+  Sun Mar 25
+           Saint-Pauloise FC   v AS Jeanne d'Arc      0-1
+           AS Marsouins        v La Tamponnaise       1-2
+           AS Excelsior        v AS Possession        1-0
+
+▪ Matchday 2
+  Sat Mar 31
+           SS Rivière Sports   v AS Marsouins         2-1
+           La Tamponnaise      v Saint-Denis FC       4-0
+           FC Les Avirons      v AS Excelsior         1-1
+  Sun Apr 1
+           AS Possession       v AS Saint-Louisienne  0-2
+           AS Jeanne d'Arc     v JS Saint-Pierroise   0-0
+           US Sainte-Marienne  v Saint-Pauloise FC    1-2
+
+▪ Matchday 3
+  Sat Apr 7
+           AS Saint-Louisienne v FC Les Avirons       1-0
+           Saint-Pauloise FC   v SS Rivière Sports    2-1
+           AS Marsouins        v AS Jeanne d'Arc      0-0
+  Sun Apr 8
+           Saint-Denis FC      v AS Possession        2-3
+           JS Saint-Pierroise  v US Sainte-Marienne   3-0
+           AS Excelsior        v La Tamponnaise       0-1
+
+▪ Matchday 4
+  Sun Apr 15
+           SS Rivière Sports   v JS Saint-Pierroise   0-1
+           Saint-Pauloise FC   v AS Marsouins         0-0
+           La Tamponnaise      v AS Saint-Louisienne  1-1
+           FC Les Avirons      v AS Possession        0-0
+           AS Jeanne d'Arc     v Saint-Denis FC       3-2
+           US Sainte-Marienne  v AS Excelsior         0-1
+
+▪ Matchday 5
+  Sat Apr 21
+           AS Saint-Louisienne v AS Jeanne d'Arc      2-0
+           AS Possession       v La Tamponnaise       0-1
+           AS Marsouins        v US Sainte-Marienne   2-2
+           Saint-Denis FC      v FC Les Avirons       0-0
+           JS Saint-Pierroise  v Saint-Pauloise FC    0-0
+  Sun Apr 22
+           AS Excelsior        v SS Rivière Sports    2-0
+
+▪ Matchday 6
+  Sat Apr 28
+           SS Rivière Sports   v AS Saint-Louisienne  1-2
+           Saint-Pauloise FC   v Saint-Denis FC       2-0
+           FC Les Avirons      v La Tamponnaise       0-1
+           AS Jeanne d'Arc     v AS Excelsior         1-1
+  Sun Apr 29
+           JS Saint-Pierroise  v AS Marsouins         4-2
+           US Sainte-Marienne  v AS Possession        3-1
+
+▪ Matchday 7
+  Fri May 4
+           AS Possession       v AS Jeanne d'Arc      0-2
+           La Tamponnaise      v Saint-Pauloise FC    1-0
+           FC Les Avirons      v SS Rivière Sports    1-1
+  Sun May 6
+           AS Saint-Louisienne v JS Saint-Pierroise   2-0
+           Saint-Denis FC      v US Sainte-Marienne   1-1
+           AS Excelsior        v AS Marsouins         2-0
+
+▪ Matchday 8
+  Sat May 12
+           SS Rivière Sports   v Saint-Denis FC       0-1
+           Saint-Pauloise FC   v AS Excelsior         2-0
+           AS Jeanne d'Arc     v FC Les Avirons       2-0
+           JS Saint-Pierroise  v AS Possession        3-0
+  Sun May 13
+           AS Marsouins        v AS Saint-Louisienne  1-2
+           US Sainte-Marienne  v La Tamponnaise       2-0
+
+▪ Matchday 9
+  Sat May 19
+           AS Possession       v SS Rivière Sports    1-1
+  Sun May 20
+           AS Saint-Louisienne v US Sainte-Marienne   0-1
+           FC Les Avirons      v Saint-Pauloise FC    1-1
+           Saint-Denis FC      v AS Marsouins         1-1
+           AS Excelsior        v JS Saint-Pierroise   1-1
+           La Tamponnaise      v AS Jeanne d'Arc      2-4
+
+▪ Matchday 10
+  Fri Jun 1
+           SS Rivière Sports   v AS Jeanne d'Arc      1-1
+           Saint-Pauloise FC   v AS Saint-Louisienne  0-1
+  Sat Jun 2
+           AS Marsouins        v AS Possession        1-1
+           JS Saint-Pierroise  v La Tamponnaise       0-1
+           US Sainte-Marienne  v FC Les Avirons       1-0
+           AS Excelsior        v Saint-Denis FC       1-0
+
+▪ Matchday 11
+  Fri Jun 8
+           La Tamponnaise      v SS Rivière Sports    0-0
+  Sat Jun 9
+           AS Saint-Louisienne v AS Excelsior         2-1
+           AS Possession       v Saint-Pauloise FC    2-1
+           FC Les Avirons      v AS Marsouins         0-1
+           Saint-Denis FC      v JS Saint-Pierroise   1-0
+           AS Jeanne d'Arc     v US Sainte-Marienne   0-0
+
+▪ Matchday 12
+  Sat Jun 23
+           La Tamponnaise      v AS Marsouins         3-0
+           AS Saint-Louisienne v Saint-Denis FC       3-1
+           FC Les Avirons      v JS Saint-Pierroise   2-1
+           AS Possession       v AS Excelsior         0-1
+  Sun Jun 24
+           US Sainte-Marienne  v SS Rivière Sports    3-0
+           AS Jeanne d'Arc     v Saint-Pauloise FC    1-2
+
+▪ Matchday 13
+  Sat Jun 30
+           AS Marsouins        v SS Rivière Sports    0-1
+           AS Saint-Louisienne v AS Possession        1-1
+           Saint-Denis FC      v La Tamponnaise       1-1
+           JS Saint-Pierroise  v AS Jeanne d'Arc      2-1
+  Sun Jul 1
+           AS Excelsior        v FC Les Avirons       0-0
+           Saint-Pauloise FC   v US Sainte-Marienne   2-3
+
+▪ Matchday 14
+  Sat Aug 18
+           FC Les Avirons      v AS Saint-Louisienne  0-1
+           SS Rivière Sports   v Saint-Pauloise FC    1-0
+           AS Jeanne d'Arc     v AS Marsouins         4-0
+           AS Possession       v Saint-Denis FC       0-0
+           La Tamponnaise      v AS Excelsior         3-1
+  Sun Aug 19
+           US Sainte-Marienne  v JS Saint-Pierroise   1-0
+
+▪ Matchday 15
+  Wed Aug 22
+           AS Marsouins        v Saint-Pauloise FC    0-3
+  Sat Aug 25
+           AS Saint-Louisienne v La Tamponnaise       0-1
+           AS Possession       v FC Les Avirons       0-1
+           Saint-Denis FC      v AS Jeanne d'Arc      1-4
+  Sun Aug 26
+           JS Saint-Pierroise  v SS Rivière Sports    2-2
+           AS Excelsior        v US Sainte-Marienne   2-2
+
+▪ Matchday 16
+  Fri Aug 31
+           La Tamponnaise      v AS Possession        0-1
+           FC Les Avirons      v Saint-Denis FC       0-0
+  Sun Sep 2
+           US Sainte-Marienne  v AS Marsouins         1-1
+  Wed Sep 5
+           AS Jeanne d'Arc     v AS Saint-Louisienne  0-2
+           Saint-Pauloise FC   v JS Saint-Pierroise   1-1
+           SS Rivière Sports   v AS Excelsior         1-0
+
+▪ Matchday 17
+  Sat Sep 8
+           AS Saint-Louisienne v SS Rivière Sports    1-0
+           La Tamponnaise      v FC Les Avirons       2-0
+           AS Possession       v US Sainte-Marienne   1-2
+  Sun Sep 9
+           Saint-Denis FC      v Saint-Pauloise FC    1-1
+           AS Excelsior        v AS Jeanne d'Arc      1-0
+           AS Marsouins        v JS Saint-Pierroise   1-3
+
+▪ Matchday 18
+  Sat Oct 6
+           AS Jeanne d'Arc     v AS Possession        0-0
+           Saint-Pauloise FC   v La Tamponnaise       3-0
+           SS Rivière Sports   v FC Les Avirons       0-0
+           AS Marsouins        v AS Excelsior         0-0
+  Sun Oct 7
+           JS Saint-Pierroise  v AS Saint-Louisienne  1-1
+           US Sainte-Marienne  v Saint-Denis FC       3-1
+
+▪ Matchday 19
+  Sat Oct 13
+           Saint-Denis FC      v SS Rivière Sports    1-0
+           AS Saint-Louisienne v AS Marsouins         3-1
+           FC Les Avirons      v AS Jeanne d'Arc      0-1
+           AS Possession       v JS Saint-Pierroise   0-1
+           La Tamponnaise      v US Sainte-Marienne   1-0
+  Sun Oct 14
+           AS Excelsior        v Saint-Pauloise FC    4-0
+
+▪ Matchday 20
+  Fri Oct 19
+           AS Jeanne d'Arc     v La Tamponnaise       0-1
+  Sat Oct 20
+           SS Rivière Sports   v AS Possession        0-2
+           AS Marsouins        v Saint-Denis FC       2-1
+  Sun Oct 21
+           US Sainte-Marienne  v AS Saint-Louisienne  1-2
+           Saint-Pauloise FC   v FC Les Avirons       2-1
+           JS Saint-Pierroise  v AS Excelsior         1-0
+
+▪ Matchday 21
+  Sun Nov 11
+           AS Jeanne d'Arc     v SS Rivière Sports    1-0
+           AS Saint-Louisienne v Saint-Pauloise FC    1-0
+           AS Possession       v AS Marsouins         2-1
+           La Tamponnaise      v JS Saint-Pierroise   1-2
+           FC Les Avirons      v US Sainte-Marienne   0-3
+           Saint-Denis FC      v AS Excelsior         0-0
+
+▪ Matchday 22
+  Sun Nov 18
+           AS Excelsior        v AS Saint-Louisienne  1-1
+           AS Marsouins        v FC Les Avirons       2-1
+  Fri Nov 23
+           Saint-Pauloise FC   v AS Possession        4-2
+  Sat Nov 24
+           SS Rivière Sports   v La Tamponnaise       1-2
+  Sun Nov 25
+           JS Saint-Pierroise  v Saint-Denis FC       1-1
+           US Sainte-Marienne  v AS Jeanne d'Arc      0-1

@@ -1,0 +1,413 @@
+= Zanzibar | Premier League 2022
+
+# Date       Sat Oct 30 2021 - Sun Jun 19 2022 (232d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesz/zanz2022.html
+
+
+▪ Matchday 1
+  Sat Oct 30 2021
+           Black Sailors      v JKU                 0-1
+           Selem View         v Yosso Boys          2-1
+           Kisiwani           v Mlandege            0-2
+  Sun Oct 31
+           Mafunzo            v Machomane United    2-1
+           Kipanga            v Malindi             0-1
+           Taifa ya Jang'ombe v Uhamiaji            0-0
+           Polisi Zanzibar    v Zimamoto            1-1
+  Mon Nov 1
+           KMKM               v KVZ                 1-1
+
+▪ Matchday 2
+  Wed Nov 3
+           Kipanga            v Zimamoto            0-0
+           Malindi            v Yosso Boys          2-0
+           JKU                v Kisiwani            3-1
+           Black Sailors      v Uhamiaji            1-0
+  Thu Nov 4
+           Polisi Zanzibar    v Selem View          1-1
+           KMKM               v Machomane United    2-1
+           KVZ                v Mafunzo             2-1
+           Mlandege           v Taifa ya Jang'ombe  0-0
+
+▪ Matchday 3
+  Sat Nov 6
+           Kipanga            v Yosso Boys          0-1
+           Black Sailors      v Kisiwani            2-1
+  Sun Nov 7
+           Malindi            v Polisi Zanzibar     0-0
+           Selem View         v Zimamoto            1-5
+           JKU                v Taifa ya Jang'ombe  0-2
+           Mlandege           v Uhamiaji            0-1
+  Mon Nov 8
+           KMKM               v Mafunzo             1-0
+           KVZ                v Machomane United    2-0
+
+▪ Matchday 4
+  Wed Nov 10
+           Black Sailors      v KMKM                0-1
+           KVZ                v Uhamiaji            2-1
+           Kipanga            v Selem View          4-2
+           Machomane United   v Taifa ya Jang'ombe  0-2
+  Thu Nov 11
+           Polisi Zanzibar    v Yosso Boys          2-2
+           Malindi            v Zimamoto            0-0
+           Kisiwani           v Mafunzo             1-4
+           JKU                v Mlandege            0-1
+
+▪ Matchday 5
+  Sun Nov 14
+           Kipanga            v Polisi Zanzibar     0-0
+           Malindi            v Selem View          1-0
+           Machomane United   v Mlandege            1-3
+           KMKM               v Uhamiaji            2-0
+           Kisiwani           v Taifa ya Jang'ombe  0-2
+  Mon Nov 15
+           JKU                v Mafunzo             0-1
+           Black Sailors      v KVZ                 1-0
+           Yosso Boys         v Zimamoto            0-3
+
+▪ Matchday 6
+  Thu Nov 18
+           Uhamiaji           v Yosso Boys          3-1
+           Taifa ya Jang'ombe v Zimamoto            0-1
+           JKU                v KVZ                 1-1
+  Fri Nov 19
+           Kisiwani           v KMKM                1-4
+           Machomane United   v Selem View          0-0
+           Kipanga            v Mafunzo             3-0
+           Black Sailors      v Polisi Zanzibar     1-0
+           Malindi            v Mlandege            2-1
+
+▪ Matchday 7
+  Mon Nov 22
+           Taifa ya Jang'ombe v Selem View          2-0
+           Black Sailors      v Malindi             0-1
+           Yosso Boys         v KMKM                0-0
+           Kipanga            v JKU                 0-1
+  Tue Nov 23
+           Kisiwani           v KVZ                 0-2
+           Machomane United   v Uhamiaji            1-1
+           Zimamoto           v Mafunzo             0-2
+           Mlandege           v Polisi Zanzibar     0-0
+
+▪ Matchday 8
+  Fri Nov 26
+           Mafunzo            v Malindi             2-0
+           Yosso Boys         v Machomane United    1-0
+  Sat Nov 27
+           Kisiwani           v Selem View          0-1
+           Polisi Zanzibar    v KVZ                 1-0
+           Mlandege           v Zimamoto            2-0
+           Black Sailors      v Taifa ya Jang'ombe  1-2
+  Sun Nov 28
+           Kipanga            v KMKM                2-3
+           JKU                v Uhamiaji            2-0
+
+▪ Matchday 9
+  Tue Nov 30
+           Malindi            v Taifa ya Jang'ombe  0-1
+           Zimamoto           v KVZ                 1-0
+           Machomane United   v Kisiwani            4-0
+  Wed Dec 1
+           Yosso Boys         v Mafunzo             0-1
+           Mlandege           v Selem View          1-1
+           Black Sailors      v Kipanga             0-2
+           Polisi Zanzibar    v Uhamiaji            0-0
+           JKU                v KMKM                1-1
+
+▪ Matchday 10
+  Sat Dec 4
+           Kisiwani           v Yosso Boys          1-0
+           JKU                v Polisi Zanzibar     2-0
+           KVZ                v Selem View          2-0
+           Uhamiaji           v Zimamoto            2-0
+           Kipanga            v Taifa ya Jang'ombe  1-0
+  Sun Dec 5
+           Malindi            v KMKM                2-2
+           Mafunzo            v Mlandege            1-0
+           Black Sailors      v Machomane United    0-0
+
+▪ Matchday 11
+  Wed Dec 8
+           Machomane United   v JKU                 1-0
+           Selem View         v Mafunzo             0-0
+           Zimamoto           v KMKM                0-0
+  Thu Dec 9
+           Mlandege           v KVZ                 0-1
+           Polisi Zanzibar    v Taifa ya Jang'ombe  1-1
+  Fri Dec 10
+           Kisiwani           v Kipanga             1-0
+           Yosso Boys         v Black Sailors       1-1
+           Malindi            v Uhamiaji            1-5
+
+▪ Matchday 12
+  Mon Dec 13
+           Mafunzo            v Black Sailors       0-0
+           Kipanga            v Mlandege            0-2
+           Polisi Zanzibar    v KMKM                0-1
+  Tue Dec 14
+           Selem View         v Uhamiaji            0-1
+           KVZ                v Taifa ya Jang'ombe  2-2
+  Wed Dec 15
+           Malindi            v Machomane United    2-1
+           JKU                v Yosso Boys          1-1
+           Zimamoto           v Kisiwani            2-1
+
+▪ Matchday 13
+  Fri Dec 17
+           Polisi Zanzibar    v Mafunzo             2-2
+           Kisiwani           v Uhamiaji            1-2
+           Taifa ya Jang'ombe v KMKM                1-1
+  Sat Dec 18
+           Selem View         v JKU                 1-3
+           Malindi            v KVZ                 2-0
+           Mlandege           v Yosso Boys          2-0
+  Sun Dec 19
+           Kipanga            v Machomane United    5-2
+           Zimamoto           v Black Sailors       0-0
+
+▪ Matchday 14
+  Wed Dec 22
+           JKU                v Malindi             1-0
+           Kipanga            v KVZ                 1-2
+           Zimamoto           v Machomane United    2-1
+  Thu Dec 23
+           Kisiwani           v Polisi Zanzibar     0-5
+  Fri Dec 24
+           KMKM               v Selem View          5-0
+           Yosso Boys         v Taifa ya Jang'ombe  0-1
+  Sat Dec 25
+           Uhamiaji           v Mafunzo             1-0
+           Black Sailors      v Mlandege            1-2
+
+▪ Matchday 15
+  Sun Dec 26
+           Machomane United   v Polisi Zanzibar     0-2
+           Kisiwani           v Malindi             0-2
+           JKU                v Zimamoto            1-0
+  Mon Dec 27
+           Taifa ya Jang'ombe v Mafunzo             0-2
+           Black Sailors      v Selem View          1-0
+           Mlandege           v KMKM                1-2
+  Tue Dec 28
+           KVZ                v Yosso Boys          4-1
+           Kipanga            v Uhamiaji            1-1
+
+▪ Matchday 16
+  Fri Feb 4 2022
+           JKU                v Black Sailors       1-0
+  Sat Feb 5
+           KVZ                v KMKM                0-1
+           Machomane United   v Mafunzo             0-2
+  Sun Feb 6
+           Kisiwani           v Kipanga             0-1
+           Polisi Zanzibar    v Selem View          1-1
+           Mlandege           v Malindi             0-1
+  Mon Feb 7
+           Zimamoto           v Yosso Boys          2-1
+           Uhamiaji           v Taifa ya Jang'ombe  1-1
+
+▪ Matchday 17
+  Tue Feb 8
+           Polisi Zanzibar    v Malindi             3-2
+           Selem View         v Mlandege            0-1
+           Kisiwani           v JKU                 0-2
+           Kipanga            v Black Sailors       2-0
+  Wed Feb 9
+           Yosso Boys         v Uhamiaji            0-0
+           Mafunzo            v KMKM                2-0
+           Zimamoto           v Taifa ya Jang'ombe  2-0
+  Thu Feb 10
+           Machomane United   v KVZ                 0-2
+
+▪ Matchday 18
+  Fri Feb 11
+           Polisi Zanzibar    v Mlandege            1-0
+           Kisiwani           v Black Sailors       0-1
+           Selem View         v Malindi             0-2
+  Sat Feb 12
+           Zimamoto           v Uhamiaji            1-1
+  Sun Feb 13
+           Machomane United   v KMKM                0-3
+           Taifa ya Jang'ombe v KVZ                 0-2
+           Kipanga            v JKU                 0-1
+  Mon Feb 14
+           Mafunzo            v Yosso Boys          4-2
+
+▪ Matchday 19
+  Fri Feb 18
+           Uhamiaji           v Mlandege            1-2
+  Sat Feb 19
+           Polisi Zanzibar    v Yosso Boys          3-0
+           Machomane United   v Kisiwani            0-1
+           KMKM               v Black Sailors       1-0
+  Sun Feb 20
+           Taifa ya Jang'ombe v Malindi             2-3
+           KVZ                v Selem View          2-0
+  Mon Feb 21
+           Zimamoto           v JKU                 1-1
+  Tue Feb 22
+           Mafunzo            v Kipanga             0-2
+
+▪ Matchday 20
+  Fri Feb 25
+           Mafunzo            v Selem View          1-1
+  Sat Feb 26
+           Kisiwani           v Taifa ya Jang'ombe  1-2
+           KVZ                v Mlandege            1-1
+           Uhamiaji           v Malindi             0-0
+  Sun Feb 27
+           Polisi Zanzibar    v Black Sailors       1-1
+           KMKM               v Kipanga             2-1
+  Mon Feb 28
+           JKU                v Yosso Boys          2-1
+           Machomane United   v Zimamoto            0-1
+
+▪ Matchday 21
+  Fri Mar 4
+           Malindi            v Yosso Boys          2-0
+           Machomane United   v Taifa ya Jang'ombe  0-2
+  Sat Mar 5
+           Zimamoto           v Mlandege            0-0
+  Sun Mar 6
+           Mafunzo            v Black Sailors       1-2
+  Mon Mar 7
+           Uhamiaji           v Polisi Zanzibar     1-2
+           Kipanga            v Selem View          0-0
+  Tue Mar 8
+           KMKM               v Kisiwani            5-1
+           KVZ                v JKU                 1-1
+
+▪ Matchday 22
+  Fri Mar 11
+           Black Sailors      v Machomane United    2-0
+           Yosso Boys         v Taifa ya Jang'ombe  1-2
+  Sat Mar 12
+           Mafunzo            v Mlandege            2-0
+           KMKM               v JKU                 3-1
+  Sun Mar 13
+           Zimamoto           v Malindi             0-0
+           KVZ                v Kipanga             0-1
+  Mon Mar 14
+           Uhamiaji           v Selem View          6-0
+  Tue Mar 15
+           Polisi Zanzibar    v Kisiwani            2-0
+
+▪ Matchday 23
+  Thu Mar 17
+           JKU                v Uhamiaji            1-0
+           Yosso Boys         v Mlandege            0-0
+  Fri Mar 18
+           Polisi Zanzibar    v Machomane United    3-0
+           Selem View         v Black Sailors       1-1
+  Sat Mar 19
+           KVZ                v Kisiwani            4-1
+           Malindi            v Mafunzo             1-2
+  Sun Mar 20
+           Kipanga            v Zimamoto            0-1
+           Taifa ya Jang'ombe v KMKM                0-1
+
+▪ Matchday 24
+  Thu Mar 24
+           Yosso Boys         v KVZ                 1-3
+           JKU                v Machomane United    2-0
+  Fri Mar 25
+           Malindi            v Kisiwani            2-1
+           Selem View         v KMKM                0-4
+  Sat Mar 26
+           Mlandege           v Black Sailors       1-1
+           Polisi Zanzibar    v Taifa ya Jang'ombe  1-0
+  Sun Mar 27
+           Uhamiaji           v Kipanga             3-1
+           Zimamoto           v Mafunzo             1-0
+
+▪ Matchday 25
+  Tue Mar 29
+           Black Sailors      v KVZ                 0-0
+  Wed Mar 30
+           Zimamoto           v Kisiwani            1-1
+           Taifa ya Jang'ombe v Mlandege            1-0
+  Thu Mar 31
+           Uhamiaji           v Machomane United    2-0
+           Yosso Boys         v Selem View          2-2
+  Fri Apr 1
+           Mafunzo            v JKU                 0-0
+           Malindi            v KMKM                1-1
+  Sat Apr 2
+           Polisi Zanzibar    v Kipanga             0-2
+
+▪ Matchday 26
+  Sat May 14
+           Yosso Boys         v Kisiwani            2-0
+           Polisi Zanzibar    v KVZ                 0-1
+           Uhamiaji           v KMKM                2-1
+  Sun May 15
+           Taifa ya Jang'ombe v Mafunzo             0-0
+           Machomane United   v Malindi             0-3
+           Mlandege           v Kipanga             1-1
+  Mon May 16
+           JKU                v Selem View          1-0
+  Tue May 17
+           Zimamoto           v Black Sailors       2-0
+
+▪ Matchday 27
+  Wed May 18
+           Taifa ya Jang'ombe v Selem View          1-3
+  Sat May 21
+           Mlandege           v Kisiwani            5-0
+           Machomane United   v Kipanga             0-4
+           Black Sailors      v Yosso Boys          3-1
+  Sun May 22
+           Polisi Zanzibar    v JKU                 0-0
+           Malindi            v KVZ                 1-1
+  Mon May 23
+           Zimamoto           v KMKM                0-3
+  Tue May 24
+           Uhamiaji           v Mafunzo             1-3
+
+▪ Matchday 28
+  Fri May 20
+           Zimamoto           v Selem View          1-0
+  Fri May 27
+           Uhamiaji           v Kisiwani            4-0
+           Mafunzo            v KVZ                 3-2
+           Machomane United   v Mlandege            0-9
+  Sat May 28
+           KMKM               v Polisi Zanzibar     5-0
+           Yosso Boys         v Kipanga             0-4
+           Taifa ya Jang'ombe v JKU                 0-2
+           Malindi            v Black Sailors       2-5
+
+▪ Matchday 29
+  Wed May 25
+           KMKM               v Yosso Boys          3-0
+  Mon May 30
+           Mafunzo            v Kisiwani            6-0
+           Selem View         v Machomane United    1-3
+  Wed Jun 1
+           Mlandege           v JKU                 0-5
+  Thu Jun 2
+           Zimamoto           v Polisi Zanzibar     2-1
+  Fri Jun 3
+           Uhamiaji           v KVZ                 1-0
+  Sat Jun 4
+           Malindi            v Kipanga             1-1
+  Mon Jun 6
+           Taifa ya Jang'ombe v Black Sailors       0-1
+
+▪ Matchday 30
+  Thu Jun 9
+           Uhamiaji           v Black Sailors       0-2
+           Selem View         v Kisiwani            3-2
+  Fri Jun 10
+           Yosso Boys         v Machomane United    2-3
+           Malindi            v JKU                 0-0
+  Sat Jun 11
+           Taifa ya Jang'ombe v Kipanga             0-2
+           Zimamoto           v KVZ                 0-1
+  Sun Jun 12
+           Polisi Zanzibar    v Mafunzo             0-1
+  Sun Jun 19
+           KMKM               v Mlandege            1-0

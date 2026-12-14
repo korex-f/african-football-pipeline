@@ -1,0 +1,366 @@
+= Senegal | Ligue 1 2026
+
+# Date       Sat Nov 01 2025 - Thu Jun 04 2026 (215d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tabless/sene2026.html
+
+
+▪ Matchday 1
+  Sat Nov 1 2025
+           Teungueth FC            v Union Sportive de Gorée  0-0
+  Sun Nov 2
+           Casa Sports             v AS Cambérène             4-0
+           ASC Jaraaf              v ASC HLM                  1-1
+           AS Pikine               v US Ouakam                0-0
+           Dakar Sacré-Cœur        v Guédiawaye FC            3-1
+           ASC Sonacos             v AJEL de Rufisque         1-1
+           Stade de Mbour          v ASC La Linguère          2-2
+           Wally Daan FC           v Génération Foot          0-0
+
+▪ Matchday 2
+  Sat Nov 8
+           Union Sportive de Gorée v Guédiawaye FC            1-0
+           AJEL de Rufisque        v AS Pikine                1-0
+  Sun Nov 9
+           AS Cambérène            v Dakar Sacré-Cœur         0-0
+           ASC Sonacos             v Wally Daan FC            2-1
+           US Ouakam               v ASC Jaraaf               1-0
+           ASC HLM                 v Casa Sports              1-1
+           ASC La Linguère         v Teungueth FC             1-2
+           Génération Foot         v Stade de Mbour           0-2
+
+▪ Matchday 3
+  Sun Nov 16
+           Dakar Sacré-Cœur        v Union Sportive de Gorée  0-4
+           AS Cambérène            v ASC HLM                  0-0
+           Guédiawaye FC           v ASC La Linguère          0-0
+           Casa Sports             v US Ouakam                1-0
+           Teungueth FC            v Génération Foot          1-0
+           Stade de Mbour          v ASC Sonacos              1-0
+           ASC Jaraaf              v AJEL de Rufisque         0-2
+           AS Pikine               v Wally Daan FC            1-0
+
+▪ Matchday 4
+  Sat Nov 22
+           AJEL de Rufisque        v Casa Sports              1-1
+           Génération Foot         v Guédiawaye FC            2-0
+  Sun Nov 23
+           AS Pikine               v Stade de Mbour           0-0
+           US Ouakam               v AS Cambérène             1-1
+           ASC HLM                 v Dakar Sacré-Cœur         0-1
+           ASC Sonacos             v Teungueth FC             0-0
+           ASC La Linguère         v Union Sportive de Gorée  0-2
+           Wally Daan FC           v ASC Jaraaf               1-1
+
+▪ Matchday 5
+  Sat Nov 29
+           Dakar Sacré-Cœur        v ASC La Linguère          0-0
+           Union Sportive de Gorée v Génération Foot          2-1
+           ASC Jaraaf              v Stade de Mbour           0-0
+  Sun Nov 30
+           AS Cambérène            v AJEL de Rufisque         1-1
+           Guédiawaye FC           v ASC Sonacos              1-2
+           ASC HLM                 v US Ouakam                0-0
+           Teungueth FC            v AS Pikine                0-0
+           Casa Sports             v Wally Daan FC            1-0
+
+▪ Matchday 6
+  Sat Dec 6
+           Génération Foot         v ASC La Linguère          0-2
+           ASC Jaraaf              v Teungueth FC             1-0
+  Sun Dec 7
+           AJEL de Rufisque        v ASC HLM                  1-1
+           US Ouakam               v Dakar Sacré-Cœur         1-1
+           Stade de Mbour          v Casa Sports              0-0
+           ASC Sonacos             v Union Sportive de Gorée  0-0
+           AS Pikine               v Guédiawaye FC            3-0
+           Wally Daan FC           v AS Cambérène             1-0
+
+▪ Matchday 7
+  Sat Dec 13
+           Dakar Sacré-Cœur        v Génération Foot          1-1
+  Sun Dec 14
+           Union Sportive de Gorée v AS Pikine                0-0
+           US Ouakam               v AJEL de Rufisque         1-2
+           Casa Sports             v Teungueth FC             0-0
+           Guédiawaye FC           v ASC Jaraaf               1-2
+           ASC HLM                 v Wally Daan FC            2-2
+           ASC La Linguère         v ASC Sonacos              0-1
+           AS Cambérène            v Stade de Mbour           2-1
+
+▪ Matchday 8
+  Sat Dec 20
+           Teungueth FC            v AS Cambérène             1-0
+           Wally Daan FC           v US Ouakam                0-0
+  Sun Dec 21
+           ASC Jaraaf              v Union Sportive de Gorée  2-0
+           Stade de Mbour          v ASC HLM                  0-0
+           Guédiawaye FC           v Casa Sports              2-0
+           ASC Sonacos             v Génération Foot          0-4
+           AS Pikine               v ASC La Linguère          0-0
+           AJEL de Rufisque        v Dakar Sacré-Cœur         1-1
+
+▪ Matchday 9
+  Sun Dec 28
+           Dakar Sacré-Cœur        v ASC Sonacos              5-2
+           Union Sportive de Gorée v Casa Sports              1-1
+           AJEL de Rufisque        v Wally Daan FC            0-0
+           ASC HLM                 v Teungueth FC             0-0
+           ASC La Linguère         v ASC Jaraaf               0-1
+           AS Cambérène            v Guédiawaye FC            0-2
+  Mon Dec 29
+           US Ouakam               v Stade de Mbour           1-1
+           Génération Foot         v AS Pikine                0-0
+
+▪ Matchday 10
+  Wed Jan 7 2026
+           Teungueth FC            v US Ouakam                0-0
+           Stade de Mbour          v AJEL de Rufisque         0-2
+           Guédiawaye FC           v ASC HLM                  0-1
+           Union Sportive de Gorée v AS Cambérène             3-0
+           AS Pikine               v ASC Sonacos              2-0
+           Casa Sports             v ASC La Linguère          3-2
+           Wally Daan FC           v Dakar Sacré-Cœur         1-1
+  Thu Jan 8
+           ASC Jaraaf              v Génération Foot          1-1
+
+▪ Matchday 11
+  Sun Jan 11
+           Dakar Sacré-Cœur        v AS Pikine                1-1
+           AJEL de Rufisque        v Teungueth FC             0-2
+           ASC HLM                 v Union Sportive de Gorée  0-5
+           US Ouakam               v Guédiawaye FC            1-1
+           ASC Sonacos             v ASC Jaraaf               0-0
+           Wally Daan FC           v Stade de Mbour           1-0
+  Mon Jan 12
+           Génération Foot         v Casa Sports              0-0
+  Tue Jan 13
+           ASC La Linguère         v AS Cambérène             1-0
+
+▪ Matchday 12
+  Sat Jan 24
+           Union Sportive de Gorée v US Ouakam                0-0
+  Sun Jan 25
+           Teungueth FC            v Wally Daan FC            0-0
+           ASC Jaraaf              v AS Pikine                0-1
+           ASC La Linguère         v ASC HLM                  0-0
+           Stade de Mbour          v Dakar Sacré-Cœur         0-0
+           Guédiawaye FC           v AJEL de Rufisque         0-1
+           AS Cambérène            v Génération Foot          1-2
+           Casa Sports             v ASC Sonacos              3-0
+
+▪ Matchday 13
+  Sat Jan 31
+           AJEL de Rufisque        v Union Sportive de Gorée  1-0
+  Sun Feb 1
+           Génération Foot         v ASC HLM                  3-0
+           Dakar Sacré-Cœur        v ASC Jaraaf               0-0
+           US Ouakam               v ASC La Linguère          3-0
+           AS Pikine               v Casa Sports              1-1
+           Stade de Mbour          v Teungueth FC             0-0
+  Mon Feb 2
+           ASC Sonacos             v AS Cambérène             1-1
+           Wally Daan FC           v Guédiawaye FC            1-0
+
+▪ Matchday 14
+  Sat Feb 7
+           Union Sportive de Gorée v Wally Daan FC            1-1
+           Génération Foot         v US Ouakam                0-0
+  Sun Feb 8
+           Teungueth FC            v Dakar Sacré-Cœur         2-0
+           Guédiawaye FC           v Stade de Mbour           0-0
+           ASC La Linguère         v AJEL de Rufisque         2-0
+           Casa Sports             v ASC Jaraaf               1-1
+           AS Cambérène            v AS Pikine                1-0
+  Mon Feb 9
+           ASC HLM                 v ASC Sonacos              0-0
+
+▪ Matchday 15
+  Sat Feb 14
+           Teungueth FC            v Guédiawaye FC            0-0
+  Sun Feb 15
+           Dakar Sacré-Cœur        v Casa Sports              1-1
+           ASC Jaraaf              v AS Cambérène             1-1
+           Stade de Mbour          v Union Sportive de Gorée  0-1
+           AS Pikine               v ASC HLM                  0-0
+           AJEL de Rufisque        v Génération Foot          2-0
+           Wally Daan FC           v ASC La Linguère          1-1
+  Mon Feb 16
+           ASC Sonacos             v US Ouakam                0-0
+
+▪ Matchday 16
+  Sat Feb 21
+           AJEL de Rufisque        v ASC Sonacos              1-0
+  Sun Feb 22
+           Union Sportive de Gorée v Teungueth FC             0-1
+           US Ouakam               v AS Pikine                2-1
+           ASC La Linguère         v Stade de Mbour           2-2
+           AS Cambérène            v Casa Sports              2-2
+           ASC HLM                 v ASC Jaraaf               0-0
+           Guédiawaye FC           v Dakar Sacré-Cœur         3-0
+           Génération Foot         v Wally Daan FC            2-1
+
+▪ Matchday 17
+  Sat Feb 28
+           Dakar Sacré-Cœur        v AS Cambérène             0-0
+  Sun Mar 1
+           Wally Daan FC           v ASC Sonacos              2-1
+           Teungueth FC            v ASC La Linguère          1-1
+           ASC Jaraaf              v US Ouakam                0-0
+           Stade de Mbour          v Génération Foot          1-1
+           AS Pikine               v AJEL de Rufisque         0-2
+           Guédiawaye FC           v Union Sportive de Gorée  1-1
+           Casa Sports             v ASC HLM                  0-0
+
+▪ Matchday 18
+  Sat Mar 7
+           Génération Foot         v Teungueth FC             1-0
+           Union Sportive de Gorée v Dakar Sacré-Cœur         1-0
+           Wally Daan FC           v AS Pikine                2-0
+  Sun Mar 8
+           US Ouakam               v Casa Sports              0-0
+           ASC La Linguère         v Guédiawaye FC            1-3
+           ASC HLM                 v AS Cambérène             1-1
+           ASC Sonacos             v Stade de Mbour           0-2
+           AJEL de Rufisque        v ASC Jaraaf               1-0
+
+▪ Matchday 19
+  Sun Mar 15
+           AS Cambérène            v US Ouakam                0-1
+           Dakar Sacré-Cœur        v ASC HLM                  0-1
+           Teungueth FC            v ASC Sonacos              2-2
+           ASC Jaraaf              v Wally Daan FC            0-1
+           Stade de Mbour          v AS Pikine                0-0
+           Union Sportive de Gorée v ASC La Linguère          0-0
+           Casa Sports             v AJEL de Rufisque         0-1
+  Tue Mar 17
+           Guédiawaye FC           v Génération Foot          2-1
+
+▪ Matchday 20
+  Wed Mar 25
+           Génération Foot         v Union Sportive de Gorée  0-0
+           Stade de Mbour          v ASC Jaraaf               0-2
+           US Ouakam               v ASC HLM                  1-0
+           ASC La Linguère         v Dakar Sacré-Cœur         2-2
+           AS Pikine               v Teungueth FC             0-2
+           AJEL de Rufisque        v AS Cambérène             0-0
+           Wally Daan FC           v Casa Sports              1-1
+  Thu Mar 26
+           ASC Sonacos             v Guédiawaye FC            0-3
+
+▪ Matchday 21
+  Sun Mar 29
+           Teungueth FC            v ASC Jaraaf               1-0
+           ASC La Linguère         v Génération Foot          1-1
+           ASC HLM                 v AJEL de Rufisque         3-0
+           Dakar Sacré-Cœur        v US Ouakam                1-1
+           Guédiawaye FC           v AS Pikine                1-3
+           Casa Sports             v Stade de Mbour           1-1
+  Mon Mar 30
+           Union Sportive de Gorée v ASC Sonacos              2-1
+           AS Cambérène            v Wally Daan FC            1-2
+
+▪ Matchday 22
+  Sat Apr 11
+           Génération Foot         v Dakar Sacré-Cœur         5-0
+           AJEL de Rufisque        v US Ouakam                1-0
+           ASC Jaraaf              v Guédiawaye FC            2-1
+           Wally Daan FC           v ASC HLM                  2-1
+  Sun Apr 12
+           Teungueth FC            v Casa Sports              0-0
+           AS Pikine               v Union Sportive de Gorée  0-1
+           ASC Sonacos             v ASC La Linguère          2-0
+           Stade de Mbour          v AS Cambérène             0-0
+
+▪ Matchday 23
+  Sat Apr 18
+           Génération Foot         v ASC Sonacos              1-0
+           Union Sportive de Gorée v ASC Jaraaf               0-0
+           Dakar Sacré-Cœur        v AJEL de Rufisque         2-0
+  Sun Apr 19
+           ASC La Linguère         v AS Pikine                0-4
+           US Ouakam               v Wally Daan FC            1-0
+           Casa Sports             v Guédiawaye FC            1-1
+           AS Cambérène            v Teungueth FC             0-1
+  Mon Apr 20
+           ASC HLM                 v Stade de Mbour           1-1
+
+▪ Matchday 24
+  Sat Apr 25
+           Wally Daan FC           v AJEL de Rufisque         0-0
+           Teungueth FC            v ASC HLM                  1-0
+           Guédiawaye FC           v AS Cambérène             0-0
+  Sun Apr 26
+           ASC Jaraaf              v ASC La Linguère          1-0
+           Casa Sports             v Union Sportive de Gorée  0-0
+           AS Pikine               v Génération Foot          1-0
+           ASC Sonacos             v Dakar Sacré-Cœur         1-1
+           Stade de Mbour          v US Ouakam                0-0
+
+▪ Matchday 25
+  Sat May 2
+           Génération Foot         v ASC Jaraaf               2-0
+           Dakar Sacré-Cœur        v Wally Daan FC            1-2
+  Sun May 3
+           AJEL de Rufisque        v Stade de Mbour           0-1
+           ASC HLM                 v Guédiawaye FC            2-1
+           AS Cambérène            v Union Sportive de Gorée  0-0
+           ASC La Linguère         v Casa Sports              0-0
+           US Ouakam               v Teungueth FC             0-0
+           ASC Sonacos             v AS Pikine                0-0
+
+▪ Matchday 26
+  Sun May 10
+           Union Sportive de Gorée v ASC HLM                  1-1
+           Teungueth FC            v AJEL de Rufisque         0-0
+           Guédiawaye FC           v US Ouakam                1-1
+           Casa Sports             v Génération Foot          1-2
+           AS Pikine               v Dakar Sacré-Cœur         0-0
+           AS Cambérène            v ASC La Linguère          1-1
+           Stade de Mbour          v Wally Daan FC            1-1
+           ASC Jaraaf              v ASC Sonacos              0-0
+
+▪ Matchday 27
+  Wed May 13
+           Génération Foot         v AS Cambérène             3-0
+           Dakar Sacré-Cœur        v Stade de Mbour           0-2
+           AJEL de Rufisque        v Guédiawaye FC            1-0
+           ASC HLM                 v ASC La Linguère          0-0
+           Wally Daan FC           v Teungueth FC             0-1
+           AS Pikine               v ASC Jaraaf               0-0
+           US Ouakam               v Union Sportive de Gorée  2-0
+           ASC Sonacos             v Casa Sports              0-3
+
+▪ Matchday 28
+  Sun May 17
+           Teungueth FC            v Stade de Mbour           2-0
+           Union Sportive de Gorée v AJEL de Rufisque         2-1
+           Guédiawaye FC           v Wally Daan FC            2-3
+           Casa Sports             v AS Pikine                1-0
+           ASC La Linguère         v US Ouakam                1-1
+           AS Cambérène            v ASC Sonacos              1-1
+           ASC HLM                 v Génération Foot          0-1
+           ASC Jaraaf              v Dakar Sacré-Cœur         3-0
+
+▪ Matchday 29
+  Fri May 22
+           Stade de Mbour          v Guédiawaye FC            0-2
+           Dakar Sacré-Cœur        v Teungueth FC             0-0
+           AJEL de Rufisque        v ASC La Linguère          2-1
+           ASC Jaraaf              v Casa Sports              0-0
+           Wally Daan FC           v Union Sportive de Gorée  1-1
+           AS Pikine               v AS Cambérène             1-2
+           US Ouakam               v Génération Foot          2-3
+           ASC Sonacos             v ASC HLM                  0-0
+
+▪ Matchday 30
+  Thu Jun 4
+           AS Cambérène            v ASC Jaraaf               0-2
+           Casa Sports             v Dakar Sacré-Cœur         1-2
+           Génération Foot         v AJEL de Rufisque         0-1
+           Guédiawaye FC           v Teungueth FC             0-1
+           Union Sportive de Gorée v Stade de Mbour           0-0
+           ASC HLM                 v AS Pikine                2-1
+           ASC La Linguère         v Wally Daan FC            1-1
+           US Ouakam               v ASC Sonacos              2-1

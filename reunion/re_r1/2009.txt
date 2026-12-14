@@ -1,0 +1,299 @@
+= Reunion | Réunion Régionale 1 2009
+
+# Date       Sat Mar 21 2009 - Sun Nov 15 2009 (239d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesr/reunion09.html
+
+
+▪ Matchday 1
+  Sat Mar 21 2009
+           Saint-Denis FC     v US Sainte-Marienne  1-1
+           Saint-Pauloise FC  v JS Gauloise         4-0
+           SS Capricorne      v AS Marsouins        1-0
+           FC Les Avirons     v AS Jeanne d'Arc     3-1
+  Sun Mar 22
+           SS Rivière Sports  v La Tamponnaise      0-4
+           Trois-Bassins FC   v JS Saint-Pierroise  0-4
+           CO Terre-Sainte    v AS Excelsior        1-3
+
+▪ Matchday 2
+  Sat Mar 28
+           La Tamponnaise     v FC Les Avirons      4-2
+           AS Jeanne d'Arc    v SS Capricorne       0-3
+           JS Gauloise        v Trois-Bassins FC    3-2
+  Sun Mar 29
+           US Sainte-Marienne v CO Terre-Sainte     1-1
+           AS Marsouins       v Saint-Denis FC      0-3
+           AS Excelsior       v SS Rivière Sports   5-0
+           JS Saint-Pierroise v Saint-Pauloise FC   1-1
+
+▪ Matchday 3
+  Wed Apr 1
+           SS Capricorne      v La Tamponnaise      0-4
+  Sat Apr 4
+           Saint-Denis FC     v JS Saint-Pierroise  1-3
+           SS Rivière Sports  v JS Gauloise         1-0
+           Saint-Pauloise FC  v US Sainte-Marienne  2-2
+           FC Les Avirons     v AS Marsouins        4-2
+  Sun Apr 5
+           Trois-Bassins FC   v AS Excelsior        2-1
+           CO Terre-Sainte    v AS Jeanne d'Arc     1-1
+
+▪ Matchday 4
+  Sat Apr 11
+           La Tamponnaise     v Trois-Bassins FC    3-0
+           AS Jeanne d'Arc    v Saint-Denis FC      1-0
+           AS Marsouins       v CO Terre-Sainte     2-1
+           FC Les Avirons     v SS Capricorne       0-0
+  Sun Apr 12
+           US Sainte-Marienne v SS Rivière Sports   0-0
+           JS Saint-Pierroise v JS Gauloise         2-1
+           AS Excelsior       v Saint-Pauloise FC   1-0
+
+▪ Matchday 5
+  Sat Apr 18
+           Saint-Denis FC     v SS Capricorne       0-0
+           SS Rivière Sports  v AS Marsouins        0-0
+           Saint-Pauloise FC  v La Tamponnaise      1-1
+           Trois-Bassins FC   v AS Jeanne d'Arc     0-3
+           JS Gauloise        v AS Excelsior        2-2
+           CO Terre-Sainte    v FC Les Avirons      1-2
+  Sun Apr 19
+           JS Saint-Pierroise v US Sainte-Marienne  1-2
+
+▪ Matchday 6
+  Sat Apr 25
+           La Tamponnaise     v Saint-Denis FC      1-0
+           AS Jeanne d'Arc    v JS Gauloise         3-0
+           AS Marsouins       v Saint-Pauloise FC   1-1
+           SS Capricorne      v CO Terre-Sainte     1-0
+           FC Les Avirons     v SS Rivière Sports   1-2
+  Sun Apr 26
+           US Sainte-Marienne v Trois-Bassins FC    5-1
+           AS Excelsior       v JS Saint-Pierroise  3-1
+
+▪ Matchday 7
+  Fri May 8
+           SS Rivière Sports  v SS Capricorne       1-0
+  Sat May 9
+           JS Gauloise        v La Tamponnaise      0-0
+  Sun May 10
+           Saint-Denis FC     v CO Terre-Sainte     0-0
+           Trois-Bassins FC   v FC Les Avirons      1-2
+           JS Saint-Pierroise v AS Marsouins        3-0
+           AS Excelsior       v US Sainte-Marienne  2-0
+  Wed May 13
+           Saint-Pauloise FC  v AS Jeanne d'Arc     1-0
+
+▪ Matchday 8
+  Sat May 16
+           La Tamponnaise     v AS Excelsior        1-1
+           FC Les Avirons     v Saint-Denis FC      0-3
+           CO Terre-Sainte    v SS Rivière Sports   0-0
+  Sun May 17
+           US Sainte-Marienne v JS Gauloise         1-0
+           AS Jeanne d'Arc    v JS Saint-Pierroise  0-1
+           SS Capricorne      v Saint-Pauloise FC   0-4
+  Wed May 20
+           AS Marsouins       v Trois-Bassins FC    2-1
+
+▪ Matchday 9
+  Sat May 23
+           JS Gauloise        v AS Marsouins        2-1
+  Sun May 24
+           US Sainte-Marienne v La Tamponnaise      2-2
+           Saint-Pauloise FC  v FC Les Avirons      3-2
+           SS Rivière Sports  v AS Jeanne d'Arc     1-1
+           Trois-Bassins FC   v Saint-Denis FC      0-2
+           JS Saint-Pierroise v CO Terre-Sainte     1-0
+           AS Excelsior       v SS Capricorne       1-0
+
+▪ Matchday 10
+  Sat May 30
+           Saint-Denis FC     v SS Rivière Sports   3-0
+           SS Capricorne      v Trois-Bassins FC    0-0
+           FC Les Avirons     v JS Gauloise         0-1
+           CO Terre-Sainte    v Saint-Pauloise FC   1-2
+  Sun May 31
+           La Tamponnaise     v JS Saint-Pierroise  1-0
+           AS Jeanne d'Arc    v AS Excelsior        0-0
+           AS Marsouins       v US Sainte-Marienne  0-4
+
+▪ Matchday 11
+  Sat Jun 6
+           Saint-Pauloise FC  v Saint-Denis FC      1-0
+           JS Saint-Pierroise v FC Les Avirons      5-1
+           JS Gauloise        v CO Terre-Sainte     0-1
+  Sun Jun 7
+           US Sainte-Marienne v SS Capricorne       0-2
+           La Tamponnaise     v AS Jeanne d'Arc     1-0
+           Trois-Bassins FC   v SS Rivière Sports   0-3
+           AS Excelsior       v AS Marsouins        6-0
+
+▪ Matchday 12
+  Fri Jun 19
+           SS Rivière Sports  v Saint-Pauloise FC   2-1
+           AS Marsouins       v La Tamponnaise      0-3
+  Sat Jun 20
+           Saint-Denis FC     v JS Gauloise         0-1
+           AS Jeanne d'Arc    v US Sainte-Marienne  4-2
+           SS Capricorne      v JS Saint-Pierroise  1-3
+           FC Les Avirons     v AS Excelsior        1-0
+           CO Terre-Sainte    v Trois-Bassins FC    1-0
+
+▪ Matchday 13
+  Fri Jun 26
+           Saint-Pauloise FC  v Trois-Bassins FC    0-1
+  Sat Jun 27
+           La Tamponnaise     v CO Terre-Sainte     2-1
+           JS Gauloise        v SS Capricorne       1-2
+  Sun Jun 28
+           US Sainte-Marienne v FC Les Avirons      1-1
+           AS Marsouins       v AS Jeanne d'Arc     0-1
+           JS Saint-Pierroise v SS Rivière Sports   1-1
+           AS Excelsior       v Saint-Denis FC      3-0
+
+▪ Matchday 14
+  Sat Jul 4
+           CO Terre-Sainte    v US Sainte-Marienne  1-2
+           FC Les Avirons     v La Tamponnaise      0-1
+           SS Capricorne      v AS Jeanne d'Arc     2-1
+           Saint-Denis FC     v AS Marsouins        2-1
+           SS Rivière Sports  v AS Excelsior        2-2
+           Saint-Pauloise FC  v JS Saint-Pierroise  0-0
+  Sun Jul 5
+           Trois-Bassins FC   v JS Gauloise         1-0
+
+▪ Matchday 15
+  Sat Jul 11
+           JS Gauloise        v SS Rivière Sports   2-1
+           AS Jeanne d'Arc    v CO Terre-Sainte     3-1
+  Sun Jul 12
+           JS Saint-Pierroise v Saint-Denis FC      4-1
+           US Sainte-Marienne v Saint-Pauloise FC   0-0
+           AS Excelsior       v Trois-Bassins FC    1-0
+           AS Marsouins       v FC Les Avirons      2-0
+           La Tamponnaise     v SS Capricorne       2-1
+
+▪ Matchday 16
+  Fri Aug 14
+           Saint-Denis FC     v AS Jeanne d'Arc     2-4
+           SS Capricorne      v FC Les Avirons      1-0
+  Sat Aug 15
+           SS Rivière Sports  v US Sainte-Marienne  1-1
+           JS Gauloise        v JS Saint-Pierroise  1-1
+           Saint-Pauloise FC  v AS Excelsior        2-2
+  Sun Aug 16
+           Trois-Bassins FC   v La Tamponnaise      0-1
+           CO Terre-Sainte    v AS Marsouins        0-0
+
+▪ Matchday 17
+  Wed Aug 19
+           SS Capricorne      v Saint-Denis FC      1-1
+           AS Marsouins       v SS Rivière Sports   1-2
+           La Tamponnaise     v Saint-Pauloise FC   2-1
+           AS Jeanne d'Arc    v Trois-Bassins FC    5-1
+           US Sainte-Marienne v JS Saint-Pierroise  1-1
+           AS Excelsior       v JS Gauloise         2-1
+           FC Les Avirons     v CO Terre-Sainte     3-1
+
+▪ Matchday 18
+  Sat Aug 22
+           CO Terre-Sainte    v SS Capricorne       0-0
+           SS Rivière Sports  v FC Les Avirons      1-0
+  Sun Aug 23
+           Trois-Bassins FC   v US Sainte-Marienne  1-2
+           Saint-Denis FC     v La Tamponnaise      1-2
+           JS Gauloise        v AS Jeanne d'Arc     0-1
+           Saint-Pauloise FC  v AS Marsouins        2-2
+           JS Saint-Pierroise v AS Excelsior        0-1
+
+▪ Matchday 19
+  Sat Aug 29
+           SS Capricorne      v SS Rivière Sports   1-1
+           FC Les Avirons     v Trois-Bassins FC    2-1
+  Sun Aug 30
+           AS Jeanne d'Arc    v Saint-Pauloise FC   1-1
+           CO Terre-Sainte    v Saint-Denis FC      4-1
+           AS Marsouins       v JS Saint-Pierroise  0-0
+           La Tamponnaise     v JS Gauloise         1-0
+           US Sainte-Marienne v AS Excelsior        1-0
+
+▪ Matchday 20
+  Sat Sep 5
+           JS Gauloise        v US Sainte-Marienne  1-0
+           Saint-Denis FC     v FC Les Avirons      0-0
+           SS Rivière Sports  v CO Terre-Sainte     1-1
+  Sun Sep 6
+           AS Excelsior       v La Tamponnaise      0-1
+           JS Saint-Pierroise v AS Jeanne d'Arc     3-1
+           Trois-Bassins FC   v AS Marsouins        0-0
+           Saint-Pauloise FC  v SS Capricorne       5-0
+
+▪ Matchday 21
+  Wed Sep 16
+           AS Marsouins       v JS Gauloise         2-2
+  Sat Sep 19
+           La Tamponnaise     v US Sainte-Marienne  0-0
+           FC Les Avirons     v Saint-Pauloise FC   0-2
+           AS Jeanne d'Arc    v SS Rivière Sports   2-0
+           Saint-Denis FC     v Trois-Bassins FC    4-1
+           SS Capricorne      v AS Excelsior        0-2
+  Sun Sep 20
+           CO Terre-Sainte    v JS Saint-Pierroise  1-1
+
+▪ Matchday 22
+  Sat Sep 26
+           SS Rivière Sports  v Saint-Denis FC      3-2
+           JS Gauloise        v FC Les Avirons      0-1
+           Saint-Pauloise FC  v CO Terre-Sainte     0-1
+  Sun Sep 27
+           JS Saint-Pierroise v La Tamponnaise      0-0
+           AS Excelsior       v AS Jeanne d'Arc     2-0
+           US Sainte-Marienne v AS Marsouins        4-5
+           Trois-Bassins FC   v SS Capricorne       3-1
+
+▪ Matchday 23
+  Sat Oct 10
+           SS Capricorne      v US Sainte-Marienne  1-3
+           Saint-Denis FC     v Saint-Pauloise FC   0-0
+           SS Rivière Sports  v Trois-Bassins FC    2-1
+           FC Les Avirons     v JS Saint-Pierroise  4-3
+  Sun Oct 11
+           AS Jeanne d'Arc    v La Tamponnaise      1-1
+           CO Terre-Sainte    v JS Gauloise         1-1
+           AS Marsouins       v AS Excelsior        0-0
+
+▪ Matchday 24
+  Sat Oct 17
+           Saint-Pauloise FC  v SS Rivière Sports   1-5
+  Sun Oct 18
+           JS Gauloise        v Saint-Denis FC      1-0
+           US Sainte-Marienne v AS Jeanne d'Arc     1-1
+           La Tamponnaise     v AS Marsouins        1-1
+           JS Saint-Pierroise v SS Capricorne       4-1
+           AS Excelsior       v FC Les Avirons      1-2
+           Trois-Bassins FC   v CO Terre-Sainte     2-0
+
+▪ Matchday 25
+  Sat Oct 24
+           FC Les Avirons     v US Sainte-Marienne  2-5
+           SS Rivière Sports  v JS Saint-Pierroise  1-1
+  Sun Oct 25
+           CO Terre-Sainte    v La Tamponnaise      1-0
+           Trois-Bassins FC   v Saint-Pauloise FC   2-1
+           AS Jeanne d'Arc    v AS Marsouins        3-2
+           SS Capricorne      v JS Gauloise         2-1
+           Saint-Denis FC     v AS Excelsior        1-0
+
+▪ Matchday 26
+  Sat Nov 14
+           AS Jeanne d'Arc    v FC Les Avirons      1-0
+  Sun Nov 15
+           US Sainte-Marienne v Saint-Denis FC      2-2
+           La Tamponnaise     v SS Rivière Sports   1-2
+           JS Gauloise        v Saint-Pauloise FC   0-2
+           JS Saint-Pierroise v Trois-Bassins FC    4-0
+           AS Marsouins       v SS Capricorne       2-0
+           AS Excelsior       v CO Terre-Sainte     2-0

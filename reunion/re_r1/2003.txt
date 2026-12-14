@@ -1,0 +1,285 @@
+= Reunion | Réunion Régionale 1 2003
+
+# Date       Sat Mar 08 2003 - Sat Nov 15 2003 (252d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesr/reunion03.html
+
+
+▪ Matchday 1
+  Sat Mar 8 2003
+           AS Excelsior        v Saint-Denis FC       1-0
+           SC Chaudron         v OCSA Léopards        0-2
+           US Bénédictins      v AS Saint-Louisienne  0-3
+           Saint-Pauloise FC   v SS Dynamo            3-1
+           La Tamponnaise      v AS Jeanne d'Arc      0-0
+           SS Capricorne       v JS Saint-Pierroise   1-1
+           SS Rivière Sports   v FC Les Avirons       0-4 [awarded]
+
+▪ Matchday 2
+  Sat Mar 15
+           SC Chaudron         v US Bénédictins       0-2
+           FC Les Avirons      v AS Excelsior         0-2
+           AS Jeanne d'Arc     v Saint-Denis FC       0-2
+           SS Dynamo           v La Tamponnaise       1-1
+           OCSA Léopards       v SS Capricorne        3-4
+           AS Saint-Louisienne v Saint-Pauloise FC    2-1
+           JS Saint-Pierroise  v SS Rivière Sports    2-1
+
+▪ Matchday 3
+  Sat Mar 22
+           AS Excelsior        v JS Saint-Pierroise   1-2
+           Saint-Denis FC      v FC Les Avirons       2-2
+           US Bénédictins      v SS Dynamo            0-0
+           Saint-Pauloise FC   v SC Chaudron          6-1
+           La Tamponnaise      v OCSA Léopards        5-1
+           SS Capricorne       v AS Saint-Louisienne  1-4
+           SS Rivière Sports   v AS Jeanne d'Arc      0-0
+
+▪ Matchday 4
+  Sat Mar 29
+           JS Saint-Pierroise  v La Tamponnaise       1-0
+           FC Les Avirons      v AS Jeanne d'Arc      0-0
+           Saint-Pauloise FC   v US Bénédictins       2-2
+           SS Dynamo           v SS Capricorne        2-2
+           OCSA Léopards       v Saint-Denis FC       1-0
+           AS Saint-Louisienne v AS Excelsior         1-1
+           SC Chaudron         v SS Rivière Sports    0-2
+
+▪ Matchday 5
+  Fri Apr 4
+           SS Rivière Sports   v AS Saint-Louisienne  0-0
+  Sat Apr 5
+           FC Les Avirons      v JS Saint-Pierroise   2-5
+           Saint-Denis FC      v SC Chaudron          0-1
+           AS Jeanne d'Arc     v OCSA Léopards        3-1
+  Sun Apr 6
+           AS Excelsior        v SS Dynamo            2-0
+           La Tamponnaise      v Saint-Pauloise FC    4-2
+           SS Capricorne       v US Bénédictins       1-2
+
+▪ Matchday 6
+  Sat Apr 19
+           JS Saint-Pierroise  v AS Jeanne d'Arc      2-0
+           Saint-Pauloise FC   v AS Excelsior         0-2
+  Sun Apr 20
+           SC Chaudron         v SS Capricorne        2-1
+           SS Dynamo           v SS Rivière Sports    1-0
+           AS Saint-Louisienne v Saint-Denis FC       2-2
+           OCSA Léopards       v FC Les Avirons       2-2
+  Wed May 14
+           US Bénédictins      v La Tamponnaise       1-4
+
+▪ Matchday 7
+  Fri May 2
+           FC Les Avirons      v SS Dynamo            1-1
+  Sat May 3
+           Saint-Denis FC      v JS Saint-Pierroise   1-4
+           SS Capricorne       v Saint-Pauloise FC    0-2
+           SS Rivière Sports   v US Bénédictins       1-0
+  Sun May 4
+           AS Excelsior        v OCSA Léopards        1-0
+           La Tamponnaise      v SC Chaudron          4-1
+  Wed May 21
+           AS Jeanne d'Arc     v AS Saint-Louisienne  2-3
+
+▪ Matchday 8
+  Wed May 7
+           SS Dynamo           v Saint-Denis FC       1-0
+           SC Chaudron         v AS Jeanne d'Arc      0-3
+           US Bénédictins      v AS Excelsior         1-2
+           Saint-Pauloise FC   v SS Rivière Sports    2-0
+           OCSA Léopards       v JS Saint-Pierroise   1-2
+           SS Capricorne       v La Tamponnaise       0-3
+           AS Saint-Louisienne v FC Les Avirons       3-1
+
+▪ Matchday 9
+  Sat May 10
+           AS Excelsior        v La Tamponnaise       1-2
+           Saint-Denis FC      v Saint-Pauloise FC    0-1
+           FC Les Avirons      v SC Chaudron          1-1
+           AS Jeanne d'Arc     v US Bénédictins       1-1
+           OCSA Léopards       v SS Dynamo            1-1
+           JS Saint-Pierroise  v AS Saint-Louisienne  1-2
+           SS Rivière Sports   v SS Capricorne        2-0
+
+▪ Matchday 10
+  Sun May 25
+           US Bénédictins      v JS Saint-Pierroise   1-1
+           La Tamponnaise      v SS Rivière Sports    3-1
+           Saint-Pauloise FC   v FC Les Avirons       1-1
+           SS Capricorne       v Saint-Denis FC       0-2
+           SS Dynamo           v AS Jeanne d'Arc      0-0
+           SC Chaudron         v AS Excelsior         4-2
+           AS Saint-Louisienne v OCSA Léopards        4-1
+
+▪ Matchday 11
+  Sat Jun 7
+           FC Les Avirons      v US Bénédictins       3-2
+           AS Excelsior        v SS Rivière Sports    1-0
+           Saint-Denis FC      v La Tamponnaise       1-1
+           AS Jeanne d'Arc     v SS Capricorne        3-1
+           OCSA Léopards       v Saint-Pauloise FC    0-3
+           JS Saint-Pierroise  v SC Chaudron          3-0
+           AS Saint-Louisienne v SS Dynamo            2-1
+
+▪ Matchday 12
+  Fri Jun 13
+           SC Chaudron         v AS Saint-Louisienne  0-3
+  Sun Jun 15
+           SS Dynamo           v JS Saint-Pierroise   2-1
+           US Bénédictins      v OCSA Léopards        1-2
+           Saint-Pauloise FC   v AS Jeanne d'Arc      1-0
+           La Tamponnaise      v FC Les Avirons       5-0
+           SS Capricorne       v AS Excelsior         0-1
+           SS Rivière Sports   v Saint-Denis FC       0-0
+
+▪ Matchday 13
+  Sat Jun 21
+           FC Les Avirons      v SS Capricorne        1-0
+           Saint-Denis FC      v US Bénédictins       5-0
+           JS Saint-Pierroise  v Saint-Pauloise FC    1-0
+           OCSA Léopards       v SS Rivière Sports    0-1
+           SS Dynamo           v SC Chaudron          2-0
+           AS Saint-Louisienne v La Tamponnaise       0-1
+           AS Jeanne d'Arc     v AS Excelsior         0-0
+
+▪ Matchday 14
+  Wed Jun 25
+           La Tamponnaise      v SS Dynamo            3-1
+           US Bénédictins      v SC Chaudron          2-1
+           AS Excelsior        v FC Les Avirons       0-0
+           Saint-Denis FC      v AS Jeanne d'Arc      0-1
+           SS Capricorne       v OCSA Léopards        1-0
+           SS Rivière Sports   v JS Saint-Pierroise   2-0
+           Saint-Pauloise FC   v AS Saint-Louisienne  0-2
+
+▪ Matchday 15
+  Fri Jul 4
+           AS Saint-Louisienne v SS Capricorne        1-0
+  Sat Jul 5
+           JS Saint-Pierroise  v AS Excelsior         1-3
+           OCSA Léopards       v La Tamponnaise       1-1
+  Sun Jul 6
+           SS Dynamo           v US Bénédictins       4-1
+           SC Chaudron         v Saint-Pauloise FC    0-0
+           AS Jeanne d'Arc     v SS Rivière Sports    1-1
+  Wed Jul 9
+           FC Les Avirons      v Saint-Denis FC       2-1
+
+▪ Matchday 16
+  Sat Jul 12
+           SS Capricorne       v SS Dynamo            0-1
+           SS Rivière Sports   v SC Chaudron          0-0
+           AS Jeanne d'Arc     v FC Les Avirons       0-0
+           US Bénédictins      v Saint-Pauloise FC    1-2
+           Saint-Denis FC      v OCSA Léopards        1-1
+           La Tamponnaise      v JS Saint-Pierroise   5-1
+           AS Excelsior        v AS Saint-Louisienne  0-1
+
+▪ Matchday 17
+  Sat Jul 19
+           SS Dynamo           v AS Excelsior         0-0
+           SC Chaudron         v Saint-Denis FC       0-0
+           JS Saint-Pierroise  v FC Les Avirons       4-1
+           OCSA Léopards       v AS Jeanne d'Arc      1-1
+           Saint-Pauloise FC   v La Tamponnaise       2-2
+           US Bénédictins      v SS Capricorne        1-0
+           AS Saint-Louisienne v SS Rivière Sports    3-0
+
+▪ Matchday 18
+  Sat Jul 26
+           SS Rivière Sports   v SS Dynamo            3-0
+           FC Les Avirons      v OCSA Léopards        2-1
+           Saint-Denis FC      v AS Saint-Louisienne  1-1
+           SS Capricorne       v SC Chaudron          1-0
+           AS Excelsior        v Saint-Pauloise FC    2-1
+           AS Jeanne d'Arc     v JS Saint-Pierroise   2-2
+           La Tamponnaise      v US Bénédictins       8-0
+
+▪ Matchday 19
+  Sat Aug 2
+           AS Saint-Louisienne v AS Jeanne d'Arc      1-0
+           US Bénédictins      v SS Rivière Sports    0-1
+  Sun Aug 3
+           SC Chaudron         v La Tamponnaise       1-4
+           SS Dynamo           v FC Les Avirons       1-1
+           JS Saint-Pierroise  v Saint-Denis FC       0-0
+           OCSA Léopards       v AS Excelsior         0-1
+           Saint-Pauloise FC   v SS Capricorne        3-2
+
+▪ Matchday 20
+  Sat Sep 13
+           Saint-Denis FC      v SS Dynamo            5-2
+           AS Jeanne d'Arc     v SC Chaudron          2-1
+           AS Excelsior        v US Bénédictins       5-1
+           SS Rivière Sports   v Saint-Pauloise FC    2-2
+           JS Saint-Pierroise  v OCSA Léopards        5-0
+           La Tamponnaise      v SS Capricorne        2-0
+           FC Les Avirons      v AS Saint-Louisienne  1-3
+
+▪ Matchday 21
+  Sat Sep 20
+           La Tamponnaise      v AS Excelsior         0-1
+           Saint-Pauloise FC   v Saint-Denis FC       0-1
+           SC Chaudron         v FC Les Avirons       2-1
+           US Bénédictins      v AS Jeanne d'Arc      3-1
+           SS Dynamo           v OCSA Léopards        3-3
+           SS Capricorne       v SS Rivière Sports    1-0
+  Wed Oct 1
+           AS Saint-Louisienne v JS Saint-Pierroise   0-0
+
+▪ Matchday 22
+  Sat Oct 4
+           AS Jeanne d'Arc     v SS Dynamo            3-0
+           JS Saint-Pierroise  v US Bénédictins       1-1
+           FC Les Avirons      v Saint-Pauloise FC    1-1
+           SS Rivière Sports   v La Tamponnaise       0-1
+           Saint-Denis FC      v SS Capricorne        3-1
+  Sun Oct 5
+           AS Excelsior        v SC Chaudron          0-0
+           OCSA Léopards       v AS Saint-Louisienne  1-2
+
+▪ Matchday 23
+  Fri Oct 10
+           SS Rivière Sports   v AS Excelsior         2-0
+  Sat Oct 11
+           La Tamponnaise      v Saint-Denis FC       2-1
+           SS Dynamo           v AS Saint-Louisienne  1-3
+           US Bénédictins      v FC Les Avirons       1-1
+           SS Capricorne       v AS Jeanne d'Arc      2-1
+           Saint-Pauloise FC   v OCSA Léopards        2-1
+  Sun Oct 12
+           SC Chaudron         v JS Saint-Pierroise   4-0 [awarded]
+
+▪ Matchday 24
+  Fri Oct 17
+           Saint-Denis FC      v SS Rivière Sports    4-2
+  Sat Oct 18
+           OCSA Léopards       v US Bénédictins       1-0
+           AS Jeanne d'Arc     v Saint-Pauloise FC    0-1
+           AS Saint-Louisienne v SC Chaudron          2-0
+           FC Les Avirons      v La Tamponnaise       0-1
+           JS Saint-Pierroise  v SS Dynamo            4-1
+           AS Excelsior        v SS Capricorne        2-1
+
+▪ Matchday 25
+  Thu Nov 6
+           La Tamponnaise      v AS Saint-Louisienne  3-1
+  Sat Nov 8
+           SC Chaudron         v SS Dynamo            3-1
+           AS Excelsior        v AS Jeanne d'Arc      2-2
+           SS Capricorne       v FC Les Avirons       5-0
+           SS Rivière Sports   v OCSA Léopards        5-1
+           Saint-Pauloise FC   v JS Saint-Pierroise   2-1
+           US Bénédictins      v Saint-Denis FC       1-0
+
+▪ Matchday 26
+  Sat Nov 15
+           Saint-Denis FC      v AS Excelsior         1-2
+           OCSA Léopards       v SC Chaudron          0-2
+           SS Dynamo           v Saint-Pauloise FC    1-5
+           AS Jeanne d'Arc     v La Tamponnaise       0-3
+           JS Saint-Pierroise  v SS Capricorne        1-3
+           FC Les Avirons      v SS Rivière Sports    0-3
+           AS Saint-Louisienne v US Bénédictins       1-0

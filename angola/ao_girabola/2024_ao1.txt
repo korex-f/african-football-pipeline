@@ -1,0 +1,377 @@
+= Angola | Girabola 2024
+
+# Date       Sat Oct 28 2023 - Sat Jun 01 2024 (217d)
+# Teams      15
+# Matches    210
+# Source     https://www.rsssf.org/tablesa/ango2024.html
+# Left out   Kabuscorp SC v Desportivo da Huíla  2023-11-17 (abandoned)
+# Left out   Grupo Desportivo Interclube v Sporting Clube de Cabinda  2024-02-17 (cancelled)
+# Left out   Grupo Desportivo Interclube v Sporting Clube de Cabinda  2024-02-20 (cancelled)
+# Left out   Desportivo da Lunda-Sul v CR União de Malanje  2024-04-13 (abandoned)
+# Left out   Sporting Clube de Cabinda v Clube Desportivo 1º de Agosto  2024-04-14 (abandoned)
+
+
+▪ Matchday 1
+  Sat Oct 28 2023
+           Bravos do Maqui               v Desportivo da Lunda-Sul        1-2
+           Kabuscorp SC                  v Sporting Clube de Cabinda      2-0
+  Sun Oct 29
+           CD São Salvador               v CR União de Malanje            4-1
+           Santa Rita de Cássia FC       v Sagrada Esperança              0-2
+           Desportivo da Huíla           v Grupo Desportivo Interclube    1-0
+           Clube Desportivo 1º de Agosto v Petro de Luanda                0-3 [awarded]
+           Wiliete Sport Clube           v Libolo                         2-0
+
+▪ Matchday 2
+  Fri Nov 3
+           Sagrada Esperança             v CD São Salvador                2-0
+  Sat Nov 4
+           CR União de Malanje           v Académica do Lobito            1-0
+           Libolo                        v Bravos do Maqui                0-1
+           Grupo Desportivo Interclube   v Wiliete Sport Clube            1-3
+           Petro de Luanda               v Santa Rita de Cássia FC        2-0
+           Sporting Clube de Cabinda     v Desportivo da Huíla            0-2
+  Sun Nov 5
+           Desportivo da Lunda-Sul       v Clube Desportivo 1º de Agosto  0-0
+
+▪ Matchday 3
+  Sat Nov 11
+           CR União de Malanje           v Sagrada Esperança              0-1
+           Bravos do Maqui               v Grupo Desportivo Interclube    0-0
+           Académica do Lobito           v Kabuscorp SC                   0-0
+  Sun Nov 12
+           CD São Salvador               v Petro de Luanda                2-4
+           Santa Rita de Cássia FC       v Desportivo da Lunda-Sul        1-0
+           Clube Desportivo 1º de Agosto v Libolo                         1-0
+           Wiliete Sport Clube           v Sporting Clube de Cabinda      1-1
+
+▪ Matchday 4
+  Fri Nov 17
+           Sagrada Esperança             v Académica do Lobito            0-1
+  Sat Nov 18
+           Kabuscorp SC                  v Desportivo da Huíla            3-0
+           Desportivo da Lunda-Sul       v CD São Salvador                2-0
+           Libolo                        v Santa Rita de Cássia FC        1-3
+           Bravos do Maqui               v Sporting Clube de Cabinda      2-1
+           Petro de Luanda               v CR União de Malanje            0-0
+           Grupo Desportivo Interclube   v Clube Desportivo 1º de Agosto  1-1
+
+▪ Matchday 5
+  Wed Nov 22
+           Académica do Lobito           v Desportivo da Huíla            2-0
+  Sat Nov 25
+           CR União de Malanje           v Desportivo da Lunda-Sul        0-1
+  Sun Nov 26
+           CD São Salvador               v Libolo                         1-0
+           Santa Rita de Cássia FC       v Grupo Desportivo Interclube    0-2
+           Clube Desportivo 1º de Agosto v Sporting Clube de Cabinda      5-1
+           Wiliete Sport Clube           v Kabuscorp SC                   1-1
+  Wed Feb 14 2024
+           Sagrada Esperança             v Petro de Luanda                0-0
+
+▪ Matchday 6
+  Fri Dec 1 2023
+           Kabuscorp SC                  v Bravos do Maqui                1-0
+  Sat Dec 2
+           Libolo                        v CR União de Malanje            1-1
+           Sporting Clube de Cabinda     v Santa Rita de Cássia FC        0-3 [awarded]
+  Sun Dec 3
+           Desportivo da Huíla           v Wiliete Sport Clube            1-0
+           Grupo Desportivo Interclube   v CD São Salvador                0-1
+  Sat Mar 16 2024
+           Desportivo da Lunda-Sul       v Sagrada Esperança              1-1
+           Petro de Luanda               v Académica do Lobito            2-1
+
+▪ Matchday 7
+  Sat Dec 9 2023
+           Bravos do Maqui               v Desportivo da Huíla            0-0
+           CR União de Malanje           v Grupo Desportivo Interclube    2-1
+           CD São Salvador               v Sporting Clube de Cabinda      1-1
+  Sun Dec 10
+           Clube Desportivo 1º de Agosto v Kabuscorp SC                   0-1
+  Wed Feb 21 2024
+           Académica do Lobito           v Wiliete Sport Clube            0-0
+  Wed Feb 28
+           Sagrada Esperança             v Libolo                         1-0
+  Thu Mar 7
+           Petro de Luanda               v Desportivo da Lunda-Sul        0-0
+
+▪ Matchday 8
+  Wed Dec 13 2023
+           Kabuscorp SC                  v Santa Rita de Cássia FC        2-0
+  Fri Dec 15
+           Libolo                        v Petro de Luanda                0-0
+           Grupo Desportivo Interclube   v Sagrada Esperança              1-1
+  Sat Dec 16
+           Sporting Clube de Cabinda     v CR União de Malanje            2-1
+  Sun Dec 17
+           Desportivo da Huíla           v Clube Desportivo 1º de Agosto  1-1
+           Wiliete Sport Clube           v Bravos do Maqui                1-0
+  Tue Feb 13 2024
+           Desportivo da Lunda-Sul       v Académica do Lobito            3-0
+
+▪ Matchday 9
+  Sat Dec 9 2023
+           Desportivo da Lunda-Sul       v Libolo                         2-0
+  Thu Dec 14
+           Académica do Lobito           v Bravos do Maqui                1-0
+  Sun Dec 17
+           CD São Salvador               v Kabuscorp SC                   0-2
+  Wed Dec 20
+           Santa Rita de Cássia FC       v Desportivo da Huíla            1-1
+  Sat Dec 23
+           Sagrada Esperança             v Sporting Clube de Cabinda      5-1
+           Petro de Luanda               v Grupo Desportivo Interclube    4-1
+           Clube Desportivo 1º de Agosto v Wiliete Sport Clube            1-1
+
+▪ Matchday 10
+  Thu Nov 30
+           Grupo Desportivo Interclube   v Desportivo da Lunda-Sul        0-2
+  Fri Dec 22
+           Kabuscorp SC                  v CR União de Malanje            0-0
+  Fri Dec 29
+           Bravos do Maqui               v Clube Desportivo 1º de Agosto  1-2
+           Libolo                        v Académica do Lobito            1-0
+           Wiliete Sport Clube           v Santa Rita de Cássia FC        2-2
+  Sat Dec 30
+           Sporting Clube de Cabinda     v Petro de Luanda                2-5
+  Wed Feb 14 2024
+           Desportivo da Huíla           v CD São Salvador                1-0
+
+▪ Matchday 11
+  Fri Dec 29 2023
+           Sagrada Esperança             v Kabuscorp SC                   2-0
+  Sat Jan 6 2024
+           Libolo                        v Grupo Desportivo Interclube    0-0
+  Sun Jan 7
+           CD São Salvador               v Wiliete Sport Clube            0-0
+           Santa Rita de Cássia FC       v Bravos do Maqui                0-2
+  Tue Jan 9
+           Desportivo da Lunda-Sul       v Sporting Clube de Cabinda      3-0 [awarded]
+  Wed Feb 21
+           CR União de Malanje           v Desportivo da Huíla            0-0
+  Wed Mar 13
+           Clube Desportivo 1º de Agosto v Académica do Lobito            0-0
+
+▪ Matchday 12
+  Fri Feb 9
+           Kabuscorp SC                  v Petro de Luanda                0-3
+  Sat Feb 10
+           Grupo Desportivo Interclube   v Académica do Lobito            1-0
+           Bravos do Maqui               v CD São Salvador                1-0
+  Sun Feb 11
+           Clube Desportivo 1º de Agosto v Santa Rita de Cássia FC        4-1
+           Wiliete Sport Clube           v CR União de Malanje            4-1
+           Desportivo da Huíla           v Sagrada Esperança              1-1
+  Wed Mar 6
+           Sporting Clube de Cabinda     v Libolo                         1-0
+
+▪ Matchday 13
+  Sat Feb 17
+           CR União de Malanje           v Bravos do Maqui                1-2
+           Académica do Lobito           v Santa Rita de Cássia FC        1-0
+           Sagrada Esperança             v Wiliete Sport Clube            2-0
+  Sun Feb 18
+           Desportivo da Lunda-Sul       v Kabuscorp SC                   3-1
+           CD São Salvador               v Clube Desportivo 1º de Agosto  1-1
+           Petro de Luanda               v Desportivo da Huíla            1-0
+  Sun Mar 17
+           Grupo Desportivo Interclube   v Sporting Clube de Cabinda      0-1
+
+▪ Matchday 14
+  Fri Feb 23
+           Kabuscorp SC                  v Libolo                         4-0
+  Sun Feb 25
+           Santa Rita de Cássia FC       v CD São Salvador                3-0
+           Clube Desportivo 1º de Agosto v CR União de Malanje            1-0
+  Tue Feb 27
+           Desportivo da Huíla           v Desportivo da Lunda-Sul        0-1
+  Sun Mar 10
+           Wiliete Sport Clube           v Petro de Luanda                0-2
+  Wed Mar 13
+           Bravos do Maqui               v Sagrada Esperança              0-1
+  Wed Mar 20
+           Sporting Clube de Cabinda     v Académica do Lobito            1-1
+
+▪ Matchday 15
+  Tue Feb 27
+           Petro de Luanda               v Bravos do Maqui                4-0
+  Sat Mar 2
+           Libolo                        v Desportivo da Huíla            1-0
+           Grupo Desportivo Interclube   v Kabuscorp SC                   0-1
+           CR União de Malanje           v Santa Rita de Cássia FC        3-1
+  Sun Mar 3
+           Desportivo da Lunda-Sul       v Wiliete Sport Clube            1-0
+  Thu Mar 7
+           Sagrada Esperança             v Clube Desportivo 1º de Agosto  1-0
+  Sun Mar 10
+           CD São Salvador               v Académica do Lobito            2-0
+
+▪ Matchday 16
+  Fri Mar 29
+           Desportivo da Lunda-Sul       v Bravos do Maqui                1-1
+  Sat Mar 30
+           CR União de Malanje           v CD São Salvador                1-1
+           Libolo                        v Wiliete Sport Clube            0-2
+           Grupo Desportivo Interclube   v Desportivo da Huíla            1-0
+           Sagrada Esperança             v Santa Rita de Cássia FC        3-0
+  Sun Mar 31
+           Sporting Clube de Cabinda     v Kabuscorp SC                   2-4
+  Wed May 15
+           Petro de Luanda               v Clube Desportivo 1º de Agosto  0-0
+
+▪ Matchday 17
+  Wed Apr 3
+           Bravos do Maqui               v Libolo                         1-0
+           CD São Salvador               v Sagrada Esperança              2-0
+           Académica do Lobito           v CR União de Malanje            2-2
+           Clube Desportivo 1º de Agosto v Desportivo da Lunda-Sul        1-1
+           Desportivo da Huíla           v Sporting Clube de Cabinda      2-0
+           Wiliete Sport Clube           v Grupo Desportivo Interclube    1-2
+  Wed May 22
+           Santa Rita de Cássia FC       v Petro de Luanda                0-2
+
+▪ Matchday 18
+  Sat Apr 6
+           Desportivo da Lunda-Sul       v Santa Rita de Cássia FC        2-1
+           Sporting Clube de Cabinda     v Wiliete Sport Clube            0-3
+           Grupo Desportivo Interclube   v Bravos do Maqui                1-1
+           Sagrada Esperança             v CR União de Malanje            1-0
+  Sun Apr 7
+           Libolo                        v Clube Desportivo 1º de Agosto  2-2
+           Kabuscorp SC                  v Académica do Lobito            0-0
+  Wed Apr 24
+           Petro de Luanda               v CD São Salvador                5-0
+
+▪ Matchday 19
+  Tue Apr 9
+           CR União de Malanje           v Petro de Luanda                0-2
+  Wed Apr 10
+           CD São Salvador               v Desportivo da Lunda-Sul        0-1
+           Santa Rita de Cássia FC       v Libolo                         1-1
+           Académica do Lobito           v Sagrada Esperança              1-0
+           Desportivo da Huíla           v Kabuscorp SC                   1-0
+           Clube Desportivo 1º de Agosto v Grupo Desportivo Interclube    2-0
+  Thu Apr 11
+           Sporting Clube de Cabinda     v Bravos do Maqui                2-3
+
+▪ Matchday 20
+  Sat Apr 13
+           Libolo                        v CD São Salvador                0-0
+           Grupo Desportivo Interclube   v Santa Rita de Cássia FC        2-0
+           Kabuscorp SC                  v Wiliete Sport Clube            0-0
+           Petro de Luanda               v Sagrada Esperança              0-1
+  Sun Apr 14
+           Desportivo da Lunda-Sul       v CR União de Malanje            2-0
+           Desportivo da Huíla           v Académica do Lobito            3-1
+  Mon Apr 15
+           Sporting Clube de Cabinda     v Clube Desportivo 1º de Agosto  2-1
+
+▪ Matchday 21
+  Sat Apr 20
+           Sagrada Esperança             v Desportivo da Lunda-Sul        4-1
+           CR União de Malanje           v Libolo                         0-4
+           Bravos do Maqui               v Kabuscorp SC                   2-0
+           Académica do Lobito           v Petro de Luanda                0-4
+  Sun Apr 21
+           CD São Salvador               v Grupo Desportivo Interclube    2-2
+           Santa Rita de Cássia FC       v Sporting Clube de Cabinda      1-0
+           Wiliete Sport Clube           v Desportivo da Huíla            3-1
+
+▪ Matchday 22
+  Fri Apr 26
+           Kabuscorp SC                  v Clube Desportivo 1º de Agosto  2-2
+  Sat Apr 27
+           Desportivo da Lunda-Sul       v Petro de Luanda                1-1
+           Libolo                        v Sagrada Esperança              0-2
+           Grupo Desportivo Interclube   v CR União de Malanje            4-1
+           Desportivo da Huíla           v Bravos do Maqui                2-1
+  Sun Apr 28
+           Sporting Clube de Cabinda     v CD São Salvador                1-1
+           Wiliete Sport Clube           v Académica do Lobito            2-0
+
+▪ Matchday 23
+  Wed May 1
+           CR União de Malanje           v Sporting Clube de Cabinda      3-0
+           Santa Rita de Cássia FC       v Kabuscorp SC                   1-2
+           Bravos do Maqui               v Wiliete Sport Clube            2-0
+           Sagrada Esperança             v Grupo Desportivo Interclube    2-0
+           Académica do Lobito           v Desportivo da Lunda-Sul        0-0
+           Petro de Luanda               v Libolo                         2-0
+           Clube Desportivo 1º de Agosto v Desportivo da Huíla            3-0
+
+▪ Matchday 24
+  Sat May 4
+           Libolo                        v Desportivo da Lunda-Sul        1-1
+           Sporting Clube de Cabinda     v Sagrada Esperança              2-2
+           Grupo Desportivo Interclube   v Petro de Luanda                0-1
+           Kabuscorp SC                  v CD São Salvador                3-0
+  Sun May 5
+           Desportivo da Huíla           v Santa Rita de Cássia FC        1-0
+           Wiliete Sport Clube           v Clube Desportivo 1º de Agosto  0-0
+  Wed May 15
+           Bravos do Maqui               v Académica do Lobito            0-1
+
+▪ Matchday 25
+  Wed May 8
+           Desportivo da Lunda-Sul       v Grupo Desportivo Interclube    0-1
+           Santa Rita de Cássia FC       v Wiliete Sport Clube            0-0
+           CR União de Malanje           v Kabuscorp SC                   1-2
+           CD São Salvador               v Desportivo da Huíla            0-0
+           Académica do Lobito           v Libolo                         0-1
+           Petro de Luanda               v Sporting Clube de Cabinda      3-0
+           Clube Desportivo 1º de Agosto v Bravos do Maqui                1-0
+
+▪ Matchday 26
+  Sat May 11
+           Sporting Clube de Cabinda     v Desportivo da Lunda-Sul        2-1
+           Grupo Desportivo Interclube   v Libolo                         1-0
+           Académica do Lobito           v Clube Desportivo 1º de Agosto  1-1
+           Kabuscorp SC                  v Sagrada Esperança              2-3
+  Sun May 12
+           Bravos do Maqui               v Santa Rita de Cássia FC        2-0
+           Desportivo da Huíla           v CR União de Malanje            3-0
+           Wiliete Sport Clube           v CD São Salvador                2-1
+
+▪ Matchday 27
+  Sat May 18
+           CR União de Malanje           v Wiliete Sport Clube            0-1
+           Libolo                        v Sporting Clube de Cabinda      4-2
+           Petro de Luanda               v Kabuscorp SC                   3-2
+  Sun May 19
+           Académica do Lobito           v Grupo Desportivo Interclube    0-0
+           Sagrada Esperança             v Desportivo da Huíla            3-0
+           Santa Rita de Cássia FC       v Clube Desportivo 1º de Agosto  1-0
+  Mon May 20
+           CD São Salvador               v Bravos do Maqui                1-0
+
+▪ Matchday 28
+  Sat May 25
+           Sporting Clube de Cabinda     v Grupo Desportivo Interclube    1-2
+           Bravos do Maqui               v CR União de Malanje            4-0
+           Kabuscorp SC                  v Desportivo da Lunda-Sul        0-0
+  Sun May 26
+           Clube Desportivo 1º de Agosto v CD São Salvador                1-1
+           Santa Rita de Cássia FC       v Académica do Lobito            1-1
+           Wiliete Sport Clube           v Sagrada Esperança              1-1
+           Desportivo da Huíla           v Petro de Luanda                0-0
+
+▪ Matchday 29
+  Wed May 29
+           Desportivo da Lunda-Sul       v Desportivo da Huíla            2-2
+           Libolo                        v Kabuscorp SC                   2-0
+           CD São Salvador               v Santa Rita de Cássia FC        2-0
+           CR União de Malanje           v Clube Desportivo 1º de Agosto  2-1
+           Petro de Luanda               v Wiliete Sport Clube            3-0
+           Sagrada Esperança             v Bravos do Maqui                3-1
+           Académica do Lobito           v Sporting Clube de Cabinda      2-1
+
+▪ Matchday 30
+  Sat Jun 1
+           Bravos do Maqui               v Petro de Luanda                1-2
+           Desportivo da Huíla           v Libolo                         1-0
+           Santa Rita de Cássia FC       v CR União de Malanje            1-0
+           Kabuscorp SC                  v Grupo Desportivo Interclube    1-1
+           Wiliete Sport Clube           v Desportivo da Lunda-Sul        1-1
+           Clube Desportivo 1º de Agosto v Sagrada Esperança              0-0
+           Académica do Lobito           v CD São Salvador                0-0

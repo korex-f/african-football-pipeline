@@ -13,13 +13,193 @@ The column Differences then gives the OpenFootball name. A submission must use t
 
 | Status | Seasons |
 |---|---|
-| NEW | 28 |
-| SAME | 23 |
-| DIFFERENT | 12 |
-| ONLY OPENFOOTBALL | 4 |
+| NEW | 568 |
+| SAME | 28 |
+| DIFFERENT | 22 |
+| ONLY OPENFOOTBALL | 15 |
 
 | Country | File | Pipeline | OpenFootball | Status | Differences |
 |---|---|---|---|---|---|
+| algeria | 1964-65_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 1965-66_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 1966-67_dz1.txt | 132 | 0 | NEW |  |
+| algeria | 1967-68_dz1.txt | 132 | 0 | NEW |  |
+| algeria | 1968-69_dz1.txt | 132 | 0 | NEW |  |
+| algeria | 1969-70_dz1.txt | 133 | 0 | NEW |  |
+| algeria | 1970-71_dz1.txt | 132 | 0 | NEW |  |
+| algeria | 1971-72_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 1972-73_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 1973-74_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 1974-75_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 1975-76_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 1977-78_dz1.txt | 182 | 0 | NEW |  |
+| algeria | 1978-79_dz1.txt | 182 | 0 | NEW |  |
+| algeria | 1981-82_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 1982-83_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 1983-84_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 1985-86_dz1.txt | 380 | 0 | NEW |  |
+| algeria | 1986-87_dz1.txt | 380 | 0 | NEW |  |
+| algeria | 1987-88_dz1.txt | 306 | 0 | NEW |  |
+| algeria | 1989-90_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 1991-92_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 1992-93_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 1993-94_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 1994-95_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 1995-96_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 1999-00_dz1.txt | 126 | 0 | NEW |  |
+| algeria | 2000-01_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 2001-02_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 2002-03_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 2003-04_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 2004-05_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 2005-06_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 2006-07_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 2007-08_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 2008-09_dz1.txt | 272 | 0 | NEW |  |
+| algeria | 2009-10_dz1.txt | 305 | 0 | NEW |  |
+| algeria | 2010-11_dz1.txt | 239 | 0 | NEW |  |
+| algeria | 2011-12_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 2012-13_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 2013-14_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 2014-15_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 2015-16_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 2016-17_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 2017-18_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 2018-19_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 2020-21_dz1.txt | 380 | 0 | NEW |  |
+| algeria | 2021-22_dz1.txt | 306 | 0 | NEW |  |
+| algeria | 2022-23_dz1.txt | 240 | 0 | NEW |  |
+| algeria | 2023-24_dz1.txt | 240 | 240 | SAME |  |
+| algeria | 2024-25_dz1.txt | 240 | 160 | DIFFERENT | 4 date, 80 only ours |
+| algeria | 2025-26_dz1.txt | 240 | 0 | NEW |  |
+| angola | 1980_ao1.txt | 42 | 0 | NEW |  |
+| angola | 1983_ao1.txt | 182 | 0 | NEW |  |
+| angola | 1984_ao1.txt | 182 | 0 | NEW |  |
+| angola | 1985_ao1.txt | 182 | 0 | NEW |  |
+| angola | 1986_ao1.txt | 182 | 0 | NEW |  |
+| angola | 1987_ao1.txt | 181 | 0 | NEW |  |
+| angola | 1988_ao1.txt | 182 | 0 | NEW |  |
+| angola | 1990_ao1.txt | 182 | 0 | NEW |  |
+| angola | 1991_ao1.txt | 240 | 0 | NEW |  |
+| angola | 1992_ao1.txt | 240 | 0 | NEW |  |
+| angola | 1993_ao1.txt | 132 | 0 | NEW |  |
+| angola | 1994_ao1.txt | 132 | 0 | NEW |  |
+| angola | 1999_ao1.txt | 209 | 0 | NEW |  |
+| angola | 2000_ao1.txt | 182 | 0 | NEW |  |
+| angola | 2001_ao1.txt | 178 | 0 | NEW |  |
+| angola | 2002_ao1.txt | 182 | 0 | NEW |  |
+| angola | 2003_ao1.txt | 182 | 0 | NEW |  |
+| angola | 2004_ao1.txt | 182 | 0 | NEW |  |
+| angola | 2005_ao1.txt | 182 | 0 | NEW |  |
+| angola | 2006_ao1.txt | 182 | 0 | NEW |  |
+| angola | 2007_ao1.txt | 182 | 0 | NEW |  |
+| angola | 2008_ao1.txt | 182 | 0 | NEW |  |
+| angola | 2009_ao1.txt | 182 | 0 | NEW |  |
+| angola | 2010_ao1.txt | 240 | 0 | NEW |  |
+| angola | 2011_ao1.txt | 240 | 0 | NEW |  |
+| angola | 2012_ao1.txt | 240 | 0 | NEW |  |
+| angola | 2013_ao1.txt | 240 | 0 | NEW |  |
+| angola | 2014_ao1.txt | 240 | 0 | NEW |  |
+| angola | 2015_ao1.txt | 240 | 0 | NEW |  |
+| angola | 2016_ao1.txt | 240 | 0 | NEW |  |
+| angola | 2017_ao1.txt | 240 | 0 | NEW |  |
+| angola | 2019_ao1.txt | 240 | 0 | NEW |  |
+| angola | 2021_ao1.txt | 240 | 0 | NEW |  |
+| angola | 2022_ao1.txt | 240 | 0 | NEW |  |
+| angola | 2023-24_ao1.txt | 210 | 0 | NEW |  |
+| angola | 2024_ao1.txt | 210 | 0 | NEW |  |
+| angola | 2025_ao1.txt | 240 | 0 | NEW |  |
+| angola | 2026_ao1.txt | 240 | 0 | NEW |  |
+| benin | 2001-02_bj1.txt | 72 | 0 | NEW |  |
+| benin | 2007_bj1.txt | 306 | 0 | NEW |  |
+| benin | 2009-10_bj1.txt | 182 | 0 | NEW |  |
+| benin | 2025-26_bj1.txt | 306 | 0 | NEW |  |
+| botswana | 2001_bw1.txt | 132 | 0 | NEW |  |
+| botswana | 2002_bw1.txt | 132 | 0 | NEW |  |
+| botswana | 2006_bw1.txt | 240 | 0 | NEW |  |
+| botswana | 2007_bw1.txt | 240 | 0 | NEW |  |
+| botswana | 2008_bw1.txt | 240 | 0 | NEW |  |
+| botswana | 2009_bw1.txt | 240 | 0 | NEW |  |
+| botswana | 2011_bw1.txt | 240 | 0 | NEW |  |
+| botswana | 2013_bw1.txt | 240 | 0 | NEW |  |
+| botswana | 2015_bw1.txt | 240 | 0 | NEW |  |
+| botswana | 2016_bw1.txt | 241 | 0 | NEW |  |
+| botswana | 2017_bw1.txt | 240 | 0 | NEW |  |
+| botswana | 2018_bw1.txt | 240 | 0 | NEW |  |
+| botswana | 2019_bw1.txt | 240 | 0 | NEW |  |
+| botswana | 2022_bw1.txt | 240 | 0 | NEW |  |
+| botswana | 2023_bw1.txt | 240 | 0 | NEW |  |
+| botswana | 2024_bw1.txt | 240 | 0 | NEW |  |
+| botswana | 2025_bw1.txt | 240 | 0 | NEW |  |
+| botswana | 2026_bw1.txt | 240 | 0 | NEW |  |
+| burkina-faso | 2002_bf1.txt | 132 | 0 | NEW |  |
+| burkina-faso | 2003_bf1.txt | 132 | 0 | NEW |  |
+| burkina-faso | 2004_bf1.txt | 132 | 0 | NEW |  |
+| burkina-faso | 2005_bf1.txt | 182 | 0 | NEW |  |
+| burkina-faso | 2007_bf1.txt | 182 | 0 | NEW |  |
+| burkina-faso | 2008_bf1.txt | 182 | 0 | NEW |  |
+| burkina-faso | 2009_bf1.txt | 182 | 0 | NEW |  |
+| burkina-faso | 2012_bf1.txt | 56 | 0 | NEW |  |
+| burkina-faso | 2013_bf1.txt | 240 | 0 | NEW |  |
+| burkina-faso | 2014_bf1.txt | 240 | 0 | NEW |  |
+| burkina-faso | 2015_bf1.txt | 240 | 0 | NEW |  |
+| burkina-faso | 2016_bf1.txt | 240 | 0 | NEW |  |
+| burkina-faso | 2017_bf1.txt | 239 | 0 | NEW |  |
+| burkina-faso | 2018_bf1.txt | 240 | 0 | NEW |  |
+| burkina-faso | 2019_bf1.txt | 240 | 0 | NEW |  |
+| burkina-faso | 2020-21_bf1.txt | 306 | 0 | NEW |  |
+| burkina-faso | 2021_bf1.txt | 306 | 0 | NEW |  |
+| burkina-faso | 2022_bf1.txt | 240 | 0 | NEW |  |
+| burkina-faso | 2023_bf1.txt | 240 | 0 | NEW |  |
+| burkina-faso | 2024_bf1.txt | 240 | 0 | NEW |  |
+| burundi | 2010_bi1.txt | 132 | 0 | NEW |  |
+| burundi | 2011_bi1.txt | 132 | 0 | NEW |  |
+| burundi | 2012_bi1.txt | 132 | 0 | NEW |  |
+| burundi | 2013_bi1.txt | 132 | 0 | NEW |  |
+| burundi | 2016_bi1.txt | 240 | 0 | NEW |  |
+| burundi | 2017_bi1.txt | 240 | 0 | NEW |  |
+| burundi | 2018_bi1.txt | 240 | 0 | NEW |  |
+| burundi | 2019_bi1.txt | 240 | 0 | NEW |  |
+| burundi | 2020_bi1.txt | 240 | 0 | NEW |  |
+| burundi | 2021_bi1.txt | 240 | 0 | NEW |  |
+| burundi | 2022_bi1.txt | 240 | 0 | NEW |  |
+| burundi | 2023_bi1.txt | 240 | 0 | NEW |  |
+| burundi | 2024_bi1.txt | 240 | 0 | NEW |  |
+| burundi | 2025_bi1.txt | 240 | 0 | NEW |  |
+| burundi | 2026_bi1.txt | 240 | 0 | NEW |  |
+| cameroon | 2002_cm1.txt | 232 | 0 | NEW |  |
+| cameroon | 2003_cm1.txt | 240 | 0 | NEW |  |
+| cameroon | 2005_cm1.txt | 306 | 0 | NEW |  |
+| cameroon | 2007-08_cm1.txt | 239 | 0 | NEW |  |
+| cameroon | 2007_cm1.txt | 306 | 0 | NEW |  |
+| cameroon | 2008-09_cm1.txt | 182 | 0 | NEW |  |
+| cameroon | 2009-10_cm1.txt | 182 | 0 | NEW |  |
+| cameroon | 2011-12_cm1.txt | 182 | 0 | NEW |  |
+| cameroon | 2013_cm1.txt | 182 | 0 | NEW |  |
+| cameroon | 2014_cm1.txt | 341 | 0 | NEW |  |
+| cameroon | 2015_cm1.txt | 306 | 0 | NEW |  |
+| cameroon | 2016_cm1.txt | 306 | 0 | NEW |  |
+| cameroon | 2017_cm1.txt | 306 | 0 | NEW |  |
+| cameroon | 2018_cm1.txt | 306 | 0 | NEW |  |
+| cameroon | 2024-25_cm1.txt | 240 | 0 | NEW |  |
+| congo | 2016_cg1.txt | 377 | 0 | NEW |  |
+| congo | 2017_cg1.txt | 306 | 0 | NEW |  |
+| congo | 2023-24_cg1.txt | 182 | 0 | NEW |  |
+| djibouti | 2011-12_dj1.txt | 90 | 0 | NEW |  |
+| djibouti | 2012-13_dj1.txt | 90 | 0 | NEW |  |
+| djibouti | 2013-14_dj1.txt | 90 | 0 | NEW |  |
+| djibouti | 2014-15_dj1.txt | 90 | 0 | NEW |  |
+| djibouti | 2015-16_dj1.txt | 90 | 0 | NEW |  |
+| djibouti | 2016-17_dj1.txt | 90 | 0 | NEW |  |
+| djibouti | 2017-18_dj1.txt | 90 | 0 | NEW |  |
+| djibouti | 2018-19_dj1.txt | 90 | 0 | NEW |  |
+| djibouti | 2019-20_dj1.txt | 90 | 0 | NEW |  |
+| djibouti | 2020-21_dj1.txt | 90 | 0 | NEW |  |
+| djibouti | 2021-22_dj1.txt | 90 | 0 | NEW |  |
+| djibouti | 2022-23_dj1.txt | 72 | 0 | NEW |  |
+| djibouti | 2023-24_dj1.txt | 90 | 0 | NEW |  |
+| djibouti | 2024-25_dj1.txt | 90 | 0 | NEW |  |
+| djibouti | 2025-26_dj1.txt | 90 | 0 | NEW |  |
 | egypt | 1997-98_eg1.txt | 240 | 0 | NEW |  |
 | egypt | 1998-99_eg1.txt | 182 | 0 | NEW |  |
 | egypt | 1999-00_eg1.txt | 182 | 0 | NEW |  |
@@ -45,6 +225,60 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | egypt | 2022-23_eg1.txt | 306 | 0 | NEW |  |
 | egypt | 2023-24_eg1.txt | 306 | 306 | DIFFERENT | 2 date, 1 only OpenFootball, 1 only ours, 3 score |
 | egypt | 2024-25_eg1.txt | 225 | 183 | DIFFERENT | 4 date, 42 only ours, 1 score |
+| eswatini | 2003-04_sz1.txt | 122 | 0 | NEW |  |
+| eswatini | 2004-05_sz1.txt | 132 | 0 | NEW |  |
+| eswatini | 2005-06_sz1.txt | 132 | 0 | NEW |  |
+| eswatini | 2006-07_sz1.txt | 131 | 0 | NEW |  |
+| eswatini | 2007-08_sz1.txt | 133 | 0 | NEW |  |
+| eswatini | 2008-09_sz1.txt | 132 | 0 | NEW |  |
+| eswatini | 2009-10_sz1.txt | 132 | 0 | NEW |  |
+| eswatini | 2010-11_sz1.txt | 182 | 0 | NEW |  |
+| eswatini | 2012-13_sz1.txt | 132 | 0 | NEW |  |
+| eswatini | 2013-14_sz1.txt | 132 | 0 | NEW |  |
+| eswatini | 2014-15_sz1.txt | 132 | 0 | NEW |  |
+| eswatini | 2015-16_sz1.txt | 132 | 0 | NEW |  |
+| eswatini | 2017-18_sz1.txt | 182 | 0 | NEW |  |
+| eswatini | 2018-19_sz1.txt | 182 | 0 | NEW |  |
+| eswatini | 2020-21_sz1.txt | 240 | 0 | NEW |  |
+| eswatini | 2021-22_sz1.txt | 240 | 0 | NEW |  |
+| eswatini | 2022-23_sz1.txt | 182 | 0 | NEW |  |
+| eswatini | 2023-24_sz1.txt | 182 | 0 | NEW |  |
+| ethiopia | 1999_et1.txt | 90 | 0 | NEW |  |
+| ethiopia | 2004_et1.txt | 180 | 0 | NEW |  |
+| ethiopia | 2005_et1.txt | 182 | 0 | NEW |  |
+| ethiopia | 2009_et1.txt | 240 | 0 | NEW |  |
+| ethiopia | 2013_et1.txt | 182 | 0 | NEW |  |
+| ethiopia | 2014_et1.txt | 182 | 0 | NEW |  |
+| ethiopia | 2015_et1.txt | 182 | 0 | NEW |  |
+| ethiopia | 2016_et1.txt | 182 | 0 | NEW |  |
+| ethiopia | 2017_et1.txt | 240 | 0 | NEW |  |
+| ethiopia | 2018_et1.txt | 240 | 0 | NEW |  |
+| ethiopia | 2022_et1.txt | 240 | 0 | NEW |  |
+| ethiopia | 2023_et1.txt | 240 | 0 | NEW |  |
+| ethiopia | 2024-25_et1.txt | 306 | 0 | NEW |  |
+| ethiopia | 2024_et1.txt | 240 | 0 | NEW |  |
+| ethiopia | 2026_et1.txt | 380 | 0 | NEW |  |
+| gabon | 2003_ga1.txt | 132 | 0 | NEW |  |
+| gabon | 2007-08_ga1.txt | 132 | 0 | NEW |  |
+| gabon | 2008-09_ga1.txt | 132 | 0 | NEW |  |
+| gabon | 2012-13_ga1.txt | 182 | 0 | NEW |  |
+| gabon | 2013-14_ga1.txt | 181 | 0 | NEW |  |
+| gabon | 2015-16_ga1.txt | 182 | 0 | NEW |  |
+| gabon | 2015_ga1.txt | 156 | 0 | NEW |  |
+| gabon | 2024-25_ga1.txt | 156 | 0 | NEW |  |
+| gabon | 2026_ga1.txt | 182 | 0 | NEW |  |
+| gambia | 2003-04_gm1.txt | 90 | 0 | NEW |  |
+| gambia | 2008_gm1.txt | 132 | 0 | NEW |  |
+| gambia | 2010_gm1.txt | 132 | 0 | NEW |  |
+| gambia | 2011_gm1.txt | 132 | 0 | NEW |  |
+| gambia | 2013_gm1.txt | 132 | 0 | NEW |  |
+| gambia | 2014-15_gm1.txt | 132 | 0 | NEW |  |
+| gambia | 2014_gm1.txt | 132 | 0 | NEW |  |
+| gambia | 2015-16_gm1.txt | 132 | 0 | NEW |  |
+| gambia | 2017-18_gm1.txt | 132 | 0 | NEW |  |
+| gambia | 2018-19_gm1.txt | 182 | 0 | NEW |  |
+| gambia | 2021_gm1.txt | 182 | 0 | NEW |  |
+| gambia | 2025-26_gm1.txt | 240 | 0 | NEW |  |
 | ghana | 1999_gh1.txt | 240 | 240 | SAME |  |
 | ghana | 2000_gh1.txt | 240 | 240 | SAME |  |
 | ghana | 2002_gh1.txt | 240 | 240 | SAME |  |
@@ -66,6 +300,170 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | ghana | 2023-24_gh1.txt | 306 | 306 | DIFFERENT | 1 date |
 | ghana | 2024-25_gh1.txt | 306 | 306 | SAME |  |
 | ghana | 2025-26_gh1.txt | 306 | 306 | SAME |  |
+| guinea | 2010-11_gn1.txt | 132 | 0 | NEW |  |
+| guinea | 2013-14_gn1.txt | 132 | 0 | NEW |  |
+| guinea | 2013_gn1.txt | 132 | 0 | NEW |  |
+| guinea | 2014-15_gn1.txt | 132 | 0 | NEW |  |
+| guinea | 2015-16_gn1.txt | 133 | 0 | NEW |  |
+| guinea | 2016-17_gn1.txt | 182 | 0 | NEW |  |
+| guinea | 2017-18_gn1.txt | 182 | 0 | NEW |  |
+| guinea | 2018-19_gn1.txt | 182 | 0 | NEW |  |
+| guinea | 2020-21_gn1.txt | 182 | 0 | NEW |  |
+| guinea | 2021-22_gn1.txt | 182 | 0 | NEW |  |
+| guinea | 2022-23_gn1.txt | 182 | 0 | NEW |  |
+| guinea | 2023-24_gn1.txt | 182 | 0 | NEW |  |
+| guinea | 2024-25_gn1.txt | 182 | 0 | NEW |  |
+| guinea | 2025-26_gn1.txt | 182 | 0 | NEW |  |
+| guinea-bissau | 2002_gw1.txt | 90 | 0 | NEW |  |
+| guinea-bissau | 2003_gw1.txt | 132 | 0 | NEW |  |
+| guinea-bissau | 2013_gw1.txt | 90 | 0 | NEW |  |
+| guinea-bissau | 2017_gw1.txt | 182 | 0 | NEW |  |
+| guinea-bissau | 2019_gw1.txt | 182 | 0 | NEW |  |
+| guinea-bissau | 2022_gw1.txt | 240 | 0 | NEW |  |
+| guinea-bissau | 2023_gw1.txt | 240 | 0 | NEW |  |
+| guinea-bissau | 2024_gw1.txt | 240 | 0 | NEW |  |
+| guinea-bissau | 2025_gw1.txt | 240 | 0 | NEW |  |
+| guinea-bissau | 2026_gw1.txt | 240 | 0 | NEW |  |
+| kenya | 2008_ke1.txt | 240 | 0 | NEW |  |
+| kenya | 2009_ke1.txt | 240 | 0 | NEW |  |
+| kenya | 2010_ke1.txt | 240 | 0 | NEW |  |
+| kenya | 2011_ke1.txt | 240 | 0 | NEW |  |
+| kenya | 2012_ke1.txt | 240 | 0 | NEW |  |
+| kenya | 2013_ke1.txt | 240 | 0 | NEW |  |
+| kenya | 2014_ke1.txt | 240 | 0 | NEW |  |
+| kenya | 2015_ke1.txt | 240 | 0 | NEW |  |
+| kenya | 2016_ke1.txt | 240 | 0 | NEW |  |
+| kenya | 2017_ke1.txt | 306 | 0 | NEW |  |
+| kenya | 2022-23_ke1.txt | 0 | 306 | ONLY OPENFOOTBALL |  |
+| kenya | 2023-24_ke1.txt | 0 | 306 | ONLY OPENFOOTBALL |  |
+| kenya | 2024-25_ke1.txt | 0 | 306 | ONLY OPENFOOTBALL |  |
+| kenya | 2025-26_ke1.txt | 0 | 306 | ONLY OPENFOOTBALL |  |
+| lesotho | 2008_ls1.txt | 240 | 0 | NEW |  |
+| lesotho | 2009_ls1.txt | 240 | 0 | NEW |  |
+| lesotho | 2010_ls1.txt | 240 | 0 | NEW |  |
+| lesotho | 2011_ls1.txt | 182 | 0 | NEW |  |
+| lesotho | 2014_ls1.txt | 182 | 0 | NEW |  |
+| lesotho | 2015_ls1.txt | 182 | 0 | NEW |  |
+| lesotho | 2016_ls1.txt | 182 | 0 | NEW |  |
+| lesotho | 2017_ls1.txt | 182 | 0 | NEW |  |
+| lesotho | 2019_ls1.txt | 182 | 0 | NEW |  |
+| lesotho | 2021-22_ls1.txt | 240 | 0 | NEW |  |
+| lesotho | 2023_ls1.txt | 240 | 0 | NEW |  |
+| lesotho | 2024_ls1.txt | 240 | 0 | NEW |  |
+| lesotho | 2025_ls1.txt | 240 | 0 | NEW |  |
+| lesotho | 2026_ls1.txt | 240 | 0 | NEW |  |
+| liberia | 2016-17_lr1.txt | 128 | 0 | NEW |  |
+| liberia | 2019_lr1.txt | 132 | 0 | NEW |  |
+| liberia | 2020-21_lr1.txt | 132 | 0 | NEW |  |
+| liberia | 2021-22_lr1.txt | 135 | 0 | NEW |  |
+| liberia | 2022-23_lr1.txt | 182 | 0 | NEW |  |
+| liberia | 2023-24_lr1.txt | 182 | 0 | NEW |  |
+| liberia | 2024-25_lr1.txt | 182 | 0 | NEW |  |
+| libya | 1968-69_ly1.txt | 131 | 0 | NEW |  |
+| libya | 1970-71_ly1.txt | 109 | 0 | NEW |  |
+| libya | 1971-72_ly1.txt | 110 | 0 | NEW |  |
+| libya | 1972-73_ly1.txt | 111 | 0 | NEW |  |
+| libya | 1973-74_ly1.txt | 110 | 0 | NEW |  |
+| libya | 1974-75_ly1.txt | 132 | 0 | NEW |  |
+| libya | 1983-84_ly1.txt | 56 | 0 | NEW |  |
+| libya | 1984-85_ly1.txt | 56 | 0 | NEW |  |
+| libya | 2001-02_ly1.txt | 240 | 0 | NEW |  |
+| libya | 2003-04_ly1.txt | 182 | 0 | NEW |  |
+| libya | 2007-08_ly1.txt | 240 | 0 | NEW |  |
+| libya | 2008-09_ly1.txt | 240 | 0 | NEW |  |
+| mali | 2004_ml1.txt | 182 | 0 | NEW |  |
+| mali | 2005-06_ml1.txt | 182 | 0 | NEW |  |
+| mali | 2007-08_ml1.txt | 182 | 0 | NEW |  |
+| mali | 2007_ml1.txt | 182 | 0 | NEW |  |
+| mali | 2008-09_ml1.txt | 182 | 0 | NEW |  |
+| mali | 2012-13_ml1.txt | 240 | 0 | NEW |  |
+| mali | 2013-14_ml1.txt | 240 | 0 | NEW |  |
+| mali | 2021-22_ml1.txt | 306 | 0 | NEW |  |
+| mali | 2022-23_ml1.txt | 240 | 0 | NEW |  |
+| mali | 2023-24_ml1.txt | 240 | 0 | NEW |  |
+| mali | 2024-25_ml1.txt | 182 | 0 | NEW |  |
+| mali | 2025-26_ml1.txt | 182 | 0 | NEW |  |
+| mauritania | 2008_mr1.txt | 132 | 0 | NEW |  |
+| mauritania | 2009_mr1.txt | 132 | 0 | NEW |  |
+| mauritania | 2010_mr1.txt | 132 | 0 | NEW |  |
+| mauritania | 2011_mr1.txt | 72 | 0 | NEW |  |
+| mauritania | 2012_mr1.txt | 182 | 0 | NEW |  |
+| mauritania | 2013_mr1.txt | 182 | 0 | NEW |  |
+| mauritania | 2015_mr1.txt | 182 | 0 | NEW |  |
+| mauritania | 2016_mr1.txt | 156 | 0 | NEW |  |
+| mauritania | 2017_mr1.txt | 182 | 0 | NEW |  |
+| mauritania | 2018_mr1.txt | 182 | 0 | NEW |  |
+| mauritania | 2019_mr1.txt | 182 | 0 | NEW |  |
+| mauritania | 2020_mr1.txt | 182 | 0 | NEW |  |
+| mauritania | 2022_mr1.txt | 182 | 0 | NEW |  |
+| mauritania | 2023_mr1.txt | 182 | 0 | NEW |  |
+| mauritania | 2024_mr1.txt | 182 | 0 | NEW |  |
+| mauritania | 2025_mr1.txt | 240 | 0 | NEW |  |
+| mauritania | 2026_mr1.txt | 182 | 0 | NEW |  |
+| mauritius | 1998-99_mu1.txt | 28 | 0 | NEW |  |
+| mauritius | 2000_mu1.txt | 110 | 0 | NEW |  |
+| mauritius | 2001_mu1.txt | 110 | 0 | NEW |  |
+| mauritius | 2002_mu1.txt | 132 | 0 | NEW |  |
+| mauritius | 2003-04_mu1.txt | 132 | 0 | NEW |  |
+| mauritius | 2006-07_mu1.txt | 132 | 0 | NEW |  |
+| mauritius | 2008-09_mu1.txt | 110 | 0 | NEW |  |
+| mauritius | 2014-15_mu1.txt | 131 | 0 | NEW |  |
+| mauritius | 2015-16_mu1.txt | 126 | 0 | NEW |  |
+| mauritius | 2016-17_mu1.txt | 126 | 0 | NEW |  |
+| mauritius | 2017-18_mu1.txt | 125 | 0 | NEW |  |
+| mauritius | 2018-19_mu1.txt | 90 | 0 | NEW |  |
+| mauritius | 2022-23_mu1.txt | 90 | 0 | NEW |  |
+| mauritius | 2024-25_mu1.txt | 90 | 0 | NEW |  |
+| mauritius | 2024_mu1.txt | 90 | 0 | NEW |  |
+| mauritius | 2025-26_mu1.txt | 90 | 0 | NEW |  |
+| morocco | 1935-36_ma1.txt | 53 | 0 | NEW |  |
+| morocco | 1995-96_ma1.txt | 0 | 0 | NEW |  |
+| morocco | 1997-98_ma1.txt | 224 | 0 | NEW |  |
+| morocco | 1998-99_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 1999-00_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2000-01_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2001-02_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2002-03_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2003-04_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2004-05_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2005-06_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2006-07_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2007-08_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2008-09_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2009-10_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2012-13_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2013-14_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2014-15_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2015-16_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2016-17_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2017-18_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2018-19_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2019-20_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2020-21_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2021-22_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2022-23_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2023-24_ma1.txt | 240 | 240 | DIFFERENT | 3 date |
+| morocco | 2024-25_ma1.txt | 0 | 200 | ONLY OPENFOOTBALL |  |
+| namibia | 2005-06_na1.txt | 132 | 0 | NEW |  |
+| namibia | 2006-07_na1.txt | 132 | 0 | NEW |  |
+| namibia | 2007-08_na1.txt | 132 | 0 | NEW |  |
+| namibia | 2008-09_na1.txt | 132 | 0 | NEW |  |
+| namibia | 2009-10_na1.txt | 132 | 0 | NEW |  |
+| namibia | 2010-11_na1.txt | 132 | 0 | NEW |  |
+| namibia | 2012-13_na1.txt | 132 | 0 | NEW |  |
+| namibia | 2014-15_na1.txt | 240 | 0 | NEW |  |
+| namibia | 2015-16_na1.txt | 240 | 0 | NEW |  |
+| namibia | 2017-18_na1.txt | 240 | 0 | NEW |  |
+| namibia | 2022-23_na1.txt | 240 | 0 | NEW |  |
+| namibia | 2023-24_na1.txt | 240 | 0 | NEW |  |
+| namibia | 2025-26_na1.txt | 240 | 0 | NEW |  |
+| niger | 2017-18_ne1.txt | 240 | 0 | NEW |  |
+| niger | 2018-19_ne1.txt | 178 | 0 | NEW |  |
+| niger | 2020-21_ne1.txt | 178 | 0 | NEW |  |
+| niger | 2021-22_ne1.txt | 182 | 0 | NEW |  |
+| niger | 2023-24_ne1.txt | 272 | 0 | NEW |  |
+| niger | 2024-25_ne1.txt | 239 | 0 | NEW |  |
+| niger | 2025-26_ne1.txt | 238 | 0 | NEW |  |
 | nigeria | 2003_ng1.txt | 306 | 0 | NEW |  |
 | nigeria | 2004_ng1.txt | 308 | 0 | NEW |  |
 | nigeria | 2005_ng1.txt | 380 | 0 | NEW |  |
@@ -87,8 +485,194 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | nigeria | 2023_ng1.txt | 195 | 195 | SAME | OpenFootball name: 2022-23_ng1.txt |
 | nigeria | 2024-25_ng1.txt | 380 | 380 | SAME |  |
 | nigeria | 2025-26_ng1.txt | 380 | 380 | SAME |  |
+| reunion | 1999.txt | 140 | 0 | NEW |  |
+| reunion | 2000.txt | 70 | 0 | NEW |  |
+| reunion | 2001.txt | 183 | 0 | NEW |  |
+| reunion | 2003.txt | 182 | 0 | NEW |  |
+| reunion | 2004.txt | 182 | 0 | NEW |  |
+| reunion | 2005.txt | 182 | 0 | NEW |  |
+| reunion | 2006.txt | 182 | 0 | NEW |  |
+| reunion | 2007.txt | 182 | 0 | NEW |  |
+| reunion | 2008.txt | 182 | 0 | NEW |  |
+| reunion | 2009.txt | 182 | 0 | NEW |  |
+| reunion | 2010.txt | 182 | 0 | NEW |  |
+| reunion | 2012.txt | 132 | 0 | NEW |  |
+| reunion | 2013.txt | 132 | 0 | NEW |  |
+| reunion | 2015.txt | 132 | 0 | NEW |  |
+| reunion | 2016-17.txt | 182 | 0 | NEW |  |
+| reunion | 2023.txt | 182 | 0 | NEW |  |
+| reunion | 2024.txt | 182 | 0 | NEW |  |
+| rwanda | 2006-07_rw1.txt | 182 | 0 | NEW |  |
+| rwanda | 2006_rw1.txt | 182 | 0 | NEW |  |
+| rwanda | 2007-08_rw1.txt | 132 | 0 | NEW |  |
+| rwanda | 2008-09_rw1.txt | 132 | 0 | NEW |  |
+| rwanda | 2009-10_rw1.txt | 132 | 0 | NEW |  |
+| rwanda | 2010-11_rw1.txt | 132 | 0 | NEW |  |
+| rwanda | 2012-13_rw1.txt | 182 | 0 | NEW |  |
+| rwanda | 2013-14_rw1.txt | 182 | 0 | NEW |  |
+| rwanda | 2014-15_rw1.txt | 182 | 0 | NEW |  |
+| rwanda | 2015-16_rw1.txt | 240 | 0 | NEW |  |
+| rwanda | 2016-17_rw1.txt | 240 | 0 | NEW |  |
+| rwanda | 2017-18_rw1.txt | 240 | 0 | NEW |  |
+| rwanda | 2018-19_rw1.txt | 240 | 0 | NEW |  |
+| rwanda | 2021-22_rw1.txt | 240 | 240 | SAME |  |
+| rwanda | 2022-23_rw1.txt | 240 | 240 | SAME |  |
+| rwanda | 2023-24_rw1.txt | 240 | 240 | SAME |  |
+| rwanda | 2024-25_rw1.txt | 240 | 240 | DIFFERENT | 4 date |
+| rwanda | 2025-26_rw1.txt | 306 | 240 | DIFFERENT | 66 only ours |
+| senegal | 1999_sn1.txt | 182 | 0 | NEW |  |
+| senegal | 2000_sn1.txt | 132 | 0 | NEW |  |
+| senegal | 2001_sn1.txt | 182 | 0 | NEW |  |
+| senegal | 2003_sn1.txt | 182 | 0 | NEW |  |
+| senegal | 2005_sn1.txt | 306 | 0 | NEW |  |
+| senegal | 2013_sn1.txt | 240 | 0 | NEW |  |
+| senegal | 2014_sn1.txt | 182 | 0 | NEW |  |
+| senegal | 2015_sn1.txt | 180 | 0 | NEW |  |
+| senegal | 2016_sn1.txt | 182 | 0 | NEW |  |
+| senegal | 2017-18_sn1.txt | 210 | 0 | NEW |  |
+| senegal | 2017_sn1.txt | 182 | 0 | NEW |  |
+| senegal | 2018_sn1.txt | 210 | 0 | NEW |  |
+| senegal | 2019_sn1.txt | 182 | 0 | NEW |  |
+| senegal | 2021_sn1.txt | 182 | 132 | DIFFERENT | 50 only ours, 21 year only, OpenFootball name: 2020-21_sn1.txt |
+| senegal | 2022_sn1.txt | 182 | 110 | DIFFERENT | 72 only ours, OpenFootball name: 2021-22_sn1.txt |
+| senegal | 2023_sn1.txt | 182 | 90 | DIFFERENT | 1 date, 92 only ours, 12 year only, OpenFootball name: 2022-23_sn1.txt |
+| senegal | 2024_sn1.txt | 182 | 0 | NEW |  |
+| senegal | 2025_sn1.txt | 240 | 110 | DIFFERENT | 130 only ours, OpenFootball name: 2024-25_sn1.txt |
+| senegal | 2026_sn1.txt | 240 | 110 | DIFFERENT | 130 only ours, 1 score, OpenFootball name: 2025-26_sn1.txt |
+| seychelles | 1999_sc1.txt | 67 | 0 | NEW |  |
+| seychelles | 2000_sc1.txt | 112 | 0 | NEW |  |
+| seychelles | 2001_sc1.txt | 76 | 0 | NEW |  |
+| seychelles | 2002_sc1.txt | 143 | 0 | NEW |  |
+| seychelles | 2005_sc1.txt | 90 | 0 | NEW |  |
+| seychelles | 2006_sc1.txt | 90 | 0 | NEW |  |
+| seychelles | 2007_sc1.txt | 72 | 0 | NEW |  |
+| seychelles | 2008_sc1.txt | 84 | 0 | NEW |  |
+| seychelles | 2009_sc1.txt | 56 | 0 | NEW |  |
+| seychelles | 2010_sc1.txt | 85 | 0 | NEW |  |
+| seychelles | 2017_sc1.txt | 133 | 0 | NEW |  |
+| sierra-leone | 2021-22_sl1.txt | 306 | 0 | NEW |  |
+| sierra-leone | 2022-23_sl1.txt | 306 | 0 | NEW |  |
+| sierra-leone | 2023-24_sl1.txt | 306 | 0 | NEW |  |
+| sierra-leone | 2024-25_sl1.txt | 306 | 0 | NEW |  |
+| sierra-leone | 2025-26_sl1.txt | 306 | 0 | NEW |  |
+| somalia | 1954-55_so1.txt | 30 | 0 | NEW |  |
+| somalia | 1957-58_so1.txt | 30 | 0 | NEW |  |
+| somalia | 1959-60_so1.txt | 30 | 0 | NEW |  |
+| somalia | 2011_so1.txt | 57 | 0 | NEW |  |
+| somalia | 2012_so1.txt | 56 | 0 | NEW |  |
+| somalia | 2013-14_so1.txt | 56 | 0 | NEW |  |
+| somalia | 2014-15_so1.txt | 91 | 0 | NEW |  |
+| somalia | 2015-16_so1.txt | 90 | 0 | NEW |  |
+| somalia | 2016-17_so1.txt | 90 | 0 | NEW |  |
+| somalia | 2018_so1.txt | 90 | 0 | NEW |  |
+| somalia | 2019-20_so1.txt | 90 | 0 | NEW |  |
+| somalia | 2019_so1.txt | 90 | 0 | NEW |  |
+| somalia | 2021_so1.txt | 90 | 0 | NEW |  |
+| somalia | 2023-24_so1.txt | 132 | 0 | NEW |  |
+| somalia | 2024-25_so1.txt | 132 | 0 | NEW |  |
+| somalia | 2025-26_so1.txt | 132 | 0 | NEW |  |
+| sudan | 2004_sd1.txt | 132 | 0 | NEW |  |
+| sudan | 2005_sd1.txt | 132 | 0 | NEW |  |
+| sudan | 2006_sd1.txt | 132 | 0 | NEW |  |
+| sudan | 2007_sd1.txt | 132 | 0 | NEW |  |
+| sudan | 2008_sd1.txt | 132 | 0 | NEW |  |
+| sudan | 2009_sd1.txt | 156 | 0 | NEW |  |
+| sudan | 2010_sd1.txt | 182 | 0 | NEW |  |
+| sudan | 2011_sd1.txt | 182 | 0 | NEW |  |
+| sudan | 2012_sd1.txt | 182 | 0 | NEW |  |
+| sudan | 2022_sd1.txt | 240 | 0 | NEW |  |
+| tanzania | 2008_tz1.txt | 182 | 0 | NEW |  |
+| tanzania | 2009_tz1.txt | 132 | 0 | NEW |  |
+| tanzania | 2010_tz1.txt | 132 | 0 | NEW |  |
+| tanzania | 2011_tz1.txt | 132 | 0 | NEW |  |
+| tanzania | 2013_tz1.txt | 182 | 0 | NEW |  |
+| tanzania | 2014_tz1.txt | 182 | 0 | NEW |  |
+| tanzania | 2015_tz1.txt | 182 | 0 | NEW |  |
+| tanzania | 2016_tz1.txt | 240 | 0 | NEW |  |
+| tanzania | 2017_tz1.txt | 240 | 0 | NEW |  |
+| tanzania | 2018_tz1.txt | 240 | 0 | NEW |  |
+| tanzania | 2020-21_tz1.txt | 0 | 306 | ONLY OPENFOOTBALL |  |
+| tanzania | 2021-22_tz1.txt | 0 | 240 | ONLY OPENFOOTBALL |  |
+| tanzania | 2023-24_tz1.txt | 0 | 240 | ONLY OPENFOOTBALL |  |
+| tanzania | 2024-25_tz1.txt | 0 | 240 | ONLY OPENFOOTBALL |  |
+| tanzania | 2025-26_tz1.txt | 0 | 240 | ONLY OPENFOOTBALL |  |
+| togo | 2003-04_tg1.txt | 240 | 0 | NEW |  |
+| togo | 2006-07_tg1.txt | 240 | 0 | NEW |  |
+| togo | 2009_tg1.txt | 240 | 0 | NEW |  |
+| togo | 2013_tg1.txt | 240 | 0 | NEW |  |
+| togo | 2014_tg1.txt | 120 | 0 | NEW |  |
+| togo | 2016-17_tg1.txt | 182 | 0 | NEW |  |
+| togo | 2017-18_tg1.txt | 240 | 0 | NEW |  |
+| togo | 2018-19_tg1.txt | 182 | 0 | NEW |  |
+| togo | 2022-23_tg1.txt | 240 | 0 | NEW |  |
+| togo | 2023-24_tg1.txt | 240 | 0 | NEW |  |
+| togo | 2024-25_tg1.txt | 182 | 0 | NEW |  |
+| togo | 2025-26_tg1.txt | 182 | 0 | NEW |  |
+| tunisia | 1996-97_tn1.txt | 91 | 0 | NEW |  |
+| tunisia | 1997-98_tn1.txt | 182 | 0 | NEW |  |
+| tunisia | 1999-00_tn1.txt | 132 | 0 | NEW |  |
+| tunisia | 2000-01_tn1.txt | 132 | 0 | NEW |  |
+| tunisia | 2001-02_tn1.txt | 132 | 0 | NEW |  |
+| tunisia | 2002-03_tn1.txt | 132 | 0 | NEW |  |
+| tunisia | 2003-04_tn1.txt | 132 | 0 | NEW |  |
+| tunisia | 2004-05_tn1.txt | 182 | 0 | NEW |  |
+| tunisia | 2005-06_tn1.txt | 182 | 0 | NEW |  |
+| tunisia | 2006-07_tn1.txt | 182 | 0 | NEW |  |
+| tunisia | 2007-08_tn1.txt | 182 | 0 | NEW |  |
+| tunisia | 2008-09_tn1.txt | 182 | 0 | NEW |  |
+| tunisia | 2009-10_tn1.txt | 182 | 0 | NEW |  |
+| tunisia | 2010-11_tn1.txt | 182 | 0 | NEW |  |
+| tunisia | 2011-12_tn1.txt | 240 | 0 | NEW |  |
+| tunisia | 2013-14_tn1.txt | 240 | 0 | NEW |  |
+| tunisia | 2014-15_tn1.txt | 240 | 0 | NEW |  |
+| tunisia | 2015-16_tn1.txt | 240 | 0 | NEW |  |
+| tunisia | 2018-19_tn1.txt | 182 | 0 | NEW |  |
+| tunisia | 2024-25_tn1.txt | 240 | 0 | NEW |  |
+| uganda | 2006_ug1.txt | 210 | 0 | NEW |  |
+| uganda | 2007_ug1.txt | 272 | 0 | NEW |  |
+| uganda | 2008_ug1.txt | 306 | 0 | NEW |  |
+| uganda | 2009_ug1.txt | 306 | 0 | NEW |  |
+| uganda | 2011-12_ug1.txt | 210 | 0 | NEW |  |
+| uganda | 2011_ug1.txt | 182 | 0 | NEW |  |
+| uganda | 2013_ug1.txt | 240 | 0 | NEW |  |
+| uganda | 2014_ug1.txt | 240 | 0 | NEW |  |
+| uganda | 2015_ug1.txt | 240 | 0 | NEW |  |
+| uganda | 2016_ug1.txt | 240 | 0 | NEW |  |
+| uganda | 2017_ug1.txt | 240 | 0 | NEW |  |
+| uganda | 2018_ug1.txt | 240 | 0 | NEW |  |
+| uganda | 2019_ug1.txt | 240 | 0 | NEW |  |
+| uganda | 2022-23_ug1.txt | 210 | 0 | NEW |  |
+| uganda | 2022_ug1.txt | 240 | 0 | NEW |  |
+| uganda | 2023-24_ug1.txt | 0 | 225 | ONLY OPENFOOTBALL |  |
+| uganda | 2023_ug1.txt | 210 | 0 | NEW |  |
+| uganda | 2025_ug1.txt | 240 | 240 | SAME | OpenFootball name: 2024-25_ug1.txt |
+| uganda | 2026_ug1.txt | 240 | 240 | DIFFERENT | 4 date, OpenFootball name: 2025-26_ug1.txt |
+| zanzibar | 2018.txt | 56 | 0 | NEW |  |
+| zanzibar | 2021.txt | 128 | 0 | NEW |  |
+| zanzibar | 2022.txt | 240 | 0 | NEW |  |
+| zanzibar | 2024.txt | 240 | 0 | NEW |  |
+| zanzibar | 2025.txt | 240 | 0 | NEW |  |
+| zanzibar | 2026.txt | 240 | 0 | NEW |  |
 
 ## The differences
+
+### algeria/2024-25_dz1.txt
+
+Other date:
+- 2024-11-15 NC Magra v ES Mostaganem 1-0 (OpenFootball: 2024-11-16)
+- 2024-11-15 US Biskra v ASO Chlef 1-2 (OpenFootball: 2024-11-16)
+- 2024-11-15 USM Alger v JS Saoura 2-0 (OpenFootball: 2024-11-16)
+- 2024-12-01 JS Saoura v JS Kabylie 1-1 (OpenFootball: 2024-12-02)
+
+Only in the pipeline file:
+- 2025-04-11 ASO Chlef v ES Sétif 0-1
+- 2025-04-25 ASO Chlef v US Biskra 1-1
+- 2025-05-19 ASO Chlef v CR Belouizdad 1-1
+- 2025-06-11 ASO Chlef v JS Saoura 1-2
+- 2025-06-17 ASO Chlef v MC Alger 0-0
+
+Team names (pipeline → OpenFootball):
+- CR Belouizdad → CR Bélouizdad
 
 ### egypt/2023-24_eg1.txt
 
@@ -180,6 +764,28 @@ Other date:
 Team names (pipeline → OpenFootball):
 - Asante Kotoko SC → Asante Kotoko FC
 - Real Tamale United FC → Real Tamale United
+
+### morocco/2023-24_ma1.txt
+
+Other date:
+- 2023-09-26 JS Soualem v Olympique Club de Safi 0-1 (OpenFootball: 2023-09-25)
+- 2023-09-26 Mouloudia Club Oujda v FAR Rabat 0-3 (OpenFootball: 2023-09-25)
+- 2023-09-26 RCA Zemamra v Maghreb Association Sportive de Fès 1-1 (OpenFootball: 2023-09-25)
+
+Team names (pipeline → OpenFootball):
+- CAY Berrechid → Youssoufia Berrechid
+- FAR Rabat → FAR de Rabat
+- FUS Rabat → FUS de Rabat
+- Hassania Union Sport Agadir → Hassania US Agadir
+- Maghreb Association Sportive de Fès → Maghrib de Fès
+- Moghreb Athlétic de Tétouan → Moghreb de Tétouan
+- Mouloudia Club Oujda → Mouloudia Oujda
+- Olympique Club de Safi → Olympique de Safi
+- RCA Zemamra → CR Khemis Zemamra
+- Raja de Casablanca → Raja Casablanca
+- Sporting Club Chabab Mohammedia → Chabab Mohammédia
+- Union Touarga Sport → Union de Touarga
+- WAC Casablanca → Wydad AC
 
 ### nigeria/2009-10_ng1.txt
 
@@ -286,3 +892,127 @@ Other date:
 - 2022-03-20 Dakkada FC v Niger Tornadoes FC 2-1 (OpenFootball: 2022-03-19)
 - 2022-05-22 Abia Warriors FC v Plateau United FC 2-0 (OpenFootball: 2022-05-21)
 - 2022-06-19 Abia Warriors FC v Kano Pillars FC 3-2 (OpenFootball: 2022-06-18)
+
+### rwanda/2024-25_rw1.txt
+
+Other date:
+- 2024-09-30 Vision FC v Police FC 0-0 (OpenFootball: 2024-09-29)
+- 2024-10-20 APR FC v Gasogi United 1-0 (OpenFootball: 2024-10-19)
+- 2024-10-20 Marines FC v SC Kiyovu Sport Kigali 4-2 (OpenFootball: 2024-10-19)
+- 2024-10-20 Police FC v Gorilla FC 0-0 (OpenFootball: 2024-10-19)
+
+Team names (pipeline → OpenFootball):
+- Kigali FC → AS Kigali
+- Mukura Victory Sports FC → Mukura VS
+- Rayon Sports FC Kigali → Rayon Sports
+- SC Kiyovu Sport Kigali → Kiyovu Sports
+
+### rwanda/2025-26_rw1.txt
+
+Only in the pipeline file:
+- 2025-12-29 AS Muhanga v Al Merreikh 0-0
+- 2026-01-18 APR FC v Al Merreikh 0-0
+- 2026-02-22 Kigali FC v Al Merreikh 0-1
+- 2026-05-03 Kigali FC v Al-Hilal Omdurman 0-2
+- 2026-05-07 APR FC v Al-Hilal Omdurman 0-4
+
+Team names (pipeline → OpenFootball):
+- Kigali FC → AS Kigali
+- Mukura Victory Sports FC → Mukura VS
+- Rayon Sports FC Kigali → Rayon Sports
+- SC Kiyovu Sport Kigali → Kiyovu Sports
+
+### senegal/2021_sn1.txt
+
+Only in the pipeline file:
+- 2021-01-02 AS Douanes v CNEPS Excellence 3-2
+- 2021-02-13 AS Pikine v CNEPS Excellence 0-2
+- 2021-03-27 ASC Jaraaf v CNEPS Excellence 1-0
+- 2021-06-06 AS Pikine v Casa Sports 0-0
+- 2021-07-17 AS Douanes v Casa Sports 0-2
+
+Team names (pipeline → OpenFootball):
+- AS Douanes → AS des Douanes
+- ASAC Ndiambour → ASEC Ndiambour (Louga)
+- ASC Niary Tally → ASC Niary Tally (Dakar)
+- Diambars FC → Diambars de Saly
+- Union Sportive de Gorée → US Gorée
+
+### senegal/2022_sn1.txt
+
+Only in the pipeline file:
+- 2022-01-02 AS Douanes v ASC La Linguère 1-0
+- 2022-01-02 AS Pikine v Casa Sports 1-1
+- 2022-01-08 AS Pikine v CNEPS Excellence 2-0
+- 2022-02-19 AS Douanes v CNEPS Excellence 0-0
+- 2022-04-24 AS Pikine v ASC La Linguère 0-0
+
+Team names (pipeline → OpenFootball):
+- AS Douanes → AS des Douanes
+- ASAC Ndiambour → ASEC Ndiambour (Louga)
+- Diambars FC → Diambars de Saly
+- Union Sportive de Gorée → US Gorée
+
+### senegal/2023_sn1.txt
+
+Other date:
+- 2022-12-12 AS Douanes v Diambars FC 2-1 (OpenFootball: 2022-12-11)
+
+Only in the pipeline file:
+- 2022-11-13 AS Pikine v ASC La Linguère 0-0
+- 2022-12-29 AS Douanes v ASC La Linguère 1-1
+- 2023-05-07 AS Pikine v Casa Sports 1-1
+- 2023-07-16 AS Pikine v ASC Sonacos 1-2
+- 2023-08-06 AS Pikine v CNEPS Excellence 2-0
+
+Team names (pipeline → OpenFootball):
+- AS Douanes → AS des Douanes
+- Diambars FC → Diambars de Saly
+- Union Sportive de Gorée → US Gorée
+
+### senegal/2025_sn1.txt
+
+Only in the pipeline file:
+- 2024-11-03 AJEL de Rufisque v AS Pikine 0-0
+- 2025-04-12 AJEL de Rufisque v ASC Jaraaf 0-1
+- 2025-05-20 AJEL de Rufisque v ASC Sonacos 0-0
+- 2025-05-25 AJEL de Rufisque v ASC HLM 0-0
+- 2025-06-21 AJEL de Rufisque v ASC La Linguère 1-0
+
+Team names (pipeline → OpenFootball):
+- ASC HLM → ASC HLM (Dakar)
+- Oslo Football Academy → Oslo FA
+- Teungueth FC → Teunguéth FC
+- Union Sportive de Gorée → US Gorée
+
+### senegal/2026_sn1.txt
+
+Other score:
+- 2026-02-15 AS Pikine v ASC HLM 0-0 (OpenFootball: 2026-02-15 AS Pikine v ASC HLM (Dakar) 2-0)
+
+Only in the pipeline file:
+- 2025-11-08 AJEL de Rufisque v AS Pikine 1-0
+- 2025-12-07 AJEL de Rufisque v ASC HLM 1-1
+- 2026-03-08 AJEL de Rufisque v ASC Jaraaf 1-0
+- 2026-03-25 AJEL de Rufisque v AS Cambérène 0-0
+- 2026-05-22 AJEL de Rufisque v ASC La Linguère 2-1
+
+Team names (pipeline → OpenFootball):
+- ASC HLM → ASC HLM (Dakar)
+- Teungueth FC → Teunguéth FC
+- Union Sportive de Gorée → US Gorée
+
+### uganda/2026_ug1.txt
+
+Other date:
+- 2026-03-03 Kitara FC v Entebbe UPPC FC 2-0 (OpenFootball: 2026-03-02)
+- 2026-03-03 NEC FC v UPDF FC Bombo 1-0 (OpenFootball: 2026-03-02)
+- 2026-03-03 Police FC v BUL FC 0-2 (OpenFootball: 2026-03-02)
+- 2026-03-03 Vipers SC v Lugazi FC 3-0 (OpenFootball: 2026-03-02)
+
+Team names (pipeline → OpenFootball):
+- Calvary FC Yumbe → Calvary FC
+- Mbarara City → Mbarara City FC
+- SC Villa Kampala → SC Villa
+- UPDF FC Bombo → UPDF FC
+- URA SC Kampala → URA FC

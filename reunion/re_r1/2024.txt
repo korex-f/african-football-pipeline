@@ -1,0 +1,276 @@
+= Reunion | Réunion Régionale 1 2024
+
+# Date       Sun Mar 17 2024 - Sun Nov 24 2024 (252d)
+# Teams      14
+# Matches    182
+# Source     https://www.rsssf.org/tablesr/reunion2024.html
+# Left out   JS Sainte-Rosienne v AS Jeanne d'Arc  2024-04-28 (cancelled)
+
+
+▪ Matchday 1
+  Sun Mar 17 2024
+           JS Sainte-Rosienne  v Saint-Denis FC       0-4 [awarded]
+           ACF Piton Saint-Leu v Trois-Bassins FC     2-1
+           JS Saint-Pierroise  v AS Sainte-Suzanne    3-0
+           AS Jeanne d'Arc     v AS Saint-Louisienne  1-0
+           La Tamponnaise      v JS Gauloise          8-0
+           AF Saint-Louis      v Saint-Pauloise FC    0-2
+           AS Excelsior        v Ravine Blanche Club  2-0
+
+▪ Matchday 2
+  Sun Mar 24
+           AS Saint-Louisienne v La Tamponnaise       1-0
+           AS Jeanne d'Arc     v AF Saint-Louis       0-1
+           Trois-Bassins FC    v AS Excelsior         0-7
+           Ravine Blanche Club v JS Sainte-Rosienne   1-0
+           AS Sainte-Suzanne   v ACF Piton Saint-Leu  3-2
+           JS Gauloise         v JS Saint-Pierroise   0-3
+           Saint-Denis FC      v Saint-Pauloise FC    2-1
+
+▪ Matchday 3
+  Sun Mar 31
+           JS Sainte-Rosienne  v Trois-Bassins FC     1-2
+           AF Saint-Louis      v Saint-Denis FC       0-0
+           Saint-Pauloise FC   v Ravine Blanche Club  2-0
+           La Tamponnaise      v AS Jeanne d'Arc      0-2
+           ACF Piton Saint-Leu v JS Gauloise          3-0
+           AS Excelsior        v AS Sainte-Suzanne    5-0
+  Mon Apr 1
+           JS Saint-Pierroise  v AS Saint-Louisienne  2-1
+
+▪ Matchday 4
+  Sun Apr 7
+           JS Gauloise         v AS Excelsior         1-3
+           La Tamponnaise      v AF Saint-Louis       4-1
+           AS Sainte-Suzanne   v JS Sainte-Rosienne   0-1
+           AS Jeanne d'Arc     v JS Saint-Pierroise   1-2
+           Ravine Blanche Club v Saint-Denis FC       1-1
+           AS Saint-Louisienne v ACF Piton Saint-Leu  1-2
+           Trois-Bassins FC    v Saint-Pauloise FC    0-2
+
+▪ Matchday 5
+  Sun Apr 14
+           AS Excelsior        v AS Saint-Louisienne  4-0
+           AF Saint-Louis      v Ravine Blanche Club  2-1
+           ACF Piton Saint-Leu v AS Jeanne d'Arc      1-1
+           Saint-Denis FC      v Trois-Bassins FC     2-1
+           Saint-Pauloise FC   v AS Sainte-Suzanne    7-0
+           JS Saint-Pierroise  v La Tamponnaise       3-2
+           JS Sainte-Rosienne  v JS Gauloise          1-2
+
+▪ Matchday 6
+  Sun Apr 21
+           JS Gauloise         v Saint-Pauloise FC    1-3
+           La Tamponnaise      v ACF Piton Saint-Leu  3-2
+           Trois-Bassins FC    v Ravine Blanche Club  0-1
+           AS Saint-Louisienne v JS Sainte-Rosienne   1-3
+           AS Sainte-Suzanne   v Saint-Denis FC       0-4
+           JS Saint-Pierroise  v AF Saint-Louis       2-1
+           AS Jeanne d'Arc     v AS Excelsior         1-0
+
+▪ Matchday 7
+  Sun Apr 28
+           Ravine Blanche Club v AS Sainte-Suzanne    2-2
+           ACF Piton Saint-Leu v JS Saint-Pierroise   2-1
+           AS Excelsior        v La Tamponnaise       0-0
+           Saint-Pauloise FC   v AS Saint-Louisienne  1-0
+           AF Saint-Louis      v Trois-Bassins FC     1-1
+           Saint-Denis FC      v JS Gauloise          5-0
+  Sun Sep 8
+           JS Sainte-Rosienne  v AS Jeanne d'Arc      1-2
+
+▪ Matchday 8
+  Sun May 12
+           La Tamponnaise      v JS Sainte-Rosienne   3-1
+           AS Saint-Louisienne v Saint-Denis FC       1-5
+           AS Sainte-Suzanne   v Trois-Bassins FC     1-2
+           JS Gauloise         v Ravine Blanche Club  0-3
+           AS Jeanne d'Arc     v Saint-Pauloise FC    0-0
+           JS Saint-Pierroise  v AS Excelsior         1-1
+           ACF Piton Saint-Leu v AF Saint-Louis       0-2
+
+▪ Matchday 9
+  Sun May 19
+           Saint-Denis FC      v AS Jeanne d'Arc      0-0
+           Trois-Bassins FC    v JS Gauloise          2-1
+           AF Saint-Louis      v AS Sainte-Suzanne    0-0
+           JS Sainte-Rosienne  v JS Saint-Pierroise   0-3
+           Ravine Blanche Club v AS Saint-Louisienne  0-0
+           AS Excelsior        v ACF Piton Saint-Leu  4-0
+           Saint-Pauloise FC   v La Tamponnaise       0-0
+
+▪ Matchday 10
+  Sun Jun 2
+           JS Saint-Pierroise  v Saint-Pauloise FC    2-1
+           AS Jeanne d'Arc     v Ravine Blanche Club  3-1
+           JS Gauloise         v AS Sainte-Suzanne    1-4
+           ACF Piton Saint-Leu v JS Sainte-Rosienne   1-2
+           La Tamponnaise      v Saint-Denis FC       2-0
+           AS Saint-Louisienne v Trois-Bassins FC     1-0
+           AS Excelsior        v AF Saint-Louis       2-0
+
+▪ Matchday 11
+  Sun Jun 9
+           JS Sainte-Rosienne  v AS Excelsior         1-2
+           AF Saint-Louis      v JS Gauloise          3-0
+           Saint-Pauloise FC   v ACF Piton Saint-Leu  2-0
+           AS Sainte-Suzanne   v AS Saint-Louisienne  2-3
+           Ravine Blanche Club v La Tamponnaise       0-4
+           Saint-Denis FC      v JS Saint-Pierroise   1-0
+           Trois-Bassins FC    v AS Jeanne d'Arc      1-1
+
+▪ Matchday 12
+  Sat Jun 15
+           AS Jeanne d'Arc     v AS Sainte-Suzanne    2-1
+  Sun Jun 16
+           ACF Piton Saint-Leu v Saint-Denis FC       1-1
+           La Tamponnaise      v Trois-Bassins FC     3-0
+           AS Excelsior        v Saint-Pauloise FC    2-1
+           JS Sainte-Rosienne  v AF Saint-Louis       1-1
+           AS Saint-Louisienne v JS Gauloise          5-0
+           JS Saint-Pierroise  v Ravine Blanche Club  0-0
+
+▪ Matchday 13
+  Sun Jun 23
+           Saint-Pauloise FC   v JS Sainte-Rosienne   1-0
+           Trois-Bassins FC    v JS Saint-Pierroise   0-1
+           AS Saint-Louisienne v AF Saint-Louis       0-0
+           Saint-Denis FC      v AS Excelsior         0-0
+           Ravine Blanche Club v ACF Piton Saint-Leu  0-0
+           JS Gauloise         v AS Jeanne d'Arc      2-3
+           AS Sainte-Suzanne   v La Tamponnaise       0-5
+
+▪ Matchday 14
+  Sun Jun 30
+           Saint-Pauloise FC   v Saint-Denis FC       2-1
+           AS Excelsior        v Trois-Bassins FC     3-0
+           JS Sainte-Rosienne  v Ravine Blanche Club  2-0
+           La Tamponnaise      v AS Saint-Louisienne  4-1
+           ACF Piton Saint-Leu v AS Sainte-Suzanne    2-1
+           AF Saint-Louis      v AS Jeanne d'Arc      1-2
+           JS Saint-Pierroise  v JS Gauloise          7-0
+
+▪ Matchday 15
+  Sat Jul 6
+           Trois-Bassins FC    v JS Sainte-Rosienne   0-1
+  Sun Jul 7
+           AS Jeanne d'Arc     v La Tamponnaise       0-2
+           Ravine Blanche Club v Saint-Pauloise FC    1-2
+           JS Gauloise         v ACF Piton Saint-Leu  0-7
+           AS Saint-Louisienne v JS Saint-Pierroise   0-0
+           AS Sainte-Suzanne   v AS Excelsior         0-4
+           Saint-Denis FC      v AF Saint-Louis       5-2
+
+▪ Matchday 16
+  Sun Aug 18
+           Saint-Denis FC      v Ravine Blanche Club  2-1
+           AS Excelsior        v JS Gauloise          2-0
+           ACF Piton Saint-Leu v AS Saint-Louisienne  2-1
+           JS Saint-Pierroise  v AS Jeanne d'Arc      1-1
+           JS Sainte-Rosienne  v AS Sainte-Suzanne    0-2
+           AF Saint-Louis      v La Tamponnaise       0-0
+           Saint-Pauloise FC   v Trois-Bassins FC     2-0
+
+▪ Matchday 17
+  Sat Aug 24
+           Ravine Blanche Club v AF Saint-Louis       1-1
+  Sun Aug 25
+           La Tamponnaise      v JS Saint-Pierroise   1-1
+           AS Saint-Louisienne v AS Excelsior         1-1
+           AS Jeanne d'Arc     v ACF Piton Saint-Leu  1-0
+           AS Sainte-Suzanne   v Saint-Pauloise FC    0-2
+           Trois-Bassins FC    v Saint-Denis FC       1-3
+           JS Gauloise         v JS Sainte-Rosienne   0-2
+
+▪ Matchday 18
+  Sat Aug 31
+           Ravine Blanche Club v Trois-Bassins FC     0-1
+  Sun Sep 1
+           JS Sainte-Rosienne  v AS Saint-Louisienne  1-1
+           AF Saint-Louis      v JS Saint-Pierroise   0-0
+           AS Excelsior        v AS Jeanne d'Arc      2-0
+           Saint-Denis FC      v AS Sainte-Suzanne    2-1
+           Saint-Pauloise FC   v JS Gauloise          6-0
+           ACF Piton Saint-Leu v La Tamponnaise       0-2
+
+▪ Matchday 19
+  Sun Sep 15
+           Trois-Bassins FC    v AF Saint-Louis       3-0
+           AS Jeanne d'Arc     v JS Sainte-Rosienne   0-0
+           La Tamponnaise      v AS Excelsior         1-1
+           AS Saint-Louisienne v Saint-Pauloise FC    2-3
+           AS Sainte-Suzanne   v Ravine Blanche Club  6-1
+           JS Gauloise         v Saint-Denis FC       0-5
+           JS Saint-Pierroise  v ACF Piton Saint-Leu  6-0
+
+▪ Matchday 20
+  Sun Sep 22
+           Saint-Denis FC      v AS Saint-Louisienne  6-0
+           AS Excelsior        v JS Saint-Pierroise   2-1
+           AF Saint-Louis      v ACF Piton Saint-Leu  1-0
+           JS Sainte-Rosienne  v La Tamponnaise       0-2
+           Ravine Blanche Club v JS Gauloise          3-1
+           Trois-Bassins FC    v AS Sainte-Suzanne    4-1
+           Saint-Pauloise FC   v AS Jeanne d'Arc      2-0
+
+▪ Matchday 21
+  Sun Oct 6
+           AS Saint-Louisienne v Ravine Blanche Club  1-1
+           JS Gauloise         v Trois-Bassins FC     1-2
+           ACF Piton Saint-Leu v AS Excelsior         0-1
+           AS Sainte-Suzanne   v AF Saint-Louis       1-1
+           AS Jeanne d'Arc     v Saint-Denis FC       0-1
+           JS Saint-Pierroise  v JS Sainte-Rosienne   2-1
+           La Tamponnaise      v Saint-Pauloise FC    1-1
+
+▪ Matchday 22
+  Sun Oct 13
+           Ravine Blanche Club v AS Jeanne d'Arc      0-2
+           Trois-Bassins FC    v AS Saint-Louisienne  1-2
+           JS Sainte-Rosienne  v ACF Piton Saint-Leu  0-0
+           Saint-Denis FC      v La Tamponnaise       3-0
+           AF Saint-Louis      v AS Excelsior         0-1
+           AS Sainte-Suzanne   v JS Gauloise          2-1
+           Saint-Pauloise FC   v JS Saint-Pierroise   0-0
+
+▪ Matchday 23
+  Sat Oct 26
+           AS Jeanne d'Arc     v Trois-Bassins FC     2-2
+  Sun Oct 27
+           JS Saint-Pierroise  v Saint-Denis FC       2-1
+           La Tamponnaise      v Ravine Blanche Club  6-0
+           ACF Piton Saint-Leu v Saint-Pauloise FC    0-2
+           AS Excelsior        v JS Sainte-Rosienne   2-1
+           JS Gauloise         v AF Saint-Louis       0-4
+           AS Saint-Louisienne v AS Sainte-Suzanne    0-1
+
+▪ Matchday 24
+  Sun Nov 3
+           Trois-Bassins FC    v La Tamponnaise       0-1
+           AS Sainte-Suzanne   v AS Jeanne d'Arc      0-1
+           JS Gauloise         v AS Saint-Louisienne  0-5
+           Saint-Pauloise FC   v AS Excelsior         2-2
+           AF Saint-Louis      v JS Sainte-Rosienne   1-0
+           Ravine Blanche Club v JS Saint-Pierroise   1-2
+           Saint-Denis FC      v ACF Piton Saint-Leu  0-1
+
+▪ Matchday 25
+  Sun Nov 10
+           JS Sainte-Rosienne  v Saint-Pauloise FC    0-0
+           JS Saint-Pierroise  v Trois-Bassins FC     1-0
+           AF Saint-Louis      v AS Saint-Louisienne  1-0
+           AS Excelsior        v Saint-Denis FC       3-2
+           ACF Piton Saint-Leu v Ravine Blanche Club  0-2
+           AS Jeanne d'Arc     v JS Gauloise          7-0
+           La Tamponnaise      v AS Sainte-Suzanne    2-0
+
+▪ Matchday 26
+  Sat Nov 23
+           Saint-Pauloise FC   v AF Saint-Louis       2-0
+  Sun Nov 24
+           AS Saint-Louisienne v AS Jeanne d'Arc      1-1
+           Trois-Bassins FC    v ACF Piton Saint-Leu  0-0
+           Ravine Blanche Club v AS Excelsior         0-6
+           Saint-Denis FC      v JS Sainte-Rosienne   0-2
+           JS Gauloise         v La Tamponnaise       2-10
+           AS Sainte-Suzanne   v JS Saint-Pierroise   1-0

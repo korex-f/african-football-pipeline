@@ -1,0 +1,269 @@
+= Reunion | Réunion Régionale 1 2001
+
+# Date       Sat Mar 17 2001 - Sat Nov 17 2001 (245d)
+# Teams      14
+# Matches    183
+# Source     https://www.rsssf.org/tablesr/reunion01.html
+
+
+▪ Matchday 1
+  Sat Mar 17 2001
+           JS Saint-Pierroise  v SS Dynamo            4-3
+           AS Excelsior        v SS Capricorne        2-0
+           FC Les Avirons      v AS Possession        0-2
+           AS Marsouins        v OCSA Léopards        3-1
+           AS Jeanne d'Arc     v AS Saint-Louisienne  0-1
+           JS Sainte-Rosienne  v La Tamponnaise       2-4
+           RS Sainte-Suzanne   v SC Chaudron          0-3
+  Wed Jul 25
+           AS Excelsior        v SS Capricorne        1-1
+
+▪ Matchday 2
+  Sat Mar 24
+           AS Possession       v AS Marsouins         2-1
+           La Tamponnaise      v AS Jeanne d'Arc      6-1
+           OCSA Léopards       v JS Saint-Pierroise   0-4 [awarded]
+           SS Capricorne       v FC Les Avirons       3-3
+           AS Saint-Louisienne v RS Sainte-Suzanne    3-0
+           SC Chaudron         v JS Sainte-Rosienne   0-4 [awarded]
+           SS Dynamo           v AS Excelsior         1-2
+
+▪ Matchday 3
+  Sat Apr 7
+           JS Saint-Pierroise  v AS Possession        2-0
+           AS Excelsior        v SC Chaudron          3-1
+           FC Les Avirons      v AS Marsouins         2-5
+           JS Sainte-Rosienne  v SS Capricorne        2-1
+           RS Sainte-Suzanne   v OCSA Léopards        0-1
+           La Tamponnaise      v AS Saint-Louisienne  2-2
+           AS Jeanne d'Arc     v SS Dynamo            0-1
+
+▪ Matchday 4
+  Wed Apr 4
+           AS Marsouins        v JS Saint-Pierroise   1-2
+  Sat Apr 14
+           OCSA Léopards       v FC Les Avirons       1-1
+           SC Chaudron         v AS Jeanne d'Arc      1-0
+           AS Possession       v AS Excelsior         0-2
+  Sun Apr 15
+           SS Dynamo           v RS Sainte-Suzanne    4-0
+           AS Saint-Louisienne v JS Sainte-Rosienne   4-1
+  Wed Apr 25
+           SS Capricorne       v La Tamponnaise       0-2
+
+▪ Matchday 5
+  Fri Apr 20
+           AS Saint-Louisienne v SS Capricorne        1-1
+  Sat Apr 21
+           AS Excelsior        v OCSA Léopards        3-0
+           JS Saint-Pierroise  v SC Chaudron          0-1
+           RS Sainte-Suzanne   v FC Les Avirons       3-4
+           AS Jeanne d'Arc     v AS Marsouins         2-1
+           JS Sainte-Rosienne  v SS Dynamo            0-1
+           La Tamponnaise      v AS Possession        2-1
+
+▪ Matchday 6
+  Sun Apr 29
+           FC Les Avirons      v JS Saint-Pierroise   1-0
+           SS Capricorne       v AS Jeanne d'Arc      2-0
+           SC Chaudron         v La Tamponnaise       1-1
+           SS Dynamo           v AS Saint-Louisienne  0-2
+           AS Possession       v RS Sainte-Suzanne    2-1
+           OCSA Léopards       v JS Sainte-Rosienne   3-1
+           AS Marsouins        v AS Excelsior         1-1
+
+▪ Matchday 7
+  Sat May 5
+           AS Saint-Louisienne v AS Possession        3-0
+           SS Capricorne       v SC Chaudron          0-0
+           AS Excelsior        v FC Les Avirons       2-1
+           RS Sainte-Suzanne   v JS Saint-Pierroise   0-1
+           AS Jeanne d'Arc     v OCSA Léopards        1-0
+           JS Sainte-Rosienne  v AS Marsouins         1-1
+           La Tamponnaise      v SS Dynamo            3-1
+
+▪ Matchday 8
+  Sat May 12
+           FC Les Avirons      v JS Sainte-Rosienne   3-3
+           JS Saint-Pierroise  v AS Excelsior         4-2
+           SC Chaudron         v AS Saint-Louisienne  1-1
+           SS Dynamo           v SS Capricorne        1-1
+           AS Possession       v AS Jeanne d'Arc      1-0
+           OCSA Léopards       v La Tamponnaise       1-5
+           AS Marsouins        v RS Sainte-Suzanne    4-1
+
+▪ Matchday 9
+  Sat May 19
+           AS Saint-Louisienne v OCSA Léopards        2-1
+           SS Capricorne       v AS Marsouins         1-2
+           AS Excelsior        v RS Sainte-Suzanne    2-1
+           SS Dynamo           v SC Chaudron          1-0
+           AS Jeanne d'Arc     v JS Saint-Pierroise   3-0
+           JS Sainte-Rosienne  v AS Possession        2-2
+           La Tamponnaise      v FC Les Avirons       2-1
+
+▪ Matchday 10
+  Sun Jun 3
+           FC Les Avirons      v AS Saint-Louisienne  1-2
+           JS Saint-Pierroise  v SS Capricorne        3-3
+           AS Excelsior        v JS Sainte-Rosienne   5-0
+           RS Sainte-Suzanne   v AS Jeanne d'Arc      0-1
+           AS Possession       v SS Dynamo            1-2
+           OCSA Léopards       v SC Chaudron          0-0
+           AS Marsouins        v La Tamponnaise       0-0
+
+▪ Matchday 11
+  Sun Jun 10
+           AS Saint-Louisienne v AS Marsouins         0-1
+           SS Capricorne       v OCSA Léopards        2-1
+           SC Chaudron         v AS Possession        1-1
+           SS Dynamo           v FC Les Avirons       3-1
+           AS Jeanne d'Arc     v AS Excelsior         3-0
+           JS Sainte-Rosienne  v RS Sainte-Suzanne    2-1
+           La Tamponnaise      v JS Saint-Pierroise   1-2
+
+▪ Matchday 12
+  Sat Jun 16
+           FC Les Avirons      v AS Jeanne d'Arc      1-1
+           JS Saint-Pierroise  v JS Sainte-Rosienne   2-0
+           AS Excelsior        v AS Saint-Louisienne  0-1
+           RS Sainte-Suzanne   v La Tamponnaise       2-1
+           AS Possession       v SS Capricorne        3-1
+           OCSA Léopards       v SS Dynamo            1-1
+  Wed Jun 27
+           AS Marsouins        v SC Chaudron          3-0
+           AS Saint-Louisienne v JS Saint-Pierroise   1-0
+           OCSA Léopards       v AS Possession        0-3
+           SS Capricorne       v RS Sainte-Suzanne    0-4
+           La Tamponnaise      v AS Excelsior         0-0
+           SC Chaudron         v FC Les Avirons       1-1
+           SS Dynamo           v AS Marsouins         1-1
+           AS Jeanne d'Arc     v JS Sainte-Rosienne   4-0 [awarded]
+
+▪ Matchday 14
+  Sat Jul 7
+           RS Sainte-Suzanne   v AS Saint-Louisienne  2-0
+           FC Les Avirons      v SS Capricorne        2-0
+           JS Sainte-Rosienne  v SC Chaudron          2-3
+           AS Excelsior        v SS Dynamo            0-0
+           AS Marsouins        v AS Possession        1-0
+           JS Saint-Pierroise  v OCSA Léopards        1-0
+           AS Jeanne d'Arc     v La Tamponnaise       0-0
+           AS Marsouins        v FC Les Avirons       1-0
+           OCSA Léopards       v RS Sainte-Suzanne    2-0
+           SS Capricorne       v JS Sainte-Rosienne   3-1
+           SC Chaudron         v AS Excelsior         2-2
+           AS Possession       v JS Saint-Pierroise   0-2
+           SS Dynamo           v AS Jeanne d'Arc      0-2
+           AS Saint-Louisienne v La Tamponnaise       1-1
+
+▪ Matchday 16
+  Sat Jul 21
+           JS Sainte-Rosienne  v AS Saint-Louisienne  2-0
+           La Tamponnaise      v SS Capricorne        0-1
+           AS Jeanne d'Arc     v SC Chaudron          2-0
+           RS Sainte-Suzanne   v SS Dynamo            1-1
+           AS Excelsior        v AS Possession        2-0
+           FC Les Avirons      v OCSA Léopards        2-2
+           JS Saint-Pierroise  v AS Marsouins         2-1
+
+▪ Matchday 17
+  Sat Sep 1
+           SS Capricorne       v AS Saint-Louisienne  0-2
+           OCSA Léopards       v AS Excelsior         0-0
+           SC Chaudron         v JS Saint-Pierroise   0-2
+           FC Les Avirons      v RS Sainte-Suzanne    2-2
+           AS Marsouins        v AS Jeanne d'Arc      1-0
+           SS Dynamo           v JS Sainte-Rosienne   2-1
+           AS Possession       v La Tamponnaise       1-1
+
+▪ Matchday 18
+  Wed Sep 5
+           AS Excelsior        v AS Marsouins         0-1
+           AS Saint-Louisienne v SS Dynamo            0-0
+           JS Sainte-Rosienne  v OCSA Léopards        3-3
+           La Tamponnaise      v SC Chaudron          3-0
+           RS Sainte-Suzanne   v AS Possession        1-0
+           JS Saint-Pierroise  v FC Les Avirons       2-1
+           AS Jeanne d'Arc     v SS Capricorne        2-1
+
+▪ Matchday 19
+  Sat Sep 8
+           AS Possession       v AS Saint-Louisienne  0-5
+           SC Chaudron         v SS Capricorne        1-3
+           FC Les Avirons      v AS Excelsior         3-3
+           JS Saint-Pierroise  v RS Sainte-Suzanne    8-1
+           OCSA Léopards       v AS Jeanne d'Arc      1-1
+           AS Marsouins        v JS Sainte-Rosienne   1-2
+           SS Dynamo           v La Tamponnaise       2-2
+
+▪ Matchday 20
+  Sun Sep 16
+           RS Sainte-Suzanne   v AS Marsouins         1-6
+           AS Jeanne d'Arc     v AS Possession        2-1
+           JS Sainte-Rosienne  v FC Les Avirons       0-1
+           AS Excelsior        v JS Saint-Pierroise   3-1
+           AS Saint-Louisienne v SC Chaudron          2-0
+           SS Capricorne       v SS Dynamo            3-2
+           La Tamponnaise      v OCSA Léopards        2-0
+
+▪ Matchday 21
+  Sat Sep 22
+           OCSA Léopards       v AS Saint-Louisienne  1-1
+           AS Marsouins        v SS Capricorne        4-1
+           RS Sainte-Suzanne   v AS Excelsior         1-0
+           SC Chaudron         v SS Dynamo            1-1
+           JS Saint-Pierroise  v AS Jeanne d'Arc      2-1
+           AS Possession       v JS Sainte-Rosienne   3-2
+           FC Les Avirons      v La Tamponnaise       0-0
+
+▪ Matchday 22
+  Sun Oct 7
+           AS Saint-Louisienne v FC Les Avirons       2-0
+           SS Capricorne       v JS Saint-Pierroise   1-3
+           JS Sainte-Rosienne  v AS Excelsior         2-0
+           AS Jeanne d'Arc     v RS Sainte-Suzanne    4-2
+           SS Dynamo           v AS Possession        1-0
+           SC Chaudron         v OCSA Léopards        3-2
+           La Tamponnaise      v AS Marsouins         3-1
+
+▪ Matchday 23
+  Sun Oct 21
+           AS Marsouins        v AS Saint-Louisienne  1-2
+           AS Possession       v SC Chaudron          0-0
+           FC Les Avirons      v SS Dynamo            2-2
+           AS Excelsior        v AS Jeanne d'Arc      0-1
+           RS Sainte-Suzanne   v JS Sainte-Rosienne   4-1
+           JS Saint-Pierroise  v La Tamponnaise       0-1
+           OCSA Léopards       v SS Capricorne        1-2
+
+▪ Matchday 24
+  Sat Oct 27
+           AS Jeanne d'Arc     v FC Les Avirons       2-1
+           JS Sainte-Rosienne  v JS Saint-Pierroise   1-4
+           AS Saint-Louisienne v AS Excelsior         1-0
+           La Tamponnaise      v RS Sainte-Suzanne    4-1
+           SS Capricorne       v AS Possession        1-0
+           SS Dynamo           v OCSA Léopards        1-0
+           SC Chaudron         v AS Marsouins         1-2
+
+▪ Matchday 25
+  Sat Nov 10
+           JS Saint-Pierroise  v AS Saint-Louisienne  0-1
+           RS Sainte-Suzanne   v SS Capricorne        4-0
+           FC Les Avirons      v SC Chaudron          2-1
+           AS Marsouins        v SS Dynamo            4-1
+           JS Sainte-Rosienne  v AS Jeanne d'Arc      2-4
+           AS Possession       v OCSA Léopards        0-0
+           AS Excelsior        v La Tamponnaise       0-0
+
+▪ Matchday 26
+  Fri Nov 16
+           OCSA Léopards       v AS Marsouins         0-2
+  Sat Nov 17
+           AS Possession       v FC Les Avirons       3-3
+           SS Dynamo           v JS Saint-Pierroise   2-3
+           SS Capricorne       v AS Excelsior         1-2
+           SC Chaudron         v RS Sainte-Suzanne    1-0
+           AS Saint-Louisienne v AS Jeanne d'Arc      1-1
+           La Tamponnaise      v JS Sainte-Rosienne   9-1

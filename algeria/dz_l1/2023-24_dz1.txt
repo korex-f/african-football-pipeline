@@ -1,0 +1,395 @@
+= Algeria | Algerian Ligue Professionnelle 1 2023/2024
+
+# Date       Fri Sep 15 2023 - Fri Jun 14 2024 (273d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesa/alg2024.html
+
+
+▪ Matchday 1
+  Fri Sep 15 2023
+           MC El Bayadh   v CS Constantine  1-0
+           USM Khenchela  v ES Sétif        1-0
+           ASO Chlef      v MC Oran         2-0
+  Sat Sep 16
+           MC Alger       v ES Ben Aknoun   4-0
+           NC Magra       v JS Kabylie      0-1
+  Sun Sep 17
+           JS Saoura      v US Biskra       1-0
+  Wed Sep 27
+           Paradou AC     v USM Alger       1-0
+  Fri Oct 13
+           US Souf        v CR Belouizdad   0-3
+
+▪ Matchday 2
+  Fri Sep 22
+           CS Constantine v MC Alger        2-1
+           ES Ben Aknoun  v ASO Chlef       2-2
+           JS Kabylie     v Paradou AC      0-0
+  Sat Sep 23
+           CR Belouizdad  v NC Magra        1-0
+           ES Sétif       v MC El Bayadh    2-1
+           MC Oran        v JS Saoura       1-1
+           US Biskra      v US Souf         3-1
+  Sat Oct 14
+           USM Alger      v USM Khenchela   3-0
+
+▪ Matchday 3
+  Fri Sep 29
+           NC Magra       v US Biskra       2-1
+           US Souf        v MC Oran         0-0
+           USM Khenchela  v JS Kabylie      2-1
+  Sat Sep 30
+           MC Alger       v MC El Bayadh    2-0
+           ASO Chlef      v CS Constantine  1-0
+           JS Saoura      v ES Ben Aknoun   1-0
+  Tue Nov 14
+           Paradou AC     v CR Belouizdad   0-1
+           ES Sétif       v USM Alger       2-1
+
+▪ Matchday 4
+  Fri Oct 6
+           CS Constantine v JS Saoura       3-0
+           MC Alger       v ES Sétif        5-3
+           MC Oran        v NC Magra        0-0
+           US Biskra      v Paradou AC      0-5
+  Sat Oct 7
+           CR Belouizdad  v USM Khenchela   2-3
+           ES Ben Aknoun  v US Souf         0-1
+           MC El Bayadh   v ASO Chlef       1-0
+           JS Kabylie     v USM Alger       1-0
+
+▪ Matchday 5
+  Fri Nov 10
+           Paradou AC     v MC Oran         1-0
+           US Souf        v CS Constantine  3-4
+           ES Sétif       v JS Kabylie      1-0
+           USM Alger      v CR Belouizdad   2-1
+  Sat Nov 11
+           NC Magra       v ES Ben Aknoun   3-1
+           USM Khenchela  v US Biskra       0-1
+           ASO Chlef      v MC Alger        0-1
+           JS Saoura      v MC El Bayadh    0-0
+
+▪ Matchday 6
+  Fri Nov 17
+           CS Constantine v NC Magra        0-1
+           MC El Bayadh   v US Souf         4-0
+           MC Oran        v USM Khenchela   1-0
+           MC Alger       v JS Saoura       4-0
+  Sat Nov 18
+           ES Ben Aknoun  v Paradou AC      0-1
+           ASO Chlef      v ES Sétif        2-1
+           US Biskra      v USM Alger       1-0
+  Sun Nov 19
+           CR Belouizdad  v JS Kabylie      1-0
+
+▪ Matchday 7
+  Fri Nov 24
+           NC Magra       v MC El Bayadh    1-1
+           Paradou AC     v CS Constantine  0-0
+  Sat Nov 25
+           US Souf        v MC Alger        3-4
+           USM Khenchela  v ES Ben Aknoun   0-0
+           JS Kabylie     v US Biskra       1-1
+           JS Saoura      v ASO Chlef       3-2
+  Tue Jan 9 2024
+           ES Sétif       v CR Belouizdad   1-3
+  Mon Jan 15
+           USM Alger      v MC Oran         2-0
+
+▪ Matchday 8
+  Fri Dec 1 2023
+           MC El Bayadh   v Paradou AC      1-0
+           MC Alger       v NC Magra        4-0
+           CS Constantine v USM Khenchela   2-0
+  Sat Dec 2
+           ASO Chlef      v US Souf         2-0
+           JS Saoura      v ES Sétif        0-0
+           MC Oran        v JS Kabylie      1-3
+  Tue Jan 23 2024
+           ES Ben Aknoun  v USM Alger       1-2
+           US Biskra      v CR Belouizdad   0-0
+
+▪ Matchday 9
+  Thu Dec 7 2023
+           Paradou AC     v MC Alger        0-1
+  Fri Dec 8
+           USM Khenchela  v MC El Bayadh    2-0
+           JS Kabylie     v ES Ben Aknoun   1-0
+  Sat Dec 9
+           NC Magra       v ASO Chlef       1-1
+           US Souf        v JS Saoura       0-1
+           ES Sétif       v US Biskra       2-2
+  Tue Jan 30 2024
+           CR Belouizdad  v MC Oran         2-0
+  Wed Jan 31
+           USM Alger      v CS Constantine  1-2
+
+▪ Matchday 10
+  Fri Dec 15 2023
+           ES Ben Aknoun  v CR Belouizdad   1-1
+           MC El Bayadh   v USM Alger       1-1
+           CS Constantine v JS Kabylie      2-0
+           ASO Chlef      v Paradou AC      1-1
+  Sat Dec 16
+           US Souf        v ES Sétif        1-3
+           JS Saoura      v NC Magra        2-1
+           MC Alger       v USM Khenchela   3-0
+           MC Oran        v US Biskra       0-1
+
+▪ Matchday 11
+  Thu Dec 28
+           CR Belouizdad  v CS Constantine  2-1
+  Fri Dec 29
+           NC Magra       v US Souf         1-0
+           Paradou AC     v JS Saoura       0-0
+           USM Khenchela  v ASO Chlef       2-1
+           ES Sétif       v MC Oran         1-0
+           US Biskra      v ES Ben Aknoun   1-1
+           USM Alger      v MC Alger        0-0
+  Tue Jan 23 2024
+           JS Kabylie     v MC El Bayadh    0-0
+
+▪ Matchday 12
+  Fri Jan 5
+           ES Ben Aknoun  v MC Oran         2-1
+           NC Magra       v ES Sétif        0-1
+           US Souf        v Paradou AC      1-4
+           ASO Chlef      v USM Alger       0-1
+           CS Constantine v US Biskra       1-1
+  Sat Jan 6
+           JS Saoura      v USM Khenchela   0-1
+           MC Alger       v JS Kabylie      1-1
+  Sun Feb 4
+           MC El Bayadh   v CR Belouizdad   2-1
+
+▪ Matchday 13
+  Thu Jan 11
+           MC Oran        v CS Constantine  1-4
+           USM Alger      v JS Saoura       2-1
+  Fri Jan 12
+           Paradou AC     v NC Magra        0-0
+  Sat Jan 13
+           USM Khenchela  v US Souf         2-0
+           US Biskra      v MC El Bayadh    0-0
+           JS Kabylie     v ASO Chlef       2-1
+           ES Sétif       v ES Ben Aknoun   1-1
+  Sun Jan 14
+           CR Belouizdad  v MC Alger        0-0
+
+▪ Matchday 14
+  Fri Jan 19
+           MC El Bayadh   v MC Oran         0-1
+           NC Magra       v USM Khenchela   1-1
+           Paradou AC     v ES Sétif        1-0
+           US Souf        v USM Alger       1-3
+           ASO Chlef      v CR Belouizdad   0-0
+           JS Saoura      v JS Kabylie      3-2
+           CS Constantine v ES Ben Aknoun   1-1
+           MC Alger       v US Biskra       1-0
+
+▪ Matchday 15
+  Fri Jan 26
+           USM Khenchela  v Paradou AC      1-2
+           ES Sétif       v CS Constantine  2-1
+           MC Oran        v MC Alger        0-2
+  Sat Jan 27
+           ES Ben Aknoun  v MC El Bayadh    1-1
+           JS Kabylie     v US Souf         3-2
+           US Biskra      v ASO Chlef       2-0
+           CR Belouizdad  v JS Saoura       3-1
+  Sun Jan 28
+           USM Alger      v NC Magra        3-1
+
+▪ Matchday 16
+  Fri Feb 9
+           MC Oran        v ASO Chlef       1-1
+           ES Sétif       v USM Khenchela   2-1
+  Sat Feb 10
+           CS Constantine v MC El Bayadh    2-1
+           JS Kabylie     v NC Magra        1-0
+           US Biskra      v JS Saoura       2-1
+           CR Belouizdad  v US Souf         2-0
+  Sun Feb 11
+           USM Alger      v Paradou AC      1-5
+  Wed Mar 20
+           ES Ben Aknoun  v MC Alger        2-3
+
+▪ Matchday 17
+  Thu Feb 15
+           MC El Bayadh   v ES Sétif        3-0
+  Fri Feb 16
+           Paradou AC     v JS Kabylie      0-0
+           USM Khenchela  v USM Alger       1-0
+           ASO Chlef      v ES Ben Aknoun   2-1
+  Sat Feb 17
+           US Souf        v US Biskra       2-0
+           JS Saoura      v MC Oran         1-1
+           MC Alger       v CS Constantine  2-0
+  Tue Mar 19
+           NC Magra       v CR Belouizdad   0-0
+
+▪ Matchday 18
+  Fri Feb 23
+           ES Ben Aknoun  v JS Saoura       2-0
+           US Biskra      v NC Magra        0-1
+  Sat Feb 24
+           JS Kabylie     v USM Khenchela   0-0
+           MC El Bayadh   v MC Alger        0-0
+           CS Constantine v ASO Chlef       3-1
+           MC Oran        v US Souf         2-1
+  Tue Mar 19
+           USM Alger      v ES Sétif        2-0
+  Tue Apr 16
+           CR Belouizdad  v Paradou AC      1-1
+
+▪ Matchday 19
+  Fri Mar 1
+           NC Magra       v MC Oran         1-1
+  Sat Mar 2
+           US Souf        v ES Ben Aknoun   0-3 [awarded]
+           ASO Chlef      v MC El Bayadh    2-1
+           JS Saoura      v CS Constantine  2-2
+           Paradou AC     v US Biskra       0-0
+           ES Sétif       v MC Alger        1-0
+  Sat May 4
+           USM Khenchela  v CR Belouizdad   2-1
+  Mon May 6
+           USM Alger      v JS Kabylie      2-2
+
+▪ Matchday 20
+  Thu Mar 14
+           MC Alger       v ASO Chlef       6-3
+  Fri Mar 15
+           ES Ben Aknoun  v NC Magra        3-1
+           CR Belouizdad  v USM Alger       0-1
+           CS Constantine v US Souf         3-0
+           JS Kabylie     v ES Sétif        0-1
+           MC Oran        v Paradou AC      2-0
+  Sat Mar 16
+           MC El Bayadh   v JS Saoura       0-1
+           US Biskra      v USM Khenchela   2-1
+
+▪ Matchday 21
+  Sat Mar 23
+           US Souf        v MC El Bayadh    4-5
+           USM Khenchela  v MC Oran         0-0
+  Sun Mar 24
+           NC Magra       v CS Constantine  2-3
+           ES Sétif       v ASO Chlef       0-0
+           JS Kabylie     v CR Belouizdad   0-1
+           USM Alger      v US Biskra       1-0
+  Mon Mar 25
+           JS Saoura      v MC Alger        0-1
+           Paradou AC     v ES Ben Aknoun   0-0
+
+▪ Matchday 22
+  Thu Apr 4
+           CR Belouizdad  v ES Sétif        2-1
+  Fri Apr 5
+           MC El Bayadh   v NC Magra        0-2
+           ASO Chlef      v JS Saoura       1-2
+           MC Alger       v US Souf         3-0
+           US Biskra      v JS Kabylie      1-0
+  Sat Apr 6
+           ES Ben Aknoun  v USM Khenchela   3-2
+           CS Constantine v Paradou AC      2-1
+  Tue May 21
+           MC Oran        v USM Alger       1-0
+
+▪ Matchday 23
+  Tue Apr 16
+           JS Kabylie     v MC Oran         3-1
+  Fri Apr 19
+           ES Sétif       v JS Saoura       2-1
+           NC Magra       v MC Alger        0-0
+           US Souf        v ASO Chlef       0-2
+           USM Khenchela  v CS Constantine  1-2
+           CR Belouizdad  v US Biskra       4-0
+  Sat Apr 20
+           Paradou AC     v MC El Bayadh    1-0
+  Thu May 30
+           USM Alger      v ES Ben Aknoun   0-2
+
+▪ Matchday 24
+  Fri Apr 26
+           JS Saoura      v US Souf         6-0
+           MC El Bayadh   v USM Khenchela   1-0
+           US Biskra      v ES Sétif        2-2
+  Sat Apr 27
+           ASO Chlef      v NC Magra        2-2
+           ES Ben Aknoun  v JS Kabylie      2-3
+           MC Alger       v Paradou AC      1-0
+  Sun Apr 28
+           MC Oran        v CR Belouizdad   1-0
+  Mon Jun 3
+           CS Constantine v USM Alger       1-1
+
+▪ Matchday 25
+  Fri May 10
+           USM Alger      v MC El Bayadh    2-1
+           ES Sétif       v US Souf         3-0
+  Sat May 11
+           JS Kabylie     v CS Constantine  0-0
+           NC Magra       v JS Saoura       1-0
+           Paradou AC     v ASO Chlef       2-3
+           US Biskra      v MC Oran         0-0
+           USM Khenchela  v MC Alger        1-1
+           CR Belouizdad  v ES Ben Aknoun   1-0
+
+▪ Matchday 26
+  Fri May 17
+           ASO Chlef      v USM Khenchela   4-1
+           CS Constantine v CR Belouizdad   1-1
+           ES Ben Aknoun  v US Biskra       2-1
+           JS Saoura      v Paradou AC      2-1
+           MC Alger       v USM Alger       1-0
+           MC El Bayadh   v JS Kabylie      1-1
+           MC Oran        v ES Sétif        4-1
+           US Souf        v NC Magra        0-2
+
+▪ Matchday 27
+  Sat May 25
+           USM Alger      v ASO Chlef       2-1
+  Sun May 26
+           CR Belouizdad  v MC El Bayadh    1-0
+           ES Sétif       v NC Magra        0-0
+           JS Kabylie     v MC Alger        1-1
+           MC Oran        v ES Ben Aknoun   1-0
+           Paradou AC     v US Souf         6-0
+           US Biskra      v CS Constantine  0-1
+           USM Khenchela  v JS Saoura       1-0
+
+▪ Matchday 28
+  Fri Jun 7
+           ASO Chlef      v JS Kabylie      1-1
+           CS Constantine v MC Oran         1-1
+           ES Ben Aknoun  v ES Sétif        1-0
+           JS Saoura      v USM Alger       2-1
+           MC Alger       v CR Belouizdad   0-0
+           MC El Bayadh   v US Biskra       2-1
+           NC Magra       v Paradou AC      2-0
+           US Souf        v USM Khenchela   2-5
+
+▪ Matchday 29
+  Tue Jun 11
+           CR Belouizdad  v ASO Chlef       0-1
+           ES Ben Aknoun  v CS Constantine  0-1
+           ES Sétif       v Paradou AC      2-1
+           JS Kabylie     v JS Saoura       1-1
+           MC Oran        v MC El Bayadh    2-0
+           US Biskra      v MC Alger        1-0
+           USM Alger      v US Souf         3-0
+           USM Khenchela  v NC Magra        2-2
+
+▪ Matchday 30
+  Fri Jun 14
+           ASO Chlef      v US Biskra       2-1
+           CS Constantine v ES Sétif        1-2
+           JS Saoura      v CR Belouizdad   1-2
+           MC El Bayadh   v ES Ben Aknoun   1-0
+           NC Magra       v USM Alger       2-3
+           Paradou AC     v USM Khenchela   2-0
+           US Souf        v JS Kabylie      0-4
+           MC Alger       v MC Oran         3-2
