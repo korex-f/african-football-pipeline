@@ -1,0 +1,460 @@
+= Zambia | Super League 2024
+
+# Date       Fri Aug 18 2023 - Sat Jun 01 2024 (288d)
+# Teams      18
+# Matches    306
+# Source     https://www.rsssf.org/tablesz/zamb2024.html
+# Left out   Nkwazi v Trident  2023-11-25 (abandoned)
+
+
+▪ Matchday 1
+  Fri Aug 18 2023
+           Nkwazi             v Konkola Blades      1-0
+  Sat Aug 19
+           NAPSA Stars        v ZESCO United        0-1
+           Nkana              v Red Arrows          0-1
+           Choma Eagles       v Mutondo Stars       0-0
+           Trident            v Kansanshi Dynamos   1-1
+  Sun Aug 20
+           Forest Rangers     v Kabwe Warriors      1-0
+           Mufulira Wanderers v Green Buffaloes     1-0
+  Wed Aug 30
+           Prison Leopards    v Power Dynamos       0-0
+           MUZA               v Zanaco              1-1
+
+▪ Matchday 2
+  Sat Aug 26
+           Kansanshi Dynamos  v Mufulira Wanderers  0-0
+           Kabwe Warriors     v Trident             2-1
+           Green Buffaloes    v NAPSA Stars         2-1
+           Zanaco             v Forest Rangers      1-1
+           Konkola Blades     v Choma Eagles        0-0
+  Sun Aug 27
+           Mutondo Stars      v Nkana               1-0
+           ZESCO United       v Prison Leopards     1-1
+  Sat Sep 9
+           Power Dynamos      v Nkwazi              2-1
+           Red Arrows         v MUZA                1-1
+
+▪ Matchday 3
+  Sat Sep 2
+           Mufulira Wanderers v Kabwe Warriors      2-2
+           Trident            v Zanaco              0-2
+           MUZA               v Mutondo Stars       2-0
+           Nkwazi             v ZESCO United        1-0
+           Konkola Blades     v Power Dynamos       0-0
+           Choma Eagles       v Nkana               1-0
+           NAPSA Stars        v Kansanshi Dynamos   0-0
+  Sun Sep 3
+           Forest Rangers     v Red Arrows          0-0
+           Prison Leopards    v Green Buffaloes     1-0
+
+▪ Matchday 4
+  Sat Sep 16
+           Green Buffaloes    v Nkwazi              0-0
+           Zanaco             v Mufulira Wanderers  1-0
+           Red Arrows         v Trident             2-0
+  Sun Sep 17
+           Kabwe Warriors     v NAPSA Stars         1-1
+           Kansanshi Dynamos  v Prison Leopards     2-1
+           Mutondo Stars      v Forest Rangers      3-2
+           ZESCO United       v Konkola Blades      3-0
+  Wed Sep 20
+           Power Dynamos      v Choma Eagles        2-0
+           Nkana              v MUZA                1-1
+
+▪ Matchday 5
+  Sat Sep 23
+           Forest Rangers     v Nkana               1-0
+           Konkola Blades     v Green Buffaloes     1-1
+           Mufulira Wanderers v Red Arrows          1-0
+           NAPSA Stars        v Zanaco              3-0
+           Nkwazi             v Kansanshi Dynamos   0-0
+           Prison Leopards    v Kabwe Warriors      1-2
+           Trident            v Mutondo Stars       0-0
+  Sun Sep 24
+           Choma Eagles       v MUZA                0-4
+           Power Dynamos      v ZESCO United        2-2
+
+▪ Matchday 6
+  Sat Sep 30
+           Mutondo Stars      v Mufulira Wanderers  2-1
+           Red Arrows         v NAPSA Stars         1-0
+           Zanaco             v Prison Leopards     0-0
+           ZESCO United       v Choma Eagles        3-2
+  Sun Oct 1
+           Nkana              v Trident             0-0
+           Kabwe Warriors     v Nkwazi              1-1
+           Kansanshi Dynamos  v Konkola Blades      0-1
+  Sat Oct 14
+           MUZA               v Forest Rangers      2-2
+           Green Buffaloes    v Power Dynamos       3-1
+
+▪ Matchday 7
+  Sat Oct 7
+           Konkola Blades     v Kabwe Warriors      0-2
+           Mufulira Wanderers v Nkana               2-1
+           Prison Leopards    v Red Arrows          1-2
+           Trident            v MUZA                0-1
+           ZESCO United       v Green Buffaloes     1-0
+  Sun Oct 8
+           Power Dynamos      v Kansanshi Dynamos   3-1
+           Choma Eagles       v Forest Rangers      2-1
+           NAPSA Stars        v Mutondo Stars       3-2
+           Nkwazi             v Zanaco              1-1
+
+▪ Matchday 8
+  Fri Oct 20
+           Green Buffaloes    v Choma Eagles        2-0
+  Sat Oct 21
+           Zanaco             v Konkola Blades      3-0
+           Forest Rangers     v Trident             1-1
+           MUZA               v Mufulira Wanderers  1-0
+           Nkana              v NAPSA Stars         1-1
+           Mutondo Stars      v Prison Leopards     3-2
+           Red Arrows         v Nkwazi              4-0
+  Sun Oct 22
+           Kansanshi Dynamos  v ZESCO United        1-1
+           Kabwe Warriors     v Power Dynamos       2-0
+
+▪ Matchday 9
+  Sat Oct 28
+           Mufulira Wanderers v Forest Rangers      1-1
+           Konkola Blades     v Red Arrows          1-1
+           NAPSA Stars        v MUZA                1-1
+           Prison Leopards    v Nkana               0-1
+           Choma Eagles       v Trident             2-2
+           Nkwazi             v Mutondo Stars       2-0
+           ZESCO United       v Kabwe Warriors      1-2
+  Sun Oct 29
+           Green Buffaloes    v Kansanshi Dynamos   1-1
+           Power Dynamos      v Zanaco              1-1
+
+▪ Matchday 10
+  Sat Nov 4
+           Forest Rangers     v NAPSA Stars         1-0
+           MUZA               v Prison Leopards     2-0
+           Mutondo Stars      v Konkola Blades      0-1
+           Zanaco             v ZESCO United        1-1
+           Trident            v Mufulira Wanderers  1-2
+           Kabwe Warriors     v Green Buffaloes     3-0
+           Red Arrows         v Power Dynamos       1-1
+  Sun Nov 5
+           Kansanshi Dynamos  v Choma Eagles        0-2
+           Nkana              v Nkwazi              1-3
+
+▪ Matchday 11
+  Wed Nov 8
+           Green Buffaloes    v Zanaco              1-0
+           Kansanshi Dynamos  v Kabwe Warriors      2-0
+           Nkwazi             v MUZA                2-1
+           NAPSA Stars        v Trident             0-0
+           Prison Leopards    v Forest Rangers      2-1
+           ZESCO United       v Red Arrows          1-0
+           Konkola Blades     v Nkana               1-2
+           Power Dynamos      v Mutondo Stars       2-0
+  Thu Nov 9
+           Choma Eagles       v Mufulira Wanderers  0-0
+
+▪ Matchday 12
+  Sat Nov 11
+           Red Arrows         v Green Buffaloes     4-1
+           Zanaco             v Kansanshi Dynamos   1-0
+           Mutondo Stars      v ZESCO United        1-2
+           Forest Rangers     v Nkwazi              1-2
+           MUZA               v Konkola Blades      0-0
+           Kabwe Warriors     v Choma Eagles        0-1
+  Sun Nov 12
+           Nkana              v Power Dynamos       0-2
+           Mufulira Wanderers v NAPSA Stars         2-1
+           Trident            v Prison Leopards     1-1
+
+▪ Matchday 13
+  Sat Nov 25
+           Prison Leopards    v Mufulira Wanderers  2-0
+           Choma Eagles       v NAPSA Stars         3-0
+           Kabwe Warriors     v Zanaco              0-1
+           Konkola Blades     v Forest Rangers      1-1
+           Power Dynamos      v MUZA                1-1
+  Sun Nov 26
+           Nkwazi             v Trident             1-1
+           Kansanshi Dynamos  v Red Arrows          2-1
+           Green Buffaloes    v Mutondo Stars       0-0
+           ZESCO United       v Nkana               3-1
+
+▪ Matchday 14
+  Sat Dec 2
+           Mufulira Wanderers v Nkwazi              1-1
+           NAPSA Stars        v Prison Leopards     1-0
+           Forest Rangers     v Power Dynamos       1-0
+           MUZA               v ZESCO United        1-3
+           Nkana              v Green Buffaloes     2-1
+  Sun Dec 3
+           Zanaco             v Choma Eagles        1-1
+           Red Arrows         v Kabwe Warriors      1-1
+           Mutondo Stars      v Kansanshi Dynamos   2-0
+           Trident            v Konkola Blades      0-0
+
+▪ Matchday 15
+  Sat Dec 9
+           Nkwazi             v NAPSA Stars         0-2
+           Green Buffaloes    v MUZA                1-1
+           ZESCO United       v Forest Rangers      1-1
+           Power Dynamos      v Trident             0-0
+           Konkola Blades     v Mufulira Wanderers  2-0
+           Choma Eagles       v Prison Leopards     4-0
+           Kabwe Warriors     v Mutondo Stars       0-2
+  Sun Dec 10
+           Kansanshi Dynamos  v Nkana               0-0
+           Zanaco             v Red Arrows          1-2
+
+▪ Matchday 16
+  Sat Dec 16
+           Mufulira Wanderers v Power Dynamos       1-3
+           Prison Leopards    v Nkwazi              0-1
+           NAPSA Stars        v Konkola Blades      0-0
+           Red Arrows         v Choma Eagles        1-2
+           Forest Rangers     v Green Buffaloes     2-0
+           MUZA               v Kansanshi Dynamos   1-0
+           Trident            v ZESCO United        2-3
+  Sun Dec 17
+           Mutondo Stars      v Zanaco              1-0
+           Nkana              v Kabwe Warriors      0-1
+
+▪ Matchday 17
+  Fri Dec 22
+           Red Arrows         v Mutondo Stars       3-1
+  Sat Dec 23
+           Green Buffaloes    v Trident             2-0
+           Choma Eagles       v Nkwazi              0-1
+           Konkola Blades     v Prison Leopards     1-1
+           Zanaco             v Nkana               0-1
+           Power Dynamos      v NAPSA Stars         1-1
+           ZESCO United       v Mufulira Wanderers  1-1
+  Sun Dec 24
+           Kansanshi Dynamos  v Forest Rangers      0-0
+           Kabwe Warriors     v MUZA                0-0
+
+▪ Matchday 18
+  Fri Dec 29
+           Green Buffaloes    v Mufulira Wanderers  2-1
+  Sat Dec 30
+           Zanaco             v MUZA                0-0
+           Mutondo Stars      v Choma Eagles        1-2
+           Konkola Blades     v Nkwazi              2-1
+           Red Arrows         v Nkana               1-0
+           Power Dynamos      v Prison Leopards     1-0
+           Kabwe Warriors     v Forest Rangers      1-0
+           Kansanshi Dynamos  v Trident             2-1
+  Sun Dec 31
+           ZESCO United       v NAPSA Stars         1-0
+
+▪ Matchday 19
+  Sat Jan 6 2024
+           Nkwazi             v Power Dynamos       0-3
+           Choma Eagles       v Konkola Blades      0-1
+           MUZA               v Red Arrows          1-4
+           Nkana              v Mutondo Stars       2-1
+           Forest Rangers     v Zanaco              1-1
+           NAPSA Stars        v Green Buffaloes     2-1
+  Sun Jan 7
+           Prison Leopards    v ZESCO United        1-0
+  Wed Jan 10
+           Trident            v Kabwe Warriors      0-1
+           Mufulira Wanderers v Kansanshi Dynamos   0-0
+
+▪ Matchday 20
+  Fri Jan 12
+           Power Dynamos      v Konkola Blades      1-1
+  Sat Jan 13
+           Mutondo Stars      v MUZA                0-1
+           Nkana              v Choma Eagles        0-2
+           Green Buffaloes    v Prison Leopards     1-1
+           Red Arrows         v Forest Rangers      2-0
+           Kabwe Warriors     v Mufulira Wanderers  2-3
+           ZESCO United       v Nkwazi              2-0
+  Sun Jan 14
+           Kansanshi Dynamos  v NAPSA Stars         1-0
+           Zanaco             v Trident             2-1
+
+▪ Matchday 21
+  Sat Feb 17
+           NAPSA Stars        v Kabwe Warriors      1-0
+           Nkwazi             v Green Buffaloes     2-1
+           MUZA               v Nkana               0-1
+           Konkola Blades     v ZESCO United        1-1
+           Prison Leopards    v Kansanshi Dynamos   2-1
+           Forest Rangers     v Mutondo Stars       2-1
+           Mufulira Wanderers v Zanaco              5-0
+           Trident            v Red Arrows          0-1
+  Sun Feb 18
+           Choma Eagles       v Power Dynamos       0-4
+
+▪ Matchday 22
+  Sat Feb 24
+           MUZA               v Choma Eagles        1-0
+           Nkana              v Forest Rangers      1-1
+           Green Buffaloes    v Konkola Blades      4-2
+           Kansanshi Dynamos  v Nkwazi              1-1
+           Red Arrows         v Mufulira Wanderers  0-0
+           Kabwe Warriors     v Prison Leopards     0-0
+           Zanaco             v NAPSA Stars         0-0
+  Sun Feb 25
+           Mutondo Stars      v Trident             0-1
+           ZESCO United       v Power Dynamos       1-1
+
+▪ Matchday 23
+  Sat Mar 2
+           Forest Rangers     v MUZA                0-1
+           Power Dynamos      v Green Buffaloes     1-0
+           Choma Eagles       v ZESCO United        1-1
+           Konkola Blades     v Kansanshi Dynamos   1-0
+           NAPSA Stars        v Red Arrows          0-1
+           Nkwazi             v Kabwe Warriors      1-0
+           Prison Leopards    v Zanaco              0-1
+           Trident            v Nkana               1-2
+  Sun Mar 3
+           Mufulira Wanderers v Mutondo Stars       0-0
+
+▪ Matchday 24
+  Sat Mar 9
+           Nkana              v Mufulira Wanderers  2-1
+           MUZA               v Trident             1-0
+           Green Buffaloes    v ZESCO United        0-1
+           Kabwe Warriors     v Konkola Blades      1-0
+           Kansanshi Dynamos  v Power Dynamos       0-1
+           Red Arrows         v Prison Leopards     2-0
+           Zanaco             v Nkwazi              1-1
+  Sun Mar 10
+           Mutondo Stars      v NAPSA Stars         3-0
+           Forest Rangers     v Choma Eagles        1-1
+
+▪ Matchday 25
+  Sat Mar 16
+           Choma Eagles       v Green Buffaloes     1-3
+           Trident            v Forest Rangers      1-3
+           Mufulira Wanderers v MUZA                0-2
+           Power Dynamos      v Kabwe Warriors      0-0
+           NAPSA Stars        v Nkana               1-0
+           Konkola Blades     v Zanaco              0-0
+           Prison Leopards    v Mutondo Stars       0-1
+           Nkwazi             v Red Arrows          0-1
+  Sun Mar 17
+           ZESCO United       v Kansanshi Dynamos   2-1
+
+▪ Matchday 26
+  Mon Apr 1
+           Mutondo Stars      v Nkwazi              0-1
+  Wed Apr 3
+           Forest Rangers     v Mufulira Wanderers  1-0
+           Kansanshi Dynamos  v Green Buffaloes     0-0
+           Nkana              v Prison Leopards     0-0
+           Red Arrows         v Konkola Blades      2-0
+           Zanaco             v Power Dynamos       0-0
+  Thu Apr 4
+           Kabwe Warriors     v ZESCO United        0-0
+           MUZA               v NAPSA Stars         1-0
+           Trident            v Choma Eagles        4-1
+
+▪ Matchday 27
+  Sat Apr 6
+           Konkola Blades     v Mutondo Stars       0-0
+           Nkwazi             v Nkana               0-0
+           Power Dynamos      v Red Arrows          0-1
+  Sun Apr 7
+           Green Buffaloes    v Kabwe Warriors      1-0
+           Choma Eagles       v Kansanshi Dynamos   4-1
+           Mufulira Wanderers v Trident             0-1
+           NAPSA Stars        v Forest Rangers      1-0
+           Prison Leopards    v MUZA                3-2
+           ZESCO United       v Zanaco              2-2
+
+▪ Matchday 28
+  Wed Apr 17
+           Forest Rangers     v Prison Leopards     1-1
+           Nkana              v Konkola Blades      2-1
+           Mutondo Stars      v Power Dynamos       0-1
+           Trident            v NAPSA Stars         1-1
+           Kabwe Warriors     v Kansanshi Dynamos   2-1
+           Zanaco             v Green Buffaloes     1-1
+  Thu Apr 18
+           Red Arrows         v ZESCO United        2-0
+           Mufulira Wanderers v Choma Eagles        0-1
+  Sat Apr 20
+           Power Dynamos      v Nkana               0-2
+           Nkwazi             v Forest Rangers      1-1
+  Sun Apr 21
+           Choma Eagles       v Kabwe Warriors      1-1
+           Green Buffaloes    v Red Arrows          0-0
+           Kansanshi Dynamos  v Zanaco              2-1
+           Konkola Blades     v MUZA                2-0
+           NAPSA Stars        v Mufulira Wanderers  1-1
+           Prison Leopards    v Trident             1-1
+           ZESCO United       v Mutondo Stars       0-0
+  Wed Apr 24
+           MUZA               v Nkwazi              3-0 [awarded]
+
+▪ Matchday 30
+  Sat Apr 27
+           Nkana              v ZESCO United        0-0
+           Forest Rangers     v Konkola Blades      0-0
+           Red Arrows         v Kansanshi Dynamos   1-0
+           NAPSA Stars        v Choma Eagles        1-0
+  Sun Apr 28
+           Mufulira Wanderers v Prison Leopards     2-0
+           Mutondo Stars      v Green Buffaloes     3-0
+           Zanaco             v Kabwe Warriors      2-1
+           MUZA               v Power Dynamos       3-2
+  Sat May 4
+           Trident            v Nkwazi              1-3
+
+▪ Matchday 31
+  Wed May 15
+           Nkwazi             v Mufulira Wanderers  0-1
+           Prison Leopards    v NAPSA Stars         0-0
+           Power Dynamos      v Forest Rangers      5-0
+           ZESCO United       v MUZA                2-1
+           Choma Eagles       v Zanaco              0-1
+           Kabwe Warriors     v Red Arrows          1-0
+           Kansanshi Dynamos  v Mutondo Stars       1-0
+           Konkola Blades     v Trident             0-1
+  Thu May 16
+           Green Buffaloes    v Nkana               0-0
+
+▪ Matchday 32
+  Sat May 18
+           NAPSA Stars        v Nkwazi              1-2
+           Red Arrows         v Zanaco              1-0
+           Forest Rangers     v ZESCO United        0-0
+           Mufulira Wanderers v Konkola Blades      1-0
+           Mutondo Stars      v Kabwe Warriors      1-1
+           Trident            v Power Dynamos       0-0
+           Prison Leopards    v Choma Eagles        2-0
+  Sun May 19
+           MUZA               v Green Buffaloes     0-0
+           Nkana              v Kansanshi Dynamos   1-0
+
+▪ Matchday 33
+  Sat May 25
+           Choma Eagles       v Red Arrows          0-0
+           Kabwe Warriors     v Nkana               2-0
+           Kansanshi Dynamos  v MUZA                2-0
+           Konkola Blades     v NAPSA Stars         1-1
+           Nkwazi             v Prison Leopards     0-1
+           Power Dynamos      v Mufulira Wanderers  1-0
+           Zanaco             v Mutondo Stars       0-1
+           ZESCO United       v Trident             5-1
+  Sun May 26
+           Green Buffaloes    v Forest Rangers      1-0
+
+▪ Matchday 34
+  Sat Jun 1
+           Forest Rangers     v Kansanshi Dynamos   4-0
+           Mufulira Wanderers v ZESCO United        2-0
+           Mutondo Stars      v Red Arrows          0-1
+           MUZA               v Kabwe Warriors      0-1
+           NAPSA Stars        v Power Dynamos       1-1
+           Nkana              v Zanaco              0-0
+           Nkwazi             v Choma Eagles        2-1
+           Prison Leopards    v Konkola Blades      1-2
+           Trident            v Green Buffaloes     1-1

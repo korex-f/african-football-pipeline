@@ -1,0 +1,455 @@
+= Zimbabwe | Premier Soccer League 2024
+
+# Date       Sat Mar 09 2024 - Sun Nov 24 2024 (260d)
+# Teams      18
+# Matches    306
+# Source     https://ng.soccerway.com/zimbabwe/premier-soccer-league-2024/results/
+
+
+▪ Matchday 1
+  Sat Mar 9 2024
+           Arenel Movers     v Ngezi Platinum     0-0
+           CAPS United       v Chicken Inn        0-1
+           Green Fuel        v Bulawayo Chiefs    2-1
+           FC Platinum       v Chegutu Pirates    1-0
+           ZPC Kariba FC     v TelOne FC          2-2
+  Sun Mar 10
+           Highlanders       v Dynamos            2-1
+           Hwange            v Yadah              1-0
+           Manica            v Simba Bhora        2-3
+  Sat Jun 1
+           Herentals College v Bikita Minerals    1-1
+
+▪ Matchday 2
+  Sat Mar 16
+           Chicken Inn       v Arenel Movers      0-0
+           Dynamos           v Hwange             2-2
+           Herentals College v CAPS United        0-2
+           Ngezi Platinum    v FC Platinum        0-2
+           Simba Bhora       v Green Fuel         1-1
+           TelOne FC         v Manica             3-1
+  Sun Mar 17
+           Bulawayo Chiefs   v Highlanders        1-1
+           Chegutu Pirates   v ZPC Kariba FC      0-1
+  Sun Mar 24
+           Bikita Minerals   v Yadah              1-1
+
+▪ Matchday 3
+  Thu Mar 28
+           Arenel Movers     v Herentals College  0-0
+           CAPS United       v Bikita Minerals    0-1
+           Green Fuel        v TelOne FC          1-1
+           Manica            v Chegutu Pirates    0-0
+           FC Platinum       v Chicken Inn        2-2
+           ZPC Kariba FC     v Ngezi Platinum     0-0
+  Fri Mar 29
+           Highlanders       v Simba Bhora        1-0
+           Hwange            v Bulawayo Chiefs    0-2
+           Yadah             v Dynamos            0-0
+  Sun Mar 31
+           CAPS United       v Arenel Movers      3-1
+           Chegutu Pirates   v Green Fuel         1-0
+           Chicken Inn       v ZPC Kariba FC      0-0
+
+▪ Matchday 4
+  Mon Apr 1
+           Bikita Minerals   v Dynamos            0-1
+           Bulawayo Chiefs   v Yadah              3-1
+           Herentals College v FC Platinum        0-1
+           Ngezi Platinum    v Manica             1-0
+           Simba Bhora       v Hwange             2-0
+           TelOne FC         v Highlanders        0-2
+
+▪ Matchday 5
+  Sat Apr 6
+           Arenel Movers     v Bikita Minerals    2-1
+           Green Fuel        v Ngezi Platinum     2-1
+           FC Platinum       v CAPS United        3-0 [awarded]
+           Yadah             v Simba Bhora        1-2
+           ZPC Kariba FC     v Herentals College  1-2
+  Sun Apr 7
+           Dynamos           v Bulawayo Chiefs    0-0
+           Highlanders       v Chegutu Pirates    3-0
+           Hwange            v TelOne FC          0-1
+           Manica            v Chicken Inn        1-0
+
+▪ Matchday 6
+  Sat Apr 13
+           Bikita Minerals   v Bulawayo Chiefs    2-0
+           Chicken Inn       v Green Fuel         2-0
+           Herentals College v Manica             1-2
+           Ngezi Platinum    v Highlanders        1-1
+  Sun Apr 14
+           Arenel Movers     v FC Platinum        2-2
+           CAPS United       v ZPC Kariba FC      1-1
+           Chegutu Pirates   v Hwange             2-1
+           Simba Bhora       v Dynamos            1-0
+           TelOne FC         v Yadah              2-3
+
+▪ Matchday 7
+  Sat Apr 20
+           Green Fuel        v Herentals College  0-0
+           FC Platinum       v Bikita Minerals    2-2
+           Yadah             v Chegutu Pirates    0-0
+           ZPC Kariba FC     v Arenel Movers      0-0
+  Sun Apr 21
+           Bulawayo Chiefs   v Simba Bhora        1-0
+           Dynamos           v TelOne FC          1-0
+           Highlanders       v Chicken Inn        1-2
+           Hwange            v Ngezi Platinum     0-0
+           Manica            v CAPS United        1-0
+
+▪ Matchday 8
+  Wed Apr 24
+           Bikita Minerals   v Simba Bhora        1-0
+           Chicken Inn       v Hwange             1-0
+           Herentals College v Highlanders        2-2
+           Ngezi Platinum    v Yadah              2-2
+           FC Platinum       v ZPC Kariba FC      0-1
+           TelOne FC         v Bulawayo Chiefs    1-1
+  Thu Apr 25
+           Arenel Movers     v Manica             0-1
+           CAPS United       v Green Fuel         3-0
+           Chegutu Pirates   v Dynamos            0-3 [awarded]
+
+▪ Matchday 9
+  Sat Apr 27
+           Simba Bhora       v TelOne FC          1-1
+           Yadah             v Chicken Inn        2-1
+           ZPC Kariba FC     v Bikita Minerals    0-0
+  Sun Apr 28
+           Bulawayo Chiefs   v Chegutu Pirates    1-0
+           Dynamos           v Ngezi Platinum     2-2
+           Green Fuel        v Arenel Movers      3-0
+           Highlanders       v CAPS United        2-0
+           Hwange            v Herentals College  1-1
+           Manica            v FC Platinum        1-0
+
+▪ Matchday 10
+  Sat May 4
+           Bikita Minerals   v TelOne FC          1-1
+           Chicken Inn       v Dynamos            0-0
+           Herentals College v Yadah              1-0
+           Ngezi Platinum    v Bulawayo Chiefs    1-0
+           FC Platinum       v Green Fuel         1-0
+           ZPC Kariba FC     v Manica             0-2
+  Sun May 5
+           Arenel Movers     v Highlanders        0-0
+           CAPS United       v Hwange             3-0
+           Chegutu Pirates   v Simba Bhora        1-2
+
+▪ Matchday 11
+  Sat May 11
+           Bulawayo Chiefs   v Chicken Inn        0-0
+           Green Fuel        v ZPC Kariba FC      1-0
+           Simba Bhora       v Ngezi Platinum     2-1
+           Yadah             v CAPS United        0-1
+  Sun May 12
+           Dynamos           v Herentals College  1-1
+           Highlanders       v FC Platinum        0-2
+           Hwange            v Arenel Movers      1-1
+           Manica            v Bikita Minerals    1-0
+           TelOne FC         v Chegutu Pirates    0-2
+
+▪ Matchday 12
+  Sat May 18
+           Arenel Movers     v Yadah              0-2
+           Bikita Minerals   v Chegutu Pirates    2-1
+           Herentals College v Bulawayo Chiefs    2-0
+           Ngezi Platinum    v TelOne FC          2-0
+           FC Platinum       v Hwange             3-1
+           ZPC Kariba FC     v Highlanders        1-1
+  Sun May 19
+           CAPS United       v Dynamos            1-1
+           Chicken Inn       v Simba Bhora        3-2
+           Manica            v Green Fuel         2-0
+
+▪ Matchday 13
+  Wed May 22
+           Bulawayo Chiefs   v CAPS United        1-1
+           Chegutu Pirates   v Ngezi Platinum     1-2
+           Green Fuel        v Bikita Minerals    1-1
+           Hwange            v ZPC Kariba FC      0-0
+           Simba Bhora       v Herentals College  0-0
+           TelOne FC         v Chicken Inn        1-1
+           Yadah             v FC Platinum        1-1
+  Thu May 23
+           Dynamos           v Arenel Movers      2-1
+           Highlanders       v Manica             1-1
+
+▪ Matchday 14
+  Sat May 25
+           Bikita Minerals   v Ngezi Platinum     0-2
+           Chicken Inn       v Chegutu Pirates    0-0
+           Herentals College v TelOne FC          2-1
+           ZPC Kariba FC     v Yadah              1-0
+  Sun May 26
+           Arenel Movers     v Bulawayo Chiefs    0-0
+           CAPS United       v Simba Bhora        1-2
+           Green Fuel        v Highlanders        1-1
+           Manica            v Hwange             1-0
+           FC Platinum       v Dynamos            1-0
+
+▪ Matchday 15
+  Sat Jun 15
+           Bulawayo Chiefs   v FC Platinum        0-1
+           Ngezi Platinum    v Chicken Inn        3-0
+           Simba Bhora       v Arenel Movers      3-0
+           Yadah             v Manica             1-1
+  Sun Jun 16
+           Chegutu Pirates   v Herentals College  1-1
+           Dynamos           v ZPC Kariba FC      1-1
+           Highlanders       v Bikita Minerals    1-1
+           Hwange            v Green Fuel         1-0
+           TelOne FC         v CAPS United        1-1
+
+▪ Matchday 16
+  Sat Jun 22
+           Arenel Movers     v TelOne FC          1-2
+           Bikita Minerals   v Chicken Inn        2-1
+           Herentals College v Ngezi Platinum     1-2
+           FC Platinum       v Simba Bhora        1-0
+           ZPC Kariba FC     v Bulawayo Chiefs    0-0
+  Sun Jun 23
+           CAPS United       v Chegutu Pirates    2-1
+           Green Fuel        v Yadah              1-0
+           Highlanders       v Hwange             1-0
+           Manica            v Dynamos            0-0
+
+▪ Matchday 17
+  Sat Jun 29
+           Bulawayo Chiefs   v Manica             0-0
+           Ngezi Platinum    v CAPS United        3-2
+           Simba Bhora       v ZPC Kariba FC      1-0
+           Yadah             v Highlanders        2-0
+  Sun Jun 30
+           Chegutu Pirates   v Arenel Movers      1-0
+           Chicken Inn       v Herentals College  0-0
+           Dynamos           v Green Fuel         1-0
+           Hwange            v Bikita Minerals    2-2
+           TelOne FC         v FC Platinum        1-1
+
+▪ Matchday 18
+  Sat Jul 13
+           Bikita Minerals   v Herentals College  0-1
+           Bulawayo Chiefs   v Green Fuel         2-1
+           Ngezi Platinum    v Arenel Movers      1-0
+           Simba Bhora       v Manica             1-0
+           Yadah             v Hwange             1-1
+  Sun Jul 14
+           Chegutu Pirates   v FC Platinum        1-3
+           Chicken Inn       v CAPS United        0-0
+           Dynamos           v Highlanders        0-2
+           TelOne FC         v ZPC Kariba FC      1-1
+
+▪ Matchday 19
+  Sat Jul 20
+           Arenel Movers     v Chicken Inn        0-1
+           Green Fuel        v Simba Bhora        1-1
+           FC Platinum       v Ngezi Platinum     0-0
+           Yadah             v Bikita Minerals    2-0
+           ZPC Kariba FC     v Chegutu Pirates    0-0
+  Sun Jul 21
+           CAPS United       v Herentals College  0-1
+           Highlanders       v Bulawayo Chiefs    2-0
+           Hwange            v Dynamos            0-1
+           Manica            v TelOne FC          0-0
+
+▪ Matchday 20
+  Wed Jul 24
+           Bikita Minerals   v CAPS United        0-0
+           Bulawayo Chiefs   v Hwange             0-1
+           Herentals College v Arenel Movers      1-2
+           Ngezi Platinum    v ZPC Kariba FC      0-0
+           Simba Bhora       v Highlanders        2-1
+           TelOne FC         v Green Fuel         0-1
+  Thu Jul 25
+           Chegutu Pirates   v Manica             0-0
+           Chicken Inn       v FC Platinum        2-0
+           Dynamos           v Yadah              1-1
+
+▪ Matchday 21
+  Sat Jul 27
+           Arenel Movers     v CAPS United        2-1
+  Sun Jul 28
+           Dynamos           v Bikita Minerals    0-0
+           Green Fuel        v Chegutu Pirates    0-0
+           Highlanders       v TelOne FC          0-0
+           Hwange            v Simba Bhora        0-1
+           Manica            v Ngezi Platinum     0-0
+           FC Platinum       v Herentals College  3-1
+           Yadah             v Bulawayo Chiefs    2-1
+           ZPC Kariba FC     v Chicken Inn        2-0
+
+▪ Matchday 22
+  Sat Aug 3
+           Chicken Inn       v Manica             1-0
+           Herentals College v ZPC Kariba FC      0-0
+           Ngezi Platinum    v Green Fuel         0-0
+           Simba Bhora       v Yadah              1-0
+  Sun Aug 4
+           Bikita Minerals   v Arenel Movers      0-0
+           Bulawayo Chiefs   v Dynamos            1-1
+           CAPS United       v FC Platinum        1-0
+           Chegutu Pirates   v Highlanders        1-2
+           TelOne FC         v Hwange             0-0
+
+▪ Matchday 23
+  Sat Aug 10
+           Bulawayo Chiefs   v Bikita Minerals    1-0
+           Dynamos           v Simba Bhora        1-1
+           Green Fuel        v Chicken Inn        0-0
+           FC Platinum       v Arenel Movers      3-1
+           Yadah             v TelOne FC          1-3
+           ZPC Kariba FC     v CAPS United        0-1
+  Sun Aug 11
+           Highlanders       v Ngezi Platinum     1-1
+           Hwange            v Chegutu Pirates    1-0
+           Manica            v Herentals College  0-0
+
+▪ Matchday 24
+  Sat Aug 24
+           Arenel Movers     v ZPC Kariba FC      0-1
+           Herentals College v Green Fuel         2-1
+           Simba Bhora       v Bulawayo Chiefs    1-0
+  Sun Aug 25
+           Bikita Minerals   v FC Platinum        1-0
+           CAPS United       v Manica             1-0
+           Chegutu Pirates   v Yadah              0-2
+           Chicken Inn       v Highlanders        0-0
+  Sun Sep 8
+           TelOne FC         v Dynamos            0-0
+  Sat Oct 12
+           Ngezi Platinum    v Hwange             6-0
+
+▪ Matchday 25
+  Sat Aug 31
+           Bulawayo Chiefs   v TelOne FC          1-1
+           Green Fuel        v CAPS United        2-2
+           Simba Bhora       v Bikita Minerals    1-0
+           Yadah             v Ngezi Platinum     0-2
+           ZPC Kariba FC     v FC Platinum        1-1
+  Sun Sep 1
+           Dynamos           v Chegutu Pirates    1-0
+           Highlanders       v Herentals College  1-2
+           Hwange            v Chicken Inn        1-0
+  Sun Sep 8
+           Manica            v Arenel Movers      2-1
+
+▪ Matchday 26
+  Sat Sep 14
+           Arenel Movers     v Green Fuel         2-1
+           Herentals College v Hwange             2-0
+           FC Platinum       v Manica             0-1
+  Sun Sep 15
+           Bikita Minerals   v ZPC Kariba FC      0-0
+           CAPS United       v Highlanders        3-2
+           Chegutu Pirates   v Bulawayo Chiefs    1-1
+           Chicken Inn       v Yadah              0-0
+           TelOne FC         v Simba Bhora        1-2
+  Sat Nov 16
+           Ngezi Platinum    v Dynamos            2-0
+
+▪ Matchday 27
+  Wed Sep 25
+           Bulawayo Chiefs   v Ngezi Platinum     1-1
+           Green Fuel        v FC Platinum        1-1
+           Highlanders       v Arenel Movers      2-0
+           Hwange            v CAPS United        2-0
+           Manica            v ZPC Kariba FC      0-1
+           Simba Bhora       v Chegutu Pirates    2-0
+           TelOne FC         v Bikita Minerals    6-1
+           Yadah             v Herentals College  1-0
+  Sun Oct 13
+           Dynamos           v Chicken Inn        0-1
+
+▪ Matchday 28
+  Sat Sep 28
+           Arenel Movers     v Hwange             0-0
+           Herentals College v Dynamos            1-2
+           Ngezi Platinum    v Simba Bhora        0-0
+           FC Platinum       v Highlanders        1-0
+           ZPC Kariba FC     v Green Fuel         0-1
+  Sun Sep 29
+           Bikita Minerals   v Manica             0-0
+           CAPS United       v Yadah              1-1
+           Chegutu Pirates   v TelOne FC          0-1
+           Chicken Inn       v Bulawayo Chiefs    2-0
+
+▪ Matchday 29
+  Sat Oct 5
+           Bulawayo Chiefs   v Herentals College  0-0
+           Green Fuel        v Manica             1-1
+           Simba Bhora       v Chicken Inn        1-0
+           TelOne FC         v Ngezi Platinum     1-0
+           Yadah             v Arenel Movers      5-3
+  Sun Oct 6
+           Chegutu Pirates   v Bikita Minerals    2-1
+           Dynamos           v CAPS United        1-2
+           Highlanders       v ZPC Kariba FC      2-0
+           Hwange            v FC Platinum        2-2
+
+▪ Matchday 30
+  Sat Oct 19
+           Bikita Minerals   v Green Fuel         1-2
+           Chicken Inn       v TelOne FC          0-1
+           Herentals College v Simba Bhora        1-0
+           Ngezi Platinum    v Chegutu Pirates    1-2
+           FC Platinum       v Yadah              3-0
+           ZPC Kariba FC     v Hwange             0-0
+  Sun Oct 20
+           Arenel Movers     v Dynamos            1-2
+           CAPS United       v Bulawayo Chiefs    2-2
+           Manica            v Highlanders        1-0
+
+▪ Matchday 31
+  Sat Nov 2
+           Bulawayo Chiefs   v Arenel Movers      1-0
+           Ngezi Platinum    v Bikita Minerals    1-1
+           Simba Bhora       v CAPS United        2-1
+           TelOne FC         v Herentals College  0-1
+           Yadah             v ZPC Kariba FC      1-1
+  Sun Nov 3
+           Chegutu Pirates   v Chicken Inn        2-1
+           Dynamos           v FC Platinum        2-0
+           Highlanders       v Green Fuel         4-0
+           Hwange            v Manica             2-1
+
+▪ Matchday 32
+  Wed Nov 6
+           Arenel Movers     v Simba Bhora        0-1
+           Bikita Minerals   v Highlanders        2-0
+           Chicken Inn       v Ngezi Platinum     1-1
+           Green Fuel        v Hwange             1-0
+           Herentals College v Chegutu Pirates    1-0
+           FC Platinum       v Bulawayo Chiefs    1-0
+           ZPC Kariba FC     v Dynamos            0-0
+  Thu Nov 7
+           CAPS United       v TelOne FC          1-0
+           Manica            v Yadah              2-0
+
+▪ Matchday 33
+  Sat Nov 9
+           Chicken Inn       v Bikita Minerals    3-0
+           Ngezi Platinum    v Herentals College  4-0
+           Simba Bhora       v FC Platinum        0-2
+  Sun Nov 10
+           Bulawayo Chiefs   v ZPC Kariba FC      0-0
+           Chegutu Pirates   v CAPS United        2-0
+           Dynamos           v Manica             0-0
+           Hwange            v Highlanders        4-3
+           TelOne FC         v Arenel Movers      1-0
+           Yadah             v Green Fuel         3-0
+
+▪ Matchday 34
+  Sat Nov 23
+           Arenel Movers     v Chegutu Pirates    0-0
+           Bikita Minerals   v Hwange             2-0
+           Green Fuel        v Dynamos            2-1
+           Herentals College v Chicken Inn        0-0
+           Manica            v Bulawayo Chiefs    2-1
+           FC Platinum       v TelOne FC          0-0
+           ZPC Kariba FC     v Simba Bhora        1-0
+  Sun Nov 24
+           CAPS United       v Ngezi Platinum     1-3
+           Highlanders       v Yadah              1-1

@@ -1,0 +1,339 @@
+= Malawi | Super League of Malawi 2025
+
+# Date       Sat Apr 05 2025 - Sat Dec 27 2025 (266d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesm/malaw2025.html
+# Left out   Mighty Wanderers v Ekhaya FC  2025-11-05 (abandoned)
+
+
+  Sat Apr 5 2025
+           Silver Strikers      v Nyasa Big Bullets     0-1
+           Ekhaya FC            v Mighty Tigers         2-0
+           MAFCO                v Chitipa United        1-0
+  Sun Apr 6
+           Creck Sporting       v Dedza Dynamos         1-4
+           Songwe Border United v Moyale Barracks       0-1
+           Civil Service United v Karonga United        0-1
+           Mighty Wanderers     v Blue Eagles           3-1
+           Mzuzu City Hammers   v Kamuzu Barracks       1-3
+  Sat Apr 12
+           Blue Eagles          v Songwe Border United  4-0
+           Chitipa United       v Silver Strikers       2-2
+  Sun Apr 13
+           Mighty Tigers        v Mighty Wanderers      2-3
+           Dedza Dynamos        v Mzuzu City Hammers    0-1
+           Kamuzu Barracks      v Moyale Barracks       0-2
+           Karonga United       v MAFCO                 1-0
+  Mon Apr 14
+           Ekhaya FC            v Civil Service United  1-0
+  Wed Apr 16
+           Nyasa Big Bullets    v Creck Sporting        4-1
+  Sat Apr 19
+           MAFCO                v Kamuzu Barracks       0-4
+  Sun Apr 20
+           Blue Eagles          v Creck Sporting        0-0
+           Nyasa Big Bullets    v Songwe Border United  7-0
+  Mon Apr 21
+           Chitipa United       v Ekhaya FC             1-0
+           Mighty Tigers        v Dedza Dynamos         2-0
+  Sat Apr 26
+           Songwe Border United v Ekhaya FC             1-2
+           Moyale Barracks      v Civil Service United  1-1
+           MAFCO                v Mzuzu City Hammers    3-2
+  Sun Apr 27
+           Dedza Dynamos        v Chitipa United        2-0
+           Kamuzu Barracks      v Silver Strikers       0-2
+           Mighty Tigers        v Blue Eagles           1-2
+  Sun May 4
+           Blue Eagles          v Civil Service United  0-2
+           Creck Sporting       v Mighty Tigers         1-0
+  Sat May 10
+           Moyale Barracks      v Blue Eagles           0-0
+           Karonga United       v Mighty Tigers         0-1
+  Sun May 11
+           Mzuzu City Hammers   v Songwe Border United  1-1
+           Chitipa United       v Civil Service United  1-1
+  Wed May 14
+           Dedza Dynamos        v Nyasa Big Bullets     0-1
+  Thu May 15
+           Songwe Border United v Silver Strikers       1-4
+           Mighty Wanderers     v MAFCO                 2-0
+  Sat May 17
+           Kamuzu Barracks      v Ekhaya FC             1-0
+  Sun May 18
+           Nyasa Big Bullets    v Chitipa United        3-0
+           Creck Sporting       v Mighty Wanderers      0-1
+           Dedza Dynamos        v Karonga United        0-4
+  Wed May 21
+           Creck Sporting       v Kamuzu Barracks       0-0
+           Ekhaya FC            v Karonga United        2-0
+  Thu May 22
+           Mighty Tigers        v Chitipa United        1-0
+  Sat May 24
+           MAFCO                v Moyale Barracks       0-1
+           Nyasa Big Bullets    v Kamuzu Barracks       4-0
+           Blue Eagles          v Mzuzu City Hammers    6-1
+  Sun May 25
+           Dedza Dynamos        v Civil Service United  1-0
+           Mighty Wanderers     v Silver Strikers       1-1
+           Creck Sporting       v Songwe Border United  2-0
+  Sat May 31
+           Mighty Wanderers     v Nyasa Big Bullets     1-0
+           MAFCO                v Creck Sporting        1-2
+           Kamuzu Barracks      v Dedza Dynamos         2-2
+           Songwe Border United v Karonga United        0-1
+           Blue Eagles          v Ekhaya FC             0-0
+  Sun Jun 1
+           Silver Strikers      v Civil Service United  2-0
+  Tue Jun 3
+           Mighty Tigers        v Moyale Barracks       1-1
+  Sat Jun 14
+           Ekhaya FC            v Creck Sporting        1-0
+           Civil Service United v MAFCO                 0-0
+  Sun Jun 15
+           Kamuzu Barracks      v Mighty Wanderers      0-3
+           Moyale Barracks      v Chitipa United        0-0
+           Karonga United       v Mzuzu City Hammers    2-0
+           Dedza Dynamos        v Songwe Border United  3-0
+           Nyasa Big Bullets    v Mighty Tigers         2-0
+           Blue Eagles          v Silver Strikers       1-1
+  Wed Jun 18
+           Moyale Barracks      v Mzuzu City Hammers    0-2
+  Sat Jun 21
+           Chitipa United       v Kamuzu Barracks       1-0
+           Blue Eagles          v MAFCO                 2-1
+  Sun Jun 22
+           Mzuzu City Hammers   v Ekhaya FC             1-3
+           Mighty Wanderers     v Dedza Dynamos         2-0
+  Wed Jun 25
+           Silver Strikers      v Karonga United        3-1
+           Nyasa Big Bullets    v Moyale Barracks       3-0
+           Chitipa United       v Songwe Border United  4-0
+           Civil Service United v Creck Sporting        2-0
+  Sat Jun 28
+           Creck Sporting       v Moyale Barracks       1-0
+           MAFCO                v Mighty Tigers         3-1
+           Dedza Dynamos        v Ekhaya FC             0-0
+  Sun Jun 29
+           Karonga United       v Mighty Wanderers      1-1
+           Mzuzu City Hammers   v Chitipa United        0-0
+  Wed Jul 2
+           Kamuzu Barracks      v Civil Service United  1-1
+           Songwe Border United v Mighty Wanderers      0-2
+           Creck Sporting       v Silver Strikers       1-2
+           Ekhaya FC            v Nyasa Big Bullets     0-1
+  Sat Jul 5
+           Mighty Tigers        v Mzuzu City Hammers    1-0
+  Mon Jul 7
+           MAFCO                v Dedza Dynamos         2-0
+           Karonga United       v Kamuzu Barracks       0-1
+  Thu Jul 10
+           Silver Strikers      v MAFCO                 0-0
+  Sat Jul 12
+           Civil Service United v Nyasa Big Bullets     2-1
+           Songwe Border United v Kamuzu Barracks       1-3
+  Sun Jul 13
+           Ekhaya FC            v Mighty Wanderers      0-1
+           Moyale Barracks      v Silver Strikers       1-1
+           Creck Sporting       v Mzuzu City Hammers    1-0
+           Dedza Dynamos        v Blue Eagles           0-0
+           Chitipa United       v Karonga United        0-0
+  Sat Jul 19
+           Mighty Wanderers     v Mzuzu City Hammers    1-0
+           Karonga United       v Blue Eagles           0-1
+           Civil Service United v Songwe Border United  5-0
+  Sun Jul 20
+           Kamuzu Barracks      v Mighty Tigers         0-0
+           Ekhaya FC            v Moyale Barracks       3-0
+           Chitipa United       v Creck Sporting        0-0
+  Sat Jul 26
+           Karonga United       v Creck Sporting        1-0
+           Mighty Tigers        v Civil Service United  0-1
+           Silver Strikers      v Ekhaya FC             3-1
+           Moyale Barracks      v Mighty Wanderers      1-1
+  Sun Jul 27
+           Songwe Border United v MAFCO                 1-3
+           Nyasa Big Bullets    v Blue Eagles           0-1
+  Wed Jul 30
+           Silver Strikers      v Dedza Dynamos         2-1
+  Thu Jul 31
+           Mzuzu City Hammers   v Nyasa Big Bullets     0-2
+  Sat Aug 2
+           Mighty Wanderers     v Chitipa United        1-1
+           Silver Strikers      v Mighty Tigers         0-0
+           Kamuzu Barracks      v Blue Eagles           3-0
+  Sun Aug 3
+           Moyale Barracks      v Karonga United        0-1
+           MAFCO                v Nyasa Big Bullets     0-1
+           Civil Service United v Mzuzu City Hammers    4-0
+  Sat Aug 9
+           Songwe Border United v Mighty Tigers         0-0
+           Ekhaya FC            v MAFCO                 1-0
+           Moyale Barracks      v Dedza Dynamos         3-1
+  Sun Aug 10
+           Civil Service United v Mighty Wanderers      0-0
+           Mzuzu City Hammers   v Silver Strikers       0-2
+           Nyasa Big Bullets    v Karonga United        3-3
+           Chitipa United       v Blue Eagles           1-0
+  Sat Aug 23
+           Chitipa United       v Nyasa Big Bullets     0-2
+           Creck Sporting       v Civil Service United  0-0
+           Kamuzu Barracks      v Songwe Border United  1-0
+           Mighty Tigers        v Silver Strikers       0-1
+  Sun Aug 24
+           Ekhaya FC            v Mzuzu City Hammers    1-2
+           Karonga United       v Moyale Barracks       3-1
+           Blue Eagles          v Dedza Dynamos         0-1
+           MAFCO                v Mighty Wanderers      0-1
+  Wed Aug 27
+           Songwe Border United v Nyasa Big Bullets     1-3
+           Silver Strikers      v Chitipa United        1-0
+           Mighty Wanderers     v Creck Sporting        0-0
+           Civil Service United v Ekhaya FC             1-0
+  Sat Aug 30
+           Mzuzu City Hammers   v Blue Eagles           1-1
+  Sun Aug 31
+           Moyale Barracks      v MAFCO                 1-1
+           Dedza Dynamos        v Kamuzu Barracks       1-0
+           Mighty Tigers        v Karonga United        1-2
+  Sat Sep 27
+           MAFCO                v Ekhaya FC             2-1
+           Nyasa Big Bullets    v Dedza Dynamos         3-0
+           Civil Service United v Kamuzu Barracks       1-0
+  Sun Sep 28
+           Creck Sporting       v Blue Eagles           1-1
+           Chitipa United       v Moyale Barracks       2-0
+           Karonga United       v Songwe Border United  1-0
+  Wed Oct 1
+           Mzuzu City Hammers   v Mighty Tigers         2-1
+  Sat Oct 4
+           Ekhaya FC            v Songwe Border United  4-1
+           Kamuzu Barracks      v MAFCO                 2-2
+           Moyale Barracks      v Mighty Tigers         2-2
+  Sun Oct 5
+           Mzuzu City Hammers   v Civil Service United  1-2
+           Blue Eagles          v Karonga United        1-0
+           Dedza Dynamos        v Mighty Wanderers      0-1
+           Nyasa Big Bullets    v Silver Strikers       2-1
+           Creck Sporting       v Chitipa United        0-0
+  Wed Oct 15
+           Mzuzu City Hammers   v Dedza Dynamos         1-0
+           Songwe Border United v Chitipa United        1-0
+           Mighty Tigers        v Creck Sporting        1-2
+           MAFCO                v Karonga United        2-2
+  Sun Oct 19
+           Mzuzu City Hammers   v Karonga United        0-1
+           Civil Service United v Blue Eagles           3-1
+           Chitipa United       v Dedza Dynamos         1-0
+  Tue Oct 21
+           Silver Strikers      v Creck Sporting        2-1
+           Nyasa Big Bullets    v MAFCO                 3-0
+  Wed Oct 22
+           Ekhaya FC            v Kamuzu Barracks       3-0
+           Blue Eagles          v Mighty Wanderers      1-3
+           Civil Service United v Mighty Tigers         0-0
+  Sat Oct 25
+           Ekhaya FC            v Blue Eagles           1-2
+           Chitipa United       v MAFCO                 2-1
+           Mighty Tigers        v Songwe Border United  1-0
+  Sun Oct 26
+           Moyale Barracks      v Kamuzu Barracks       2-1
+           Nyasa Big Bullets    v Mighty Wanderers      0-3
+  Wed Oct 29
+           Mighty Wanderers     v Songwe Border United  2-0
+           Kamuzu Barracks      v Mzuzu City Hammers    1-0
+  Sat Nov 1
+           Kamuzu Barracks      v Chitipa United        3-0
+           Mzuzu City Hammers   v Creck Sporting        1-1
+           Ekhaya FC            v Dedza Dynamos         1-1
+  Sun Nov 2
+           Mighty Tigers        v MAFCO                 1-1
+           Moyale Barracks      v Songwe Border United  1-0
+  Wed Nov 5
+           Civil Service United v Chitipa United        0-1
+           Dedza Dynamos        v Silver Strikers       0-0
+  Thu Nov 6
+           Blue Eagles          v Nyasa Big Bullets     0-0
+           Songwe Border United v Creck Sporting        1-1
+  Sat Nov 8
+           Mzuzu City Hammers   v Moyale Barracks       2-2
+           Kamuzu Barracks      v Karonga United        1-0
+  Sun Nov 9
+           Dedza Dynamos        v Mighty Tigers         1-1
+  Wed Nov 19
+           Songwe Border United v Mzuzu City Hammers    0-3
+           Creck Sporting       v Karonga United        1-0
+           MAFCO                v Blue Eagles           1-2
+           Mighty Tigers        v Kamuzu Barracks       1-0
+  Sat Nov 22
+           Silver Strikers      v Mighty Wanderers      2-2
+           Ekhaya FC            v Chitipa United        3-0
+  Sun Nov 23
+           Blue Eagles          v Moyale Barracks       1-2
+           Songwe Border United v Dedza Dynamos         0-3
+           Nyasa Big Bullets    v Civil Service United  4-3
+           Mzuzu City Hammers   v MAFCO                 0-0
+  Wed Nov 26
+           Mighty Wanderers     v Mighty Tigers         3-0
+           Karonga United       v Dedza Dynamos         3-1
+           Silver Strikers      v Moyale Barracks       3-0
+  Thu Nov 27
+           MAFCO                v Civil Service United  2-0
+           Kamuzu Barracks      v Nyasa Big Bullets     0-2
+  Sun Nov 30
+           Karonga United       v Ekhaya FC             0-1
+           Creck Sporting       v Nyasa Big Bullets     2-0
+           Chitipa United       v Mighty Wanderers      0-0
+           Dedza Dynamos        v MAFCO                 2-1
+           Civil Service United v Silver Strikers       0-1
+  Wed Dec 3
+           Mzuzu City Hammers   v Mighty Wanderers      2-1
+           Chitipa United       v Mighty Tigers         3-2
+           Civil Service United v Dedza Dynamos         0-0
+           MAFCO                v Songwe Border United  2-0
+  Thu Dec 4
+           Moyale Barracks      v Ekhaya FC             2-1
+           Silver Strikers      v Kamuzu Barracks       1-0
+  Sat Dec 6
+           Karonga United       v Nyasa Big Bullets     0-2
+  Sun Dec 7
+           Silver Strikers      v Songwe Border United  6-0
+           Mighty Wanderers     v Ekhaya FC             1-0
+           Blue Eagles          v Chitipa United        3-1
+           Civil Service United v Moyale Barracks       3-0
+           Kamuzu Barracks      v Creck Sporting        1-0
+  Wed Dec 10
+           Moyale Barracks      v Nyasa Big Bullets     2-0
+           Ekhaya FC            v Silver Strikers       0-1
+           Blue Eagles          v Kamuzu Barracks       3-1
+  Thu Dec 11
+           Mighty Wanderers     v Karonga United        2-0
+  Sat Dec 13
+           Chitipa United       v Mzuzu City Hammers    2-2
+  Sun Dec 14
+           Moyale Barracks      v Creck Sporting        2-0
+           Mighty Wanderers     v Civil Service United  1-0
+           Karonga United       v Silver Strikers       1-1
+           Nyasa Big Bullets    v Ekhaya FC             2-0
+  Wed Dec 17
+           Creck Sporting       v Ekhaya FC             4-2
+  Sat Dec 20
+           Songwe Border United v Blue Eagles           1-2
+           MAFCO                v Silver Strikers       0-1
+           Mighty Tigers        v Nyasa Big Bullets     0-0
+           Mighty Wanderers     v Moyale Barracks       6-0
+  Wed Dec 24
+           Blue Eagles          v Mighty Tigers         1-0
+           Silver Strikers      v Mzuzu City Hammers    3-0
+           Karonga United       v Civil Service United  1-2
+           Dedza Dynamos        v Creck Sporting        0-1
+  Sat Dec 27
+           Creck Sporting       v MAFCO                 1-0
+           Dedza Dynamos        v Moyale Barracks       0-0
+           Karonga United       v Chitipa United        1-0
+           Mighty Tigers        v Ekhaya FC             0-2
+           Mighty Wanderers     v Kamuzu Barracks       2-2
+           Nyasa Big Bullets    v Mzuzu City Hammers    4-0
+           Silver Strikers      v Blue Eagles           1-1
+           Songwe Border United v Civil Service United  0-5

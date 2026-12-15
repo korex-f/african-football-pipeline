@@ -13,10 +13,10 @@ The column Differences then gives the OpenFootball name. A submission must use t
 
 | Status | Seasons |
 |---|---|
-| NEW | 568 |
-| SAME | 28 |
-| DIFFERENT | 22 |
-| ONLY OPENFOOTBALL | 15 |
+| NEW | 649 |
+| SAME | 62 |
+| DIFFERENT | 27 |
+| ONLY OPENFOOTBALL | 16 |
 
 | Country | File | Pipeline | OpenFootball | Status | Differences |
 |---|---|---|---|---|---|
@@ -200,29 +200,29 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | djibouti | 2023-24_dj1.txt | 90 | 0 | NEW |  |
 | djibouti | 2024-25_dj1.txt | 90 | 0 | NEW |  |
 | djibouti | 2025-26_dj1.txt | 90 | 0 | NEW |  |
-| egypt | 1997-98_eg1.txt | 240 | 0 | NEW |  |
-| egypt | 1998-99_eg1.txt | 182 | 0 | NEW |  |
-| egypt | 1999-00_eg1.txt | 182 | 0 | NEW |  |
-| egypt | 2000-01_eg1.txt | 182 | 0 | NEW |  |
-| egypt | 2001-02_eg1.txt | 175 | 0 | NEW |  |
-| egypt | 2002-03_eg1.txt | 182 | 0 | NEW |  |
-| egypt | 2003-04_eg1.txt | 182 | 0 | NEW |  |
-| egypt | 2004-05_eg1.txt | 182 | 0 | NEW |  |
-| egypt | 2005-06_eg1.txt | 182 | 0 | NEW |  |
-| egypt | 2006-07_eg1.txt | 240 | 0 | NEW |  |
-| egypt | 2007-08_eg1.txt | 240 | 0 | NEW |  |
-| egypt | 2008-09_eg1.txt | 241 | 0 | NEW |  |
-| egypt | 2009-10_eg1.txt | 240 | 0 | NEW |  |
-| egypt | 2013-14_eg1.txt | 227 | 0 | NEW |  |
-| egypt | 2014-15_eg1.txt | 380 | 0 | NEW |  |
-| egypt | 2015-16_eg1.txt | 306 | 0 | NEW |  |
-| egypt | 2016-17_eg1.txt | 306 | 0 | NEW |  |
-| egypt | 2017-18_eg1.txt | 306 | 0 | NEW |  |
-| egypt | 2018-19_eg1.txt | 306 | 0 | NEW |  |
-| egypt | 2019-20_eg1.txt | 306 | 0 | NEW |  |
-| egypt | 2020-21_eg1.txt | 306 | 0 | NEW |  |
-| egypt | 2021-22_eg1.txt | 306 | 0 | NEW |  |
-| egypt | 2022-23_eg1.txt | 306 | 0 | NEW |  |
+| egypt | 1997-98_eg1.txt | 240 | 240 | SAME |  |
+| egypt | 1998-99_eg1.txt | 182 | 182 | SAME |  |
+| egypt | 1999-00_eg1.txt | 182 | 182 | SAME |  |
+| egypt | 2000-01_eg1.txt | 182 | 182 | SAME |  |
+| egypt | 2001-02_eg1.txt | 175 | 175 | SAME |  |
+| egypt | 2002-03_eg1.txt | 182 | 182 | SAME |  |
+| egypt | 2003-04_eg1.txt | 182 | 182 | SAME |  |
+| egypt | 2004-05_eg1.txt | 182 | 182 | SAME |  |
+| egypt | 2005-06_eg1.txt | 182 | 182 | SAME |  |
+| egypt | 2006-07_eg1.txt | 240 | 240 | SAME |  |
+| egypt | 2007-08_eg1.txt | 240 | 240 | SAME |  |
+| egypt | 2008-09_eg1.txt | 241 | 241 | SAME |  |
+| egypt | 2009-10_eg1.txt | 240 | 240 | SAME |  |
+| egypt | 2013-14_eg1.txt | 227 | 227 | SAME |  |
+| egypt | 2014-15_eg1.txt | 380 | 380 | SAME |  |
+| egypt | 2015-16_eg1.txt | 306 | 306 | SAME |  |
+| egypt | 2016-17_eg1.txt | 306 | 306 | SAME |  |
+| egypt | 2017-18_eg1.txt | 306 | 306 | SAME |  |
+| egypt | 2018-19_eg1.txt | 306 | 306 | SAME |  |
+| egypt | 2019-20_eg1.txt | 306 | 306 | SAME |  |
+| egypt | 2020-21_eg1.txt | 306 | 306 | SAME |  |
+| egypt | 2021-22_eg1.txt | 306 | 306 | SAME |  |
+| egypt | 2022-23_eg1.txt | 306 | 306 | SAME |  |
 | egypt | 2023-24_eg1.txt | 306 | 306 | DIFFERENT | 2 date, 1 only OpenFootball, 1 only ours, 3 score |
 | egypt | 2024-25_eg1.txt | 225 | 183 | DIFFERENT | 4 date, 42 only ours, 1 score |
 | eswatini | 2003-04_sz1.txt | 122 | 0 | NEW |  |
@@ -324,6 +324,25 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | guinea-bissau | 2024_gw1.txt | 240 | 0 | NEW |  |
 | guinea-bissau | 2025_gw1.txt | 240 | 0 | NEW |  |
 | guinea-bissau | 2026_gw1.txt | 240 | 0 | NEW |  |
+| ivory-coast | 2004_ci1.txt | 182 | 0 | NEW |  |
+| ivory-coast | 2005_ci1.txt | 182 | 0 | NEW |  |
+| ivory-coast | 2006_ci1.txt | 182 | 0 | NEW |  |
+| ivory-coast | 2007_ci1.txt | 182 | 0 | NEW |  |
+| ivory-coast | 2008_ci1.txt | 181 | 0 | NEW |  |
+| ivory-coast | 2009_ci1.txt | 182 | 0 | NEW |  |
+| ivory-coast | 2010_ci1.txt | 182 | 0 | NEW |  |
+| ivory-coast | 2013_ci1.txt | 182 | 0 | NEW |  |
+| ivory-coast | 2014_ci1.txt | 182 | 0 | NEW |  |
+| ivory-coast | 2015_ci1.txt | 182 | 0 | NEW |  |
+| ivory-coast | 2016_ci1.txt | 182 | 0 | NEW |  |
+| ivory-coast | 2017_ci1.txt | 182 | 0 | NEW |  |
+| ivory-coast | 2018_ci1.txt | 182 | 0 | NEW |  |
+| ivory-coast | 2019_ci1.txt | 182 | 0 | NEW |  |
+| ivory-coast | 2022_ci1.txt | 182 | 0 | NEW |  |
+| ivory-coast | 2023_ci1.txt | 240 | 0 | NEW |  |
+| ivory-coast | 2024_ci1.txt | 240 | 0 | NEW |  |
+| ivory-coast | 2025_ci1.txt | 240 | 0 | NEW |  |
+| ivory-coast | 2026_ci1.txt | 240 | 0 | NEW |  |
 | kenya | 2008_ke1.txt | 240 | 0 | NEW |  |
 | kenya | 2009_ke1.txt | 240 | 0 | NEW |  |
 | kenya | 2010_ke1.txt | 240 | 0 | NEW |  |
@@ -371,6 +390,24 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | libya | 2003-04_ly1.txt | 182 | 0 | NEW |  |
 | libya | 2007-08_ly1.txt | 240 | 0 | NEW |  |
 | libya | 2008-09_ly1.txt | 240 | 0 | NEW |  |
+| malawi | 2007_mw1.txt | 210 | 0 | NEW |  |
+| malawi | 2008_mw1.txt | 210 | 0 | NEW |  |
+| malawi | 2009-10_mw1.txt | 210 | 0 | NEW |  |
+| malawi | 2010-11_mw1.txt | 210 | 0 | NEW |  |
+| malawi | 2011-12_mw1.txt | 210 | 0 | NEW |  |
+| malawi | 2012-13_mw1.txt | 210 | 0 | NEW |  |
+| malawi | 2013-14_mw1.txt | 210 | 0 | NEW |  |
+| malawi | 2014_mw1.txt | 210 | 0 | NEW |  |
+| malawi | 2015_mw1.txt | 210 | 0 | NEW |  |
+| malawi | 2016_mw1.txt | 240 | 0 | NEW |  |
+| malawi | 2017_mw1.txt | 240 | 0 | NEW |  |
+| malawi | 2018_mw1.txt | 240 | 0 | NEW |  |
+| malawi | 2019_mw1.txt | 240 | 0 | NEW |  |
+| malawi | 2020-21_mw1.txt | 240 | 0 | NEW |  |
+| malawi | 2022_mw1.txt | 240 | 0 | NEW |  |
+| malawi | 2023_mw1.txt | 240 | 240 | SAME |  |
+| malawi | 2024_mw1.txt | 240 | 240 | SAME |  |
+| malawi | 2025_mw1.txt | 240 | 240 | SAME |  |
 | mali | 2004_ml1.txt | 182 | 0 | NEW |  |
 | mali | 2005-06_ml1.txt | 182 | 0 | NEW |  |
 | mali | 2007-08_ml1.txt | 182 | 0 | NEW |  |
@@ -444,6 +481,29 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | morocco | 2022-23_ma1.txt | 240 | 0 | NEW |  |
 | morocco | 2023-24_ma1.txt | 240 | 240 | DIFFERENT | 3 date |
 | morocco | 2024-25_ma1.txt | 0 | 200 | ONLY OPENFOOTBALL |  |
+| mozambique | 1980_mz1.txt | 0 | 0 | NEW |  |
+| mozambique | 1992_mz1.txt | 41 | 0 | NEW |  |
+| mozambique | 2002_mz1.txt | 132 | 0 | NEW |  |
+| mozambique | 2003_mz1.txt | 132 | 0 | NEW |  |
+| mozambique | 2004_mz1.txt | 132 | 0 | NEW |  |
+| mozambique | 2005_mz1.txt | 132 | 0 | NEW |  |
+| mozambique | 2006_mz1.txt | 132 | 0 | NEW |  |
+| mozambique | 2007_mz1.txt | 182 | 0 | NEW |  |
+| mozambique | 2008_mz1.txt | 182 | 0 | NEW |  |
+| mozambique | 2009_mz1.txt | 182 | 0 | NEW |  |
+| mozambique | 2010_mz1.txt | 182 | 0 | NEW |  |
+| mozambique | 2011_mz1.txt | 182 | 0 | NEW |  |
+| mozambique | 2012_mz1.txt | 182 | 0 | NEW |  |
+| mozambique | 2013_mz1.txt | 182 | 0 | NEW |  |
+| mozambique | 2015_mz1.txt | 182 | 0 | NEW |  |
+| mozambique | 2016_mz1.txt | 240 | 0 | NEW |  |
+| mozambique | 2017_mz1.txt | 240 | 0 | NEW |  |
+| mozambique | 2018_mz1.txt | 240 | 0 | NEW |  |
+| mozambique | 2019_mz1.txt | 240 | 0 | NEW |  |
+| mozambique | 2021_mz1.txt | 182 | 0 | NEW |  |
+| mozambique | 2022_mz1.txt | 132 | 0 | NEW |  |
+| mozambique | 2023_mz1.txt | 132 | 0 | NEW |  |
+| mozambique | 2024_mz1.txt | 132 | 0 | NEW |  |
 | namibia | 2005-06_na1.txt | 132 | 0 | NEW |  |
 | namibia | 2006-07_na1.txt | 132 | 0 | NEW |  |
 | namibia | 2007-08_na1.txt | 132 | 0 | NEW |  |
@@ -464,11 +524,11 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | niger | 2023-24_ne1.txt | 272 | 0 | NEW |  |
 | niger | 2024-25_ne1.txt | 239 | 0 | NEW |  |
 | niger | 2025-26_ne1.txt | 238 | 0 | NEW |  |
-| nigeria | 2003_ng1.txt | 306 | 0 | NEW |  |
-| nigeria | 2004_ng1.txt | 308 | 0 | NEW |  |
-| nigeria | 2005_ng1.txt | 380 | 0 | NEW |  |
-| nigeria | 2007-08_ng1.txt | 379 | 0 | NEW |  |
-| nigeria | 2008-09_ng1.txt | 380 | 0 | NEW |  |
+| nigeria | 2003_ng1.txt | 306 | 306 | SAME |  |
+| nigeria | 2004_ng1.txt | 308 | 306 | DIFFERENT | 2 only ours |
+| nigeria | 2005_ng1.txt | 380 | 380 | SAME |  |
+| nigeria | 2007-08_ng1.txt | 379 | 379 | SAME |  |
+| nigeria | 2008-09_ng1.txt | 380 | 380 | SAME |  |
 | nigeria | 2009-10_ng1.txt | 380 | 380 | DIFFERENT | 20 date, 13 year only |
 | nigeria | 2010-11_ng1.txt | 0 | 380 | ONLY OPENFOOTBALL |  |
 | nigeria | 2011-12_ng1.txt | 0 | 374 | ONLY OPENFOOTBALL |  |
@@ -571,6 +631,20 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | somalia | 2023-24_so1.txt | 132 | 0 | NEW |  |
 | somalia | 2024-25_so1.txt | 132 | 0 | NEW |  |
 | somalia | 2025-26_so1.txt | 132 | 0 | NEW |  |
+| south-africa | 1998-99_za1.txt | 297 | 0 | NEW |  |
+| south-africa | 1999-00_za1.txt | 306 | 0 | NEW |  |
+| south-africa | 2000-01_za1.txt | 306 | 0 | NEW |  |
+| south-africa | 2001-02_za1.txt | 306 | 0 | NEW |  |
+| south-africa | 2002-03_za1.txt | 240 | 0 | NEW |  |
+| south-africa | 2003-04_za1.txt | 240 | 0 | NEW |  |
+| south-africa | 2004-05_za1.txt | 240 | 0 | NEW |  |
+| south-africa | 2005-06_za1.txt | 240 | 0 | NEW |  |
+| south-africa | 2006-07_za1.txt | 240 | 0 | NEW |  |
+| south-africa | 2007-08_za1.txt | 240 | 0 | NEW |  |
+| south-africa | 2008-09_za1.txt | 240 | 0 | NEW |  |
+| south-africa | 2009-10_za1.txt | 240 | 0 | NEW |  |
+| south-africa | 2010-11_za1.txt | 240 | 0 | NEW |  |
+| south-africa | 2024-25_za1.txt | 0 | 189 | ONLY OPENFOOTBALL |  |
 | sudan | 2004_sd1.txt | 132 | 0 | NEW |  |
 | sudan | 2005_sd1.txt | 132 | 0 | NEW |  |
 | sudan | 2006_sd1.txt | 132 | 0 | NEW |  |
@@ -647,12 +721,59 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | uganda | 2023_ug1.txt | 210 | 0 | NEW |  |
 | uganda | 2025_ug1.txt | 240 | 240 | SAME | OpenFootball name: 2024-25_ug1.txt |
 | uganda | 2026_ug1.txt | 240 | 240 | DIFFERENT | 4 date, OpenFootball name: 2025-26_ug1.txt |
+| zambia | 2002_zm1.txt | 239 | 0 | NEW |  |
+| zambia | 2003_zm1.txt | 239 | 0 | NEW |  |
+| zambia | 2004_zm1.txt | 238 | 0 | NEW |  |
+| zambia | 2005_zm1.txt | 239 | 0 | NEW |  |
+| zambia | 2006_zm1.txt | 240 | 0 | NEW |  |
+| zambia | 2007_zm1.txt | 240 | 0 | NEW |  |
+| zambia | 2008_zm1.txt | 240 | 0 | NEW |  |
+| zambia | 2009_zm1.txt | 240 | 0 | NEW |  |
+| zambia | 2011_zm1.txt | 240 | 0 | NEW |  |
+| zambia | 2012_zm1.txt | 240 | 0 | NEW |  |
+| zambia | 2013_zm1.txt | 240 | 0 | NEW |  |
+| zambia | 2014_zm1.txt | 240 | 0 | NEW |  |
+| zambia | 2015_zm1.txt | 240 | 0 | NEW |  |
+| zambia | 2016_zm1.txt | 306 | 0 | NEW |  |
+| zambia | 2017_zm1.txt | 370 | 0 | NEW |  |
+| zambia | 2018_zm1.txt | 380 | 0 | NEW |  |
+| zambia | 2020-21_zm1.txt | 306 | 0 | NEW |  |
+| zambia | 2021-22_zm1.txt | 306 | 306 | SAME |  |
+| zambia | 2021_zm1.txt | 306 | 0 | NEW |  |
+| zambia | 2022_zm1.txt | 306 | 0 | NEW |  |
+| zambia | 2023-24_zm1.txt | 306 | 306 | SAME |  |
+| zambia | 2023_zm1.txt | 306 | 0 | NEW |  |
+| zambia | 2024-25_zm1.txt | 306 | 306 | DIFFERENT | 11 date |
+| zambia | 2024_zm1.txt | 306 | 0 | NEW |  |
+| zambia | 2025-26_zm1.txt | 306 | 306 | DIFFERENT | 2 date |
+| zambia | 2025_zm1.txt | 306 | 0 | NEW |  |
+| zambia | 2026_zm1.txt | 306 | 0 | NEW |  |
 | zanzibar | 2018.txt | 56 | 0 | NEW |  |
 | zanzibar | 2021.txt | 128 | 0 | NEW |  |
 | zanzibar | 2022.txt | 240 | 0 | NEW |  |
 | zanzibar | 2024.txt | 240 | 0 | NEW |  |
 | zanzibar | 2025.txt | 240 | 0 | NEW |  |
 | zanzibar | 2026.txt | 240 | 0 | NEW |  |
+| zimbabwe | 2003_zw1.txt | 182 | 0 | NEW |  |
+| zimbabwe | 2004_zw1.txt | 239 | 0 | NEW |  |
+| zimbabwe | 2005_zw1.txt | 240 | 0 | NEW |  |
+| zimbabwe | 2007_zw1.txt | 240 | 0 | NEW |  |
+| zimbabwe | 2008_zw1.txt | 240 | 0 | NEW |  |
+| zimbabwe | 2009_zw1.txt | 240 | 0 | NEW |  |
+| zimbabwe | 2011_zw1.txt | 240 | 0 | NEW |  |
+| zimbabwe | 2012_zw1.txt | 240 | 0 | NEW |  |
+| zimbabwe | 2013_zw1.txt | 240 | 0 | NEW |  |
+| zimbabwe | 2014_zw1.txt | 240 | 0 | NEW |  |
+| zimbabwe | 2015_zw1.txt | 240 | 0 | NEW |  |
+| zimbabwe | 2016_zw1.txt | 240 | 0 | NEW |  |
+| zimbabwe | 2017_zw1.txt | 306 | 0 | NEW |  |
+| zimbabwe | 2018_zw1.txt | 306 | 0 | NEW |  |
+| zimbabwe | 2019_zw1.txt | 306 | 0 | NEW |  |
+| zimbabwe | 2021-22_zw1.txt | 306 | 306 | DIFFERENT | 1 score, 143 year only |
+| zimbabwe | 2023_zw1.txt | 306 | 306 | SAME |  |
+| zimbabwe | 2024_zw1.txt | 306 | 306 | SAME |  |
+| zimbabwe | 2025_zw1.txt | 306 | 306 | DIFFERENT | 5 date |
+| zimbabwe | 2026_zw1.txt | 305 | 0 | NEW |  |
 
 ## The differences
 
@@ -786,6 +907,12 @@ Team names (pipeline → OpenFootball):
 - Sporting Club Chabab Mohammedia → Chabab Mohammédia
 - Union Touarga Sport → Union de Touarga
 - WAC Casablanca → Wydad AC
+
+### nigeria/2004_ng1.txt
+
+Only in the pipeline file:
+- 2004-09-22 Kano Pillars FC v Gombe United FC 7-1
+- 2004-09-22 Wikki Tourists FC v Ifeanyi Ubah FC 3-0
 
 ### nigeria/2009-10_ng1.txt
 
@@ -1016,3 +1143,74 @@ Team names (pipeline → OpenFootball):
 - SC Villa Kampala → SC Villa
 - UPDF FC Bombo → UPDF FC
 - URA SC Kampala → URA FC
+
+### zambia/2024-25_zm1.txt
+
+Other date:
+- 2024-08-17 Choma Eagles v Kabwe Warriors 1-1 (OpenFootball: 2024-08-18)
+- 2024-08-17 Forest Rangers v Atletico Lusaka 3-1 (OpenFootball: 2024-08-18)
+- 2024-08-17 Indeni v Zanaco 0-2 (OpenFootball: 2024-08-18)
+- 2025-03-13 Atletico Lusaka v Kabwe Warriors 0-0 (OpenFootball: 2025-03-12)
+- 2025-03-13 Choma Eagles v Red Arrows 1-1 (OpenFootball: 2025-03-12)
+
+Team names (pipeline → OpenFootball):
+- Choma Eagles → Green Eagles
+- MUZA → FC MUZA
+- ZESCO → ZESCO United
+
+### zambia/2025-26_zm1.txt
+
+Other date:
+- 2025-08-17 Nkwazi v Green Buffaloes 1-2 (OpenFootball: 2025-08-16)
+- 2025-08-17 Prison Leopards v Nkana 0-0 (OpenFootball: 2025-08-16)
+
+Team names (pipeline → OpenFootball):
+- Choma Eagles → Green Eagles
+- Kansanshi → Kansanshi Dynamos
+- MUZA → FC MUZA
+- Mines → Mines United
+- ZESCO → ZESCO United
+
+### zimbabwe/2021-22_zw1.txt
+
+Other score:
+- 2022-10-01 Herentals College v Cranborne Bullets 1-0 (OpenFootball: 2021-10-01 Herentals College FC v Cranborne Bullets FC 0-0)
+
+Team names (pipeline → OpenFootball):
+- Black Rhinos → Black Rhinos FC
+- Bulawayo Chiefs → Bulawayo Chiefs FC
+- Bulawayo City → Bulawayo City FC
+- CAPS United → CAPS United FC
+- Chicken Inn → Chicken Inn FC
+- Cranborne Bullets → Cranborne Bullets FC
+- Dynamos → Dynamos FC
+- Harare City → Harare City FC
+- Herentals College → Herentals College FC
+- Highlanders → Highlanders FC
+- Manica → Manica Diamonds FC
+- Ngezi Platinum → Ngezi Platinum Stars FC
+- Tenax → Tenax FC
+- Whawha → Whawha FC
+- Yadah → Yadah Stars FC
+
+### zimbabwe/2025_zw1.txt
+
+Other date:
+- 2025-05-24 Bikita Minerals v ZPC Kariba FC 0-0 (OpenFootball: 2025-05-23)
+- 2025-05-24 Green Fuel v MWOS FC 1-1 (OpenFootball: 2025-05-23)
+- 2025-05-24 Kwekwe United FC v TelOne FC 0-1 (OpenFootball: 2025-05-23)
+- 2025-05-24 Ngezi Platinum v Dynamos 2-1 (OpenFootball: 2025-05-23)
+- 2025-05-24 Yadah v FC Platinum 0-0 (OpenFootball: 2025-05-23)
+
+Team names (pipeline → OpenFootball):
+- Bikita Minerals → Bikita Minerals FC
+- CAPS United → CAPS United FC
+- Chicken Inn → Chicken Inn FC
+- Dynamos → Dynamos FC
+- Green Fuel → Green Fuel FC
+- Herentals College → Herentals College FC
+- Highlanders → Highlanders FC
+- Manica → Manica Diamonds FC
+- Ngezi Platinum → Ngezi Platinum Stars FC
+- Simba Bhora → Simba Bhora FC
+- Yadah → Yadah Stars FC
