@@ -150,7 +150,7 @@ def read_team_files(
         path = team_file(league, folder)
         if not path.exists():
             continue
-        teams = _parse(path)
+        teams = parse_team_file(path)
         for team in teams:
             known = names.setdefault(team.team_id, (team.canonical_name, path.name))
             if known[0] != team.canonical_name:
@@ -241,7 +241,7 @@ def check_aliases(league_code: str, teams: list[Team]) -> None:
             earlier.append((team.team_id, years, name))
 
 
-def _parse(path: Path) -> list[Team]:
+def parse_team_file(path: Path) -> list[Team]:
     """Read one file of canonical teams."""
     data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
     entries = data.get("teams")

@@ -22,6 +22,8 @@ from typing import Any
 
 import yaml
 
+from african_football.db.teams import TeamsError, alias_rows, parse_team_file
+
 # Fuzzy match thresholds
 AUTO_APPLY_THRESHOLD = 0.85  # Apply match automatically above this confidence
 REVIEW_THRESHOLD = 0.70  # Flag for review between this and AUTO_APPLY_THRESHOLD
@@ -53,6 +55,7 @@ class TeamNormalizer:
         self,
         canonical_path: str | Path,
         review_log_path: str | Path,
+        season: int | None = None,
     ) -> None:
         """
         Initialise the normalizer and build internal lookup structures.
@@ -60,12 +63,16 @@ class TeamNormalizer:
         Args:
             canonical_path:  Path to the canonical teams YAML file.
             review_log_path: Path to write flagged team names for review.
+            season:          The start year of the season of the names, for
+                             example 2020 for 2020/2021. A name for other
+                             seasons only is not used. None: all names.
 
         Raises:
             FileNotFoundError: If the canonical teams YAML does not exist.
         """
         self.canonical_path = Path(canonical_path)
         self.review_log_path = Path(review_log_path)
+        self.season = season
 
         # Maps every known variation  -> canonical name
         # e.g. "Enyimba", "Enyimba FC", "Enyimba International FC" -> "Enyimba FC"
@@ -116,6 +123,12 @@ class TeamNormalizer:
         """
         Load the canonical teams YAML and build alias lookup structures.
 
+        The file is read with the reader of the database sync
+        (db/teams.py), thus the two readers accept the same files: an
+        empty 'aliases', and aliases and canonical names for some seasons
+        only (decision 34). With a season, a name is used only if the
+        season is in its seasons. Without a season, all names are used.
+
         Args:
             path: Path to the canonical teams YAML file.
 
@@ -130,32 +143,22 @@ class TeamNormalizer:
                 "Create a YAML file with 'teams' list containing "
                 "'canonical', 'slug', and optional 'aliases' fields."
             )
+        try:
+            teams = parse_team_file(path)
+        except TeamsError as error:
+            raise ValueError(str(error)) from None
 
-        with open(path, encoding="utf-8") as file:
-            raw: dict[str, Any] = yaml.safe_load(file)
-
-        if not isinstance(raw, dict) or "teams" not in raw:
-            raise ValueError(
-                f"Invalid canonical teams YAML structure in {path}. "
-                "Expected a top-level 'teams' key containing a list of team definitions."
-            )
-
-        for entry in raw["teams"]:
-            canonical = entry.get("canonical")
-            if not canonical:
-                raise ValueError(
-                    f"Team entry missing 'canonical' field in {path}: {entry}"
-                )
-            self._canonical_names.append(canonical)
-
-            # Map canonical name to itself
-            self._alias_map[canonical] = canonical
-            self._alias_map[canonical.lower()] = canonical
-
-            # Map every alias to the canonical name
-            for alias in entry.get("aliases", []):
-                self._alias_map[alias] = canonical
-                self._alias_map[alias.lower()] = canonical
+        for team in teams:
+            self._canonical_names.append(team.canonical_name)
+            for name, (first, last) in alias_rows(team):
+                if self.season is not None and (
+                    (first is not None and self.season < first)
+                    or (last is not None and self.season > last)
+                ):
+                    continue
+                # Map every name (also the canonical name) to the canonical name
+                self._alias_map[name] = team.canonical_name
+                self._alias_map[name.lower()] = team.canonical_name
 
     def _exact_match(self, raw_name: str) -> str | None:
         """

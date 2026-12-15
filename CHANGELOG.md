@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: The export reads the team files with the reader of the database
+
+**What happened:** `TeamNormalizer` now reads a file of canonical teams with `parse_team_file()` of `db/teams.py`, and gets the start year of the season. See [decision 34](docs/decisions/0034-season-scoped-aliases.md).
+
+**Why it was necessary:** The weekly run of 14 December 2026 failed for 6 leagues (Ivory Coast, Malawi, Mozambique, South Africa, Zambia, Zimbabwe). Their files have an empty `aliases` or an alias for some seasons only. The database sync accepted the files, but the export had its own reader, and it stopped after the seasons were loaded.
+
+**How the project did it:** `TeamNormalizer._load()` uses `parse_team_file()` and `alias_rows()`. With a season, a name for other seasons is not used. `normalise_team_names()` and `canonical_matches()` give the season.
+
+**Verification:** All 47 team files load (no season, 1985, 2020). 2 new unit tests: an empty alias list, and a dated alias that gives the club of the season. All CI checks pass.
+
+**Trade-offs:** None. The two readers cannot disagree again.
+
 ## December 2026: Wrong home teams and repeated lines of RSSSF
 
 **What happened:** `leagues.yaml` has `swapped_matches`: the matches that RSSSF gives with the wrong home team. The first is NPFL 2020/2021, 9 May 2021: now Enugu Rangers 2-0 Enyimba. A result line that a page gives two times is now one match: Nigeria 2004 has 306 matches, not 308. See [decision 52](docs/decisions/0052-swapped-and-repeated-matches.md).

@@ -217,7 +217,7 @@ def normalise_team_names(
         return data
     season_str = build_season_str(season.start_year, season.end_year)
     review_path = review_dir / f"{league.country}_{league.code}_{season_str}.txt"
-    normalizer = TeamNormalizer(canonical_path, review_path)
+    normalizer = TeamNormalizer(canonical_path, review_path, season.start_year)
     matches = [m for stage in data.get("stages", []) for m in stage["matches"]]
     for match in matches + data.get("left_out", []):
         match["home_team"] = normalizer.resolve(match["home_team"])
@@ -273,7 +273,7 @@ def canonical_matches(
         return list(matches)
     season_str = build_season_str(season.start_year, season.end_year)
     review_path = review_dir / f"{league.country}_{league.code}_{season_str}.txt"
-    normalizer = TeamNormalizer(canonical_path, review_path)
+    normalizer = TeamNormalizer(canonical_path, review_path, season.start_year)
     return [
         m.model_copy(
             update={
