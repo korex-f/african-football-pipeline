@@ -58,6 +58,10 @@ The comments in the two files that described the limit were removed.
 
 `sync_teams()` replaces the aliases of a league and gives all its matches their ids again, as before (decision 31). The coverage refresh needs no change: it counts the teams by `coalesce(team_id, 'raw:' || name)` for the matches of each run, and `sync_teams()` calls it after `resolve_team_ids()`. A season where Ajax Cape Town played under its new name now counts one team less (the old Spurs no longer have its matches), which is correct.
 
+## Later change: the export reads the files with the same reader
+
+The weekly run of 14 December 2026 failed for 6 leagues (ci_l1, mw_sl, mz_mocambola, za_psl, zm_sl, zw_psl) after their seasons were loaded. Their files have an empty `aliases` or an alias for some seasons only. The database sync accepted these files, but `TeamNormalizer` (the export of the JSON files and the submission files) had its own reader, and it stopped. Now `TeamNormalizer` reads the file with `parse_team_file()` of `db/teams.py`, and it gets the start year of the season: a name for other seasons is not used. All 47 files load.
+
 ## Trade-offs
 
 - **The file is more complex.** An alias is text or a mapping, and the canonical name has two more keys. A person who edits a file must know that a name without seasons is for all seasons. `check_aliases()` finds a name in two teams with overlapping seasons. It cannot find a name that a person forgot to limit, when only one team has the name.

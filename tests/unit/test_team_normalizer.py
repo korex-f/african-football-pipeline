@@ -141,3 +141,36 @@ class TestThresholds:
     def test_thresholds_are_valid_fractions(self):
         assert 0.0 < REVIEW_THRESHOLD < 1.0
         assert 0.0 < AUTO_APPLY_THRESHOLD < 1.0
+
+
+class TestTeamFileForms:
+    """The forms of the database team files (decision 34)."""
+
+    FILE = """
+teams:
+  - slug: asc-bouake
+    canonical: ASC Bouaké
+    aliases:
+      - {name: Bouaké, to: 1988}
+      - AS Bouake
+  - slug: bouake-fc
+    canonical: Bouaké FC
+    aliases:
+      - {name: Bouaké, from: 1989}
+  - slug: agama
+    canonical: Agama
+    aliases:
+"""
+
+    def _normalizer(self, tmp_path, season):
+        path = tmp_path / "teams.yaml"
+        path.write_text(self.FILE, encoding="utf-8")
+        return TeamNormalizer(path, tmp_path / "review.txt", season)
+
+    def test_a_team_with_an_empty_alias_list(self, tmp_path):
+        assert self._normalizer(tmp_path, 2000).resolve("Agama") == "Agama"
+
+    def test_a_dated_alias_gives_the_club_of_the_season(self, tmp_path):
+        assert self._normalizer(tmp_path, 1985).resolve("Bouaké") == "ASC Bouaké"
+        assert self._normalizer(tmp_path, 1995).resolve("Bouaké") == "Bouaké FC"
+        assert self._normalizer(tmp_path, 1995).resolve("AS Bouake") == "ASC Bouaké"
