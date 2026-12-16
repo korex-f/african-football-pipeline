@@ -46,9 +46,12 @@ _BOLD_LINE = re.compile(r"^\s*(?:year\s+)?<b>(?P<text>.*?)</b>\s*$", re.IGNORECA
 # A season line: <a href="nig2022.html">2021/22</a> Rivers United (Port Harcourt)
 # Before the link, a line can have a row number (' 1 <a href=...', Congo)
 # or the start of italics ('<i><a href=...', Sudan) (decision 28).
+# The text of the link can be in bold: '<a href="zaire98.html"><b>1998</b></a>'
+# (DR Congo, from 1998).
 _SEASON_LINE = re.compile(
     r"^\s*(?:\d{1,3}\.?\s+)?(?:<i>\s*)?"
-    r'<a\s+href="(?P<href>[^"]+)"\s*>(?P<label>[^<]*)</a>(?P<rest>.*)$',
+    r'<a\s+href="(?P<href>[^"]+)"\s*>(?:<b>)?(?P<label>[^<]*)(?:</b>)?</a>'
+    r"(?P<rest>.*)$",
     re.IGNORECASE,
 )
 

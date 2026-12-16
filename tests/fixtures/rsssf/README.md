@@ -11,6 +11,7 @@ The licence of each page: "You are free to copy this document in whole or part p
 | `egychamp.html` | https://www.rsssf.org/tablese/egychamp.html | Ahmed El-Gammal, Amro Hassanin, Tarek Said and RSSSF | 16 Jul 2026 | 24 Nov 2026 |
 | `kongchamp.html` | https://www.rsssf.org/tablesk/kongchamp.html | Julio Bovi Diogo, Hans Schöggl and RSSSF | 26 May 2026 | 25 Nov 2026 |
 | `zafchamp.html` | https://www.rsssf.org/tablesz/zafchamp.html | Hans Schöggl, Neil Morrison, Ian King, Mikael Jönsson and RSSSF | 16 Jul 2026 | 25 Nov 2026 |
+| `zairechamp.html` | https://www.rsssf.org/tablesz/zairechamp.html | Davide Angelini, Hans Schöggl and RSSSF | 21 Jun 2026 | 16 Dec 2026 |
 
 ## Season pages (`seasons/`)
 

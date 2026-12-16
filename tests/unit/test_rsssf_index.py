@@ -199,6 +199,16 @@ def test_congo_row_numbers_before_the_links():
     )
 
 
+def test_dr_congo_links_with_bold_text():
+    # From 1998: '<a href="zaire98.html"><b>1998</b></a>    DC Motema Pembe'.
+    entries = _entries("zairechamp.html")
+    assert len(entries) == 45
+    assert (entries[0].label, entries[-1].label) == ("1964", "2026")
+    by_label = {e.label: e for e in entries}
+    assert by_label["1998"].href == "zaire98.html"
+    assert by_label["2026"].href == "zaire2026.html#lina"
+
+
 def test_south_africa_column_label_before_the_heading():
     # 'year    <b>PSL</b>': the 30 PSL seasons are in their own section.
     psl = _entries("zafchamp.html", "PSL")
@@ -223,6 +233,8 @@ def test_south_africa_line_in_italics():
         ('14. <a href="x94.html">1994</a>  Club', "1994"),
         ('<i><a href="soed2024.html">2024</a>   Al-Hilal</i>', "2024"),
         ('<a href="leso2021.html">2021-22</a> Matlama FC (Maseru)', "2021-22"),
+        ('<a href="zaire98.html"><b>1998</b></a>    DC Motema Pembe', "1998"),
+        ('<a href="zaire2010.html#lina"><b>2010</b></a>  AS Vita Club', "2010"),
     ],
 )
 def test_season_line_forms(line, label):

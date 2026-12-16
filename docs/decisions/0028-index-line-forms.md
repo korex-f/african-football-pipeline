@@ -13,6 +13,7 @@
 | A row number before the link | ` 1 <a href="kong79.html">1979</a>  Etoile du Congo` | not read (Congo 1979–1994) |
 | Italics before the link | `<i><a href="zaf96.html">1996</a>  Kaizer Chiefs</i>` | not read |
 | `-` in place of `/` in the season | `2021-22` (Lesotho) | not read |
+| The season in bold in the link | `<a href="zaire98.html"><b>1998</b></a>  DC Motema Pembe` (DR Congo, from 1998; added December 2026) | not read: DR Congo gave 15 seasons (1964–1997), not 45 |
 | A column label before a heading | `year    <b>PSL</b>` (South Africa) | not a heading: 30 seasons in the list before it |
 
 ## Not read, on purpose
