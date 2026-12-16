@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: RSSSF season links with the season in bold
+
+**What happened:** The reader of the RSSSF lists of champions (`sources/rsssf/index.py`) reads a season link with the season in bold: `<a href="zaire98.html"><b>1998</b></a>`. See [decision 28](docs/decisions/0028-index-line-forms.md).
+
+**Why it was necessary:** Roadmap step 7 adds DR Congo Linafoot. Its list of champions gives this form from 1998. The reader found 15 seasons (1964–1997), not 45 (1964–2026).
+
+**How the project did it:** The pattern of a season line accepts `<b>` and `</b>` around the text of the link.
+
+**Verification:** All 47 index pages of `leagues.yaml`, before and after: the same entries. The DR Congo page is a new fixture: 45 seasons, 1964 to 2026. 3 new unit tests. All CI checks pass.
+
+**Trade-offs:** None.
+
 ## December 2026: Branch names keep the letters with an accent
 
 **What happened:** `branch_name()` of `pipeline/openfootball_prepare.py` changes a letter with an accent to the letter without the accent. "Moçambola" gives `add-mocambola-…`, not `add-mo-ambola-…`. See [decision 51](docs/decisions/0051-openfootball-auto-prepare.md).
