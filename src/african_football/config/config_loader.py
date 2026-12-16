@@ -10,6 +10,7 @@ Typical usage:
     leagues = load_leagues("config/leagues.yaml")
 """
 
+import re
 from datetime import date
 from pathlib import Path
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
@@ -17,6 +18,9 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 import yaml
 
 from african_football.models.league_model import LeagueConfig, SwappedMatch
+
+# A season label of the pipeline: '2021' or '2020/2021' (decision 20).
+_SEASON_LABEL = re.compile(r"(?P<start>\d{4})(?:/(?P<end>\d{4}))?")
 
 
 def load_leagues(config_path: str | Path) -> list[LeagueConfig]:
@@ -114,6 +118,7 @@ def _parse_league_entry(entry: dict) -> LeagueConfig:
         rsssf_index=entry.get("rsssf_index", ""),
         rsssf_section=_section(entry.get("rsssf_section", "")),
         rsssf_league=entry.get("rsssf_league", ""),
+        rsssf_labels=_rsssf_labels(entry.get("rsssf_labels")),
         season_links=_season_links(entry.get("season_links", [])),
         expected_matches=_expected_matches(entry.get("expected_matches")),
         incomplete_seasons=_incomplete_seasons(entry.get("incomplete_seasons")),
@@ -125,6 +130,43 @@ def _section(value: str | list[str]) -> str | tuple[str, ...]:
     """Give the rsssf_section of a YAML entry: one heading as text, or a list
     of headings as a tuple (a dataclass field must not be a list)."""
     return tuple(value) if isinstance(value, list) else value
+
+
+def _rsssf_labels(value: dict | None) -> dict[str, str]:
+    """Give the rsssf_labels of a YAML entry: the label of the RSSSF list,
+    and the label of the season (decision 53).
+
+    str() makes a label text, as in _expected_matches(). Each label must be
+    a season label: '2021' or '2020/2021'.
+
+    Raises:
+        ValueError: The value is not a mapping, a label is not a season
+            label, two RSSSF labels give the same season, or a pair has the
+            same label two times.
+    """
+    if value is None:
+        return {}
+    if not isinstance(value, dict):
+        raise ValueError(
+            f"rsssf_labels must be a mapping of a label to a label: {value!r}."
+        )
+    labels: dict[str, str] = {}
+    for key, target in value.items():
+        rsssf, season = str(key), str(target)
+        for label in (rsssf, season):
+            match = _SEASON_LABEL.fullmatch(label)
+            # The second year must be the year after the first (decision 20).
+            if match is None or (
+                match["end"] is not None
+                and int(match["end"]) != int(match["start"]) + 1
+            ):
+                raise ValueError(f"rsssf_labels: {label!r} is not a season label.")
+        if rsssf == season:
+            raise ValueError(f"rsssf_labels: {rsssf!r} gives the same label.")
+        if season in labels.values():
+            raise ValueError(f"rsssf_labels: two labels give {season!r}.")
+        labels[rsssf] = season
+    return labels
 
 
 def _season_links(value: list[list[str]]) -> tuple[tuple[str, str], ...]:

@@ -13,6 +13,9 @@
 # expected_matches: optional; the expected number of matches of a season,
 #   by label (for example "2019": 90), only for a season that is not a
 #   double round-robin of its teams (decision 37).
+# rsssf_labels: optional; a label of the RSSSF list of champions and the
+#   label of the season (for example "2021": "2020/2021"), only if the list
+#   gives a season by its last year (decision 53).
 # incomplete_seasons: optional; the seasons that are not complete, by label,
 #   with the reason (for example "1958": "RSSSF has only the known results").
 #   Such a season gets no submission file (decision 44). The pipeline also
@@ -198,6 +201,62 @@ leagues:
     timezone: Africa/Djibouti
     submission_code: dj1
     rsssf_index: tablesd/djichamp.html
+    incomplete_seasons:
+      # The list of champions links the Super Ligue: a second stage of the
+      # top 5 teams (20 matches), not the league season (decision 53).
+      "2017": "RSSSF link dji2017.html#sup gives only the Super Ligue of the top 5"
+      "2018": "RSSSF link dji2018.html#sup gives only the Super Ligue of the top 5"
+      "2019": "RSSSF link dji2019.html#sup gives only the Super Ligue of the top 5"
+
+  - code: cd_l1
+    name: DR Congo Linafoot
+    country: dr-congo
+    slug: "ligue-1"
+    fetch_halftime: false
+    timezone: Africa/Kinshasa
+    submission_code: cd1
+    rsssf_index: tablesz/zairechamp.html
+    # The list of champions gives these seasons by their last year; the
+    # season pages give the two years ("Linafoot 2020/21"). Decision 53.
+    rsssf_labels:
+      "2006": "2005/2006"
+      "2007": "2006/2007"
+      "2008": "2007/2008"
+      "2009": "2008/2009"
+      "2014": "2013/2014"
+      "2015": "2014/2015"
+      "2016": "2015/2016"
+      "2017": "2016/2017"
+      "2018": "2017/2018"
+      "2019": "2018/2019"
+      "2020": "2019/2020"
+      "2021": "2020/2021"
+      "2022": "2021/2022"
+      "2023": "2022/2023"
+      "2024": "2023/2024"
+      "2025": "2024/2025"
+      "2026": "2025/2026"
+    expected_matches:
+      # 2 groups of 8 (56 each) and a championship playoff of 4 (12).
+      # RSSSF page zaire2014.
+      "2013/2014": 124
+      # A season that the league shortened by an official decision, with a
+      # champion, gets a file (decision 44). RSSSF pages zaire2015 to 2025.
+      # 2 groups of 10, first half only (45 + 44: one match not played),
+      # and a championship playoff of 10, one round (45).
+      "2014/2015": 134
+      # 20 teams, one round-robin: the second half was cancelled.
+      "2021/2022": 190
+      # 2 groups of 10 (88 + 90: 2 matches not played), a championship
+      # playoff of 8 (56), and 2 relegation groups of 6, one round (30).
+      "2023/2024": 264
+      # 2 groups of 12 and 13, shortened to end by 31 May (132 + 121), and
+      # a playoff stage (96).
+      "2024/2025": 349
+    incomplete_seasons:
+      "2019/2020": >-
+        Abandoned on 13 May 2020 (COVID-19), TP Mazembe champions; RSSSF has
+        182 results, but the final table has 176 matches. Check before a file.
 
   - code: sz_pl
     name: Premier League of Eswatini

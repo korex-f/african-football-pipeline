@@ -33,6 +33,7 @@ Each file shows one form of the pages ([decision 22](../../../docs/decisions/002
 | `seasons/egy53.html` | https://www.rsssf.org/tablese/egy53.html | Tarek Said and RSSSF | 21 Mar 2007 | The results of each team as a grid (not read; reported) |
 | `seasons/egy95.html` | https://www.rsssf.org/tablese/egy95.html | Josef Bobrowsky and RSSSF | 27 Sep 1999 | A final table only; a cup final with a label (`Cup Final:`) |
 | `seasons/nig99.html` | https://www.rsssf.org/tablesn/nig99.html | Eric Boesenberg, Karel Stokkermans, Hans Schöggl and RSSSF | 7 Jun 2013 | Dates of two days (`[Mar 24,25]`); rounds without a date |
+| `seasons/zaire2022.html` | https://www.rsssf.org/tablesz/zaire2022.html | Hans Schöggl, Karel Stokkermans and RSSSF | 29 Jan 2026 | An anchor in a competition heading (`<h4><a name="lina">`), decision 53 |
 
 ## Season pages of other countries (`seasons/`, decision 24)
 

@@ -1,0 +1,347 @@
+# config/canonical_teams/dr-congo_cd_l1.yaml
+# Canonical team names for DR Congo Linafoot.
+# Aliases are spelling / naming variants that should normalize to canonical.
+# Names from 2010: RSSSF and Soccerway, paired by match date and score.
+
+teams:
+
+  - canonical: AC Capaco
+    slug: ac-capaco
+    aliases:
+      - Capaco
+
+  - canonical: AC Dibumba
+    slug: ac-dibumba
+    aliases:
+      - Dibumba
+
+  - canonical: AC Kuya Sport
+    slug: ac-kuya-sport
+    aliases:
+      - AC Kuya
+
+  - canonical: AC Nkoy Bilombe
+    slug: ac-nkoy-bilombe
+    aliases:
+      - Nkoyi Bilombe
+
+  - canonical: AC Rangers
+    slug: ac-rangers
+    aliases: []
+
+  - canonical: AF Anges Verts
+    slug: af-anges-verts
+    aliases:
+      - Ufalya Simba
+
+  - canonical: AS Babeti Ya Sika
+    slug: as-babeti-ya-sika
+    aliases: []
+
+  - canonical: AS Bantous
+    slug: as-bantous
+    aliases:
+      - Bantous
+
+  - canonical: AS Dauphin Noir
+    slug: as-dauphin-noir
+    aliases:
+      - Dauphins Noirs
+
+  - canonical: AS Dragons/Bilima
+    slug: as-dragons-bilima
+    aliases:
+      - Dragons
+
+  - canonical: AS Kabasha
+    slug: as-kabasha
+    aliases: []
+
+  - canonical: AS Malole
+    slug: as-malole
+    aliases:
+      - Malole
+
+  - canonical: AS Maniema Union
+    slug: as-maniema-union
+    aliases:
+      - Maniema
+
+  - canonical: AS Martin Pêcheur
+    slug: as-martin-pecheur
+    aliases: []
+
+  - canonical: AS Ndjadi
+    slug: as-ndjadi
+    aliases:
+      - FC Ndjadi
+
+  - canonical: AS Ndombe
+    slug: as-ndombe
+    aliases:
+      - Ndombe
+
+  - canonical: AS New Soger
+    slug: as-new-soger
+    aliases: []
+
+  - canonical: AS Nika
+    slug: as-nika
+    aliases:
+      - AS Nika (Kasongo)
+      - Nika
+
+  - canonical: AS Nyuki
+    slug: as-nyuki
+    aliases:
+      - Nyuki
+      - FC Nyuki
+
+  - canonical: AS Saint-Luc
+    slug: as-saint-luc
+    aliases:
+      - AS St Luc
+      - Saint-Luc
+
+  - canonical: AS Simba
+    slug: as-simba
+    aliases:
+      - Simba
+
+  - canonical: AS Veti Club
+    slug: as-veti-club
+    aliases:
+      - Veti
+      - Veti Club Matadi
+
+  - canonical: AS Vita Club
+    slug: as-vita-club
+    aliases:
+      - AS V. Club
+      - AS V.Club
+
+  - canonical: AS Vutuka
+    slug: as-vutuka
+    aliases:
+      - Vutuka
+
+  - canonical: Blessing FC
+    slug: blessing-fc
+    aliases:
+      - Blessing
+
+  - canonical: CS Don Bosco
+    slug: cs-don-bosco
+    aliases:
+      - Don Bosco
+
+  - canonical: CS Eldorado
+    slug: cs-eldorado
+    aliases:
+      - El Dorado
+
+  - canonical: CS Makiso
+    slug: cs-makiso
+    aliases:
+      - Makiso
+
+  - canonical: CS Manika
+    slug: cs-manika
+    aliases:
+      - Manika
+
+  - canonical: CS Matiti Mabe
+    slug: cs-matiti-mabe
+    aliases: []
+
+  - canonical: Céleste FC
+    slug: celeste-fc
+    aliases:
+      - Celeste
+
+  - canonical: DC Motema Pembe
+    slug: dc-motema-pembe
+    aliases:
+      - Motema Pembe
+
+  - canonical: DC Virunga
+    slug: dc-virunga
+    aliases:
+      - Virunga
+
+  - canonical: Ecofoot Katumbi
+    slug: ecofoot-katumbi
+    aliases: []
+
+  - canonical: Etoile du Kivu
+    slug: etoile-du-kivu
+    aliases:
+      - FC Etoile du Kivu
+      - Etoile de Kivu
+
+  - canonical: FC Ajax
+    slug: fc-ajax
+    aliases: []
+
+  - canonical: FC Lubumbashi Sport
+    slug: fc-lubumbashi-sport
+    aliases:
+      - Lubumbashi Sport
+
+  - canonical: FC Lupopo (Kikwit)
+    slug: fc-lupopo-kikwit
+    aliases: []
+
+  - canonical: FC MK Etanchéité
+    slug: fc-mk-etancheite
+    aliases:
+      - MK Etancheite
+
+  - canonical: FC Mont Bleu
+    slug: fc-mont-bleu
+    aliases:
+      - Mont Bleu
+
+  - canonical: FC New Jak
+    slug: fc-new-jak
+    aliases:
+      - New Jack
+
+  - canonical: FC Nkoy
+    slug: fc-nkoy
+    aliases: []
+
+  - canonical: FC Nord Sport
+    slug: fc-nord-sport
+    aliases:
+      - Nord Sport
+
+  - canonical: FC Océan Pacifique
+    slug: fc-ocean-pacifique
+    aliases:
+      - Ocean Pacifique
+
+  - canonical: FC Renaissance du Congo (2023)
+    slug: fc-renaissance-du-congo-2023
+    aliases:
+      - {name: FC Renaissance, from: 2025/2026}
+
+  - canonical: FC Saint-Eloi Lupopo
+    slug: fc-saint-eloi-lupopo
+    aliases:
+      - FC St Eloi Lupopo
+      - St Eloi Lupopo
+
+  - canonical: FC Simba Kamikaze
+    slug: fc-simba-kamikaze
+    aliases:
+      - FC Simba
+
+  - canonical: FC Tanganyika
+    slug: fc-tanganyika
+    aliases:
+      - Tanganyika
+
+  - canonical: FC Tshikas
+    slug: fc-tshikas
+    aliases:
+      - Tshikas
+
+  - canonical: JS Groupe Bazano
+    slug: js-groupe-bazano
+    aliases:
+      - Groupe Bazano
+
+  - canonical: JS Likasi
+    slug: js-likasi
+    aliases: []
+
+  - canonical: Les Aigles du Congo
+    slug: les-aigles-du-congo
+    aliases:
+      # Les Aigles du Congo took the place of Jeunesse Sportive de Kinshasa
+      # in 2023 (RSSSF page zaire2024). The two never played in the same
+      # season: one club.
+      - Aigles du Congo
+      - JSK
+      - Jeunesse Sportive de Kinshasa
+
+  - canonical: OC Bukavu Dawa
+    slug: oc-bukavu-dawa
+    aliases:
+      - Bukavu Dawa
+
+  - canonical: OC Muungano
+    slug: oc-muungano
+    aliases:
+      - Muungano
+
+  - canonical: OC Renaissance du Congo
+    slug: oc-renaissance-du-congo
+    aliases:
+      - OC Renaissance
+      - {name: FC Renaissance, to: 2021/2022}
+      - {name: Renaissance, to: 2024/2025}
+
+  - canonical: OCK
+    slug: ock
+    aliases: []
+
+  - canonical: Racing Club Kinshasa
+    slug: racing-club-kinshasa
+    aliases:
+      - RCK
+
+  - canonical: Rojolu SC
+    slug: rojolu-sc
+    aliases:
+      - Rojolu
+
+  - canonical: Shark XI FC
+    slug: shark-xi-fc
+    aliases:
+      - Shark XI
+
+  - canonical: SM Sanga Balende
+    slug: sm-sanga-balende
+    aliases:
+      - Sanga Balende
+
+  - canonical: TC Elima
+    slug: tc-elima
+    aliases:
+      - Elima
+
+  - canonical: TP CIOD de Pangi
+    slug: tp-ciod-de-pangi
+    aliases: []
+
+  - canonical: TP Mazembe
+    slug: tp-mazembe
+    aliases:
+      - Mazembe
+
+  - canonical: TP Molunge
+    slug: tp-molunge
+    aliases:
+      - Molunge
+
+  - canonical: TS Malekesa
+    slug: ts-malekesa
+    aliases:
+      - Malekesa
+
+  - canonical: US Panda B52
+    slug: us-panda-b52
+    aliases:
+      - US Panda
+
+  - canonical: US Socozaki
+    slug: us-socozaki
+    aliases:
+      - Socozaki
+
+  - canonical: US Tshinkunku
+    slug: us-tshinkunku
+    aliases:
+      - Tshinkunku

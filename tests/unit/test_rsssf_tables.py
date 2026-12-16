@@ -743,3 +743,10 @@ def test_check_does_not_count_a_walkover_without_a_score():
     ]
     [check] = table_check(rows, matches)
     assert check.found_matches == 1
+
+
+def test_tables_of_the_competition_of_an_anchor_in_a_heading():
+    # zaire2022.html: the anchor 'lina' is in the heading of the league.
+    rows, _ = _tables("zaire2022.html", anchor="lina")
+    assert len(rows) == 20
+    assert rows[0].team_raw.startswith("TP Mazembe")

@@ -234,6 +234,21 @@ def test_unknown_anchor_is_a_problem():
     )
 
 
+def test_anchor_in_a_competition_heading():
+    # zaire2022.html: '<h4><a name="lina">Linafoot 2021/22</a></h4>'. The
+    # anchor names the competition of a page with one season. The page has
+    # the cup and the regional leagues too.
+    matches, _ = _parse("zaire2022.html", 2022, 2022, anchor="lina")
+    counted = [
+        m for m in matches if m.status in (MatchStatus.PLAYED, MatchStatus.AWARDED)
+    ]
+    # 20 teams, one round-robin: 190 matches.
+    assert len(counted) == 190
+    assert {m.stage for m in matches} == {"Linafoot 2021/22"}
+    # The page title (2021/22) gives the years of the dates, not the label.
+    assert min(m.match_date for m in matches if m.match_date) == date(2021, 9, 15)
+
+
 def test_crosstable_is_reported():
     matches, problems = _parse("gha2013.html", 2012, 2013)
     assert len(matches) == 242

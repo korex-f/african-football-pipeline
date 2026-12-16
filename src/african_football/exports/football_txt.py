@@ -63,6 +63,9 @@ def heading_title(league_name: str, country: str, label: str) -> str:
     name = league_name
     prefix = country_name + " "
     if name.lower().startswith(prefix.lower()):
+        # The league name gives the spelling of the country: 'DR Congo
+        # Linafoot' gives 'DR Congo', not 'Dr Congo'.
+        country_name = name[: len(prefix) - 1]
         name = name[len(prefix) :]
     return f"{country_name} | {name} {label}"
 

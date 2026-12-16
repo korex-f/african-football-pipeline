@@ -59,6 +59,12 @@ class LeagueConfig:
                          'Girabola|Campeonato Nacional'. Empty: the rules of
                          choose_league() decide (decision 24). Use it only
                          when the rules choose wrongly for this league.
+        rsssf_labels:    The season labels of the RSSSF list of champions that
+                         are not the label of the season, for example
+                         {'2021': '2020/2021'}: the list gives a season by its
+                         last year (DR Congo, from 2014). The RSSSF adapter
+                         gives the season the second label (decision 53).
+                         Empty: the label of the list is correct.
         season_links:    Pairs of season labels of this league that are one
                          season, for example ('2023', '2022/2023'). Use a pair
                          only when the match dates cannot link the two
@@ -93,6 +99,7 @@ class LeagueConfig:
     rsssf_index: str = ""
     rsssf_section: str | tuple[str, ...] = ""
     rsssf_league: str = ""
+    rsssf_labels: dict[str, str] = field(default_factory=dict)
     season_links: tuple[tuple[str, str], ...] = ()
     # A dict default must be a new dict for each object: one {} is shared
     # by all objects, and dataclass refuses it.
