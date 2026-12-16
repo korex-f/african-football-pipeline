@@ -10,6 +10,8 @@
 - **Why:** The comparison (decision 49) knows only the files of openfootball/world `master`. A season in an open pull request is NEW until the pull request is merged. Thus a second preparation can put the same season in a second pull request: for example, a new Ghana season gives a new branch name with all 16 Ghana seasons. And a manual start for each league is work that the pipeline can do.
 - **How the project did it:** see below.
 
+- **Note (December 2026):** A branch name keeps a letter with an accent as the letter without the accent: "Moçambola" gives `add-mocambola-1980-2015`. Before, the letter became a hyphen (`add-mo-ambola-1980-2015`).
+
 ## How the project did it
 
 1. **The module** (`src/african_football/pipeline/openfootball_prepare.py`).

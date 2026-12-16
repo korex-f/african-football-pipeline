@@ -36,6 +36,7 @@ import json
 import re
 import shutil
 import sys
+import unicodedata
 from collections.abc import Collection, Sequence
 from dataclasses import dataclass
 from pathlib import Path
@@ -162,8 +163,16 @@ def year_span(seasons: Sequence[NewSeason]) -> str:
 
 
 def branch_name(league: LeagueConfig, seasons: Sequence[NewSeason]) -> str:
-    """'add-ghana-premier-league-1999-2016': the league name and the years."""
-    slug = re.sub(r"[^a-z0-9]+", "-", league.name.lower()).strip("-")
+    """'add-ghana-premier-league-1999-2016': the league name and the years.
+
+    A letter with an accent becomes the letter without the accent:
+    'Moçambola' gives 'mocambola', not 'mo-ambola'.
+    """
+    # NFKD splits 'ç' into 'c' and a combining mark. The ASCII encoding
+    # removes the mark and keeps the 'c'.
+    name = unicodedata.normalize("NFKD", league.name)
+    name = name.encode("ascii", "ignore").decode("ascii")
+    slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
     return f"add-{slug}-{year_span(seasons)}"
 
 

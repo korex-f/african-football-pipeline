@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Branch names keep the letters with an accent
+
+**What happened:** `branch_name()` of `pipeline/openfootball_prepare.py` changes a letter with an accent to the letter without the accent. "Moçambola" gives `add-mocambola-…`, not `add-mo-ambola-…`. See [decision 51](docs/decisions/0051-openfootball-auto-prepare.md).
+
+**Why it was necessary:** The weekly run of 15 December 2026 prepared 59 branches. The names of three branches had a hyphen in place of a letter: `add-mali-premi-re-division-2004-2026`, `add-mo-ambola-1980-2015` and `add-mo-ambola-2016-2024`.
+
+**How the project did it:** Unicode NFKD splits a letter with an accent into the letter and a combining mark. The ASCII encoding with `ignore` removes the mark. Then the old rule changes each other character to a hyphen.
+
+**Verification:** 3 new unit tests (Moçambola, Mali Première Division, Ghana Premier League). All CI checks pass.
+
+**Trade-offs:** The three old branches stay in the fork until a person deletes them. Then the next run prepares them again with the correct names.
+
 ## December 2026: The export reads the team files with the reader of the database
 
 **What happened:** `TeamNormalizer` now reads a file of canonical teams with `parse_team_file()` of `db/teams.py`, and gets the start year of the season. See [decision 34](docs/decisions/0034-season-scoped-aliases.md).

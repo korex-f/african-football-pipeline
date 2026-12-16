@@ -7,6 +7,7 @@ import pytest
 
 from african_football.models.league_model import LeagueConfig
 from african_football.pipeline.openfootball_prepare import (
+    branch_name,
     new_seasons,
     prepare,
     season_label,
@@ -51,6 +52,23 @@ COMPARISON = [
 def test_the_season_label_of_a_file_name() -> None:
     assert season_label("2016_gh1.txt") == "2016"
     assert season_label("1999-00_eg1.txt") == "1999/00"
+
+
+@pytest.mark.parametrize(
+    ("name", "expected"),
+    [
+        ("Moçambola", "add-mocambola-2016"),
+        ("Mali Première Division", "add-mali-premiere-division-2016"),
+        ("Ghana Premier League", "add-ghana-premier-league-2016"),
+    ],
+)
+def test_a_letter_with_an_accent_stays_in_the_branch_name(
+    league, tmp_path, name: str, expected: str
+) -> None:
+    seasons = new_seasons(
+        league, COMPARISON, _submission(tmp_path, ["2016_gh1.txt", "2021-22_gh1.txt"])
+    )
+    assert branch_name(replace(league, name=name), seasons[:1]) == expected
 
 
 def test_only_the_new_seasons_of_the_league_are_taken(league, tmp_path) -> None:
