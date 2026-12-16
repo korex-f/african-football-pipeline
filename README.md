@@ -329,6 +329,7 @@ The RSSSF client also retries each page: after 5, 15, 45, 120 and 300 seconds (a
 | Cape Verde | Cape Verde Campeonato Nacional | cv_cn | cv1 | Atlantic/Cape_Verde | yes |
 | Congo | Congo Ligue 1 | cg_l1 | cg1 | Africa/Brazzaville | no |
 | Djibouti | Djibouti Premier League | dj_pl | dj1 | Africa/Djibouti | no |
+| DR Congo | DR Congo Linafoot | cd_l1 | cd1 | Africa/Kinshasa | yes |
 | Eswatini | Premier League of Eswatini | sz_pl | sz1 | Africa/Mbabane | yes |
 | Ethiopia | Ethiopian Premier League | et_pl | et1 | Africa/Addis_Ababa | yes |
 | Gabon | Gabon Championnat National D1 | ga_d1 | ga1 | Africa/Libreville | yes |
@@ -404,7 +405,7 @@ At the end of each step, the pipeline works.
 | 4 | Add an RSSSF adapter. Start with the NPFL. Read multiple page formats and the final tables. | ✅ Done (`main.py --source rsssf`; the fixes from the Africa survey) |
 | 5 | Add reconciliation between sources, validation rules, and season statuses | ✅ Done (canonical teams, season links, match pairs, verified seasons, Soccerway final tables: decisions 31 to 38) |
 | 6 | Add the Source Manager with fallback and resume. The Airflow DAG calls the library. | ✅ Done (decisions 39 to 46): the weekly run on GitHub Actions writes the submission files to the branch `submission-files` |
-| 7 | Add more leagues from RSSSF, and federation and league sites | Later |
+| 7 | Add more leagues from RSSSF, and federation and league sites | In progress: DR Congo (decision 53) |
 
 ## Tech Stack
 

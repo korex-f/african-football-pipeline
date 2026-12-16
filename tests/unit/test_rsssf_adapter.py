@@ -98,6 +98,25 @@ def test_discover_nigeria(logger):
     assert "2023/2024" in by_label
 
 
+def test_rsssf_labels_give_the_label_of_the_season(logger):
+    # DR Congo: the list gives the seasons from 2014 by their last year
+    # ('2022'). The pages give 'Linafoot 2021/22' (decision 53).
+    league = _league(
+        code="cd_l1",
+        rsssf_index="tablesz/zairechamp.html",
+        rsssf_section="",
+        rsssf_labels={"2022": "2021/2022"},
+    )
+    by_label = {s.season: s for s in _discover(logger, league, "zairechamp.html")}
+
+    season = by_label["2021/2022"]
+    assert (season.start_year, season.end_year) == (2021, 2022)
+    assert season.url == "https://www.rsssf.org/tablesz/zaire2022.html#lina"
+    assert "2022" not in by_label
+    # A label that is not in rsssf_labels does not change.
+    assert by_label["2012"].url == "https://www.rsssf.org/tablesz/zaire2012.html#lina"
+
+
 def test_abandoned_season_has_no_winner(logger):
     by_label = {s.season: s for s in _discover(logger, _league(), "nigchamp.html")}
 

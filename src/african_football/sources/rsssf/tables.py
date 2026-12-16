@@ -43,8 +43,8 @@ from african_football.sources.rsssf.parser import (
     _clean,
     _clean_line,
     _has_results,
+    anchored_page,
     choose_league,
-    season_part,
     split_competitions,
 )
 
@@ -191,11 +191,10 @@ def parse_tables(
     problem is a row in a final table that does not have the main form, or
     that is not a valid SourceTableRow.
     """
-    if anchor:
-        part = season_part(page, anchor)
-        if part is None:
-            return [], []
-        page = part
+    anchored = anchored_page(page, anchor, league_pattern)
+    if anchored is None:
+        return [], []
+    page, league_pattern = anchored
     # A page with only tables (no results) has no top league in
     # parser.top_league(). Its first competition is the league.
     # The same choice as parser.parse_page() (decision 24). A page with only

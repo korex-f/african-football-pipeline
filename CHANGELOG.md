@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: DR Congo Linafoot
+
+**What happened:** A new league, DR Congo Linafoot (`cd_l1`, `cd1`), with RSSSF and Soccerway. 6 seasons get a submission file. `leagues.yaml` has `rsssf_labels`: the label of a season when the RSSSF list gives another label. The RSSSF parser reads an anchor in a competition heading. See [decision 53](docs/decisions/0053-dr-congo-linafoot.md).
+
+**Why it was necessary:** Roadmap step 7. The DR Congo list gives the seasons from 2014 by their last year, and links each season page with an anchor in the heading of the league. Without the changes, DR Congo gave 1 complete season, with a wrong file name.
+
+**How the project did it:** `rsssf_labels` in the model, the config loader and the RSSSF adapter; `anchored_page()` in the parser; the country spelling in `heading_title()`; a team file of 69 clubs from the names of the two sources, paired by match date and score. A season that the league shortened by an official decision, with a champion, gets a file (decision 44).
+
+**Verification:** The 205 anchored pages of the RSSSF survey, before and after: in `leagues.yaml`, only Djibouti 2017 to 2019 changed, and these seasons are now in `incomplete_seasons`. The headings of all 49 leagues: only DR Congo changed. A local run: 2,337 match pairs, 2020/21 verified, the 6 files pass fbquick. All CI checks pass.
+
+**Trade-offs:** 2019/20 (COVID-19, a champion) has no file yet: RSSSF has 182 results, the final table 176 matches. `rsssf_labels` needs a new line each year.
+
 ## December 2026: RSSSF season links with the season in bold
 
 **What happened:** The reader of the RSSSF lists of champions (`sources/rsssf/index.py`) reads a season link with the season in bold: `<a href="zaire98.html"><b>1998</b></a>`. See [decision 28](docs/decisions/0028-index-line-forms.md).

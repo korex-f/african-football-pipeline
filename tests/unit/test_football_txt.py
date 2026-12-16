@@ -54,6 +54,12 @@ def _match(
 # --------------------------- heading and scores ------------------------------
 
 
+def test_the_league_name_gives_the_spelling_of_the_country() -> None:
+    assert heading_title("DR Congo Linafoot", "dr-congo", "2021/2022") == (
+        "DR Congo | Linafoot 2021/2022"
+    )
+
+
 def test_the_heading_has_the_country_in_front() -> None:
     assert heading_title("Ghana Premier League", "ghana", "2017") == (
         "Ghana | Premier League 2017"

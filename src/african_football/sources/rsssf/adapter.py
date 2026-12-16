@@ -48,9 +48,9 @@ from african_football.sources.rsssf.index import (
 )
 from african_football.sources.rsssf.parser import (
     LeagueChoice,
+    anchored_page,
     choose_league,
     parse_page,
-    season_part,
     split_competitions,
     swap_teams,
 )
@@ -117,7 +117,7 @@ class RsssfAdapter:
 
         seasons: dict[str, SeasonRecord] = {}
         for entry in entries:
-            record = self._season_record(entry, index_url)
+            record = self._season_record(entry, index_url, league.rsssf_labels)
             if record is None:
                 continue
             if record.season in seasons:
@@ -228,12 +228,11 @@ class RsssfAdapter:
         """Write the competition that choose_league() took, why, and the
         other competitions, to the log (decision 24). Thus a wrong choice is
         visible, and rsssf_league in leagues.yaml can correct it."""
-        part = season_part(page, anchor) if anchor else page
-        if part is None:
+        anchored = anchored_page(page, anchor, league.rsssf_league)
+        if anchored is None:
             return
-        self.league_choice = choose_league(
-            split_competitions(part), league.rsssf_league
-        )
+        part, pattern = anchored
+        self.league_choice = choose_league(split_competitions(part), pattern)
         name = (
             self.league_choice.competition.name
             if self.league_choice.competition
@@ -246,25 +245,39 @@ class RsssfAdapter:
         )
 
     def _season_record(
-        self, entry: IndexEntry, index_url: str
+        self,
+        entry: IndexEntry,
+        index_url: str,
+        labels: Optional[dict[str, str]] = None,
     ) -> Optional[SeasonRecord]:
-        """Make a SeasonRecord from a line of the list, or give None."""
+        """Make a SeasonRecord from a line of the list, or give None.
+
+        labels: the rsssf_labels of leagues.yaml. A label of the list that
+        is in it gives the season its second label and years (decision 53).
+        """
+        label = season_label(entry.start_year, entry.end_year)
+        if labels and label in labels:
+            label = labels[label]
+            start_year = int(label[:4])
+            end_year = int(label[-4:])
+        else:
+            start_year, end_year = entry.start_year, entry.end_year
         champion = entry.champion
         if champion is not None and _NO_WINNER.match(champion):
             status = SeasonStatus.NO_WINNER
             champion = None
         elif champion is not None:
             status = SeasonStatus.COMPLETED
-        elif entry.end_year >= self.today.year:
+        elif end_year >= self.today.year:
             # No champion yet, and the season is not over.
             return None
         else:
             status = SeasonStatus.NO_WINNER
 
         return SeasonRecord(
-            season=season_label(entry.start_year, entry.end_year),
-            start_year=entry.start_year,
-            end_year=entry.end_year,
+            season=label,
+            start_year=start_year,
+            end_year=end_year,
             status=status,
             url=urljoin(index_url, entry.href),
             champion=champion,

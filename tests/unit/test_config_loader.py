@@ -122,6 +122,32 @@ class TestLoadLeagues:
         with pytest.raises(ValueError, match="same label"):
             load_leagues(config_file)
 
+    def test_rsssf_labels_load_as_text(self, tmp_path, sample_league_yaml_data):
+        # YAML reads the unquoted 2022 as a number. The label must be text.
+        data = sample_league_yaml_data.copy()
+        data["leagues"][0]["rsssf_labels"] = {2022: "2021/2022"}
+        league = load_leagues(write_yaml(tmp_path, data))[0]
+        assert league.rsssf_labels == {"2022": "2021/2022"}
+
+    @pytest.mark.parametrize(
+        ("labels", "message"),
+        [
+            ({"2022": "2021/22"}, "not a season label"),
+            ({"2022": "2020/2022"}, "not a season label"),
+            ({"x": "2021/2022"}, "not a season label"),
+            ({"2022": "2022"}, "same label"),
+            ({"2022": "2021/2022", "2021": "2021/2022"}, "two labels"),
+            (["2022", "2021/2022"], "mapping"),
+        ],
+    )
+    def test_raises_value_error_for_wrong_rsssf_labels(
+        self, tmp_path, sample_league_yaml_data, labels, message
+    ):
+        data = sample_league_yaml_data.copy()
+        data["leagues"][0]["rsssf_labels"] = labels
+        with pytest.raises(ValueError, match=message):
+            load_leagues(write_yaml(tmp_path, data))
+
     def test_expected_matches_default_to_empty(self, tmp_path, sample_league_yaml_data):
         config_file = write_yaml(tmp_path, sample_league_yaml_data)
         assert load_leagues(config_file)[0].expected_matches == {}

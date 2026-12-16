@@ -690,6 +690,46 @@ def season_part(page: str, anchor: str) -> Optional[str]:
     return f"<h2>{title}</h2>\n<pre>{body}</pre>"
 
 
+# An anchor in a competition heading of a page with one season:
+# <h4><a name="lina">Linafoot 2023/24</a></h4> (DR Congo, from 2010). The
+# anchor names the competition, not a season.
+_HEADING_ANCHOR = r'<h[1-4][^>]*>\s*<a name="?{anchor}"?>(?P<name>.*?)</a>'
+_YEAR_HEADING = re.compile(r"\d{4}(?:[/-]\d{2,4})?")
+
+
+def anchored_page(
+    page: str, anchor: str, league_pattern: str = ""
+) -> Optional[tuple[str, str]]:
+    """Give the page part and the league pattern for the anchor of a season URL.
+
+    - No anchor: the page and league_pattern.
+    - A season anchor (a page with many seasons): the part of the season
+      (season_part()) and league_pattern.
+    - An anchor in a competition heading: the full page, and a pattern for
+      the name of that competition. A league_pattern of leagues.yaml wins.
+    - Else None: the page has no such anchor.
+    """
+    if not anchor:
+        return page, league_pattern
+    part = season_part(page, anchor)
+    if part is not None:
+        return part, league_pattern
+    heading = re.search(
+        _HEADING_ANCHOR.format(anchor=re.escape(anchor)),
+        page,
+        re.IGNORECASE | re.DOTALL,
+    )
+    if heading is None:
+        return None
+    name = _clean(heading["name"])
+    if _YEAR_HEADING.fullmatch(name):
+        # A heading with only a season ('1956'): a page with many seasons
+        # (Morocco, Reunion). One title does not give the years of each
+        # season, thus the rule does not apply.
+        return None
+    return page, league_pattern or rf"^{re.escape(name)}$"
+
+
 @dataclass(frozen=True)
 class LeagueChoice:
     """
@@ -1377,11 +1417,13 @@ def parse_page(
     The problems are the lines that look like a result but were not read,
     and the rows that are not a valid SourceMatch.
     """
-    if anchor:
-        part = season_part(page, anchor)
-        if part is None:
-            return [], [f"no season part for the anchor #{anchor}"]
-        page = part
+    anchored = anchored_page(page, anchor, league_pattern)
+    if anchored is None:
+        return [], [f"no season part for the anchor #{anchor}"]
+    part, league_pattern = anchored
+    # A season part of a page with many seasons has no title of the season.
+    many_seasons = part is not page
+    page = part
     competition = top_league(page, league_pattern)
     if competition is None:
         # No result lines. A page with the results only as a grid must not
@@ -1397,7 +1439,7 @@ def parse_page(
         return [], []
     # The years for the dates: the page title, if it has a season
     # (decision 29). A page with many seasons has one title for all.
-    years = (None if anchor else title_years(page)) or (start_year, end_year)
+    years = (None if many_seasons else title_years(page)) or (start_year, end_year)
     parsed = parse_lines(competition, *years)
     parsed.rows = supersede_replayed(drop_repeated(parsed.rows))
     problems = [f"not read: {line}" for line in parsed.unparsed]
