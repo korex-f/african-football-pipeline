@@ -59,11 +59,11 @@ teams:
       - AS Tanda (Tanda)
 
   # Not Alliance FC de Bouaké: both clubs are in the same tables (1999 to 2002).
-  # The name Bouaké is this club in 1987 and 1988 (1987 Cup winners), and Bouaké FC from 1989.
+  # The name Bouaké is this club in 1986/87 and 1987/88 (1987 Cup winners), and Bouaké FC from 1989.
   - canonical: ASC Bouaké
     slug: asc-bouake
     aliases:
-      - {name: Bouaké, to: 1988}
+      - {name: Bouaké, to: 1987/1988}
       - ASC Bouaké (Bouaké)
       - AS Bouake
 

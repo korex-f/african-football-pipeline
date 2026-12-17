@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: The RSSSF page title gives the label of a season over two years
+
+**What happened:** The RSSSF discovery reads the title of each season page with one year. If the title gives the year before and the year of the label ('2018' and "Botswana 2017/18"), the label becomes '2017/2018'. After the discovery, the run removes the RSSSF data of the old label from the database. See [decision 54](docs/decisions/0054-rsssf-labels-from-the-page-title.md).
+
+**Why it was necessary:** 344 seasons of 29 leagues had a label of one year for a season over two years. Their files had the wrong names (`2018_bw1.txt` for the season 2017/18), and one season could get two files (Uganda `2022-23_ug1.txt` and `2023_ug1.txt`).
+
+**How the project did it:** `_needs_title()` and `_title_record()` in the RSSSF adapter; the raw store keeps the pages that the discovery reads. `remove_old_labels()` in `db/season_labels.py`, called by `run_league()`. Two keys of the configuration moved to the new labels (NPFL `expected_matches`, an Ivory Coast alias).
+
+**Verification:** All 47 lists of champions, before and after: 344 labels changed, no season lost, no two seasons with one label. A local run of NPFL 2022/2023: the old row was removed, RSSSF and Soccerway are in one season row, and the file is `2022-23_ng1.txt`. New unit and database tests. All CI checks pass.
+
+**Trade-offs:** The first weekly run after the change runs the seasons with a new label again. The branches of the fork with old file names must be deleted by hand.
+
 ## December 2026: DR Congo Linafoot
 
 **What happened:** A new league, DR Congo Linafoot (`cd_l1`, `cd1`), with RSSSF and Soccerway. 6 seasons get a submission file. `leagues.yaml` has `rsssf_labels`: the label of a season when the RSSSF list gives another label. The RSSSF parser reads an anchor in a competition heading. See [decision 53](docs/decisions/0053-dr-congo-linafoot.md).

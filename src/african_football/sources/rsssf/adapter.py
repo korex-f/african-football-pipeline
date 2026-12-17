@@ -19,7 +19,9 @@ static HTML, thus the adapter uses plain HTTP, not a browser.
 
 The season labels come from season_label(), thus a season has the same label
 as from Soccerway (decision 20). The text of the link gives the years, not
-the file name (decision 21).
+the file name (decision 21). The list can give a season over two years by
+its last year ('2018' for the page 'Botswana 2017/18'). Then the title of
+the page gives the label '2017/2018' (decision 54).
 
 The RSSSF pages are the work of their authors. Each page names them. The
 licence of the pages permits copies if the authors are acknowledged.
@@ -28,7 +30,8 @@ licence of the pages permits copies if the authors are acknowledged.
 import asyncio
 import re
 from datetime import date
-from typing import TYPE_CHECKING, Optional
+from pathlib import Path
+from typing import Optional
 from urllib.parse import urldefrag, urljoin
 
 from african_football.models.league_model import LeagueConfig
@@ -40,6 +43,7 @@ from african_football.models.season_model import (
 from african_football.models.source_match import SourceMatch
 from african_football.models.source_table import SourceTableRow
 from african_football.sources.base import RawDocument
+from african_football.sources.raw_store import RawStore
 from african_football.sources.rsssf.http import BASE_URL, RsssfHttp
 from african_football.sources.rsssf.index import (
     IndexEntry,
@@ -53,12 +57,10 @@ from african_football.sources.rsssf.parser import (
     parse_page,
     split_competitions,
     swap_teams,
+    title_years,
 )
 from african_football.sources.rsssf.tables import parse_tables
 from african_football.utils.logger import PipelineLogger
-
-if TYPE_CHECKING:
-    from african_football.sources.raw_store import RawStore
 
 # A champion text that tells that the season had no champion. The page of
 # such a season can have results, but the season did not finish.
@@ -78,7 +80,10 @@ class RsssfAdapter:
 
     The adapter needs no browser, thus it is not a context manager. http can
     be replaced in the tests. today gives the date for the ONGOING status,
-    and can also be replaced in the tests.
+    and can also be replaced in the tests. raw_root is the root folder of
+    the raw store: discover_seasons() keeps there the pages that it reads
+    for their titles, and fetch() then finds them. Without raw_root, the
+    pages are not kept.
     """
 
     name = "rsssf"
@@ -88,10 +93,12 @@ class RsssfAdapter:
         logger: PipelineLogger,
         http: Optional[RsssfHttp] = None,
         today: Optional[date] = None,
+        raw_root: Optional[Path] = None,
     ) -> None:
         self.logger = logger
         self.http = http or RsssfHttp()
         self.today = today or date.today()
+        self.raw_root = raw_root
         # The problems of the last parse(), for example the lines that look
         # like a result but that the parser could not read.
         self.problems: list[str] = []
@@ -103,6 +110,12 @@ class RsssfAdapter:
 
         Only seasons with a page are in the result. An ONGOING season (no
         champion, and the season is not over) is not in the result.
+
+        The list can give a season over two years by its last year. Thus
+        for each season with one year that has a champion, the adapter reads
+        the title of the page (decision 54). If the adapter cannot get the
+        page, the season is not in the result: with the label of the list,
+        the season could get a second row in the database.
         """
         if not league.rsssf_index:
             raise RsssfConfigError(f"League '{league.code}' has no rsssf_index")
@@ -120,6 +133,16 @@ class RsssfAdapter:
             record = self._season_record(entry, index_url, league.rsssf_labels)
             if record is None:
                 continue
+            if self._needs_title(record):
+                try:
+                    record = await self._title_record(record, league)
+                except Exception as e:
+                    self.logger.log(
+                        f"RSSSF: season {record.season}: cannot read the title "
+                        f"of {record.url}, thus the season is not used: {e}",
+                        level="WARNING",
+                    )
+                    continue
             if record.season in seasons:
                 self.logger.log(
                     f"RSSSF: season {record.season} is in the list two times; "
@@ -131,7 +154,7 @@ class RsssfAdapter:
         return sorted(seasons.values(), key=lambda s: (s.start_year, s.end_year))
 
     async def fetch(
-        self, league: LeagueConfig, season: SeasonRecord, store: "RawStore"
+        self, league: LeagueConfig, season: SeasonRecord, store: RawStore
     ) -> list[RawDocument]:
         """Get the season page into the raw store, and give its document.
 
@@ -158,7 +181,7 @@ class RsssfAdapter:
         league: LeagueConfig,
         season: SeasonRecord,
         documents: list[RawDocument],
-        store: "RawStore",
+        store: RawStore,
     ) -> list[SourceMatch]:
         """Read the matches of the top league from the season page.
 
@@ -198,7 +221,7 @@ class RsssfAdapter:
         league: LeagueConfig,
         season: SeasonRecord,
         documents: list[RawDocument],
-        store: "RawStore",
+        store: RawStore,
     ) -> list[SourceTableRow]:
         """Read the final tables of the top league from the season page.
 
@@ -242,6 +265,72 @@ class RsssfAdapter:
         self.logger.log(
             f"RSSSF {season.season}: league {name!r} ({self.league_choice.reason}); "
             f"other competitions: {others}"
+        )
+
+    def _needs_title(self, record: SeasonRecord) -> bool:
+        """Tell if the page title can give the season another label.
+
+        Only a season with one year, a champion and a page of its own: a
+        page with an anchor has many seasons, and its title gives no season
+        (decision 53). A label of rsssf_labels has two years, thus the
+        adapter does not read its title.
+        """
+        return (
+            record.start_year == record.end_year
+            and record.is_scrapeable()
+            and record.url is not None
+            and not urldefrag(record.url)[1]
+        )
+
+    async def _title_record(
+        self, record: SeasonRecord, league: LeagueConfig
+    ) -> SeasonRecord:
+        """Give the record with the label of the page title (decision 54).
+
+        The label changes only if the title gives the year before and the
+        year of the label: '2018' with the title 'Botswana 2017/18' gives
+        '2017/2018'. Another title (one year, or other years) does not
+        change the label.
+
+        The page comes from the raw store if the store has it (in the folder
+        of one of the two labels). Else the adapter gets the page and keeps
+        it in the folder of the label that the title gives.
+        """
+        assert record.url is not None
+        page_url = urldefrag(record.url)[0]
+        year = record.end_year
+        two_years = season_label(year - 1, year)
+
+        page = None
+        if self.raw_root is not None:
+            for label in (two_years, record.season):
+                store = RawStore(self.raw_root, self.name, league.code, label)
+                document = store.get(page_url)
+                if document is not None and store.has(page_url, league.timezone):
+                    page = store.load(document)
+                    break
+        fetched = page is None
+        if page is None:
+            self.logger.log(f"RSSSF: get {page_url} (for the title)")
+            page = await asyncio.to_thread(self.http.get, page_url)
+
+        years = title_years(page)
+        label = two_years if years == (year - 1, year) else record.season
+        if fetched and self.raw_root is not None:
+            store = RawStore(self.raw_root, self.name, league.code, label)
+            store.save(page_url, page_url.rsplit("/", 1)[-1], page, league.timezone)
+        if label == record.season:
+            return record
+        self.logger.log(
+            f"RSSSF: season {record.season} is {label} (title of {page_url})"
+        )
+        return SeasonRecord(
+            season=label,
+            start_year=year - 1,
+            end_year=year,
+            status=record.status,
+            url=record.url,
+            champion=record.champion,
         )
 
     def _season_record(

@@ -13,6 +13,7 @@ This folder has the code that writes to the pipeline database (PostgreSQL 18). F
 | `migrations/005_season_links.sql`, `season_links.py` | Two season rows of one league that are one season ([decision 35](../../../docs/decisions/0035-season-links.md)) |
 | `migrations/006_match_pairs.sql`, `match_pairs.py` | Two match rows of two sources that are one match, and their differences ([decision 36](../../../docs/decisions/0036-match-pairs.md)) |
 | `verification.py` | Changes a season to 'verified' when the count is exact and a second source or the final table agrees ([decision 37](../../../docs/decisions/0037-verified-seasons.md)) |
+| `season_labels.py` | Removes the RSSSF data of a season label that the page title changed, for example `2018` after `2017/2018` ([decision 54](../../../docs/decisions/0054-rsssf-labels-from-the-page-title.md)) |
 
 The sections below explain the techniques in this code. Each section gives what the technique is, why the code uses it, and how. The examples use the tables of `001_initial.sql`.
 

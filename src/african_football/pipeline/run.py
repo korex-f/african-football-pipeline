@@ -44,6 +44,7 @@ import psycopg
 from african_football.config.config_loader import load_leagues, select_leagues
 from african_football.db.match_pairs import write_pairs
 from african_football.db.migrate import pending
+from african_football.db.season_labels import remove_old_labels
 from african_football.db.season_links import link_overrides, link_seasons
 from african_football.db.teams import LEAGUES_FILE
 from african_football.db.verification import verify_league
@@ -116,9 +117,15 @@ class LeagueReport:
 
 
 async def discover_all(
-    league: LeagueConfig, logger: PipelineLogger, headless: bool = True
+    league: LeagueConfig,
+    logger: PipelineLogger,
+    headless: bool = True,
+    raw_root: Path = DEFAULT_RAW_ROOT,
 ) -> tuple[dict[str, list[SeasonRecord]], dict[str, str]]:
     """Give the seasons of each source that has the league.
+
+    RSSSF keeps in the raw store (raw_root) the pages that it reads for
+    their titles (decision 54).
 
     A source without a page for the league (no slug, no rsssf_index) is not
     used. A source whose discovery fails is not used, and its error is in
@@ -138,7 +145,8 @@ async def discover_all(
             errors["soccerway"] = str(e)
     if league.rsssf_index:
         try:
-            seasons["rsssf"] = await RsssfAdapter(logger).discover_seasons(league)
+            rsssf = RsssfAdapter(logger, raw_root=raw_root)
+            seasons["rsssf"] = await rsssf.discover_seasons(league)
         except Exception as e:
             errors["rsssf"] = str(e)
     for source, error in errors.items():
@@ -148,6 +156,26 @@ async def discover_all(
         for source, found in seasons.items()
     }
     return scrapeable, errors
+
+
+def remove_old_rsssf_labels(
+    database_url: str, league: LeagueConfig, seasons: list[SeasonRecord]
+) -> list[str]:
+    """Remove the RSSSF data of the labels that the page titles changed.
+
+    For example '2018' after the discovery gives '2017/2018' (decision 54).
+
+    Args:
+        database_url: The pipeline database.
+        league: The league.
+        seasons: The seasons of the RSSSF discovery of this run.
+
+    Returns:
+        The labels that the function removed.
+    """
+    with psycopg.connect(database_url, autocommit=True) as conn:
+        with conn.transaction():
+            return remove_old_labels(conn, league.code, {s.season for s in seasons})
 
 
 def done_labels(
@@ -283,7 +311,16 @@ async def run_league(
     report = LeagueReport(league)
     logger.log_section(f"LEAGUE: {league.name} ({league.code})")
 
-    by_source, report.discovery_errors = await discover_all(league, logger, headless)
+    by_source, report.discovery_errors = await discover_all(
+        league, logger, headless, raw_root
+    )
+    if "rsssf" in by_source:
+        removed = remove_old_rsssf_labels(database_url, league, by_source["rsssf"])
+        if removed:
+            logger.log(
+                f"{league.code}: RSSSF data of the old labels removed: "
+                f"{', '.join(removed)} (decision 54)"
+            )
     plans = plan_seasons(by_source)
     if labels is not None:
         plans = [
