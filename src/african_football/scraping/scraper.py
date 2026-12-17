@@ -196,6 +196,8 @@ class FootballScraper:
         )
 
         # autocommit=True: RunRecorder needs it (see db/loader.py).
+        # Close this connection before fetch(): a long scrape must not hold
+        # an idle database connection open while Neon or a firewall can drop it.
         with psycopg.connect(self.database_url, autocommit=True) as conn:
             # The canonical teams of the league, from its file (decision 31).
             # A file that is not correct stops the run before it starts.
@@ -204,15 +206,21 @@ class FootballScraper:
                 conn, self.league, self.season, source.name, PIPELINE_VERSION
             )
 
-            # BaseException, not Exception: the run must also show 'failed'
-            # if a person stops it (Ctrl+C) or Airflow cancels the task.
+        # BaseException, not Exception: the run must also show 'failed'
+        # if a person stops it (Ctrl+C) or Airflow cancels the task.
+        try:
+            documents = await source.fetch(self.league, self.season, store)
+            parsed = source.parse(self.league, self.season, documents, store)
+            # The final tables (decisions 23 and 38): [] if the source
+            # has no table for the season.
+            tables = source.parse_tables(self.league, self.season, documents, store)
+        except BaseException as error:
+            self._record_failure(recorder, error)
+            raise
+
+        with psycopg.connect(self.database_url, autocommit=True) as conn:
             try:
-                documents = await source.fetch(self.league, self.season, store)
-                parsed = source.parse(self.league, self.season, documents, store)
-                # The final tables (decisions 23 and 38): [] if the source
-                # has no table for the season.
-                tables = source.parse_tables(self.league, self.season, documents, store)
-                self.load_summary = recorder.load(documents, parsed, tables)
+                self.load_summary = recorder.load(documents, parsed, tables, conn=conn)
             except BaseException as error:
                 self._record_failure(recorder, error)
                 raise
@@ -280,13 +288,14 @@ class FootballScraper:
             )
 
     def _record_failure(self, recorder: RunRecorder, error: BaseException) -> None:
-        """Mark the run 'failed'. Do not hide the first error.
+        """Mark the run 'failed' on a new connection. Do not hide the first error.
 
         If the database also fails, log this second error. Then the caller
         raises the first error, which is the cause of the failure.
         """
         try:
-            recorder.fail(error)
+            with psycopg.connect(self.database_url, autocommit=True) as conn:
+                recorder.fail(error, conn=conn)
         except psycopg.Error as db_error:
             self.logger.log(
                 f"Could not mark run {recorder.run_id} as failed: {db_error}",

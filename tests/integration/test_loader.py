@@ -438,6 +438,126 @@ def test_scraper_marks_a_cancelled_run(pipeline_database, ghana_pl, logger, tmp_
         assert _one(conn, "SELECT status FROM collection_runs") == ("failed",)
 
 
+def test_load_and_fail_accept_a_new_connection(pipeline_database, ghana_pl):
+    with psycopg.connect(pipeline_database, autocommit=True) as first:
+        succeeded = _start(first, ghana_pl)
+        failed = _start(first, ghana_pl)
+
+    # The first connection is now closed. A new connection finishes both runs.
+    with psycopg.connect(pipeline_database, autocommit=True) as second:
+        summary = succeeded.load([_document("results")], [_match("m1")], conn=second)
+        failed.fail(RuntimeError("network error"), conn=second)
+
+    assert summary.matches_new == 1
+    with psycopg.connect(pipeline_database) as check:
+        assert _one(
+            check,
+            "SELECT status FROM collection_runs WHERE run_id = %s",
+            (succeeded.run_id,),
+        ) == ("succeeded",)
+        assert _one(
+            check,
+            "SELECT status, error FROM collection_runs WHERE run_id = %s",
+            (failed.run_id,),
+        ) == ("failed", "RuntimeError: network error")
+
+
+def test_scraper_closes_database_during_fetch(
+    pipeline_database, ghana_pl, logger, tmp_path, monkeypatch
+):
+    open_conns = 0
+    opened = 0
+    seen_during_fetch: list[int] = []
+    real_connect = psycopg.connect
+
+    class _TrackedConnection:
+        def __init__(self, *args: Any, **kwargs: Any) -> None:
+            self._cm = real_connect(*args, **kwargs)
+
+        def __enter__(self) -> psycopg.Connection:
+            nonlocal open_conns, opened
+            conn = self._cm.__enter__()
+            open_conns += 1
+            opened += 1
+            return conn
+
+        def __exit__(self, *args: Any) -> None:
+            nonlocal open_conns
+            try:
+                self._cm.__exit__(*args)
+            finally:
+                open_conns -= 1
+
+    class _ObservingAdapter(FakeAdapter):
+        async def fetch(self, league, season, store):
+            seen_during_fetch.append(open_conns)
+            return await super().fetch(league, season, store)
+
+    monkeypatch.setattr(scraper_module.psycopg, "connect", _TrackedConnection)
+    scraper = _scraper(
+        ghana_pl, logger, tmp_path, _ObservingAdapter([_match("m1")]), pipeline_database
+    )
+
+    asyncio.run(scraper.scrape())
+
+    assert seen_during_fetch == [0]
+    assert open_conns == 0
+    assert opened == 2
+
+
+def test_scraper_records_failure_on_a_new_connection(
+    pipeline_database, ghana_pl, logger, tmp_path, monkeypatch
+):
+    open_conns = 0
+    opened = 0
+    seen_during_fetch: list[int] = []
+    real_connect = psycopg.connect
+
+    class _TrackedConnection:
+        def __init__(self, *args: Any, **kwargs: Any) -> None:
+            self._cm = real_connect(*args, **kwargs)
+
+        def __enter__(self) -> psycopg.Connection:
+            nonlocal open_conns, opened
+            conn = self._cm.__enter__()
+            open_conns += 1
+            opened += 1
+            return conn
+
+        def __exit__(self, *args: Any) -> None:
+            nonlocal open_conns
+            try:
+                self._cm.__exit__(*args)
+            finally:
+                open_conns -= 1
+
+    class _FailingAdapter(FakeAdapter):
+        async def fetch(self, league, season, store):
+            seen_during_fetch.append(open_conns)
+            return await super().fetch(league, season, store)
+
+    monkeypatch.setattr(scraper_module.psycopg, "connect", _TrackedConnection)
+    scraper = _scraper(
+        ghana_pl,
+        logger,
+        tmp_path,
+        _FailingAdapter([], error=TimeoutError("page did not load")),
+        pipeline_database,
+    )
+
+    with pytest.raises(TimeoutError):
+        asyncio.run(scraper.scrape())
+
+    assert seen_during_fetch == [0]
+    assert open_conns == 0
+    assert opened == 2
+    with real_connect(pipeline_database) as conn:
+        assert _one(conn, "SELECT status, error FROM collection_runs") == (
+            "failed",
+            "TimeoutError: page did not load",
+        )
+
+
 # ---------------------------------------------------------------------------
 # Final tables (decision 23)
 # ---------------------------------------------------------------------------
