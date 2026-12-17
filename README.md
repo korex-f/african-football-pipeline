@@ -23,12 +23,13 @@ The code uses typed Python, automated tests, and conventional commits. The tests
 ```
 config/
 ├── leagues.yaml                  ← League definitions (add a league = add a YAML block)
-└── canonical_teams/              ← Per-league team name mappings
-    └── nigeria_npfl.yaml
+└── canonical_teams/              ← Per-league team name files (one YAML file for each league)
+    ├── nigeria_npfl.yaml
+    └── ...
 
 src/african_football/
 ├── models/
-│   ├── league_model.py           ← LeagueConfig dataclass with capability flags
+│   ├── league_model.py           ← LeagueConfig dataclass with capability flags and overrides
 │   ├── season_model.py           ← SeasonStatus enum + SeasonRecord (two-phase population)
 │   ├── source_match.py           ← SourceMatch: the match record of one source (Pydantic)
 │   └── source_table.py           ← SourceTableRow: one row of a final table (Pydantic)
@@ -36,14 +37,15 @@ src/african_football/
 │   └── config_loader.py          ← YAML → validated LeagueConfig objects
 ├── scraping/
 │   ├── url_builder.py            ← URL construction + archive URL builder
-│   ├── season_discoverer.py      ← Discovers seasons + champions from archive pages
-│   └── scraper.py                ← FootballScraper: entry point (fetch → parse → export)
+│   ├── season_discoverer.py      ← Discovers seasons + champions from Soccerway archive pages
+│   └── scraper.py                ← FootballScraper: single-source runner (fetch → parse → DB → export)
 ├── sources/
 │   ├── base.py                   ← SourceAdapter Protocol + RawDocument
 │   ├── raw_store.py              ← RawStore: stored pages + manifest.json
 │   ├── soccerway/
-│   │   ├── adapter.py            ← SoccerwayAdapter: fetch with Playwright, parse
-│   │   └── parser.py             ← Reads stored HTML with BeautifulSoup
+│   │   ├── adapter.py            ← SoccerwayAdapter: fetch with Playwright, parse matches and tables
+│   │   ├── parser.py             ← Reads stored HTML with BeautifulSoup
+│   │   └── standings.py          ← Reads stored standings pages into SourceTableRow records
 │   └── rsssf/
 │       ├── README.md             ← The techniques of the module
 │       ├── adapter.py            ← RsssfAdapter: discover seasons, fetch pages (plain HTTP)
@@ -51,31 +53,51 @@ src/african_football/
 │       ├── parser.py             ← Reads the matches of the top league from a season page
 │       ├── tables.py             ← Reads the final tables, and compares them with the matches
 │       └── http.py               ← One request at a time, with an interval and retries
-├── exports/
-│   ├── football_txt.py           ← SourceMatch → the Football.TXT text of OpenFootball (the submission files)
-│   └── legacy.py                 ← SourceMatch → the current JSON match format
 ├── db/
 │   ├── README.md                 ← The SQL techniques of the module (upsert, xmax, IS DISTINCT FROM)
 │   ├── migrate.py                ← Migration runner (python -m african_football.db.migrate)
-│   ├── loader.py                 ← RunRecorder: writes each run, its pages and its matches
+│   ├── loader.py                 ← RunRecorder: writes each run, its pages, its matches and its tables
+│   ├── reader.py                 ← Reads the latest matches and final tables from PostgreSQL
+│   ├── coverage.py               ← Calculates expected matches, found matches and season coverage
+│   ├── teams.py                  ← Writes canonical teams and aliases to the database; sets match team IDs
+│   ├── season_labels.py          ← Removes old RSSSF season data after a title changes a season label
+│   ├── season_links.py           ← Links equivalent seasons of two sources by match dates or overrides
+│   ├── match_pairs.py            ← Pairs equivalent matches of two sources
+│   ├── verification.py           ← Sets seasons to verified when a second source or a final table agrees
 │   └── migrations/
-│       ├── 001_initial.sql       ← The first schema: six tables
-│       └── 002_source_tables.sql ← The final tables of the seasons
+│       ├── 001_initial.sql       ← The first schema: leagues, seasons, runs, raw_documents, matches, coverage
+│       ├── 002_source_tables.sql ← The final tables of the seasons
+│       ├── 003_teams.sql         ← Canonical teams, aliases and match team IDs
+│       ├── 004_season_scoped_aliases.sql ← Season-scoped aliases with a btree_gist exclusion constraint
+│       ├── 005_season_links.sql  ← Season links between sources
+│       └── 006_match_pairs.sql   ← Match pairs and comparison flags
+├── pipeline/
+│   ├── source_manager.py         ← Gets each season with fallback (Soccerway → RSSSF) and retries
+│   ├── run.py                    ← Runs all steps for leagues without menus (discover → collect → check → export)
+│   ├── submission.py             ← Exports complete seasons from the database to OpenFootball TXT files
+│   ├── airflow_tasks.py          ← Task functions that the Airflow DAG and scheduled.py call
+│   ├── scheduled.py              ← CLI for the weekly run on GitHub Actions
+│   ├── openfootball_compare.py   ← Compares the submission files with openfootball/world
+│   └── openfootball_prepare.py   ← Prepares branches and pull request texts for NEW OpenFootball seasons
+├── exports/
+│   ├── football_txt.py           ← SourceMatch → the Football.TXT text of OpenFootball (the submission files)
+│   └── legacy.py                 ← SourceMatch → the legacy JSON match format
 └── utils/
     ├── logger.py                 ← PipelineLogger (console + file)
-    ├── file_saver.py             ← JSON/TXT export with SHA256 checksums
+    ├── file_saver.py             ← Legacy JSON/TXT export with SHA256 checksums
     └── team_normalizer.py        ← Exact + fuzzy matching with review log
 
-main.py                           ← CLI orchestrator with batch selection + retry logic
+main.py                           ← Interactive CLI orchestrator with batch selection + retry logic
 tools/                            ← Standalone utilities (extract, merge, format teams)
 
 airflow/
 ├── dags/african_football_pipeline.py ← Thin DAG: migrations → league codes → run_league (3 at a time) → report
 ├── Dockerfile                    ← Airflow image with the project and Chromium
-└── docker-compose.yaml           ← Local Airflow stack (includes the root docker-compose.yaml)
+├── docker-compose.yaml           ← Local Airflow stack (includes the root docker-compose.yaml)
+└── .env.example                  ← Example file for the local Airflow settings (copy to airflow/.env)
 
 .github/workflows/
-├── ci.yml                        ← Tests and checks for each pull request
+├── ci.yml                        ← Tests, code checks and OpenFootball parser check for each pull request
 ├── openfootball-pr.yml           ← After the weekly run, or by hand: NEW seasons not submitted → branches of the fork of openfootball/world
 └── weekly-pipeline.yml           ← The weekly run on GitHub Actions: all leagues → files to the branch submission-files
 
@@ -89,16 +111,17 @@ docker-compose.yaml               ← The pipeline database (pipeline-db, Postgr
 
 tests/
 ├── unit/                         ← Pure-function tests (no browser, no network)
-├── integration/                  ← Component wiring + saved-page regression tests
+├── integration/                  ← Component wiring, database and saved-page regression tests
 ├── fixtures/soccerway/           ← Trimmed copies of real Soccerway pages
 └── fixtures/rsssf/               ← Unchanged RSSSF pages: lists of champions, and season pages
                                     in each form (authors in its README)
 
 data/
 ├── sources/{source}/{league}/{season}/ ← Raw pages (.html.gz) + manifest.json
-├── raw/{country}/{league}/       ← Immutable JSON snapshots
-├── exports/{country}/{league}/   ← Human-readable TXT exports
-└── logs/unmatched_teams/         ← Flagged names for manual curation
+├── submission/{country}/{league}/      ← OpenFootball Football.TXT submission files
+├── raw/{country}/{league}/             ← Immutable JSON snapshots
+├── exports/{country}/{league}/         ← Legacy human-readable TXT exports
+└── logs/unmatched_teams/               ← Flagged names for manual curation
 ```
 
 > **Why are the modules separate?** The models, config, scraping, and utils modules are independent. Thus, the CLI and Airflow use the same library code. The Airflow tasks call `pipeline/airflow_tasks.py`, which calls `run_league()` of `pipeline/run.py`, the function of the command line. The DAG file does not contain pipeline logic ([decision 43](docs/decisions/0043-airflow-dag.md)).
@@ -108,28 +131,35 @@ For the early design choices (config-driven leagues, two-phase season records, c
 ## Data Flow
 
 ```
-leagues.yaml
+leagues.yaml + canonical_teams/*.yaml
     │
     ▼
-SeasonDiscoverer ──→ archive page ──→ list of SeasonRecords
-    │                                   (status, URL, champion)
-    ▼
-FootballScraper
-    │
-    ├──→ SoccerwayAdapter.fetch ──→ results page + match pages ──→ RawStore
-    │                                (Playwright)                   data/sources/...
-    │
-    ├──→ SoccerwayAdapter.parse ──→ stored pages ──→ SourceMatch records
-    │                                (BeautifulSoup, no network)
-    │
-    ├──→ legacy exporter ──→ match dictionaries in the current JSON format
+pipeline/run.py (discovery)
+    ├──→ SeasonDiscoverer             ──→ Soccerway archive seasons
+    └──→ RsssfAdapter.discover_seasons ──→ RSSSF list of champions
     │
     ▼
-TeamNormalizer ──→ canonical YAML ──→ resolved team names
-    │                                   (exact match → fuzzy → review log)
+SourceManager (fallback: Soccerway → RSSSF; resume skips done seasons)
+    │
+    ├──→ Adapter.fetch ──→ RawStore (data/sources/{source}/{league}/{season}/)
+    ├──→ Adapter.parse + parse_tables ──→ SourceMatch & SourceTableRow (Pydantic)
+    └──→ RunRecorder.load ──→ PostgreSQL (collection_runs, raw_documents,
+                               source_matches, source_tables, season_coverage)
+    │
     ▼
-file_saver ──→ data/raw/{country}/{league}/{season}.json    (immutable, checksummed)
-           ──→ data/exports/{country}/{league}/{season}.txt  (human-readable)
+Checks in PostgreSQL
+    ├──→ db/teams.py         (canonical team IDs + season-scoped aliases)
+    ├──→ db/season_links.py  (link seasons across sources by match dates)
+    ├──→ db/match_pairs.py   (pair matches across sources)
+    └──→ db/verification.py  (set verified via second source or final table)
+    │
+    ▼
+Exports (read from PostgreSQL via db/reader.py)
+    ├──→ pipeline/submission.py + exports/football_txt.py
+    │        ──→ data/submission/{country}/{league}/{season}_{code}.txt (OpenFootball)
+    └──→ exports/legacy.py + file_saver.py
+             ──→ data/raw/{country}/{league}/{season}.json    (immutable, checksummed)
+             ──→ data/exports/{country}/{league}/{season}.txt (main.py legacy TXT)
 ```
 
 ## Getting Started
@@ -143,7 +173,7 @@ file_saver ──→ data/raw/{country}/{league}/{season}.json    (immutable, ch
 ### Installation
 
 ```bash
-git clone https://github.com/idrisakorede/african-football-pipeline.git
+git clone https://github.com/korex-f/african-football-pipeline.git
 cd african-football-pipeline
 
 # Install dependencies

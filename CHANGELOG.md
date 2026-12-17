@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Current architecture, clone URL and CI jobs in the documentation
+
+**What happened:** Updated `README.md` with the current repository URL (`korex-f/african-football-pipeline`), the full Architecture tree and the current Data Flow diagram. Added the `openfootball` CI job and the `fbtok` version rule to `docs/development.md`.
+
+**Why it was necessary:** The clone URL in `README.md` still showed an old GitHub account (`idrisakorede`). The Architecture tree and Data Flow diagram in `README.md` did not show `sources/soccerway/standings.py`, `airflow/.env.example`, `data/submission/`, migrations `003` to `006`, or most modules of `db/` and `pipeline/`. `docs/development.md` listed only two CI jobs (`lint` and `test`) and omitted `openfootball`.
+
+**How the project did it:** Corrected the `git clone` URL in `README.md`, added the missing modules, migrations and data folders to the Architecture tree, and updated the Data Flow diagram to show discovery, `SourceManager`, PostgreSQL, checks and exports. Updated the CI table, explanation and version rules in `docs/development.md`.
+
+**Verification:** Checked every path in the Architecture tree against the repository files. Verified all pre-commit hooks pass.
+
+**Trade-offs:** None. The change is documentation only.
+
 ## December 2026: Canonical teams file for the Nigeria National League
 
 **What happened:** Added `config/canonical_teams/nigeria_nnl.yaml` with an empty `teams` list. All 49 leagues in `config/leagues.yaml` now have a canonical teams file.
