@@ -22,14 +22,15 @@ To run all checks on all files:
 uv run pre-commit run --all-files
 ```
 
-**On GitHub (CI).** GitHub Actions runs two jobs on each pull request and on each push to `main`:
+**On GitHub (CI).** GitHub Actions runs three jobs on each pull request and on each push to `main`:
 
 | Job | Steps | Time |
 |-----|-------|------|
 | `lint` | `ruff format --check`, `ruff check`, `basedpyright`, `sqlfluff lint` | Approximately 15 seconds |
 | `test` | Install Chromium, apply the migrations, then `pytest` | Approximately 1 minute |
+| `openfootball` | Install Ruby and `fbtok` 0.9.1, write sample Football.TXT files, check them with `scripts/check_football_txt.sh` | Approximately 30 seconds |
 
-The two jobs run at the same time. The `lint` job does not install a browser, thus it gives a result quickly.
+The three jobs run at the same time. The `lint` job does not install a browser, thus it gives a result quickly. The `openfootball` job checks that the parser of OpenFootball (`fbtok`) reads each form that `exports/football_txt.py` writes ([decision 48](decisions/0048-openfootball-parser-check.md)). Because CI has no database data, `scripts/write_football_txt_samples.py` writes sample files for this check.
 
 The `test` job has a PostgreSQL 18 *service container* with the name `postgres`. GitHub starts it before the steps and waits until its health check passes. The job runs in a container, thus it connects to `postgres:5432` on the job network. The step `Apply migrations` runs the real migration command on an empty database. Then the database tests run.
 
@@ -52,3 +53,4 @@ The `test` job runs in the `mcr.microsoft.com/playwright/python` Docker image. T
 - CI and your terminal use the basedpyright version in `uv.lock`. The `[tool.pyright]` section of `pyproject.toml` sets `typeCheckingMode = "standard"`. An editor that uses basedpyright, Pyright or Pylance reads this section. The project setting replaces the setting of the editor. Thus, the editor shows the same errors as CI.
 - The PostgreSQL image in `docker-compose.yaml` and the service image in `.github/workflows/ci.yml` must have the same major version (now `postgres:18`). If not, a test can pass in CI and fail on your computer.
 - The sqlfluff settings are in the `[tool.sqlfluff...]` sections of `pyproject.toml`. The hook, CI and your terminal use the sqlfluff version in `uv.lock`.
+- Keep the version of the Ruby `fbtok` gem the same in `.github/workflows/ci.yml` and `.github/workflows/weekly-pipeline.yml` (now `0.9.1`).
