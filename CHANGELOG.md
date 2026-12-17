@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Canonical teams file for the Nigeria National League
+
+**What happened:** Added `config/canonical_teams/nigeria_nnl.yaml` with an empty `teams` list. All 49 leagues in `config/leagues.yaml` now have a canonical teams file.
+
+**Why it was necessary:** The Nigeria National League (`nnl`) was the only league of 49 without a file in `config/canonical_teams/`. The NNL has no RSSSF data yet, thus no scraped team names are in the database yet.
+
+**How the project did it:** Added `config/canonical_teams/nigeria_nnl.yaml` with `teams: []` and instructions to add clubs after NNL runs with `python -m african_football.db.teams review nnl`. Clubs that also played in the NPFL must use the exact slug and canonical name from `config/canonical_teams/nigeria_npfl.yaml`.
+
+**Verification:** `read_team_files(load_leagues("config/leagues.yaml"))` reads all 49 canonical teams files without errors. `tests/unit/test_teams_files.py`, `tests/unit/test_team_normalizer.py` and all pre-commit checks pass.
+
+**Trade-offs:** The file starts empty so the repository has no unverified club names or slugs. Teams go into the file from real scraped data.
+
 ## December 2026: Example settings file and environment fix for Airflow
 
 **What happened:** `airflow/.env.example` gives the local settings for Airflow. In `airflow/docker-compose.yaml`, `AIRFLOW__API_AUTH__JWT_SECRET` and `AIRFLOW__API_AUTH__JWT_ISSUER` now have the correct spelling (`L`, not `l`), and `AIRFLOW__CORE__FERNET_KEY` reads `FERNET_KEY`.
