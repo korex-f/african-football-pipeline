@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: The Neon database in the documentation
+
+**What happened:** The README names Neon in the Tech Stack, and links to a new section "The Neon database" in `docs/database.md`.
+
+**Why it was necessary:** The weekly run writes to a Neon database, but the README gave Neon only in two sentences. The documentation did not tell how to see the Neon data, or how to keep the tests away from Neon.
+
+**How the project did it:** A Tech Stack row for Neon; a section in `docs/database.md` with what, why and how: the setup (decision 46), one database for each place, the connection string out of files, `psql` from the database container, and a copy of the Neon data to the local database.
+
+**Verification:** The links and the anchors open the correct sections. All CI checks pass.
+
+**Trade-offs:** None. The change is documentation only.
+
 ## December 2026: The RSSSF page title gives the label of a season over two years
 
 **What happened:** The RSSSF discovery reads the title of each season page with one year. If the title gives the year before and the year of the label ('2018' and "Botswana 2017/18"), the label becomes '2017/2018'. After the discovery, the run removes the RSSSF data of the old label from the database. See [decision 54](docs/decisions/0054-rsssf-labels-from-the-page-title.md).

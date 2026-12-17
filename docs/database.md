@@ -91,3 +91,30 @@ FROM source_tables t JOIN seasons s USING (season_id)
 WHERE s.league_code = 'gh_pl' AND s.label = '2023/2024' AND t.source = 'rsssf'
 ORDER BY t.source_table_pk;
 ```
+
+## The Neon database
+
+**What.** The weekly run on GitHub Actions does not use the local container. It uses a free [Neon](https://neon.com) PostgreSQL database. The repository secret `DATABASE_URL` gives its connection string to the workflow. The Neon database has the same schema and the same migrations as the local database. The weekly run applies the new migrations before the leagues.
+
+**Why.** The goal of the project is a pipeline that runs by itself. The local container runs only when the local computer is on. The Neon free plan needs no card and does not stop. For the options and the free limits, refer to [decision 46](decisions/0046-github-actions-weekly-run.md).
+
+**How.**
+
+- **The setup** (one time): make the Neon project, copy the local database to Neon, and set the secret. The steps are in [decision 46](decisions/0046-github-actions-weekly-run.md#how-the-project-did-it).
+- **Use one database for each place.** The local database is for the local runs, Airflow and the tests. Neon is for GitHub Actions. Do not run the tests against Neon: each database test makes and deletes a database.
+- **Keep the connection string out of files.** Do not write it into `.env` as `DATABASE_URL`, and do not commit it. Before you run the tests, make sure that `DATABASE_URL` in `.env` is `localhost:5433`.
+- **See the Neon data from your computer.** Use the `psql` of the database container, and type the connection string only in the command:
+
+  ```bash
+  docker exec -it -e NEON_URL='<the Neon connection string>' \
+    african-football-leagues-pipeline-pipeline-db-1 sh -c 'psql "$NEON_URL"'
+  ```
+
+  Any PostgreSQL client can also connect with the connection string. The queries in this document work on both databases. You can also use the SQL Editor of the Neon console.
+- **Copy the Neon data to the local database** (for example, to see the result of a weekly run in the local database). This replaces the local data:
+
+  ```bash
+  docker exec -e NEON_URL='<the Neon connection string>' \
+    african-football-leagues-pipeline-pipeline-db-1 sh -c \
+    'pg_dump --no-owner --no-privileges --clean --if-exists "$NEON_URL" | psql -q -U pipeline football'
+  ```
