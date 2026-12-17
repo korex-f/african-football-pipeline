@@ -1,0 +1,12 @@
+# config/canonical_teams/nigeria_nnl.yaml
+# Canonical team names for the Nigeria National League (NNL).
+# Each alias maps a spelling or variant to its canonical name.
+#
+# The NNL has no RSSSF data yet (Soccerway only).
+# After you collect NNL seasons, list the unmatched names with:
+#   uv run --env-file .env python -m african_football.db.teams review nnl
+#
+# Use the exact slug and canonical name from nigeria_npfl.yaml for each club
+# that also played in the NPFL. One club keeps one team_id in all leagues.
+
+teams: []
