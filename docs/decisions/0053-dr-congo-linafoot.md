@@ -13,7 +13,7 @@
 
 ## The debate
 
-**The labels: a map in `leagues.yaml`, or the title of the page.** The season pages give the two years in the title ("Congo-Kinshasa (DR Congo) 2021/22"). A rule from the title needs no list, but it changes the labels of all the leagues, and the title comes only after the fetch. The project chose a map: each entry is visible, a person can check it, and no other league changes. The cost is one line for each new season.
+**The labels: a map in `leagues.yaml`, or the title of the page.** The season pages give the two years in the title ("Congo-Kinshasa (DR Congo) 2021/22"). A rule from the title needs no list, but it changes the labels of all the leagues, and the title comes only after the fetch. The project chose a map: each entry is visible, a person can check it, and no other league changes. The cost is one line for each new season. Decision 54 later chose the title for the pages without an anchor. The map stays for the pages with an anchor, as for DR Congo.
 
 **The anchor: all headings, or only the headings of a competition.** On pages with many seasons (Morocco 1938/39 to 1944/45, Réunion 1956 to 1995, Uganda 1968 to 1991) the anchor is in a heading with only the season (`<h3><a name="56">1956</a></h3>`). One page title does not give the years of each season, thus the dates can get the wrong year. The rule applies only to a heading that is not a season.
 

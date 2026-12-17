@@ -17,7 +17,7 @@
 2. The title for the dates and the labels. Correct labels (for example NPFL 2022/23 in place of 2023), but the discovery must get each season page, and the identity of seasons in the database changes.
 3. The list only. 375 seasons keep a wrong year for a part of their dates.
 
-The project chose option 1. The label question stays for step 5 (Nigeria 2023 is `Nigeria 2022/23`).
+The project chose option 1. The label question stays for step 5 (Nigeria 2023 is `Nigeria 2022/23`). Decision 54 (December 2026) later chose option 2 for the labels: the title gives the label of a season over two years.
 
 **How to find the window.** Two rules failed on the survey before the decision:
 

@@ -21,17 +21,24 @@ from african_football.utils.logger import PipelineLogger
 
 FIXTURES = Path(__file__).parent.parent / "fixtures" / "rsssf"
 TODAY = date(2026, 11, 24)
+NO_SEASON_TITLE = "<html><head><title>RSSSF</title></head></html>"
 
 
 class FakeHttp:
-    """Gives fixture pages by URL, and records the URLs."""
+    """Gives fixture pages by URL, and records the URLs.
 
-    def __init__(self, pages: dict[str, str]):
+    default: the page for a URL that is not in pages. None: a KeyError.
+    """
+
+    def __init__(self, pages: dict[str, str], default: str | None = None):
         self.pages = pages
+        self.default = default
         self.urls: list[str] = []
 
     def get(self, url: str) -> str:
         self.urls.append(url)
+        if url not in self.pages and self.default is not None:
+            return self.default
         return self.pages[url]
 
 
@@ -59,9 +66,19 @@ def logger(tmp_path) -> PipelineLogger:
     return PipelineLogger(log_dir=tmp_path / "logs")
 
 
-def _adapter(logger, pages: dict[str, str]) -> tuple[RsssfAdapter, FakeHttp]:
-    http = FakeHttp(pages)
-    adapter = RsssfAdapter(logger, http=http, today=TODAY)  # pyright: ignore[reportArgumentType]
+def _adapter(
+    logger,
+    pages: dict[str, str],
+    default: str | None = None,
+    raw_root: Path | None = None,
+) -> tuple[RsssfAdapter, FakeHttp]:
+    http = FakeHttp(pages, default)
+    adapter = RsssfAdapter(  # pyright: ignore[reportArgumentType]
+        logger,
+        http=http,  # pyright: ignore[reportArgumentType]
+        today=TODAY,
+        raw_root=raw_root,
+    )
     return adapter, http
 
 
@@ -78,7 +95,8 @@ def test_adapter_is_a_source_adapter(logger):
 
 def _discover(logger, league: LeagueConfig, index: str) -> list[SeasonRecord]:
     url = f"https://www.rsssf.org/{league.rsssf_index}"
-    adapter, _ = _adapter(logger, {url: _fixture(index)})
+    # The season pages have a title without a season: the labels stay.
+    adapter, _ = _adapter(logger, {url: _fixture(index)}, default=NO_SEASON_TITLE)
     return asyncio.run(adapter.discover_seasons(league))
 
 
@@ -162,6 +180,103 @@ def test_ongoing_season_is_skipped(logger):
     seasons = asyncio.run(adapter.discover_seasons(_league(rsssf_section="")))
 
     assert [s.season for s in seasons] == ["2024/2025"]
+
+
+# The list of Botswana gives the season 2017/18 by its last year.
+BOTSWANA_INDEX = (
+    "<pre>\n"
+    '<a href="bots2018.html">2018</a> Township Rollers\n'
+    '<a href="bots2019.html">2019</a> Township Rollers\n'
+    '<a href="bots1990.html#1990">1990</a> Gaborone United\n'
+    "</pre>"
+)
+BOTSWANA_URL = "https://www.rsssf.org/tablesb/botschamp.html"
+PAGE_2018 = "https://www.rsssf.org/tablesb/bots2018.html"
+PAGE_2019 = "https://www.rsssf.org/tablesb/bots2019.html"
+
+
+def _botswana() -> LeagueConfig:
+    return _league(
+        code="bw_pl",
+        timezone="Africa/Gaborone",
+        rsssf_index="tablesb/botschamp.html",
+        rsssf_section="",
+    )
+
+
+def _title(text: str) -> str:
+    return f"<html><head><title>{text}</title></head><body></body></html>"
+
+
+def _botswana_pages() -> dict[str, str]:
+    return {
+        BOTSWANA_URL: BOTSWANA_INDEX,
+        PAGE_2018: _title("Botswana 2017/18"),
+        PAGE_2019: _title("Botswana 2019"),
+    }
+
+
+def test_the_page_title_gives_the_label(logger, tmp_path):
+    adapter, http = _adapter(logger, _botswana_pages(), raw_root=tmp_path)
+
+    by_label = {s.season: s for s in asyncio.run(adapter.discover_seasons(_botswana()))}
+
+    # 'Botswana 2017/18': the label of the list '2018' becomes '2017/2018'.
+    season = by_label["2017/2018"]
+    assert (season.start_year, season.end_year) == (2017, 2018)
+    assert season.url == PAGE_2018
+    assert season.champion == "Township Rollers"
+    # 'Botswana 2019': one year, the label stays.
+    assert (by_label["2019"].start_year, by_label["2019"].end_year) == (2019, 2019)
+    assert "2018" not in by_label
+    # A page with an anchor has many seasons: the adapter does not read it.
+    assert "1990" in by_label
+    assert http.urls == [BOTSWANA_URL, PAGE_2018, PAGE_2019]
+
+
+def test_fetch_uses_the_page_of_the_discovery(logger, tmp_path):
+    adapter, http = _adapter(logger, _botswana_pages(), raw_root=tmp_path)
+    by_label = {s.season: s for s in asyncio.run(adapter.discover_seasons(_botswana()))}
+
+    # The page is in the folder of the new label.
+    store = RawStore(tmp_path, "rsssf", "bw_pl", "2017/2018")
+    asyncio.run(adapter.fetch(_botswana(), by_label["2017/2018"], store))
+
+    assert http.urls.count(PAGE_2018) == 1
+
+
+def test_a_page_in_the_folder_of_the_old_label_is_used(logger, tmp_path):
+    # An earlier run kept the page in the folder of the label '2018'.
+    old = RawStore(tmp_path, "rsssf", "bw_pl", "2018")
+    old.save(PAGE_2018, "bots2018.html", _title("Botswana 2017/18"), "Africa/Gaborone")
+    adapter, http = _adapter(logger, _botswana_pages(), raw_root=tmp_path)
+
+    labels = [s.season for s in asyncio.run(adapter.discover_seasons(_botswana()))]
+
+    assert "2017/2018" in labels
+    assert PAGE_2018 not in http.urls
+
+
+def test_a_season_without_its_page_is_not_used(logger):
+    pages = _botswana_pages()
+    del pages[PAGE_2018]
+    adapter, _ = _adapter(logger, pages)
+
+    labels = [s.season for s in asyncio.run(adapter.discover_seasons(_botswana()))]
+
+    # With the label '2018', the season could get a second database row.
+    assert labels == ["1990", "2019"]
+
+
+def test_rsssf_labels_are_not_read_from_the_title(logger):
+    league = _botswana()
+    league.rsssf_labels = {"2018": "2017/2018"}
+    adapter, http = _adapter(logger, _botswana_pages())
+
+    labels = [s.season for s in asyncio.run(adapter.discover_seasons(league))]
+
+    assert "2017/2018" in labels
+    assert PAGE_2018 not in http.urls
 
 
 def test_league_without_rsssf_index(logger):
