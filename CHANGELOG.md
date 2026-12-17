@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Example settings file and environment fix for Airflow
+
+**What happened:** `airflow/.env.example` gives the local settings for Airflow. In `airflow/docker-compose.yaml`, `AIRFLOW__API_AUTH__JWT_SECRET` and `AIRFLOW__API_AUTH__JWT_ISSUER` now have the correct spelling (`L`, not `l`), and `AIRFLOW__CORE__FERNET_KEY` reads `FERNET_KEY`.
+
+**Why it was necessary:** `airflow/docker-compose.yaml` reads settings from `airflow/.env`, but the repository had no example file for it. Two lines in `airflow/docker-compose.yaml` had `AIRFlOW` (with a lower-case `l`) in place of `AIRFLOW`. `AIRFLOW__CORE__FERNET_KEY` had a fixed empty value `''`. Thus, Airflow ignored those three variables in `airflow/.env` and used the default values.
+
+**How the project did it:** Added `airflow/.env.example` with the local settings for `airflow/docker-compose.yaml`. Corrected the two JWT variable names in `airflow/docker-compose.yaml`, and set `AIRFLOW__CORE__FERNET_KEY` to `${FERNET_KEY:-}`.
+
+**Verification:** PyYAML reads `airflow/docker-compose.yaml` without errors. `tests/unit/test_airflow_tasks.py` (13 tests) and all pre-commit checks pass.
+
+**Trade-offs:** None. Without `airflow/.env`, Airflow keeps the same default values. With `airflow/.env`, Airflow now reads the values in the file.
+
 ## December 2026: The Neon database in the documentation
 
 **What happened:** The README names Neon in the Tech Stack, and links to a new section "The Neon database" in `docs/database.md`.
