@@ -1264,7 +1264,7 @@
   },
   {
     "country": "angola",
-    "name": "2019_ao1.txt",
+    "name": "2018-19_ao1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1279,7 +1279,7 @@
   },
   {
     "country": "angola",
-    "name": "2021_ao1.txt",
+    "name": "2020-21_ao1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1294,7 +1294,7 @@
   },
   {
     "country": "angola",
-    "name": "2022_ao1.txt",
+    "name": "2021-22_ao1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1324,22 +1324,7 @@
   },
   {
     "country": "angola",
-    "name": "2024_ao1.txt",
-    "status": "NEW",
-    "ours": 210,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
-    "country": "angola",
-    "name": "2025_ao1.txt",
+    "name": "2024-25_ao1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1354,7 +1339,7 @@
   },
   {
     "country": "angola",
-    "name": "2026_ao1.txt",
+    "name": "2025-26_ao1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1429,7 +1414,7 @@
   },
   {
     "country": "botswana",
-    "name": "2001_bw1.txt",
+    "name": "2000-01_bw1.txt",
     "status": "NEW",
     "ours": 132,
     "theirs": 0,
@@ -1444,7 +1429,7 @@
   },
   {
     "country": "botswana",
-    "name": "2002_bw1.txt",
+    "name": "2001-02_bw1.txt",
     "status": "NEW",
     "ours": 132,
     "theirs": 0,
@@ -1459,7 +1444,7 @@
   },
   {
     "country": "botswana",
-    "name": "2006_bw1.txt",
+    "name": "2005-06_bw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1474,7 +1459,7 @@
   },
   {
     "country": "botswana",
-    "name": "2007_bw1.txt",
+    "name": "2006-07_bw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1489,7 +1474,7 @@
   },
   {
     "country": "botswana",
-    "name": "2008_bw1.txt",
+    "name": "2007-08_bw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1504,7 +1489,7 @@
   },
   {
     "country": "botswana",
-    "name": "2009_bw1.txt",
+    "name": "2008-09_bw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1519,7 +1504,7 @@
   },
   {
     "country": "botswana",
-    "name": "2011_bw1.txt",
+    "name": "2010-11_bw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1534,7 +1519,7 @@
   },
   {
     "country": "botswana",
-    "name": "2013_bw1.txt",
+    "name": "2012-13_bw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1549,7 +1534,7 @@
   },
   {
     "country": "botswana",
-    "name": "2015_bw1.txt",
+    "name": "2014-15_bw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1564,7 +1549,7 @@
   },
   {
     "country": "botswana",
-    "name": "2016_bw1.txt",
+    "name": "2015-16_bw1.txt",
     "status": "NEW",
     "ours": 241,
     "theirs": 0,
@@ -1579,7 +1564,7 @@
   },
   {
     "country": "botswana",
-    "name": "2017_bw1.txt",
+    "name": "2016-17_bw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1594,7 +1579,7 @@
   },
   {
     "country": "botswana",
-    "name": "2018_bw1.txt",
+    "name": "2017-18_bw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1609,7 +1594,7 @@
   },
   {
     "country": "botswana",
-    "name": "2019_bw1.txt",
+    "name": "2018-19_bw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1624,7 +1609,7 @@
   },
   {
     "country": "botswana",
-    "name": "2022_bw1.txt",
+    "name": "2021-22_bw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1639,7 +1624,7 @@
   },
   {
     "country": "botswana",
-    "name": "2023_bw1.txt",
+    "name": "2022-23_bw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1654,7 +1639,7 @@
   },
   {
     "country": "botswana",
-    "name": "2024_bw1.txt",
+    "name": "2023-24_bw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1669,7 +1654,7 @@
   },
   {
     "country": "botswana",
-    "name": "2025_bw1.txt",
+    "name": "2024-25_bw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1684,9 +1669,24 @@
   },
   {
     "country": "botswana",
-    "name": "2026_bw1.txt",
+    "name": "2025-26_bw1.txt",
     "status": "NEW",
     "ours": 240,
+    "theirs": 0,
+    "same": 0,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "burkina-faso",
+    "name": "2002-03_bf1.txt",
+    "status": "NEW",
+    "ours": 132,
     "theirs": 0,
     "same": 0,
     "score_diff": [],
@@ -1714,7 +1714,7 @@
   },
   {
     "country": "burkina-faso",
-    "name": "2003_bf1.txt",
+    "name": "2003-04_bf1.txt",
     "status": "NEW",
     "ours": 132,
     "theirs": 0,
@@ -1729,9 +1729,9 @@
   },
   {
     "country": "burkina-faso",
-    "name": "2004_bf1.txt",
+    "name": "2004-05_bf1.txt",
     "status": "NEW",
-    "ours": 132,
+    "ours": 182,
     "theirs": 0,
     "same": 0,
     "score_diff": [],
@@ -1744,7 +1744,7 @@
   },
   {
     "country": "burkina-faso",
-    "name": "2005_bf1.txt",
+    "name": "2007-08_bf1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -1774,7 +1774,7 @@
   },
   {
     "country": "burkina-faso",
-    "name": "2008_bf1.txt",
+    "name": "2008-09_bf1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -1789,24 +1789,24 @@
   },
   {
     "country": "burkina-faso",
-    "name": "2009_bf1.txt",
-    "status": "NEW",
-    "ours": 182,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
-    "country": "burkina-faso",
-    "name": "2012_bf1.txt",
+    "name": "2011-12_bf1.txt",
     "status": "NEW",
     "ours": 56,
+    "theirs": 0,
+    "same": 0,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "burkina-faso",
+    "name": "2013-14_bf1.txt",
+    "status": "NEW",
+    "ours": 240,
     "theirs": 0,
     "same": 0,
     "score_diff": [],
@@ -1834,7 +1834,7 @@
   },
   {
     "country": "burkina-faso",
-    "name": "2014_bf1.txt",
+    "name": "2014-15_bf1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1849,7 +1849,7 @@
   },
   {
     "country": "burkina-faso",
-    "name": "2015_bf1.txt",
+    "name": "2015-16_bf1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1864,22 +1864,7 @@
   },
   {
     "country": "burkina-faso",
-    "name": "2016_bf1.txt",
-    "status": "NEW",
-    "ours": 240,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
-    "country": "burkina-faso",
-    "name": "2017_bf1.txt",
+    "name": "2016-17_bf1.txt",
     "status": "NEW",
     "ours": 239,
     "theirs": 0,
@@ -1894,7 +1879,7 @@
   },
   {
     "country": "burkina-faso",
-    "name": "2018_bf1.txt",
+    "name": "2017-18_bf1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1909,7 +1894,7 @@
   },
   {
     "country": "burkina-faso",
-    "name": "2019_bf1.txt",
+    "name": "2018-19_bf1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1939,22 +1924,7 @@
   },
   {
     "country": "burkina-faso",
-    "name": "2021_bf1.txt",
-    "status": "NEW",
-    "ours": 306,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
-    "country": "burkina-faso",
-    "name": "2022_bf1.txt",
+    "name": "2021-22_bf1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1969,7 +1939,7 @@
   },
   {
     "country": "burkina-faso",
-    "name": "2023_bf1.txt",
+    "name": "2022-23_bf1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -1984,9 +1954,24 @@
   },
   {
     "country": "burkina-faso",
-    "name": "2024_bf1.txt",
+    "name": "2023-24_bf1.txt",
     "status": "NEW",
     "ours": 240,
+    "theirs": 0,
+    "same": 0,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "burundi",
+    "name": "2010-11_bi1.txt",
+    "status": "NEW",
+    "ours": 132,
     "theirs": 0,
     "same": 0,
     "score_diff": [],
@@ -2014,7 +1999,7 @@
   },
   {
     "country": "burundi",
-    "name": "2011_bi1.txt",
+    "name": "2011-12_bi1.txt",
     "status": "NEW",
     "ours": 132,
     "theirs": 0,
@@ -2029,7 +2014,7 @@
   },
   {
     "country": "burundi",
-    "name": "2012_bi1.txt",
+    "name": "2012-13_bi1.txt",
     "status": "NEW",
     "ours": 132,
     "theirs": 0,
@@ -2044,22 +2029,7 @@
   },
   {
     "country": "burundi",
-    "name": "2013_bi1.txt",
-    "status": "NEW",
-    "ours": 132,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
-    "country": "burundi",
-    "name": "2016_bi1.txt",
+    "name": "2015-16_bi1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -2074,7 +2044,7 @@
   },
   {
     "country": "burundi",
-    "name": "2017_bi1.txt",
+    "name": "2016-17_bi1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -2089,7 +2059,7 @@
   },
   {
     "country": "burundi",
-    "name": "2018_bi1.txt",
+    "name": "2017-18_bi1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -2104,7 +2074,7 @@
   },
   {
     "country": "burundi",
-    "name": "2019_bi1.txt",
+    "name": "2018-19_bi1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -2119,7 +2089,7 @@
   },
   {
     "country": "burundi",
-    "name": "2020_bi1.txt",
+    "name": "2019-20_bi1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -2134,7 +2104,7 @@
   },
   {
     "country": "burundi",
-    "name": "2021_bi1.txt",
+    "name": "2020-21_bi1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -2149,7 +2119,7 @@
   },
   {
     "country": "burundi",
-    "name": "2022_bi1.txt",
+    "name": "2021-22_bi1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -2164,7 +2134,7 @@
   },
   {
     "country": "burundi",
-    "name": "2023_bi1.txt",
+    "name": "2022-23_bi1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -2179,7 +2149,7 @@
   },
   {
     "country": "burundi",
-    "name": "2024_bi1.txt",
+    "name": "2023-24_bi1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -2194,7 +2164,7 @@
   },
   {
     "country": "burundi",
-    "name": "2025_bi1.txt",
+    "name": "2024-25_bi1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -2209,7 +2179,7 @@
   },
   {
     "country": "burundi",
-    "name": "2026_bi1.txt",
+    "name": "2025-26_bi1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -2707,6 +2677,96 @@
     "name": "2025-26_dj1.txt",
     "status": "NEW",
     "ours": 90,
+    "theirs": 0,
+    "same": 0,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "dr-congo",
+    "name": "2013-14_cd1.txt",
+    "status": "NEW",
+    "ours": 124,
+    "theirs": 0,
+    "same": 0,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "dr-congo",
+    "name": "2014-15_cd1.txt",
+    "status": "NEW",
+    "ours": 134,
+    "theirs": 0,
+    "same": 0,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "dr-congo",
+    "name": "2020-21_cd1.txt",
+    "status": "NEW",
+    "ours": 240,
+    "theirs": 0,
+    "same": 0,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "dr-congo",
+    "name": "2021-22_cd1.txt",
+    "status": "NEW",
+    "ours": 190,
+    "theirs": 0,
+    "same": 0,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "dr-congo",
+    "name": "2023-24_cd1.txt",
+    "status": "NEW",
+    "ours": 264,
+    "theirs": 0,
+    "same": 0,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "dr-congo",
+    "name": "2024-25_cd1.txt",
+    "status": "NEW",
+    "ours": 349,
     "theirs": 0,
     "same": 0,
     "score_diff": [],
@@ -3425,7 +3485,7 @@
   },
   {
     "country": "ethiopia",
-    "name": "1999_et1.txt",
+    "name": "1998-99_et1.txt",
     "status": "NEW",
     "ours": 90,
     "theirs": 0,
@@ -3440,7 +3500,7 @@
   },
   {
     "country": "ethiopia",
-    "name": "2004_et1.txt",
+    "name": "2003-04_et1.txt",
     "status": "NEW",
     "ours": 180,
     "theirs": 0,
@@ -3455,7 +3515,7 @@
   },
   {
     "country": "ethiopia",
-    "name": "2005_et1.txt",
+    "name": "2004-05_et1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -3470,7 +3530,7 @@
   },
   {
     "country": "ethiopia",
-    "name": "2009_et1.txt",
+    "name": "2008-09_et1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -3485,7 +3545,7 @@
   },
   {
     "country": "ethiopia",
-    "name": "2013_et1.txt",
+    "name": "2012-13_et1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -3500,7 +3560,7 @@
   },
   {
     "country": "ethiopia",
-    "name": "2014_et1.txt",
+    "name": "2013-14_et1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -3515,7 +3575,7 @@
   },
   {
     "country": "ethiopia",
-    "name": "2015_et1.txt",
+    "name": "2014-15_et1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -3530,7 +3590,7 @@
   },
   {
     "country": "ethiopia",
-    "name": "2016_et1.txt",
+    "name": "2015-16_et1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -3545,7 +3605,7 @@
   },
   {
     "country": "ethiopia",
-    "name": "2017_et1.txt",
+    "name": "2016-17_et1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -3560,7 +3620,7 @@
   },
   {
     "country": "ethiopia",
-    "name": "2018_et1.txt",
+    "name": "2017-18_et1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -3575,7 +3635,7 @@
   },
   {
     "country": "ethiopia",
-    "name": "2022_et1.txt",
+    "name": "2021-22_et1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -3590,7 +3650,22 @@
   },
   {
     "country": "ethiopia",
-    "name": "2023_et1.txt",
+    "name": "2022-23_et1.txt",
+    "status": "NEW",
+    "ours": 240,
+    "theirs": 0,
+    "same": 0,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "ethiopia",
+    "name": "2023-24_et1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -3620,22 +3695,7 @@
   },
   {
     "country": "ethiopia",
-    "name": "2024_et1.txt",
-    "status": "NEW",
-    "ours": 240,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
-    "country": "ethiopia",
-    "name": "2026_et1.txt",
+    "name": "2025-26_et1.txt",
     "status": "NEW",
     "ours": 380,
     "theirs": 0,
@@ -3815,7 +3875,7 @@
   },
   {
     "country": "gambia",
-    "name": "2010_gm1.txt",
+    "name": "2009-10_gm1.txt",
     "status": "NEW",
     "ours": 132,
     "theirs": 0,
@@ -4130,7 +4190,7 @@
   },
   {
     "country": "ghana",
-    "name": "2015_gh1.txt",
+    "name": "2014-15_gh1.txt",
     "status": "SAME",
     "ours": 240,
     "theirs": 240,
@@ -4141,7 +4201,7 @@
     "only_theirs": [],
     "counts": {},
     "renamed": {},
-    "their_name": null
+    "their_name": "2015_gh1.txt"
   },
   {
     "country": "ghana",
@@ -4337,7 +4397,7 @@
   },
   {
     "country": "guinea",
-    "name": "2013-14_gn1.txt",
+    "name": "2012-13_gn1.txt",
     "status": "NEW",
     "ours": 132,
     "theirs": 0,
@@ -4352,7 +4412,7 @@
   },
   {
     "country": "guinea",
-    "name": "2013_gn1.txt",
+    "name": "2013-14_gn1.txt",
     "status": "NEW",
     "ours": 132,
     "theirs": 0,
@@ -4532,9 +4592,9 @@
   },
   {
     "country": "guinea-bissau",
-    "name": "2002_gw1.txt",
+    "name": "2002-03_gw1.txt",
     "status": "NEW",
-    "ours": 90,
+    "ours": 132,
     "theirs": 0,
     "same": 0,
     "score_diff": [],
@@ -4547,9 +4607,9 @@
   },
   {
     "country": "guinea-bissau",
-    "name": "2003_gw1.txt",
+    "name": "2002_gw1.txt",
     "status": "NEW",
-    "ours": 132,
+    "ours": 90,
     "theirs": 0,
     "same": 0,
     "score_diff": [],
@@ -4577,7 +4637,7 @@
   },
   {
     "country": "guinea-bissau",
-    "name": "2017_gw1.txt",
+    "name": "2016-17_gw1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -4592,7 +4652,7 @@
   },
   {
     "country": "guinea-bissau",
-    "name": "2019_gw1.txt",
+    "name": "2018-19_gw1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -4607,7 +4667,7 @@
   },
   {
     "country": "guinea-bissau",
-    "name": "2022_gw1.txt",
+    "name": "2021-22_gw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -4622,7 +4682,7 @@
   },
   {
     "country": "guinea-bissau",
-    "name": "2023_gw1.txt",
+    "name": "2022-23_gw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -4637,7 +4697,7 @@
   },
   {
     "country": "guinea-bissau",
-    "name": "2024_gw1.txt",
+    "name": "2023-24_gw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -4652,7 +4712,7 @@
   },
   {
     "country": "guinea-bissau",
-    "name": "2025_gw1.txt",
+    "name": "2024-25_gw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -4667,7 +4727,7 @@
   },
   {
     "country": "guinea-bissau",
-    "name": "2026_gw1.txt",
+    "name": "2025-26_gw1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -4787,7 +4847,7 @@
   },
   {
     "country": "ivory-coast",
-    "name": "2013_ci1.txt",
+    "name": "2012-13_ci1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -4802,7 +4862,7 @@
   },
   {
     "country": "ivory-coast",
-    "name": "2014_ci1.txt",
+    "name": "2013-14_ci1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -4817,7 +4877,7 @@
   },
   {
     "country": "ivory-coast",
-    "name": "2015_ci1.txt",
+    "name": "2014-15_ci1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -4832,7 +4892,7 @@
   },
   {
     "country": "ivory-coast",
-    "name": "2016_ci1.txt",
+    "name": "2015-16_ci1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -4847,7 +4907,7 @@
   },
   {
     "country": "ivory-coast",
-    "name": "2017_ci1.txt",
+    "name": "2016-17_ci1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -4862,7 +4922,7 @@
   },
   {
     "country": "ivory-coast",
-    "name": "2018_ci1.txt",
+    "name": "2017-18_ci1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -4877,7 +4937,7 @@
   },
   {
     "country": "ivory-coast",
-    "name": "2019_ci1.txt",
+    "name": "2018-19_ci1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -4892,7 +4952,7 @@
   },
   {
     "country": "ivory-coast",
-    "name": "2022_ci1.txt",
+    "name": "2021-22_ci1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -4907,7 +4967,7 @@
   },
   {
     "country": "ivory-coast",
-    "name": "2023_ci1.txt",
+    "name": "2022-23_ci1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -4922,7 +4982,7 @@
   },
   {
     "country": "ivory-coast",
-    "name": "2024_ci1.txt",
+    "name": "2023-24_ci1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -4937,7 +4997,7 @@
   },
   {
     "country": "ivory-coast",
-    "name": "2025_ci1.txt",
+    "name": "2024-25_ci1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -4952,7 +5012,7 @@
   },
   {
     "country": "ivory-coast",
-    "name": "2026_ci1.txt",
+    "name": "2025-26_ci1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -5177,7 +5237,7 @@
   },
   {
     "country": "lesotho",
-    "name": "2008_ls1.txt",
+    "name": "2007-08_ls1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -5192,7 +5252,7 @@
   },
   {
     "country": "lesotho",
-    "name": "2009_ls1.txt",
+    "name": "2008-09_ls1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -5207,7 +5267,7 @@
   },
   {
     "country": "lesotho",
-    "name": "2010_ls1.txt",
+    "name": "2009-10_ls1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -5222,7 +5282,7 @@
   },
   {
     "country": "lesotho",
-    "name": "2011_ls1.txt",
+    "name": "2010-11_ls1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -5237,7 +5297,7 @@
   },
   {
     "country": "lesotho",
-    "name": "2014_ls1.txt",
+    "name": "2013-14_ls1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -5252,7 +5312,7 @@
   },
   {
     "country": "lesotho",
-    "name": "2015_ls1.txt",
+    "name": "2014-15_ls1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -5267,7 +5327,7 @@
   },
   {
     "country": "lesotho",
-    "name": "2016_ls1.txt",
+    "name": "2015-16_ls1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -5282,7 +5342,7 @@
   },
   {
     "country": "lesotho",
-    "name": "2017_ls1.txt",
+    "name": "2016-17_ls1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -5297,7 +5357,7 @@
   },
   {
     "country": "lesotho",
-    "name": "2019_ls1.txt",
+    "name": "2018-19_ls1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -5327,7 +5387,7 @@
   },
   {
     "country": "lesotho",
-    "name": "2023_ls1.txt",
+    "name": "2022-23_ls1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -5342,7 +5402,7 @@
   },
   {
     "country": "lesotho",
-    "name": "2024_ls1.txt",
+    "name": "2023-24_ls1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -5357,7 +5417,7 @@
   },
   {
     "country": "lesotho",
-    "name": "2025_ls1.txt",
+    "name": "2024-25_ls1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -5372,7 +5432,7 @@
   },
   {
     "country": "lesotho",
-    "name": "2026_ls1.txt",
+    "name": "2025-26_ls1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -6170,7 +6230,7 @@
   },
   {
     "country": "mauritania",
-    "name": "2008_mr1.txt",
+    "name": "2007-08_mr1.txt",
     "status": "NEW",
     "ours": 132,
     "theirs": 0,
@@ -6200,6 +6260,21 @@
   },
   {
     "country": "mauritania",
+    "name": "2010-11_mr1.txt",
+    "status": "NEW",
+    "ours": 72,
+    "theirs": 0,
+    "same": 0,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "mauritania",
     "name": "2010_mr1.txt",
     "status": "NEW",
     "ours": 132,
@@ -6215,22 +6290,7 @@
   },
   {
     "country": "mauritania",
-    "name": "2011_mr1.txt",
-    "status": "NEW",
-    "ours": 72,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
-    "country": "mauritania",
-    "name": "2012_mr1.txt",
+    "name": "2011-12_mr1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -6245,7 +6305,7 @@
   },
   {
     "country": "mauritania",
-    "name": "2013_mr1.txt",
+    "name": "2012-13_mr1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -6260,7 +6320,7 @@
   },
   {
     "country": "mauritania",
-    "name": "2015_mr1.txt",
+    "name": "2014-15_mr1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -6275,7 +6335,7 @@
   },
   {
     "country": "mauritania",
-    "name": "2016_mr1.txt",
+    "name": "2015-16_mr1.txt",
     "status": "NEW",
     "ours": 156,
     "theirs": 0,
@@ -6290,7 +6350,7 @@
   },
   {
     "country": "mauritania",
-    "name": "2017_mr1.txt",
+    "name": "2016-17_mr1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -6305,7 +6365,7 @@
   },
   {
     "country": "mauritania",
-    "name": "2018_mr1.txt",
+    "name": "2017-18_mr1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -6320,7 +6380,7 @@
   },
   {
     "country": "mauritania",
-    "name": "2019_mr1.txt",
+    "name": "2018-19_mr1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -6335,7 +6395,7 @@
   },
   {
     "country": "mauritania",
-    "name": "2020_mr1.txt",
+    "name": "2019-20_mr1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -6350,7 +6410,7 @@
   },
   {
     "country": "mauritania",
-    "name": "2022_mr1.txt",
+    "name": "2021-22_mr1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -6365,7 +6425,7 @@
   },
   {
     "country": "mauritania",
-    "name": "2023_mr1.txt",
+    "name": "2022-23_mr1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -6380,7 +6440,7 @@
   },
   {
     "country": "mauritania",
-    "name": "2024_mr1.txt",
+    "name": "2023-24_mr1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -6395,7 +6455,7 @@
   },
   {
     "country": "mauritania",
-    "name": "2025_mr1.txt",
+    "name": "2024-25_mr1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -6410,7 +6470,7 @@
   },
   {
     "country": "mauritania",
-    "name": "2026_mr1.txt",
+    "name": "2025-26_mr1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -6440,7 +6500,7 @@
   },
   {
     "country": "mauritius",
-    "name": "2000_mu1.txt",
+    "name": "2000-01_mu1.txt",
     "status": "NEW",
     "ours": 110,
     "theirs": 0,
@@ -6455,7 +6515,7 @@
   },
   {
     "country": "mauritius",
-    "name": "2001_mu1.txt",
+    "name": "2000_mu1.txt",
     "status": "NEW",
     "ours": 110,
     "theirs": 0,
@@ -6620,7 +6680,7 @@
   },
   {
     "country": "mauritius",
-    "name": "2024-25_mu1.txt",
+    "name": "2023-24_mu1.txt",
     "status": "NEW",
     "ours": 90,
     "theirs": 0,
@@ -6635,7 +6695,7 @@
   },
   {
     "country": "mauritius",
-    "name": "2024_mu1.txt",
+    "name": "2024-25_mu1.txt",
     "status": "NEW",
     "ours": 90,
     "theirs": 0,
@@ -8111,6 +8171,21 @@
   },
   {
     "country": "nigeria",
+    "name": "2022-23_ng1.txt",
+    "status": "SAME",
+    "ours": 195,
+    "theirs": 195,
+    "same": 195,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "nigeria",
     "name": "2023-24_ng1.txt",
     "status": "SAME",
     "ours": 380,
@@ -8123,21 +8198,6 @@
     "counts": {},
     "renamed": {},
     "their_name": null
-  },
-  {
-    "country": "nigeria",
-    "name": "2023_ng1.txt",
-    "status": "SAME",
-    "ours": 195,
-    "theirs": 195,
-    "same": 195,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": "2022-23_ng1.txt"
   },
   {
     "country": "nigeria",
@@ -8751,6 +8811,21 @@
   },
   {
     "country": "senegal",
+    "name": "2000-01_sn1.txt",
+    "status": "NEW",
+    "ours": 182,
+    "theirs": 0,
+    "same": 0,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "senegal",
     "name": "2000_sn1.txt",
     "status": "NEW",
     "ours": 132,
@@ -8766,22 +8841,7 @@
   },
   {
     "country": "senegal",
-    "name": "2001_sn1.txt",
-    "status": "NEW",
-    "ours": 182,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
-    "country": "senegal",
-    "name": "2003_sn1.txt",
+    "name": "2002-03_sn1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -8811,6 +8871,21 @@
   },
   {
     "country": "senegal",
+    "name": "2013-14_sn1.txt",
+    "status": "NEW",
+    "ours": 182,
+    "theirs": 0,
+    "same": 0,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "senegal",
     "name": "2013_sn1.txt",
     "status": "NEW",
     "ours": 240,
@@ -8826,22 +8901,7 @@
   },
   {
     "country": "senegal",
-    "name": "2014_sn1.txt",
-    "status": "NEW",
-    "ours": 182,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
-    "country": "senegal",
-    "name": "2015_sn1.txt",
+    "name": "2014-15_sn1.txt",
     "status": "NEW",
     "ours": 180,
     "theirs": 0,
@@ -8856,7 +8916,22 @@
   },
   {
     "country": "senegal",
-    "name": "2016_sn1.txt",
+    "name": "2015-16_sn1.txt",
+    "status": "NEW",
+    "ours": 182,
+    "theirs": 0,
+    "same": 0,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "senegal",
+    "name": "2016-17_sn1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -8886,7 +8961,7 @@
   },
   {
     "country": "senegal",
-    "name": "2017_sn1.txt",
+    "name": "2018-19_sn1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -8901,32 +8976,30 @@
   },
   {
     "country": "senegal",
-    "name": "2018_sn1.txt",
-    "status": "NEW",
-    "ours": 210,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
-    "country": "senegal",
-    "name": "2019_sn1.txt",
-    "status": "NEW",
+    "name": "2021-22_sn1.txt",
+    "status": "DIFFERENT",
     "ours": 182,
-    "theirs": 0,
-    "same": 0,
+    "theirs": 110,
+    "same": 110,
     "score_diff": [],
     "date_diff": [],
-    "only_ours": [],
+    "only_ours": [
+      "2022-01-02 AS Douanes v ASC La Lingu\u00e8re 1-0",
+      "2022-01-02 AS Pikine v Casa Sports 1-1",
+      "2022-01-08 AS Pikine v CNEPS Excellence 2-0",
+      "2022-02-19 AS Douanes v CNEPS Excellence 0-0",
+      "2022-04-24 AS Pikine v ASC La Lingu\u00e8re 0-0"
+    ],
     "only_theirs": [],
-    "counts": {},
-    "renamed": {},
+    "counts": {
+      "only ours": 72
+    },
+    "renamed": {
+      "AS Douanes": "AS des Douanes",
+      "ASAC Ndiambour": "ASEC Ndiambour (Louga)",
+      "Diambars FC": "Diambars de Saly",
+      "Union Sportive de Gor\u00e9e": "US Gor\u00e9e"
+    },
     "their_name": null
   },
   {
@@ -8961,35 +9034,7 @@
   },
   {
     "country": "senegal",
-    "name": "2022_sn1.txt",
-    "status": "DIFFERENT",
-    "ours": 182,
-    "theirs": 110,
-    "same": 110,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [
-      "2022-01-02 AS Douanes v ASC La Lingu\u00e8re 1-0",
-      "2022-01-02 AS Pikine v Casa Sports 1-1",
-      "2022-01-08 AS Pikine v CNEPS Excellence 2-0",
-      "2022-02-19 AS Douanes v CNEPS Excellence 0-0",
-      "2022-04-24 AS Pikine v ASC La Lingu\u00e8re 0-0"
-    ],
-    "only_theirs": [],
-    "counts": {
-      "only ours": 72
-    },
-    "renamed": {
-      "AS Douanes": "AS des Douanes",
-      "ASAC Ndiambour": "ASEC Ndiambour (Louga)",
-      "Diambars FC": "Diambars de Saly",
-      "Union Sportive de Gor\u00e9e": "US Gor\u00e9e"
-    },
-    "their_name": "2021-22_sn1.txt"
-  },
-  {
-    "country": "senegal",
-    "name": "2023_sn1.txt",
+    "name": "2022-23_sn1.txt",
     "status": "DIFFERENT",
     "ours": 182,
     "theirs": 90,
@@ -9016,11 +9061,11 @@
       "Diambars FC": "Diambars de Saly",
       "Union Sportive de Gor\u00e9e": "US Gor\u00e9e"
     },
-    "their_name": "2022-23_sn1.txt"
+    "their_name": null
   },
   {
     "country": "senegal",
-    "name": "2024_sn1.txt",
+    "name": "2023-24_sn1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -9035,7 +9080,7 @@
   },
   {
     "country": "senegal",
-    "name": "2025_sn1.txt",
+    "name": "2024-25_sn1.txt",
     "status": "DIFFERENT",
     "ours": 240,
     "theirs": 110,
@@ -9059,11 +9104,11 @@
       "Teungueth FC": "Teungu\u00e9th FC",
       "Union Sportive de Gor\u00e9e": "US Gor\u00e9e"
     },
-    "their_name": "2024-25_sn1.txt"
+    "their_name": null
   },
   {
     "country": "senegal",
-    "name": "2026_sn1.txt",
+    "name": "2025-26_sn1.txt",
     "status": "DIFFERENT",
     "ours": 240,
     "theirs": 110,
@@ -9089,7 +9134,7 @@
       "Teungueth FC": "Teungu\u00e9th FC",
       "Union Sportive de Gor\u00e9e": "US Gor\u00e9e"
     },
-    "their_name": "2025-26_sn1.txt"
+    "their_name": null
   },
   {
     "country": "seychelles",
@@ -9933,7 +9978,7 @@
   },
   {
     "country": "tanzania",
-    "name": "2008_tz1.txt",
+    "name": "2007-08_tz1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -9948,7 +9993,7 @@
   },
   {
     "country": "tanzania",
-    "name": "2009_tz1.txt",
+    "name": "2008-09_tz1.txt",
     "status": "NEW",
     "ours": 132,
     "theirs": 0,
@@ -9963,7 +10008,7 @@
   },
   {
     "country": "tanzania",
-    "name": "2010_tz1.txt",
+    "name": "2009-10_tz1.txt",
     "status": "NEW",
     "ours": 132,
     "theirs": 0,
@@ -9978,7 +10023,7 @@
   },
   {
     "country": "tanzania",
-    "name": "2011_tz1.txt",
+    "name": "2010-11_tz1.txt",
     "status": "NEW",
     "ours": 132,
     "theirs": 0,
@@ -9993,7 +10038,7 @@
   },
   {
     "country": "tanzania",
-    "name": "2013_tz1.txt",
+    "name": "2012-13_tz1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -10008,7 +10053,7 @@
   },
   {
     "country": "tanzania",
-    "name": "2014_tz1.txt",
+    "name": "2013-14_tz1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -10023,7 +10068,7 @@
   },
   {
     "country": "tanzania",
-    "name": "2015_tz1.txt",
+    "name": "2014-15_tz1.txt",
     "status": "NEW",
     "ours": 182,
     "theirs": 0,
@@ -10038,7 +10083,7 @@
   },
   {
     "country": "tanzania",
-    "name": "2016_tz1.txt",
+    "name": "2015-16_tz1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -10053,7 +10098,7 @@
   },
   {
     "country": "tanzania",
-    "name": "2017_tz1.txt",
+    "name": "2016-17_tz1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -10068,7 +10113,7 @@
   },
   {
     "country": "tanzania",
-    "name": "2018_tz1.txt",
+    "name": "2017-18_tz1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -10638,6 +10683,21 @@
   },
   {
     "country": "uganda",
+    "name": "2006-07_ug1.txt",
+    "status": "NEW",
+    "ours": 272,
+    "theirs": 0,
+    "same": 0,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "uganda",
     "name": "2006_ug1.txt",
     "status": "NEW",
     "ours": 210,
@@ -10653,22 +10713,7 @@
   },
   {
     "country": "uganda",
-    "name": "2007_ug1.txt",
-    "status": "NEW",
-    "ours": 272,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
-    "country": "uganda",
-    "name": "2008_ug1.txt",
+    "name": "2007-08_ug1.txt",
     "status": "NEW",
     "ours": 306,
     "theirs": 0,
@@ -10683,9 +10728,24 @@
   },
   {
     "country": "uganda",
-    "name": "2009_ug1.txt",
+    "name": "2008-09_ug1.txt",
     "status": "NEW",
     "ours": 306,
+    "theirs": 0,
+    "same": 0,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "uganda",
+    "name": "2010-11_ug1.txt",
+    "status": "NEW",
+    "ours": 182,
     "theirs": 0,
     "same": 0,
     "score_diff": [],
@@ -10713,22 +10773,7 @@
   },
   {
     "country": "uganda",
-    "name": "2011_ug1.txt",
-    "status": "NEW",
-    "ours": 182,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
-    "country": "uganda",
-    "name": "2013_ug1.txt",
+    "name": "2012-13_ug1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -10743,7 +10788,7 @@
   },
   {
     "country": "uganda",
-    "name": "2014_ug1.txt",
+    "name": "2013-14_ug1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -10758,7 +10803,7 @@
   },
   {
     "country": "uganda",
-    "name": "2015_ug1.txt",
+    "name": "2014-15_ug1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -10773,7 +10818,7 @@
   },
   {
     "country": "uganda",
-    "name": "2016_ug1.txt",
+    "name": "2015-16_ug1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -10788,7 +10833,7 @@
   },
   {
     "country": "uganda",
-    "name": "2017_ug1.txt",
+    "name": "2016-17_ug1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -10803,7 +10848,7 @@
   },
   {
     "country": "uganda",
-    "name": "2018_ug1.txt",
+    "name": "2017-18_ug1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -10818,7 +10863,22 @@
   },
   {
     "country": "uganda",
-    "name": "2019_ug1.txt",
+    "name": "2018-19_ug1.txt",
+    "status": "NEW",
+    "ours": 240,
+    "theirs": 0,
+    "same": 0,
+    "score_diff": [],
+    "date_diff": [],
+    "only_ours": [],
+    "only_theirs": [],
+    "counts": {},
+    "renamed": {},
+    "their_name": null
+  },
+  {
+    "country": "uganda",
+    "name": "2021-22_ug1.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -10848,21 +10908,6 @@
   },
   {
     "country": "uganda",
-    "name": "2022_ug1.txt",
-    "status": "NEW",
-    "ours": 240,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
-    "country": "uganda",
     "name": "2023-24_ug1.txt",
     "status": "ONLY OPENFOOTBALL",
     "ours": 0,
@@ -10878,22 +10923,7 @@
   },
   {
     "country": "uganda",
-    "name": "2023_ug1.txt",
-    "status": "NEW",
-    "ours": 210,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
-    "country": "uganda",
-    "name": "2025_ug1.txt",
+    "name": "2024-25_ug1.txt",
     "status": "SAME",
     "ours": 240,
     "theirs": 240,
@@ -10909,11 +10939,11 @@
       "UPDF FC Bombo": "UPDF FC",
       "URA SC Kampala": "URA FC"
     },
-    "their_name": "2024-25_ug1.txt"
+    "their_name": null
   },
   {
     "country": "uganda",
-    "name": "2026_ug1.txt",
+    "name": "2025-26_ug1.txt",
     "status": "DIFFERENT",
     "ours": 240,
     "theirs": 240,
@@ -10937,7 +10967,7 @@
       "UPDF FC Bombo": "UPDF FC",
       "URA SC Kampala": "URA FC"
     },
-    "their_name": "2025-26_ug1.txt"
+    "their_name": null
   },
   {
     "country": "zambia",
@@ -11215,22 +11245,7 @@
   },
   {
     "country": "zambia",
-    "name": "2021_zm1.txt",
-    "status": "NEW",
-    "ours": 306,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
-    "country": "zambia",
-    "name": "2022_zm1.txt",
+    "name": "2022-23_zm1.txt",
     "status": "NEW",
     "ours": 306,
     "theirs": 0,
@@ -11265,21 +11280,6 @@
   },
   {
     "country": "zambia",
-    "name": "2023_zm1.txt",
-    "status": "NEW",
-    "ours": 306,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
-    "country": "zambia",
     "name": "2024-25_zm1.txt",
     "status": "DIFFERENT",
     "ours": 306,
@@ -11303,21 +11303,6 @@
       "MUZA": "FC MUZA",
       "ZESCO": "ZESCO United"
     },
-    "their_name": null
-  },
-  {
-    "country": "zambia",
-    "name": "2024_zm1.txt",
-    "status": "NEW",
-    "ours": 306,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
     "their_name": null
   },
   {
@@ -11347,38 +11332,8 @@
     "their_name": null
   },
   {
-    "country": "zambia",
-    "name": "2025_zm1.txt",
-    "status": "NEW",
-    "ours": 306,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
-    "country": "zambia",
-    "name": "2026_zm1.txt",
-    "status": "NEW",
-    "ours": 306,
-    "theirs": 0,
-    "same": 0,
-    "score_diff": [],
-    "date_diff": [],
-    "only_ours": [],
-    "only_theirs": [],
-    "counts": {},
-    "renamed": {},
-    "their_name": null
-  },
-  {
     "country": "zanzibar",
-    "name": "2018.txt",
+    "name": "2017-18.txt",
     "status": "NEW",
     "ours": 56,
     "theirs": 0,
@@ -11393,7 +11348,7 @@
   },
   {
     "country": "zanzibar",
-    "name": "2021.txt",
+    "name": "2020-21.txt",
     "status": "NEW",
     "ours": 128,
     "theirs": 0,
@@ -11408,7 +11363,7 @@
   },
   {
     "country": "zanzibar",
-    "name": "2022.txt",
+    "name": "2021-22.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -11423,7 +11378,7 @@
   },
   {
     "country": "zanzibar",
-    "name": "2024.txt",
+    "name": "2023-24.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -11438,7 +11393,7 @@
   },
   {
     "country": "zanzibar",
-    "name": "2025.txt",
+    "name": "2024-25.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,
@@ -11453,7 +11408,7 @@
   },
   {
     "country": "zanzibar",
-    "name": "2026.txt",
+    "name": "2025-26.txt",
     "status": "NEW",
     "ours": 240,
     "theirs": 0,

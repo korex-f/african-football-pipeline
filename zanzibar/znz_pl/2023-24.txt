@@ -1,0 +1,464 @@
+= Zanzibar | Premier League 2023/2024
+
+# Date       Wed Sep 13 2023 - Fri Jun 21 2024 (282d)
+# Teams      16
+# Matches    240
+# Source     https://www.rsssf.org/tablesz/zanz2024.html
+
+
+▪ Matchday 1
+  Wed Sep 13 2023
+           Ngome     v Zimamoto   0-5
+  Thu Sep 14
+           Hard Rock v Mafunzo    0-0
+           Kundemba  v Jamhuri    1-1
+  Fri Sep 15
+           Malindi   v Kipanga    0-0
+           Chipukizi v Mlandege   0-1
+  Sat Sep 16
+           Maendeleo v KVZ        0-2
+           KMKM      v Uhamiaji   0-0
+  Sun Sep 17
+           New City  v JKU        0-1
+
+▪ Matchday 2
+  Mon Sep 18
+           Ngome     v Malindi    2-2
+           Kipanga   v Jamhuri    0-0
+  Tue Sep 19
+           Maendeleo v Mlandege   1-1
+           Kundemba  v Mafunzo    1-0
+  Wed Sep 20
+           KMKM      v Hard Rock  4-1
+           Chipukizi v KVZ        0-1
+           Uhamiaji  v JKU        1-1
+  Thu Sep 21
+           Zimamoto  v New City   1-1
+
+▪ Matchday 3
+  Fri Sep 22
+           Malindi   v Jamhuri    3-0
+  Sat Sep 23
+           JKU       v Kundemba   2-1
+           Kipanga   v Hard Rock  3-1
+           Chipukizi v Ngome      0-0
+  Sun Sep 24
+           Maendeleo v KMKM       0-1
+           Mlandege  v KVZ        0-0
+           Mafunzo   v Zimamoto   1-1
+  Mon Sep 25
+           New City  v Uhamiaji   1-3
+
+▪ Matchday 4
+  Wed Sep 27
+           Maendeleo v Ngome      1-0
+  Thu Sep 28
+           Chipukizi v KMKM       1-0
+  Fri Sep 29
+           JKU       v Zimamoto   2-0
+           Mafunzo   v Mlandege   0-0
+           Hard Rock v Jamhuri    1-1
+  Sat Sep 30
+           KVZ       v Kundemba   1-0
+           Uhamiaji  v Kipanga    2-1
+  Sun Oct 1
+           New City  v Malindi    1-2
+
+▪ Matchday 5
+  Thu Oct 5
+           Ngome     v KMKM       0-4
+           Chipukizi v Maendeleo  2-0
+  Fri Oct 6
+           JKU       v Mafunzo    1-0
+           KVZ       v Malindi    1-0
+           Hard Rock v New City   1-1
+  Sat Oct 7
+           Kundemba  v Mlandege   0-1
+           Jamhuri   v Uhamiaji   1-0
+  Sun Oct 8
+           Kipanga   v Zimamoto   1-0
+
+▪ Matchday 6
+  Tue Oct 10
+           Jamhuri   v New City   0-2
+  Wed Oct 11
+           Hard Rock v Uhamiaji   0-0
+  Thu Oct 12
+           Kipanga   v Ngome      3-1
+           Chipukizi v Mafunzo    2-1
+  Fri Oct 13
+           Malindi   v KMKM       1-0
+           Kundemba  v Maendeleo  3-2
+  Sat Oct 14
+           JKU       v KVZ        0-3
+  Sun Oct 15
+           Mlandege  v Zimamoto   0-1
+
+▪ Matchday 7
+  Thu Oct 19
+           Hard Rock v Zimamoto   0-1
+           Mafunzo   v Maendeleo  2-1
+           Kundemba  v Chipukizi  0-0
+  Fri Oct 20
+           Kipanga   v Mlandege   2-2
+           Jamhuri   v JKU        0-2
+  Sat Oct 21
+           KMKM      v New City   5-0
+  Sun Oct 22
+           Uhamiaji  v Malindi    0-0
+           Ngome     v KVZ        2-1
+
+▪ Matchday 8
+  Mon Oct 23
+           Hard Rock v JKU        0-0
+  Tue Oct 24
+           Jamhuri   v Zimamoto   1-2
+           New City  v Maendeleo  1-2
+  Wed Oct 25
+           Malindi   v Chipukizi  1-2
+  Fri Oct 27
+           Mlandege  v Uhamiaji   1-1
+  Sat Oct 28
+           Kundemba  v Ngome      1-1
+           Mafunzo   v Kipanga    0-2
+  Sun Oct 29
+           KMKM      v KVZ        2-0
+
+▪ Matchday 9
+  Tue Oct 31
+           Hard Rock v Maendeleo  2-0
+  Wed Nov 1
+           Jamhuri   v Chipukizi  2-1
+  Thu Nov 2
+           Uhamiaji  v Kundemba   1-0
+  Fri Nov 3
+           Malindi   v Mlandege   0-1
+  Sat Nov 4
+           KMKM      v Zimamoto   0-2
+           Ngome     v JKU        1-3
+  Mon Nov 6
+           KVZ       v Kipanga    2-1
+  Tue Nov 7
+           Mafunzo   v New City   1-1
+
+▪ Matchday 10
+  Mon Nov 6
+           Hard Rock v Chipukizi  0-0
+  Thu Nov 9
+           KMKM      v Jamhuri    0-0
+  Fri Nov 10
+           Mlandege  v JKU        1-2
+           Maendeleo v Kipanga    1-2
+  Sat Nov 11
+           KVZ       v Uhamiaji   1-1
+           Kundemba  v New City   4-1
+  Sun Nov 12
+           Zimamoto  v Malindi    1-0
+           Ngome     v Mafunzo    0-1
+
+▪ Matchday 11
+  Mon Nov 13
+           Chipukizi v Kipanga    0-1
+  Wed Nov 15
+           Hard Rock v Kundemba   0-0
+           Mafunzo   v Jamhuri    2-2
+  Fri Nov 17
+           KVZ       v Zimamoto   3-1
+           Maendeleo v Malindi    0-1
+  Sat Nov 18
+           KMKM      v JKU        1-2
+  Sun Nov 19
+           Ngome     v Uhamiaji   0-0
+  Tue Nov 21
+           New City  v Mlandege   0-0
+
+▪ Matchday 12
+  Mon Nov 20
+           KVZ       v Jamhuri    0-1
+           Hard Rock v Malindi    2-1
+  Wed Nov 22
+           Zimamoto  v Kundemba   2-0 [awarded]
+  Fri Nov 24
+           New City  v Chipukizi  1-0
+  Sat Nov 25
+           Uhamiaji  v Maendeleo  1-1
+           KMKM      v Mafunzo    1-0
+  Sun Nov 26
+           JKU       v Kipanga    1-0
+           Ngome     v Mlandege   0-0
+
+▪ Matchday 13
+  Tue Nov 28
+           Zimamoto  v Maendeleo  2-0
+           Uhamiaji  v Chipukizi  0-1
+  Wed Nov 29
+           KVZ       v Mafunzo    1-3
+  Thu Nov 30
+           Hard Rock v Mlandege   1-0
+           New City  v Kipanga    2-1
+  Fri Dec 1
+           KMKM      v Kundemba   2-1
+  Sun Dec 3
+           Malindi   v JKU        0-1
+  Wed Dec 6
+           Jamhuri   v Ngome      1-1
+
+▪ Matchday 14
+  Fri Dec 1
+           Zimamoto  v Chipukizi  3-0
+  Sun Dec 3
+           Jamhuri   v Mlandege   0-1
+  Mon Dec 4
+           KMKM      v Kipanga    1-0
+  Fri Dec 8
+           Kundemba  v Malindi    3-2
+           Maendeleo v JKU        0-2
+  Sat Dec 9
+           KVZ       v New City   4-2
+  Sun Dec 10
+           Mafunzo   v Uhamiaji   0-0
+  Mon Dec 11
+           Ngome     v Hard Rock  3-1
+
+▪ Matchday 15
+  Mon Dec 11
+           Chipukizi v JKU        1-1
+  Tue Dec 12
+           Jamhuri   v Maendeleo  0-2
+  Thu Dec 14
+           KVZ       v Hard Rock  0-0
+  Fri Dec 15
+           Mafunzo   v Malindi    1-0
+  Sat Dec 16
+           Ngome     v New City   1-2
+           Kipanga   v Kundemba   3-2
+  Sun Dec 17
+           Mlandege  v KMKM       0-1
+  Mon Dec 18
+           Uhamiaji  v Zimamoto   1-1
+
+▪ Matchday 16
+  Fri Feb 2 2024
+           JKU       v New City   1-0
+           Maendeleo v Jamhuri    2-0
+           Zimamoto  v Mafunzo    2-3
+  Sat Feb 3
+           Uhamiaji  v KMKM       0-1
+           Kipanga   v Malindi    1-0
+           Hard Rock v Ngome      1-0
+  Sun Feb 4
+           Chipukizi v Kundemba   3-0
+           KVZ       v Mlandege   5-0
+
+▪ Matchday 17
+  Wed Feb 7
+           Maendeleo v Kundemba   1-3
+  Thu Feb 8
+           Malindi   v Ngome      0-2
+           Jamhuri   v Mafunzo    0-1
+  Fri Feb 9
+           KVZ       v Chipukizi  1-0
+           Mlandege  v Kipanga    1-0
+  Sat Feb 10
+           JKU       v Uhamiaji   0-1
+  Sun Feb 11
+           Zimamoto  v KMKM       0-1
+  Mon Feb 12
+           New City  v Hard Rock  2-2
+
+▪ Matchday 18
+  Sat Feb 10
+           Jamhuri   v Kundemba   1-0
+  Sun Feb 11
+           Maendeleo v Mafunzo    1-2
+  Wed Feb 14
+           Ngome     v Chipukizi  0-1
+  Thu Feb 15
+           Zimamoto  v Hard Rock  2-0
+           Kipanga   v KMKM       0-3
+  Fri Feb 16
+           JKU       v Malindi    1-1
+  Sat Feb 17
+           Uhamiaji  v KVZ        1-0
+  Sun Feb 18
+           Mlandege  v New City   0-0
+
+▪ Matchday 19
+  Mon Feb 19
+           KMKM      v Chipukizi  0-1
+           Malindi   v Hard Rock  2-1
+  Thu Feb 22
+           Kundemba  v KVZ        0-1
+           Maendeleo v New City   0-0
+  Fri Feb 23
+           Zimamoto  v JKU        4-0
+  Sat Feb 24
+           Ngome     v Uhamiaji   1-0
+           Jamhuri   v Kipanga    0-1
+  Sun Feb 25
+           Mlandege  v Mafunzo    0-0
+
+▪ Matchday 20
+  Sun Feb 25
+           Chipukizi v New City   0-1
+  Tue Feb 27
+           Hard Rock v Kipanga    0-0
+  Thu Feb 29
+           Malindi   v Maendeleo  4-1
+           KMKM      v Ngome      0-0
+  Tue Mar 5
+           Uhamiaji  v Jamhuri    3-1
+           Mlandege  v Kundemba   1-1
+  Wed Mar 6
+           Mafunzo   v JKU        1-1
+           Zimamoto  v KVZ        1-1
+
+▪ Matchday 21
+  Sun Apr 28
+           Zimamoto  v Uhamiaji   1-0
+           Jamhuri   v Hard Rock  0-2
+  Mon Apr 29
+           Maendeleo v Chipukizi  0-2
+           Malindi   v Mlandege   0-0
+  Tue Apr 30
+           Kundemba  v KMKM       2-3
+           JKU       v Ngome      2-1
+  Wed May 1
+           Kipanga   v KVZ        0-1
+           Mafunzo   v New City   2-2
+
+▪ Matchday 22
+  Fri May 3
+           Jamhuri   v KMKM       1-2
+           Malindi   v Zimamoto   0-1
+  Sat May 4
+           Mafunzo   v KVZ        1-1
+           Kundemba  v Kipanga    1-2
+           Chipukizi v Hard Rock  0-0
+  Sun May 5
+           JKU       v Mlandege   1-0
+           Uhamiaji  v New City   0-0
+  Sun May 12
+           Ngome     v Maendeleo  2-1
+
+▪ Matchday 23
+  Tue May 7
+           Hard Rock v KMKM       1-0
+  Thu May 9
+           Kipanga   v New City   1-2
+           KVZ       v Ngome      4-1
+           Jamhuri   v Malindi    0-1
+  Fri May 10
+           JKU       v Maendeleo  4-2
+  Sat May 11
+           Kundemba  v Zimamoto   1-2
+  Fri May 24
+           Uhamiaji  v Mlandege   1-0
+  Mon May 27
+           Mafunzo   v Chipukizi  1-0
+
+▪ Matchday 24
+  Sat May 11
+           Chipukizi v Malindi    2-0
+  Wed May 15
+           Mlandege  v Ngome      1-1
+  Thu May 16
+           KVZ       v Maendeleo  7-3
+  Fri May 17
+           Uhamiaji  v Mafunzo    0-1
+           JKU       v Jamhuri    7-0
+  Sat May 18
+           Kundemba  v Hard Rock  1-0
+  Thu May 23
+           Zimamoto  v Kipanga    1-0
+  Tue May 28
+           New City  v KMKM       0-1
+
+▪ Matchday 25
+  Wed May 8
+           Mafunzo   v Kundemba   3-2
+  Sat May 18
+           KMKM      v Malindi    2-1
+  Sun May 19
+           Mlandege  v Maendeleo  5-2
+           Zimamoto  v Jamhuri    3-0
+  Mon May 20
+           KVZ       v JKU        0-2
+           Kipanga   v Chipukizi  1-1
+  Tue May 21
+           New City  v Ngome      2-0
+           Uhamiaji  v Hard Rock  3-1
+
+▪ Matchday 26
+  Wed May 22
+           KMKM      v Maendeleo  7-0
+           Mlandege  v Jamhuri    2-0
+  Thu May 23
+           JKU       v Chipukizi  2-1
+  Fri May 24
+           Mafunzo   v Hard Rock  0-0
+  Sat May 25
+           New City  v Kundemba   0-1
+           Malindi   v KVZ        2-1
+  Mon Jun 10
+           Kipanga   v Uhamiaji   2-3
+  Thu Jun 13
+           Zimamoto  v Ngome      4-3
+
+▪ Matchday 27
+  Sun May 26
+           Ngome     v Jamhuri    1-1
+           Kipanga   v Maendeleo  6-0
+  Mon May 27
+           Mlandege  v Hard Rock  1-0
+  Sat Jun 1
+           Mafunzo   v KMKM       2-1
+  Thu Jun 6
+           KVZ       v New City   3-0
+  Fri Jun 7
+           Malindi   v Uhamiaji   2-1
+           JKU       v Kundemba   0-2
+  Sun Jun 9
+           Chipukizi v Zimamoto   0-2
+
+▪ Matchday 28
+  Thu May 30
+           Ngome     v Kipanga    3-2
+  Fri May 31
+           Mlandege  v Chipukizi  0-2
+           New City  v Jamhuri    3-1
+  Sat Jun 1
+           JKU       v Hard Rock  1-0
+  Thu Jun 6
+           Maendeleo v Zimamoto   1-4
+  Sun Jun 9
+           KVZ       v KMKM       2-1
+  Mon Jun 10
+           Mafunzo   v Malindi    0-1
+  Thu Jun 13
+           Uhamiaji  v Kundemba   1-0
+
+▪ Matchday 29
+  Sun Jun 16
+           Mafunzo   v Kipanga    3-3
+           Chipukizi v Jamhuri    1-1
+  Tue Jun 18
+           JKU       v KMKM       1-0
+           Malindi   v New City   0-0
+           Zimamoto  v Mlandege   1-1
+  Wed Jun 19
+           Hard Rock v KVZ        1-0
+           Ngome     v Kundemba   2-4
+           Maendeleo v Uhamiaji   0-1
+
+▪ Matchday 30
+  Thu Jun 20
+           KMKM      v Mlandege   2-1
+  Fri Jun 21
+           Jamhuri   v KVZ        1-3
+           Chipukizi v Uhamiaji   0-2
+           Maendeleo v Hard Rock  2-4
+           Malindi   v Kundemba   1-2
+           New City  v Zimamoto   2-0
+           Mafunzo   v Ngome      3-2
+           JKU       v Kipanga    1-1
