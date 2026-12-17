@@ -183,7 +183,7 @@ uv run --env-file .env python main.py --source rsssf   # RSSSF
 
 `pipeline.run` gets each season from Soccerway, and from RSSSF when Soccerway has no page for the season, fails, or gives fewer matches than expected ([decision 39](docs/decisions/0039-source-manager.md)). Then it runs the season links, the match pairs and the verification, writes the files, and prints a report. Each complete season gets one OpenFootball TXT file in `data/submission/{country}/{league_code}/`, from its first complete source ([decision 42](docs/decisions/0042-submission-files.md)), in the Football.TXT form of [openfootball/world](https://github.com/openfootball/world) ([decision 47](docs/decisions/0047-openfootball-format.md)). The parser of OpenFootball checks the files in the CI and in the weekly run: `scripts/check_football_txt.sh FOLDER` ([decision 48](docs/decisions/0048-openfootball-parser-check.md)). An incomplete season gets no file, also if its count of matches is complete: a season in `incomplete_seasons` of `config/leagues.yaml`, or a season with very few teams, for example a page with only the final ([decision 44](docs/decisions/0044-incomplete-seasons.md)). A second run skips the seasons that are done: verified, or complete and not in this year ([decision 41](docs/decisions/0041-pipeline-resume.md)). To write the TXT files again without a run: `uv run --env-file .env python -m african_football.pipeline.submission --all`.
 
-**The weekly run.** Each Monday the workflow `weekly-pipeline.yml` runs all the leagues on GitHub Actions, with the Neon database (the repository secret `DATABASE_URL`). The newest submission files are on the branch [`submission-files`](../../tree/submission-files) and in the artifact of each run. The branch also has `COMPARISON.md`: which seasons are new to openfootball/world, which are the same, and which are different ([decision 49](docs/decisions/0049-openfootball-comparison.md)). After each weekly run, the workflow Prepare OpenFootball PR puts the NEW seasons that are not submitted on branches of the fork of openfootball/world, and its run summary gives the links to open the pull requests ([decisions 50](docs/decisions/0050-openfootball-pr-workflow.md) and [51](docs/decisions/0051-openfootball-auto-prepare.md)). It can also run by hand for one league. To run it now: Actions > Weekly pipeline > Run workflow (the input `leagues` chooses leagues). For the setup (Neon, the first load, the secret), refer to [decision 46](docs/decisions/0046-github-actions-weekly-run.md).
+**The weekly run.** Each Monday the workflow `weekly-pipeline.yml` runs all the leagues on GitHub Actions, with the Neon database (the repository secret `DATABASE_URL`). The newest submission files are on the branch [`submission-files`](../../tree/submission-files) and in the artifact of each run. The branch also has `COMPARISON.md`: which seasons are new to openfootball/world, which are the same, and which are different ([decision 49](docs/decisions/0049-openfootball-comparison.md)). After each weekly run, the workflow Prepare OpenFootball PR puts the NEW seasons that are not submitted on branches of the fork of openfootball/world, and its run summary gives the links to open the pull requests ([decisions 50](docs/decisions/0050-openfootball-pr-workflow.md) and [51](docs/decisions/0051-openfootball-auto-prepare.md)). It can also run by hand for one league. To run it now: Actions > Weekly pipeline > Run workflow (the input `leagues` chooses leagues). For the setup (Neon, the first load, the secret), refer to [decision 46](docs/decisions/0046-github-actions-weekly-run.md). To see the Neon data from your computer, refer to [The Neon database](docs/database.md#the-neon-database).
 
 The pipeline writes each run to the database, and makes the JSON and TXT files from the matches in the database. Without `DATABASE_URL`, `main.py` stops with a message. If the database does not have all the migrations, `main.py` stops and gives the command that applies them.
 
@@ -389,7 +389,7 @@ The `timezone` field is necessary. It must be an IANA timezone name. The scraper
 |---|---|
 | [Architecture Decisions](docs/decisions/README.md) | One file for each decision: what, why, the options, how, and the trade-offs |
 | [Changelog](CHANGELOG.md) | What each change did, why, how, and its verification |
-| [The Pipeline Database](docs/database.md) | Connection, migrations, Airflow |
+| [The Pipeline Database](docs/database.md) | Connection, migrations, Airflow, the Neon database of the weekly run |
 | [Development](docs/development.md) | The pre-commit hook, CI, and the version rules |
 | [Design Notes](docs/design.md) | Config-driven leagues, capability flags, selectors, and other early design choices |
 
@@ -419,13 +419,14 @@ At the end of each step, the pipeline works.
 | BeautifulSoup | Reads the stored HTML pages |
 | Apache Airflow | Orchestration (local Docker) |
 | PostgreSQL 18 | Central database (roadmap step 3), in Docker |
+| Neon | The free cloud PostgreSQL database of the weekly run on GitHub Actions ([decision 46](docs/decisions/0046-github-actions-weekly-run.md)) |
 | psycopg 3 | PostgreSQL driver for Python |
 | Docker Compose | Runs the pipeline database and the local Airflow stack |
 | pytest | Testing framework |
 | Ruff | Linting and formatting |
 | sqlfluff | Linting and formatting of the SQL files |
 | pre-commit | Runs the checks before each commit |
-| GitHub Actions | CI: runs the checks and the tests on each pull request |
+| GitHub Actions | CI: runs the checks and the tests on each pull request. The weekly run of all the leagues, with the Neon database |
 | basedpyright | Static type checking (CI and editors) |
 
 ## License
