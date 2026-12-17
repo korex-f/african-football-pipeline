@@ -252,6 +252,8 @@ class RunRecorder:
         documents: list[RawDocument],
         matches: list[SourceMatch],
         tables: Sequence[SourceTableRow] = (),
+        *,
+        conn: psycopg.Connection | None = None,
     ) -> LoadSummary:
         """Write the pages, the matches and the tables, and mark the run
         'succeeded'.
@@ -266,13 +268,17 @@ class RunRecorder:
         are no rows, the stored table does not change: a run that did not
         find the table must not remove it.
 
+        conn: a new connection with autocommit=True, or None to use the
+        connection from start().
+
         This is one transaction. If a write fails, nothing of this method
         stays, and the run stays 'running'. Call fail() then.
         """
-        with self.conn.transaction():
+        active = conn or self.conn
+        with active.transaction():
             documents_new = 0
             for doc in documents:
-                cur = self.conn.execute(
+                cur = active.execute(
                     """
                     INSERT INTO raw_documents (season_id, first_run_id, source,
                         url, path, timezone, sha256, fetched_at)
@@ -296,7 +302,7 @@ class RunRecorder:
             matches_new = 0
             matches_changed = 0
             for position, match in enumerate(matches):
-                row = self.conn.execute(
+                row = active.execute(
                     _UPSERT_MATCH,
                     (*self._match_values(match, position), self.run_id),
                 ).fetchone()
@@ -309,9 +315,9 @@ class RunRecorder:
 
             # The team ids of the matches of this run (decision 31), before
             # the coverage counts the teams.
-            resolve_team_ids(self.conn, run_id=self.run_id)
+            resolve_team_ids(active, run_id=self.run_id)
 
-            not_seen_row = self.conn.execute(
+            not_seen_row = active.execute(
                 """
                 SELECT count(*) FROM source_matches
                 WHERE season_id = %s AND source = %s AND last_run_id <> %s
@@ -320,31 +326,29 @@ class RunRecorder:
             ).fetchone()
             assert not_seen_row is not None
 
-            coverage_row = self.conn.execute(
+            coverage_row = active.execute(
                 UPSERT_COVERAGE,
                 {"season_id": self.season_id, "run_id": self.run_id},
             ).fetchone()
             if coverage_row is None:
                 # The season is 'verified'. The WHERE of DO UPDATE kept it.
-                coverage_row = self.conn.execute(
+                coverage_row = active.execute(
                     "SELECT expected_matches, status FROM season_coverage"
                     " WHERE season_id = %s",
                     (self.season_id,),
                 ).fetchone()
                 assert coverage_row is not None
 
-            counts_row = self.conn.execute(
-                RUN_COUNTS, {"run_id": self.run_id}
-            ).fetchone()
+            counts_row = active.execute(RUN_COUNTS, {"run_id": self.run_id}).fetchone()
             assert counts_row is not None
 
             if tables:
-                self.conn.execute(
+                active.execute(
                     "DELETE FROM source_tables WHERE season_id = %s AND source = %s",
                     (self.season_id, self.source),
                 )
                 for table_row in tables:
-                    self.conn.execute(
+                    active.execute(
                         _INSERT_TABLE_ROW,
                         (
                             self.season_id,
@@ -360,7 +364,7 @@ class RunRecorder:
 
             # clock_timestamp() is the time now. now() would give the start
             # time of this transaction.
-            self.conn.execute(
+            active.execute(
                 """
                 UPDATE collection_runs SET
                     status = 'succeeded',
@@ -387,16 +391,25 @@ class RunRecorder:
             table_rows=len(tables),
         )
 
-    def fail(self, error: BaseException) -> None:
+    def fail(
+        self,
+        error: BaseException,
+        *,
+        conn: psycopg.Connection | None = None,
+    ) -> None:
         """Mark the run 'failed', and record the error.
 
         If the season has no coverage yet, its coverage becomes 'failed'.
         A season that has coverage keeps it: a failed run does not remove
         the result of an earlier run.
+
+        conn: a new connection with autocommit=True, or None to use the
+        connection from start().
         """
         message = f"{type(error).__name__}: {error}"
-        with self.conn.transaction():
-            self.conn.execute(
+        active = conn or self.conn
+        with active.transaction():
+            active.execute(
                 """
                 UPDATE collection_runs SET
                     status = 'failed',
@@ -406,7 +419,7 @@ class RunRecorder:
                 """,
                 (message, self.run_id),
             )
-            self.conn.execute(
+            active.execute(
                 """
                 INSERT INTO season_coverage
                     (season_id, found_matches, status, last_run_id)

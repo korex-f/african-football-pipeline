@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Close the database connection during page fetches
+
+**What happened:** `FootballScraper.scrape()` now closes its PostgreSQL connection before `source.fetch()` starts, and opens a new connection after `parse_tables()` finishes (or when a failure occurs). `RunRecorder.load()` and `RunRecorder.fail()` accept an optional `conn` argument.
+
+**Why it was necessary:** A Soccerway scrape with halftime scores can run for 20 to 30 minutes. Before this change, `FootballScraper.scrape()` held one idle PostgreSQL connection open for the whole scrape. Neon suspends idle compute after 5 minutes, and firewalls drop idle TCP sockets. When `fetch()` ended, `recorder.load()` failed on the closed socket, and `_record_failure()` failed on the same closed socket, which left `collection_runs` in status `'running'`.
+
+**How the project did it:** Added an optional `conn` keyword argument to `RunRecorder.load()` and `RunRecorder.fail()` in `db/loader.py`, with `self.conn` as the default so existing callers still work. Split `FootballScraper.scrape()` in `scraping/scraper.py` into two short connections: one for `sync_teams()` and `RunRecorder.start()`, and one after `parse_tables()` for `recorder.load()` and `read_season_matches()`. `_record_failure()` now opens a new connection for `recorder.fail()`.
+
+**Verification:** Added 3 unit tests in `tests/unit/test_scraper_source.py` and 3 database integration tests in `tests/integration/test_loader.py` that verify zero open connections during `fetch()`, failure recording on a new connection, and `RunRecorder` reuse across connections. Ruff, basedpyright and pytest pass.
+
+**Trade-offs:** Each season scrape opens two short database connections in place of one long connection. One extra handshake per season takes a few milliseconds and removes idle-disconnect failures on Neon.
+
 ## December 2026: Current architecture, clone URL and CI jobs in the documentation
 
 **What happened:** Updated `README.md` with the current repository URL (`korex-f/african-football-pipeline`), the full Architecture tree and the current Data Flow diagram. Added the `openfootball` CI job and the `fbtok` version rule to `docs/development.md`.
