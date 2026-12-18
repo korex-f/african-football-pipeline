@@ -106,20 +106,41 @@ def round_label(round_name: str | None) -> str | None:
     return round_name
 
 
+# English abbreviations keep OpenFootball dates independent of the OS locale.
+_WEEKDAYS = ("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")
+_MONTHS = (
+    "",
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
+)
+
+
 def _long_date(day: date) -> str:
     """'Sun Feb 12 2017', as in the '# Date' line of OpenFootball."""
-    return day.strftime("%a %b %d %Y")
+    return (
+        f"{_WEEKDAYS[day.weekday()]} {_MONTHS[day.month]} {day.day:02d} {day.year:04d}"
+    )
 
 
 def _date_line(day: date, with_year: bool) -> str:
     """'  Sun Feb 12 2017' or '  Mon Feb 13': the day has no leading zero."""
-    text = f"  {day.strftime('%a %b')} {day.day}"
-    return f"{text} {day.year}" if with_year else text
+    text = f"  {_WEEKDAYS[day.weekday()]} {_MONTHS[day.month]} {day.day}"
+    return f"{text} {day.year:04d}" if with_year else text
 
 
 # A stage name that is only the heading of the RSSSF page: a country and a
-# season, for example 'Egypt 2008/09' or 'Ghana 1960/61'.
-_HEADING_STAGE = re.compile(r"^[A-Z][A-Za-z' .-]* \d{4}(?:/\d{2}|/\d{4})?$")
+# season, for example 'Egypt 2008/09' or "Côte d'Ivoire 2019/20".
+_HEADING_STAGE = re.compile(r"^[^\W\d_](?:[^\W\d_]|[' .-])* \d{4}(?:/\d{2}|/\d{4})?$")
 REGULAR_SEASON = "Regular Season"
 
 
@@ -130,7 +151,7 @@ def stage_name(stage: str | None) -> str | None:
     becomes 'Regular Season', the name of openfootball/world for the main
     stage (decision 47).
     """
-    if stage is not None and _HEADING_STAGE.match(stage):
+    if stage and stage[0].isupper() and _HEADING_STAGE.match(stage):
         return REGULAR_SEASON
     return stage
 
