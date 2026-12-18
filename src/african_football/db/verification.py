@@ -245,25 +245,33 @@ def verify_league(
         if facts.season_id in done or not is_verified(facts, overrides):
             continue
         done.add(facts.season_id)
-        # The loader writes a coverage row for each season with a
-        # succeeded run, thus the row is there. The WHERE keeps a verified
-        # row as it is, and rowcount is then 0.
+        # Insert the row if season_labels.py removed it while keeping another
+        # source on this season. The WHERE keeps a verified row as it is, so
+        # rowcount stays 0 for already-verified seasons.
         cursor = conn.execute(
             """
-            UPDATE season_coverage
-            SET
+            INSERT INTO season_coverage (
+                season_id,
+                expected_matches,
+                found_matches,
+                status,
+                last_run_id,
+                updated_at
+            )
+            VALUES (%s, %s, %s, 'verified', %s, now())
+            ON CONFLICT (season_id) DO UPDATE SET
                 status = 'verified',
-                expected_matches = %s,
-                found_matches = %s,
-                last_run_id = %s,
+                expected_matches = EXCLUDED.expected_matches,
+                found_matches = EXCLUDED.found_matches,
+                last_run_id = EXCLUDED.last_run_id,
                 updated_at = now()
-            WHERE season_id = %s AND status <> 'verified'
+            WHERE season_coverage.status <> 'verified'
             """,
             (
+                facts.season_id,
                 expected_matches(facts, overrides),
                 facts.found,
                 facts.run_id,
-                facts.season_id,
             ),
         )
         count += cursor.rowcount
