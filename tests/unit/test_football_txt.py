@@ -3,6 +3,8 @@
 from datetime import date, time
 
 from african_football.exports.football_txt import (
+    _date_line,
+    _long_date,
     heading_title,
     match_score,
     render_season,
@@ -221,9 +223,21 @@ def test_a_stage_named_as_the_page_heading_is_the_regular_season() -> None:
     assert stage_name("Egypt 2008/09") == "Regular Season"
     assert stage_name("Egypt 1999/2000") == "Regular Season"
     assert stage_name("Ghana 2017") == "Regular Season"
+    assert stage_name("Côte d'Ivoire 2019/20") == "Regular Season"
+    assert stage_name("São Tomé e Príncipe 2018") == "Regular Season"
+    assert stage_name("Réunion 2019") == "Regular Season"
+    assert stage_name("Éthiopie 2019") == "Regular Season"
+    assert stage_name("relegation 2019") == "relegation 2019"
     assert stage_name("Championship Playoff") == "Championship Playoff"
     assert stage_name("Group A") == "Group A"
     assert stage_name(None) is None
+
+
+def test_dates_use_english_names_without_locale_strftime() -> None:
+    assert _long_date(date(2017, 2, 5)) == "Sun Feb 05 2017"
+    assert _long_date(date(2024, 12, 25)) == "Wed Dec 25 2024"
+    assert _date_line(date(2017, 2, 5), with_year=True) == "  Sun Feb 5 2017"
+    assert _date_line(date(2017, 2, 6), with_year=False) == "  Mon Feb 6"
 
 
 def test_the_file_uses_regular_season_for_a_heading_stage() -> None:
