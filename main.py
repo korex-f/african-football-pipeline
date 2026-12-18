@@ -24,6 +24,7 @@ from african_football.config.config_loader import load_leagues
 from african_football.db.migrate import pending
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord
+from african_football.pipeline.run import sync_league_teams
 from african_football.pipeline.submission import normalise_team_names
 from african_football.scraping.scraper import SOURCES, FootballScraper
 from african_football.scraping.season_discoverer import SeasonDiscoverer
@@ -492,6 +493,10 @@ async def main(source: str = SOURCES[0]) -> None:
 
         # Select seasons
         selected_seasons = display_season_menu(seasons, league)
+
+        # Sync canonical teams once for the league before scraping its seasons
+        if selected_seasons:
+            sync_league_teams(os.environ["DATABASE_URL"], league)
 
         # Run pipeline for each selected season
         for season in selected_seasons:
