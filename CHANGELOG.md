@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Localhost port binding and safe mounts in Airflow Compose
+
+**What happened:** Bound the Airflow API server (`8080`) and Flower (`5555`) ports in `airflow/docker-compose.yaml` to `127.0.0.1`. Mounted `../config` read-only (`:ro`), removed the recursive `chown -R` over `/opt/airflow/` in `airflow-init`, and applied `${AIRFLOW_UID:-50000}:0` to Airflow's shared folders and the top-level `/opt/airflow/project/data` directory.
+
+**Why it was necessary:** Binding `"8080:8080"` and `"5555:5555"` exposed the Airflow UI (default credentials) and unauthenticated Flower on all network interfaces, unlike root `docker-compose.yaml` (`127.0.0.1:5433:5432`). Also, `airflow-init` ran `chown -R "${AIRFLOW_UID}:0" /opt/airflow/` as root. That walked into the mounted host `config/` and `data/` directories and failed to apply the `50000` default when `AIRFLOW_UID` was unset.
+
+**How the project did it:** Prefixed the published ports of `airflow-apiserver` and `flower` with `127.0.0.1:`. Added `:ro` to the `../config` volume mount. Replaced the blanket `chown -R /opt/airflow/` with targeted ownership on `/opt/airflow/{logs,dags,plugins,config}` and non-recursive ownership on `/opt/airflow/project/data` using `${AIRFLOW_UID:-50000}:0`. Added a unit test in `tests/unit/test_airflow_tasks.py`.
+
+**Verification:** `docker compose -f airflow/docker-compose.yaml config --quiet` passed. All CI checks pass (`ruff`, `basedpyright`, `sqlfluff`, `pytest`).
+
+**Trade-offs:** The Airflow UI and Flower are reachable only on localhost, matching the local Postgres container. Fresh clones without `data/` or `airflow/.env` still start cleanly because `airflow-init` sets the top-level `/opt/airflow/project/data` owner to `${AIRFLOW_UID:-50000}:0`.
+
 ## December 2026: Exact-only team matching in exports and same-team guard
 
 **What happened:** `TeamNormalizer` now resolves team names by exact alias only, with the same key rule as PostgreSQL (`name_key()`). Unmatched names stay unchanged and go once per run to the review log with a case-insensitive suggestion. `canonical_matches()` and `normalise_team_names()` in `pipeline/submission.py` now raise `ValueError` if both sides of a match resolve to the same team.
