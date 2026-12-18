@@ -118,9 +118,22 @@ def test_real_migrations_make_the_schema(empty_database):
     applied = _migrate(empty_database, MIGRATIONS_DIR)
 
     assert applied[:2] == ["001", "002"]
+    assert "007" in applied
     assert TABLES_OF_001 | {"source_tables", "schema_migrations"} <= _tables(
         empty_database
     )
+    with psycopg.connect(empty_database) as conn:
+        indexes = {
+            row[0]
+            for row in conn.execute(
+                "SELECT indexname FROM pg_indexes WHERE schemaname = 'public'"
+            )
+        }
+    assert {
+        "source_matches_last_run_id_idx",
+        "collection_runs_season_source_status_idx",
+        "raw_documents_season_id_source_idx",
+    } <= indexes
 
 
 @pytest.mark.db
