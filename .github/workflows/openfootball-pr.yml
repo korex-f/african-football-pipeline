@@ -128,7 +128,12 @@ jobs:
           set -euo pipefail
           name=$(gh api "users/$OWNER" -q '.name // .login')
           id=$(gh api "users/$OWNER" -q .id)
-          fork="https://x-access-token:${TOKEN}@github.com/${OWNER}/world.git"
+          auth=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0="http.https://github.com/${OWNER}/world.git.extraheader"
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic ${auth}"
+          fork="https://github.com/${OWNER}/world.git"
           if [ "$LEAGUE" = all ]; then
             codes=$(uv run python -m african_football.pipeline.scheduled codes | jq -r '.[]')
           else
