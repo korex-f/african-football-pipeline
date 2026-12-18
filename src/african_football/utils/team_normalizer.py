@@ -1,10 +1,10 @@
 """
 team_normalizer.py — Team name normalisation for the African football pipeline.
 
-Resolves raw scraped team names to their canonical forms using a
-combination of exact alias matching and fuzzy matching. Unmatched
-or low-confidence matches are logged to a review file for manual
-curation rather than silently applied or raising exceptions.
+Resolves raw scraped team names to their canonical forms with exact alias
+matching only (matching PostgreSQL, decision 31). Unmatched names stay
+unchanged and go to a review log with an optional similar-name suggestion
+for manual curation.
 
 Typical usage:
     from african_football.utils.team_normalizer import TeamNormalizer
@@ -16,39 +16,29 @@ Typical usage:
     canonical_name = normalizer.resolve("Enyimba International FC")
 """
 
-from difflib import get_close_matches
+from difflib import SequenceMatcher, get_close_matches
 from pathlib import Path
-from typing import Any
 
-import yaml
+from african_football.db.teams import TeamsError, alias_rows, name_key, parse_team_file
 
-from african_football.db.teams import TeamsError, alias_rows, parse_team_file
-
-# Fuzzy match thresholds
-AUTO_APPLY_THRESHOLD = 0.85  # Apply match automatically above this confidence
-REVIEW_THRESHOLD = 0.70  # Flag for review between this and AUTO_APPLY_THRESHOLD
-# Below REVIEW_THRESHOLD: keep original, log as unmatched
+# Minimum similarity to include a suggested canonical name in the review log.
+# Suggestions are never applied automatically.
+REVIEW_THRESHOLD = 0.70
 
 
 class TeamNormalizer:
     """
-    Resolves raw scraped team names to canonical forms.
+    Resolve raw scraped team names to canonical forms with exact aliases only.
 
-    Uses a two-stage matching strategy:
-    1. Exact match — checks the raw name against all known aliases
-       and canonical names. Fast and fully reliable.
-    2. Fuzzy match — only triggered on exact match failure. Applies
-       matches above AUTO_APPLY_THRESHOLD automatically, flags matches
-       between REVIEW_THRESHOLD and AUTO_APPLY_THRESHOLD for human
-       review, and keeps the original name for anything below
-       REVIEW_THRESHOLD.
-
-    All unmatched and low-confidence names are written to a review
-    log file for manual curation.
+    Uses the same key rule as PostgreSQL (lowercase, trimmed, single spaces).
+    If a name matches no known alias or canonical name, keep the original name
+    and write it once to the review log with the closest canonical suggestion
+    above REVIEW_THRESHOLD (if any).
 
     Attributes:
         canonical_path:  Path to the canonical teams YAML file.
-        review_log_path: Path to the review log file for flagged names.
+        review_log_path: Path to the review log file for unmatched names.
+        season:          Optional start year of the season for dated aliases.
     """
 
     def __init__(
@@ -62,72 +52,64 @@ class TeamNormalizer:
 
         Args:
             canonical_path:  Path to the canonical teams YAML file.
-            review_log_path: Path to write flagged team names for review.
-            season:          The start year of the season of the names, for
+            review_log_path: Path to write unmatched team names for review.
+            season:          Start year of the season of the names, for
                              example 2020 for 2020/2021. A name for other
-                             seasons only is not used. None: all names.
+                             seasons only is not used. None uses all names.
 
         Raises:
             FileNotFoundError: If the canonical teams YAML does not exist.
+            ValueError: If the YAML structure is invalid.
         """
         self.canonical_path = Path(canonical_path)
         self.review_log_path = Path(review_log_path)
         self.season = season
 
-        # Maps every known variation  -> canonical name
-        # e.g. "Enyimba", "Enyimba FC", "Enyimba International FC" -> "Enyimba FC"
+        # Maps normalised alias key -> canonical name.
         self._alias_map: dict[str, str] = {}
 
-        # All canonical names - used as the fuzzy match candidate pool
-        self._canonical_names: list[str] = []
+        # Maps normalised canonical key -> canonical name for review suggestions.
+        self._canonical_keys: dict[str, str] = {}
+
+        # Tracks unmatched keys already written by this instance.
+        self._logged_names: set[str] = set()
 
         self._load(self.canonical_path)
         self._ensure_review_log_dir()
 
     def resolve(self, raw_name: str) -> str:
         """
-        Resolve a raw scraped team name to its canonical form.
+        Resolve a raw scraped team name to its canonical form by exact alias.
 
-        Tries exact matching first, then fuzzy matching. Returns the
-        original name unchanged if no confident match is found, and
-        logs it to the review file for manual curation.
+        Returns the original name unchanged if no exact alias matches, and
+        writes the unmatched name once to the review log with a suggestion.
 
         Args:
-            raw_name: The raw team name as scraped from Soccerway.
+            raw_name: The raw team name as scraped from the source.
 
         Returns:
-            The canonical team name if matched, or the original raw
-            name if no confident match was found.
+            The canonical team name if matched exactly, or the original raw
+            name if no exact alias exists.
         """
-
-        # Stage 1 - exact match
         exact = self._exact_match(raw_name)
         if exact is not None:
             return exact
 
-        # Stage 2 - fuzzy match
-        fuzzy, confidence = self._fuzzy_match(raw_name)
+        raw_key = name_key(raw_name)
+        if raw_key not in self._logged_names:
+            self._logged_names.add(raw_key)
+            suggested, confidence = self._suggest_match(raw_name)
+            self._log_flagged(raw_name, suggested, confidence, reason="no match")
 
-        if fuzzy is not None and confidence >= AUTO_APPLY_THRESHOLD:
-            return fuzzy
-
-        if fuzzy is not None and confidence >= REVIEW_THRESHOLD:
-            self._log_flagged(raw_name, fuzzy, confidence, reason="low confidence")
-            return fuzzy
-
-        # No confident match - keep original, log for curation
-        self._log_flagged(raw_name, fuzzy, confidence, reason="no match")
         return raw_name
 
     def _load(self, path: Path) -> None:
         """
         Load the canonical teams YAML and build alias lookup structures.
 
-        The file is read with the reader of the database sync
-        (db/teams.py), thus the two readers accept the same files: an
-        empty 'aliases', and aliases and canonical names for some seasons
-        only (decision 34). With a season, a name is used only if the
-        season is in its seasons. Without a season, all names are used.
+        Reads the file with db/teams.py so the export and the database accept
+        the same files (decision 34). When a season is set, omits names outside
+        that season and omits inactive teams from review suggestions.
 
         Args:
             path: Path to the canonical teams YAML file.
@@ -136,7 +118,6 @@ class TeamNormalizer:
             FileNotFoundError: If the YAML file does not exist.
             ValueError: If the YAML structure is invalid.
         """
-
         if not path.exists():
             raise FileNotFoundError(
                 f"Canonical teams file not found: {path}. "
@@ -149,23 +130,25 @@ class TeamNormalizer:
             raise ValueError(str(error)) from None
 
         for team in teams:
-            self._canonical_names.append(team.canonical_name)
+            active = False
             for name, (first, last) in alias_rows(team):
                 if self.season is not None and (
                     (first is not None and self.season < first)
                     or (last is not None and self.season > last)
                 ):
                     continue
-                # Map every name (also the canonical name) to the canonical name
-                self._alias_map[name] = team.canonical_name
-                self._alias_map[name.lower()] = team.canonical_name
+                active = True
+                self._alias_map[name_key(name)] = team.canonical_name
+            if active:
+                self._canonical_keys[name_key(team.canonical_name)] = (
+                    team.canonical_name
+                )
 
     def _exact_match(self, raw_name: str) -> str | None:
         """
-        Attempt an exact match against known aliases and canonical names.
+        Look up an exact match against known aliases and canonical names.
 
-        Checks both the original casing and lowercase to handle
-        capitalisation inconsistencies in scraped data.
+        Uses name_key() so case and extra whitespace match the database rule.
 
         Args:
             raw_name: The raw team name to look up.
@@ -173,39 +156,37 @@ class TeamNormalizer:
         Returns:
             The canonical name if found, or None if no exact match exists.
         """
-        return self._alias_map.get(raw_name) or self._alias_map.get(raw_name.lower())
+        return self._alias_map.get(name_key(raw_name))
 
-    def _fuzzy_match(self, raw_name: str) -> tuple[str | None, float]:
+    def _suggest_match(self, raw_name: str) -> tuple[str | None, float]:
         """
-        Attempt a fuzzy match against the canonical names pool.
+        Find the closest canonical name for the review log.
 
-        Uses difflib's SequenceMatcher via get_close_matches. Returns
-        both the best match and its confidence score so the caller can
-        decide how to handle it based on the defined thresholds.
+        Compares normalised keys so differences in letter case or extra spaces
+        do not hide a close suggestion. Never applied automatically.
 
         Args:
-            raw_name: The raw team name to match.
+            raw_name: The raw team name to compare.
 
         Returns:
             A tuple of (best_match, confidence) where best_match is the
             closest canonical name or None, and confidence is a float
-            between 0 and 1. Returns (None, 0.0) if no match found.
+            between 0 and 1. Returns (None, 0.0) if no suggestion reaches
+            REVIEW_THRESHOLD.
         """
+        raw_key = name_key(raw_name)
         matches = get_close_matches(
-            raw_name, self._canonical_names, n=1, cutoff=REVIEW_THRESHOLD
+            raw_key,
+            list(self._canonical_keys),
+            n=1,
+            cutoff=REVIEW_THRESHOLD,
         )
-
         if not matches:
             return None, 0.0
 
-        best_match = matches[0]
-
-        # Compute actual similarity score for the best match
-        from difflib import SequenceMatcher
-
-        confidence = SequenceMatcher(None, raw_name.lower(), best_match.lower()).ratio()
-
-        return best_match, confidence
+        best_key = matches[0]
+        confidence = SequenceMatcher(None, raw_key, best_key).ratio()
+        return self._canonical_keys[best_key], confidence
 
     def _ensure_review_log_dir(self) -> None:
         """Create the review log directory if it does not exist."""
@@ -215,15 +196,12 @@ class TeamNormalizer:
         self, raw_name: str, suggested: str | None, confidence: float, reason: str
     ) -> None:
         """
-        Log a flagged team name to the review file for manual curation.
-
-        Appends to the review file so multiple pipeline runs accumulate
-        flags without overwriting previous entries.
+        Append an unmatched team name to the review file for manual curation.
 
         Args:
-            raw_name:   The raw name that could not be confidently matched.
-            suggested:  The best fuzzy match suggestion, or None.
-            confidence: The confidence score of the suggestion.
+            raw_name:   The raw name that matched no known alias.
+            suggested:  The best canonical suggestion for review, or None.
+            confidence: The similarity score of the suggestion.
             reason:     Human-readable reason for flagging.
         """
         with open(self.review_log_path, "a", encoding="utf-8") as file:
@@ -233,26 +211,3 @@ class TeamNormalizer:
                 else "no suggestion"
             )
             file.write(f"[{reason.upper()}] '{raw_name}' -> {suggestion_string}\n")
-
-    def load_canonical_teams(self, path: str | Path) -> dict[str, Any]:
-        """
-        Load raw canonical teams data from a YAML file.
-
-        This is a loader that returns the raw structure.
-        For name resolution, use TeamNormalizer directly.
-
-        Args:
-            path: Path to the canonical teams YAML file.
-
-        Returns:
-            The parsed YAML content as a dictionary.
-
-        Raises:
-            FileNotFoundError: If the file does not exist.
-        """
-        path = Path(path)
-        if not path.exists():
-            raise FileNotFoundError(f"Canonical teams file not found: {path}")
-
-        with open(path, encoding="utf-8") as file:
-            return yaml.safe_load(file)

@@ -65,5 +65,5 @@ The first review of the NPFL database (49 RSSSF seasons): 122 names, 43 with a t
 ## Trade-offs
 
 - A name without an alias has no team until a person adds it. The coverage of such a season counts too many teams.
-- The exported files still use `TeamNormalizer` (with similar names). The database and the exported files can show different names for one match until the exports also use the team ids.
+- `TeamNormalizer` was updated later to use exact aliases only and the same key rule, so exports and the database now match teams by the same rule.
 - `league_code` in `team_aliases` has no reference: a wrong code in a file name gives aliases that no match uses.

@@ -48,7 +48,7 @@ import psycopg
 from african_football.config.config_loader import load_leagues, select_leagues
 from african_football.db.coverage import RUN_COUNTS, expected_matches
 from african_football.db.reader import read_season_matches
-from african_football.db.teams import LEAGUES_FILE
+from african_football.db.teams import LEAGUES_FILE, name_key
 from african_football.exports.football_txt import heading_title, render_season
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord
@@ -220,8 +220,17 @@ def normalise_team_names(
     normalizer = TeamNormalizer(canonical_path, review_path, season.start_year)
     matches = [m for stage in data.get("stages", []) for m in stage["matches"]]
     for match in matches + data.get("left_out", []):
-        match["home_team"] = normalizer.resolve(match["home_team"])
-        match["away_team"] = normalizer.resolve(match["away_team"])
+        home_raw = match["home_team"]
+        away_raw = match["away_team"]
+        home = normalizer.resolve(home_raw)
+        away = normalizer.resolve(away_raw)
+        if name_key(home) == name_key(away):
+            raise ValueError(
+                f"{league.code} {season.season}: {home_raw!r} and {away_raw!r} "
+                f"both resolved to {home!r}"
+            )
+        match["home_team"] = home
+        match["away_team"] = away
     return data
 
 
@@ -274,15 +283,20 @@ def canonical_matches(
     season_str = build_season_str(season.start_year, season.end_year)
     review_path = review_dir / f"{league.country}_{league.code}_{season_str}.txt"
     normalizer = TeamNormalizer(canonical_path, review_path, season.start_year)
-    return [
-        m.model_copy(
-            update={
-                "home_team_raw": normalizer.resolve(m.home_team_raw),
-                "away_team_raw": normalizer.resolve(m.away_team_raw),
-            }
+    resolved: list[SourceMatch] = []
+    for m in matches:
+        home = normalizer.resolve(m.home_team_raw)
+        away = normalizer.resolve(m.away_team_raw)
+        if name_key(home) == name_key(away):
+            raise ValueError(
+                f"{league.code} {season.label}: match {m.source_match_id!r} "
+                f"resolved both {m.home_team_raw!r} and {m.away_team_raw!r} "
+                f"to {home!r}"
+            )
+        resolved.append(
+            m.model_copy(update={"home_team_raw": home, "away_team_raw": away})
         )
-        for m in matches
-    ]
+    return resolved
 
 
 def submission_path(
