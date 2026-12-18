@@ -54,7 +54,6 @@ from african_football.models.source_match import MatchStatus, SourceMatch
 from african_football.sources.rsssf.competitions import (
     Competition as Competition,
     LeagueChoice as LeagueChoice,
-    _has_results as _has_results,
     anchored_page as anchored_page,
     choose_league as choose_league,
     competition_kind as competition_kind,
