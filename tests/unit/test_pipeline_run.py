@@ -109,6 +109,7 @@ def _patch_discovery(
         return seasons, {}
 
     monkeypatch.setattr(run_module, "discover_all", fake)
+    monkeypatch.setattr(run_module, "sync_league_teams", lambda url, league: None)
     monkeypatch.setattr(
         run_module, "load_done_labels", lambda url, league: done or set()
     )
@@ -337,3 +338,34 @@ def test_run_league_without_resume_runs_all(monkeypatch, ghana_pl, logger) -> No
 def test_parse_args_no_resume() -> None:
     assert parse_args(["--all"]).no_resume is False
     assert parse_args(["--all", "--no-resume"]).no_resume is True
+
+
+def test_run_league_syncs_teams_once_per_league(monkeypatch, ghana_pl, logger) -> None:
+    _patch_discovery(
+        monkeypatch,
+        {
+            "rsssf": [
+                _season("2016", 2016, 2016),
+                _season("2017", 2017, 2017),
+            ],
+        },
+    )
+    synced: list[str] = []
+    monkeypatch.setattr(
+        run_module, "sync_league_teams", lambda url, league: synced.append(league.code)
+    )
+    runner = _FakeRunner(
+        {
+            ("rsssf", "2016"): AttemptStatus.COMPLETE,
+            ("rsssf", "2017"): AttemptStatus.COMPLETE,
+        }
+    )
+
+    asyncio.run(
+        run_league(
+            ghana_pl, database_url="x", logger=logger, runner=runner, export=False
+        )
+    )
+
+    assert synced == ["gh_pl"]
+    assert len(runner.calls) == 2

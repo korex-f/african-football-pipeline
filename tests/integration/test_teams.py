@@ -191,6 +191,51 @@ def test_one_slug_with_another_name_in_the_database(pipeline_database):
         _sync(pipeline_database, renamed)
 
 
+def test_single_league_can_rename_its_own_canonical_name(pipeline_database):
+    _sync(pipeline_database, TEAMS)
+    renamed = {
+        "npfl": [
+            Team("enyimba", "Enyimba International FC", ("Enyimba",)),
+            TEAMS["npfl"][1],
+        ]
+    }
+    _sync(pipeline_database, renamed)
+    with psycopg.connect(pipeline_database) as conn:
+        row = conn.execute(
+            "SELECT canonical_name FROM teams WHERE team_id = 'enyimba'"
+        ).fetchone()
+    assert row == ("Enyimba International FC",)
+
+
+def test_coordinated_sync_can_rename_a_shared_slug(pipeline_database):
+    shared = {
+        "npfl": [Team("enyimba", "Enyimba FC", ("Enyimba",))],
+        "nnl": [Team("enyimba", "Enyimba FC", ("Enyimba",))],
+    }
+    _sync(pipeline_database, shared)
+    renamed = {
+        "npfl": [Team("enyimba", "Enyimba International FC", ("Enyimba",))],
+        "nnl": [Team("enyimba", "Enyimba International FC", ("Enyimba",))],
+    }
+    _sync(pipeline_database, renamed)
+    with psycopg.connect(pipeline_database) as conn:
+        row = conn.execute(
+            "SELECT canonical_name FROM teams WHERE team_id = 'enyimba'"
+        ).fetchone()
+    assert row == ("Enyimba International FC",)
+
+
+def test_conflicting_canonical_names_in_one_sync_writes_nothing(pipeline_database):
+    bad = {
+        "npfl": [Team("enyimba", "Enyimba FC", ())],
+        "nnl": [Team("enyimba", "Enyimba of Aba", ())],
+    }
+    with pytest.raises(TeamsError, match="enyimba"):
+        _sync(pipeline_database, bad)
+    with psycopg.connect(pipeline_database) as conn:
+        assert conn.execute("SELECT count(*) FROM teams").fetchone() == (0,)
+
+
 def test_review_lists_the_names_without_a_team(pipeline_database, nigeria_npfl):
     _sync(pipeline_database, TEAMS)
     _load(
