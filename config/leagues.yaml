@@ -120,6 +120,11 @@ leagues:
     submission_code: dz1
     rsssf_index: tablesa/algchamp.html
     rsssf_section: "since independence"
+    expected_matches:
+      # Stopped due to Covid-19; CR Bélouizdad declared champions (decision 44).
+      # RSSSF page alg2020: table at abandonment has 172 matches (CAS overturned
+      # round 4 forfeit), RSSSF lists 173; 172 lets Soccerway win if complete.
+      "2019/2020": 172
 
   - code: ao_girabola
     name: Girabola
@@ -147,6 +152,10 @@ leagues:
     timezone: Africa/Gaborone
     submission_code: bw1
     rsssf_index: tablesb/botschamp.html
+    expected_matches:
+      # Stopped due to Covid-19 after 20 rounds; Jwaneng Galaxy declared
+      # champions (decision 44). RSSSF page bots2020: final table agrees (160).
+      "2019/2020": 160
 
   - code: bf_pl
     name: Burkina Faso Premier League
@@ -174,6 +183,10 @@ leagues:
     timezone: Africa/Douala
     submission_code: cm1
     rsssf_index: tablesk/kamchamp.html
+    expected_matches:
+      # Abandoned on May 12 due to Covid-19; PWD de Bamenda declared champions
+      # (decision 44). RSSSF page kam2020: final table agrees (253).
+      "2019/2020": 253
 
   - code: cv_cn
     name: Cape Verde Campeonato Nacional
@@ -192,6 +205,11 @@ leagues:
     timezone: Africa/Brazzaville
     submission_code: cg1
     rsssf_index: tablesk/kongchamp.html
+    expected_matches:
+      # Last four rounds not played due to Covid-19; AS Otohô declared champions
+      # (decision 44). RSSSF page kong2020: 154 league matches (final table
+      # agrees) and 2 promotion/relegation playoff matches.
+      "2019/2020": 156
 
   - code: dj_pl
     name: Djibouti Premier League
@@ -266,6 +284,10 @@ leagues:
     timezone: Africa/Mbabane
     submission_code: sz1
     rsssf_index: tabless/swazchamp.html
+    expected_matches:
+      # Stopped due to Covid-19; Young Buffaloes declared champions
+      # (decision 44). RSSSF page swaz2020: table at abandonment agrees (125).
+      "2019/2020": 125
 
   - code: et_pl
     name: Ethiopian Premier League
@@ -303,6 +325,10 @@ leagues:
     timezone: Africa/Conakry
     submission_code: gn1
     rsssf_index: tablesg/guineachamp.html
+    expected_matches:
+      # Abandoned on Apr 30 due to Covid-19; Horoya AC declared champions
+      # (decision 44). RSSSF page guinea2020: table at abandonment agrees (94).
+      "2019/2020": 94
 
   - code: gw_cn
     name: Guinea-Bissau Campeonato Nacional
@@ -321,6 +347,10 @@ leagues:
     timezone: Africa/Abidjan
     submission_code: ci1
     rsssf_index: tablesi/ivochamp.html
+    expected_matches:
+      # Abandoned on Jun 25 due to Covid-19; Racing Club d'Abidjan declared
+      # champions (decision 44). RSSSF page ivo2020: table agrees (140).
+      "2019/2020": 140
 
   - code: ke_pl
     name: Kenyan Premier League
@@ -330,6 +360,12 @@ leagues:
     timezone: Africa/Nairobi
     submission_code: ke1
     rsssf_index: tablesk/kenyachamp.html
+    expected_matches:
+      # Stopped on Apr 30 due to Covid-19; Gor Mahia declared champions
+      # (decision 44). RSSSF page kenya2020: 17-club table has 192 matches
+      # (RSSSF lists 203 with expelled SoNy Sugar and playoff); 192 lets
+      # Soccerway win if complete.
+      "2019/2020": 192
 
   - code: ls_pl
     name: Lesotho Premier League
@@ -339,6 +375,10 @@ leagues:
     timezone: Africa/Maseru
     submission_code: ls1
     rsssf_index: tablesl/lesochamp.html
+    expected_matches:
+      # Suspended on Mar 16 and abandoned on Jul 16 due to Covid-19; Bantu
+      # declared champions (decision 44). RSSSF page leso2020: table agrees (129).
+      "2019/2020": 129
 
   - code: lr_fd
     name: Liberia First Division
@@ -464,6 +504,11 @@ leagues:
     timezone: Indian/Mahe
     submission_code: sc1
     rsssf_index: tabless/seychamp.html
+    expected_matches:
+      # Four clubs declined restart after Covid-19 suspension and lost their
+      # remaining matches 0-2; Foresters champions (decision 44). RSSSF page
+      # sey2020: 132 league matches (final table agrees) and 1 playoff match.
+      "2019/2020": 133
 
   - code: sl_pl
     name: Sierra Leone Premier League
@@ -538,6 +583,10 @@ leagues:
     timezone: Africa/Lome
     submission_code: tg1
     rsssf_index: tablest/togochamp.html
+    expected_matches:
+      # Stopped due to Covid-19 after 20 rounds; ASKO de Kara declared champions
+      # (decision 44). RSSSF page togo2020: final table agrees (140).
+      "2019/2020": 140
 
   - code: tn_l1
     name: Tunisian Ligue Professionnelle 1
@@ -566,6 +615,10 @@ leagues:
     timezone: Africa/Lusaka
     submission_code: zm1
     rsssf_index: tablesz/zambchamp.html
+    expected_matches:
+      # Ended on Aug 6 due to Covid-19 (last seven rounds cancelled); Nkana
+      # declared champions (decision 44). RSSSF page zamb2020: table agrees (243).
+      "2019/2020": 243
 
   - code: zw_psl
     name: Zimbabwe Premier Soccer League

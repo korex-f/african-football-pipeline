@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Expected match counts for twelve Covid-19 2019/2020 seasons
+
+**What happened:** Added `expected_matches` for `"2019/2020"` to 12 leagues in `config/leagues.yaml`: `bw_pl` (160), `cm_e1` (253), `cg_l1` (156), `ls_pl` (129), `sc_pl` (133), `tg_cn` (140), `zm_sl` (243), `gn_l1` (94), `sz_pl` (125), `ci_l1` (140), `dz_l1` (172) and `ke_pl` (192).
+
+**Why it was necessary:** Under [decision 44](docs/decisions/0044-incomplete-seasons.md), a season shortened by an official decision with a declared champion is complete when its matches agree with the final table. Without `expected_matches`, the pipeline expects `n × (n − 1)` matches and does not write submission files for these 12 seasons.
+
+**How the project did it:** Verified each of the 12 RSSSF 2019/2020 pages against its table. Seven parsed final tables agreed directly (`cg_l1` and `sc_pl` include 2 and 1 promotion/relegation playoff matches). Five pages used the heading `Table at abandonment:` and were summed by hand: `gn_l1`, `sz_pl` and `ci_l1` agreed exactly; `dz_l1` (172 table vs 173 RSSSF after CAS overturned round 4) and `ke_pl` (192 table vs 203 RSSSF with expelled SoNy Sugar and playoff) use the table counts so Soccerway wins when complete and RSSSF still qualifies as fallback. Three seasons whose tables disagree (`rw_pl`, `ug_pl`, `cd_l1`) stay held back.
+
+**Verification:** `load_leagues("config/leagues.yaml")` validates all 49 leagues with the 12 new overrides. All CI checks pass (`ruff`, `basedpyright`, `sqlfluff`, `pytest`).
+
+**Trade-offs:** `dz_l1` and `ke_pl` rely on `found >= expected` for submission when RSSSF is the chosen source (their RSSSF counts exceed the table counts because of the CAS-overturned match and expelled club). On `sc_pl` and `zm_sl`, RSSSF dates in June to August 2020 wrap into 2019 because the season crossed 12 months; Soccerway takes priority where complete.
+
 ## December 2026: Close the database connection during page fetches
 
 **What happened:** `FootballScraper.scrape()` now closes its PostgreSQL connection before `source.fetch()` starts, and opens a new connection after `parse_tables()` finishes (or when a failure occurs). `RunRecorder.load()` and `RunRecorder.fail()` accept an optional `conn` argument.
