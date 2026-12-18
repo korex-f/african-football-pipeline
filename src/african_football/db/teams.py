@@ -211,7 +211,7 @@ def _overlap(a: _Years, b: _Years) -> bool:
     )
 
 
-def _name_key(name: str) -> str:
+def name_key(name: str) -> str:
     """Give the key of a name, as the database makes it (migration 003)."""
     return " ".join(name.split()).lower()
 
@@ -228,7 +228,7 @@ def check_aliases(league_code: str, teams: list[Team]) -> None:
     seen: dict[str, list[tuple[str, _Years, str]]] = {}
     for team in teams:
         for name, years in alias_rows(team):
-            earlier = seen.setdefault(_name_key(name), [])
+            earlier = seen.setdefault(name_key(name), [])
             if any(t == team.team_id and y == years for t, y, _ in earlier):
                 continue  # the same name and seasons twice: one row
             for team_id, other_years, other_name in earlier:
@@ -341,7 +341,7 @@ def sync_teams(conn: psycopg.Connection, files: dict[str, list[Team]]) -> None:
                     # that is the canonical name after the key changes) is
                     # one row. check_aliases already refused two teams with
                     # one name in one season.
-                    once = (team.team_id, _name_key(alias), years)
+                    once = (team.team_id, name_key(alias), years)
                     if once in written:
                         continue
                     written.add(once)

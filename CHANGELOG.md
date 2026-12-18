@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Exact-only team matching in exports and same-team guard
+
+**What happened:** `TeamNormalizer` now resolves team names by exact alias only, with the same key rule as PostgreSQL (`name_key()`). Unmatched names stay unchanged and go once per run to the review log with a case-insensitive suggestion. `canonical_matches()` and `normalise_team_names()` in `pipeline/submission.py` now raise `ValueError` if both sides of a match resolve to the same team.
+
+**Why it was necessary:** [Decision 31](docs/decisions/0031-canonical-teams-in-the-database.md) stopped fuzzy matching in PostgreSQL because similar names belong to different clubs (`Jigawa` vs `Giwa`, `Jasper United` vs `Kwara United`). `TeamNormalizer.resolve()` still applied fuzzy matches down to `0.70` similarity during OpenFootball and JSON exports. Also, `canonical_matches()` used `model_copy(update=...)`, which skipped the Pydantic check that home and away teams differ. A collision could write `Team X v Team X` into a submission file. `TeamNormalizer` also ignored whitespace normalisation, kept inactive season-scoped teams as candidates, searched candidates with case sensitivity, logged repeated names on every match, and kept an unused `load_canonical_teams()` method.
+
+**How the project did it:** Exported `name_key()` from `db/teams.py` and used it in `TeamNormalizer` for exact lookup, log deduplication, and case-insensitive suggestions. Removed automatic fuzzy substitution, `AUTO_APPLY_THRESHOLD`, and unused `load_canonical_teams()` from `utils/team_normalizer.py`. Excluded teams without active entries for the season from review suggestions. Added a `name_key(home) == name_key(away)` check that raises `ValueError` in `canonical_matches()` and `normalise_team_names()`. Updated unit tests, `README.md`, and decision 31.
+
+**Verification:** Added unit tests in `tests/unit/test_team_normalizer.py` and `tests/unit/test_submission.py`. The tests cover whitespace exact matching, non-substitution of similar names, case-insensitive suggestions, log deduplication, season filtering, and `ValueError` on same-team collisions. All CI checks pass (`ruff`, `basedpyright`, `sqlfluff`, `pytest`).
+
+**Trade-offs:** Spelling variants not yet in `config/canonical_teams/` now stay as raw source names in exports instead of automatic rewrites. This matches the database rule and prevents silent wrong-club rewrites until a person adds the alias.
+
 ## December 2026: Expected match counts for twelve Covid-19 2019/2020 seasons
 
 **What happened:** Added `expected_matches` for `"2019/2020"` to 12 leagues in `config/leagues.yaml`: `bw_pl` (160), `cm_e1` (253), `cg_l1` (156), `ls_pl` (129), `sc_pl` (133), `tg_cn` (140), `zm_sl` (243), `gn_l1` (94), `sz_pl` (125), `ci_l1` (140), `dz_l1` (172) and `ke_pl` (192).

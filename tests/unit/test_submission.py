@@ -5,11 +5,17 @@ decision 42). The database test is in tests/integration/test_submission.py.
 
 from datetime import date
 
+import pytest
+import yaml
+
+from african_football.models.season_model import SeasonRecord, SeasonStatus
 from african_football.models.source_match import MatchStatus, SourceMatch
 from african_football.pipeline.submission import (
     SubmissionSeason,
+    canonical_matches,
     choose_sources,
     hold_back,
+    normalise_team_names,
     split_matches,
 )
 
@@ -125,3 +131,129 @@ def test_only_played_and_awarded_matches_are_in_the_file() -> None:
         ("Home 3", MatchStatus.CANCELLED),
         ("Home 4", MatchStatus.ABANDONED),
     ]
+
+
+def _source_match(match_id: str, home: str, away: str) -> SourceMatch:
+    return SourceMatch(
+        source="rsssf",
+        source_match_id=match_id,
+        league_code="npfl",
+        season="2020/2021",
+        stage="",
+        round_name="Round 1",
+        round_number=1,
+        timezone="Africa/Lagos",
+        match_date=date(2020, 11, 1),
+        home_team_raw=home,
+        away_team_raw=away,
+        home_goals=2,
+        away_goals=1,
+        status=MatchStatus.PLAYED,
+    )
+
+
+def _write_canonical(canonical_dir, teams: list[dict]) -> None:
+    canonical_dir.mkdir(parents=True, exist_ok=True)
+    path = canonical_dir / "nigeria_npfl.yaml"
+    path.write_text(yaml.safe_dump({"teams": teams}), encoding="utf-8")
+
+
+def test_canonical_matches_exact_only_and_keeps_unmatched_similar_names(
+    tmp_path, nigeria_npfl
+) -> None:
+    canonical_dir = tmp_path / "canonical"
+    review_dir = tmp_path / "review"
+    _write_canonical(
+        canonical_dir,
+        [
+            {"slug": "enyimba", "canonical": "Enyimba FC", "aliases": ["Enyimba"]},
+            {"slug": "giwa", "canonical": "Giwa FC", "aliases": ["Giwa"]},
+        ],
+    )
+    season = SubmissionSeason("2020/2021", 2020, 2021, "rsssf", 2, 2, 2)
+    matches = [_source_match("m1", "  Enyimba  ", "Giwa F.C.")]
+
+    result = canonical_matches(
+        matches,
+        nigeria_npfl,
+        season,
+        canonical_dir=canonical_dir,
+        review_dir=review_dir,
+    )
+
+    assert result[0].home_team_raw == "Enyimba FC"
+    assert result[0].away_team_raw == "Giwa F.C."
+    review_file = review_dir / "nigeria_npfl_2020-21.txt"
+    assert "[NO MATCH] 'Giwa F.C.' -> Giwa FC" in review_file.read_text(
+        encoding="utf-8"
+    )
+
+
+def test_canonical_matches_raises_when_home_and_away_resolve_to_same_team(
+    tmp_path, nigeria_npfl
+) -> None:
+    canonical_dir = tmp_path / "canonical"
+    review_dir = tmp_path / "review"
+    _write_canonical(
+        canonical_dir,
+        [
+            {
+                "slug": "enyimba",
+                "canonical": "Enyimba FC",
+                "aliases": ["Enyimba", "Enyimba International"],
+            }
+        ],
+    )
+    season = SubmissionSeason("2020/2021", 2020, 2021, "rsssf", 1, 1, 2)
+    matches = [_source_match("m1", "Enyimba", "Enyimba International")]
+
+    with pytest.raises(ValueError, match="resolved both"):
+        canonical_matches(
+            matches,
+            nigeria_npfl,
+            season,
+            canonical_dir=canonical_dir,
+            review_dir=review_dir,
+        )
+
+
+def test_normalise_team_names_raises_when_home_and_away_resolve_to_same_team(
+    tmp_path, nigeria_npfl
+) -> None:
+    canonical_dir = tmp_path / "canonical"
+    review_dir = tmp_path / "review"
+    _write_canonical(
+        canonical_dir,
+        [
+            {
+                "slug": "enyimba",
+                "canonical": "Enyimba FC",
+                "aliases": ["Enyimba", "Enyimba International"],
+            }
+        ],
+    )
+    season = SeasonRecord(
+        season="2020/2021",
+        start_year=2020,
+        end_year=2021,
+        status=SeasonStatus.COMPLETED,
+        url="https://example.com/npfl/2020-2021/",
+    )
+    data = {
+        "stages": [
+            {
+                "matches": [
+                    {"home_team": "Enyimba", "away_team": "Enyimba International"}
+                ]
+            }
+        ]
+    }
+
+    with pytest.raises(ValueError, match="both resolved to"):
+        normalise_team_names(
+            data,
+            nigeria_npfl,
+            season,
+            canonical_dir=canonical_dir,
+            review_dir=review_dir,
+        )
