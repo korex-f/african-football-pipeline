@@ -43,10 +43,10 @@ If Python made the key of one side and SQL the key of the other side, the two ru
 ## When the ids change
 
 - `sync_teams()` replaces all the aliases of a league with the aliases of its file, and gives all the matches of the league their ids again. An alias that a person removes also removes the team of its matches.
-- The scraper writes the file of its league to the database before each run. A file that is not correct stops the run before it starts.
+- `run_league()` and `main.py` sync the league file once before scraping its seasons (not once per season). A file that is not correct stops the league run before it starts.
 - The loader gives the ids to the matches of the run, in the transaction of `load()`, before the coverage.
 
-`sync_teams()` refuses two contradictions, and then writes nothing: a slug with two different canonical names (in two files, or in a file and the database), and one alias for two teams of one league in the same season (decision 34 made an alias able to have seasons; before, one alias for two teams of a league was always an error).
+`sync_teams()` refuses two contradictions, and then writes nothing: a slug with two different canonical names across leagues (either inside one sync or against another league in the database), and one alias for two teams of one league in the same season (decision 34 made an alias able to have seasons; before, one alias for two teams of a league was always an error). When no other league outside the sync references that slug, `sync_teams()` updates `teams.canonical_name` so intentional renames work without manual SQL.
 
 ## The coverage
 

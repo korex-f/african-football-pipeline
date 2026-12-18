@@ -46,7 +46,7 @@ from african_football.db.match_pairs import write_pairs
 from african_football.db.migrate import pending
 from african_football.db.season_labels import remove_old_labels
 from african_football.db.season_links import link_overrides, link_seasons
-from african_football.db.teams import LEAGUES_FILE
+from african_football.db.teams import LEAGUES_FILE, read_team_files, sync_teams
 from african_football.db.verification import verify_league
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord
@@ -203,6 +203,20 @@ def done_labels(
     return done
 
 
+def sync_league_teams(database_url: str, league: LeagueConfig) -> None:
+    """Sync the canonical teams file of one league to the database once.
+
+    Runs at the start of a league run so an invalid team file stops the run
+    before scraping starts, and team IDs and coverage are current before
+    load_done_labels() runs (decision 31).
+    """
+    files = read_team_files([league])
+    if not files:
+        return
+    with psycopg.connect(database_url, autocommit=True) as conn:
+        sync_teams(conn, files)
+
+
 def load_done_labels(database_url: str, league: LeagueConfig) -> set[str]:
     """Give the labels of the seasons of the league that are done."""
     with psycopg.connect(database_url) as conn:
@@ -310,6 +324,7 @@ async def run_league(
     """
     report = LeagueReport(league)
     logger.log_section(f"LEAGUE: {league.name} ({league.code})")
+    sync_league_teams(database_url, league)
 
     by_source, report.discovery_errors = await discover_all(
         league, logger, headless, raw_root

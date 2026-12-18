@@ -116,8 +116,6 @@ def _make_fake_db(monkeypatch):
         return recorder
 
     monkeypatch.setattr(scraper_module.psycopg, "connect", _connect)
-    monkeypatch.setattr(scraper_module, "read_team_files", lambda leagues: {})
-    monkeypatch.setattr(scraper_module, "sync_teams", lambda conn, files: None)
     monkeypatch.setattr(scraper_module.RunRecorder, "start", staticmethod(_start))
     monkeypatch.setattr(
         scraper_module, "read_season_matches", lambda conn, code, season, source: []

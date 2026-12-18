@@ -284,7 +284,7 @@ INSERT INTO source_tables (...) VALUES (...);   -- one for each row
 
 **Why:** `UNIQUE (league_code, alias_key)` allowed one row for each name, thus it also stopped a name for two clubs in two different periods. A unique key cannot compare ranges. The first version of this section used `ON CONFLICT ... DO UPDATE ... RETURNING` to find the other team, but `ON CONFLICT` cannot use an exclusion constraint to infer a conflict.
 
-**How:** `EXCLUDE USING gist (league_code WITH =, alias_key WITH =, int4range(from_start_year, to_start_year, '[]') WITH &&)`. The extension `btree_gist` is needed for `=` on text in a GiST index. A NULL limit of `int4range` is no limit. `check_aliases()` has the same rule in Python and names the two teams in the message, which the database error does not. The whole sync is one transaction, thus the database does not change if a check fails. The slug with two canonical names is still found with `INSERT ... ON CONFLICT (team_id) DO UPDATE ... RETURNING canonical_name`.
+**How:** `EXCLUDE USING gist (league_code WITH =, alias_key WITH =, int4range(from_start_year, to_start_year, '[]') WITH &&)`. The extension `btree_gist` is needed for `=` on text in a GiST index. A NULL limit of `int4range` is no limit. `check_aliases()` has the same rule in Python and names the two teams in the message, which the database error does not. The whole sync is one transaction, thus the database does not change if a check fails. For canonical names, `sync_teams()` checks that leagues in the same sync agree, and allows a rename when no league outside the sync references that slug in `team_aliases`.
 
 ## 19. Single quotes and double quotes in SQL
 

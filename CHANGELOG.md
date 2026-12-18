@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Sync canonical teams once per league and allow safe renames
+
+**What happened:** Moved `sync_teams()` out of per-season `FootballScraper.scrape()` into a once-per-league `sync_league_teams()` call at the start of `run_league()` and before the season loop in `main.py`. Updated `sync_teams()` in `db/teams.py` to update `teams.canonical_name` when no league outside the current sync references that slug in `team_aliases`.
+
+**Why it was necessary:** Running `sync_teams()` inside `FootballScraper.scrape()` replaced all league aliases, re-resolved `source_matches` for every season, and refreshed `season_coverage` for every season on each scraped season and retry (quadratic work across a multi-season league). It also skipped syncing updated canonical files when all seasons of a league were already done. In addition, `sync_teams()` rejected every `canonical_name` change even when no other league used the slug, blocking typo fixes without manual SQL.
+
+**How the project did it:** Added `sync_league_teams()` to `pipeline/run.py`, called it once at the start of `run_league()` and once per selected league in `main.py`, and removed the per-season sync from `scraping/scraper.py`. In `db/teams.py`, added an upfront check that leagues inside one `sync_teams()` call agree on each slug's canonical name, and allowed `UPDATE teams SET canonical_name` only when no league outside the synced set references that `team_id` in `team_aliases`. Added unit and PostgreSQL integration tests and updated decision 31 and `src/african_football/db/README.md`.
+
+**Verification:** Ran `test_scraper_source.py`, `test_pipeline_run.py`, `test_teams.py` (23 passed), and the full test suite against local PostgreSQL 18. All CI checks pass (`ruff`, `basedpyright`, `sqlfluff`, `pytest`).
+
+**Trade-offs:** Callers that invoke `FootballScraper` directly outside `run_league()` or `main.py` must sync team files beforehand if they changed YAML files; `RunRecorder.load()` still resolves team IDs for the newly loaded run.
+
 ## December 2026: Hot lookup indexes and batched submission queries
 
 **What happened:** Added migration `007_indexes.sql` with indexes on `source_matches (last_run_id)`, `collection_runs (season_id, source, status, run_id)` and `raw_documents (season_id, source)`. Replaced the per-run `RUN_COUNTS` loop in `submission_seasons()` with one `LAST_RUN_COUNTS` query per league, and updated `submission.main()` to reuse one PostgreSQL connection across all leagues.
