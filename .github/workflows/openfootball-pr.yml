@@ -104,8 +104,8 @@ jobs:
         run: |
           set -euo pipefail
           : > pending.txt
-          gh api --paginate "repos/openfootball/world/pulls?state=open&per_page=100" \
-            -q ".[] | select(.user.login == \"$OWNER\") | .number" |
+          gh api --paginate "repos/openfootball/world/pulls?state=open&per_page=100" |
+            jq -r --arg owner "$OWNER" '.[] | select(.user.login == $owner) | .number' |
           while read -r number; do
             gh api --paginate "repos/openfootball/world/pulls/$number/files?per_page=100" \
               -q '.[].filename' >> pending.txt
@@ -134,14 +134,15 @@ jobs:
           export GIT_CONFIG_KEY_0="http.https://github.com/${OWNER}/world.git.extraheader"
           export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic ${auth}"
           fork="https://github.com/${OWNER}/world.git"
+          mkdir -p pr
+          : > pr/branches.txt
           if [ "$LEAGUE" = all ]; then
             codes=$(uv run python -m african_football.pipeline.scheduled codes | jq -r '.[]')
           else
             codes="$LEAGUE"
           fi
-          mkdir -p pr
-          : > pr/branches.txt
-          for code in $codes; do
+          while IFS= read -r code; do
+            [ -z "$code" ] && continue
             part=0
             while true; do
               part=$((part + 1))
@@ -171,7 +172,7 @@ jobs:
               # Only one league: the input seasons gives one branch.
               if [ -n "$SEASONS" ]; then break; fi
             done
-          done
+          done <<< "$codes"
           echo "New branches: $(wc -l < pr/branches.txt)"
 
       - name: Upload the pull request texts
@@ -186,6 +187,7 @@ jobs:
       - name: Show the links to open the pull requests
         if: steps.token.outputs.ok == 'true'
         run: |
+          set -euo pipefail
           {
             echo "## OpenFootball pull requests"
             echo

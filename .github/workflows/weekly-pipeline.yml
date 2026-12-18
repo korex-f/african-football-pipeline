@@ -32,13 +32,12 @@ concurrency:
   group: weekly-pipeline
   cancel-in-progress: false
 
-env:
-  DATABASE_URL: ${{ secrets.DATABASE_URL }}
-
 jobs:
   prepare:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
     outputs:
       codes: ${{ steps.codes.outputs.codes }}
     steps:
@@ -89,6 +88,7 @@ jobs:
       matrix:
         code: ${{ fromJSON(needs.prepare.outputs.codes) }}
     env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
       CODE: ${{ matrix.code }}
     steps:
       - name: Checkout repository
@@ -177,6 +177,8 @@ jobs:
     if: always() && needs.prepare.result == 'success' && github.event.schedule != '0 2 * * 4'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
     permissions:
       contents: write
     steps:
@@ -249,6 +251,7 @@ jobs:
         run: |
           set -euo pipefail
           dir=$(mktemp -d)
+          trap 'rm -rf "$dir"' EXIT
           auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
           echo "::add-mask::$auth"
           export GIT_CONFIG_COUNT=1
