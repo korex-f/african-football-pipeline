@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Fix standalone CLI scripts in tools/
+
+**What happened:** Fixed direct CLI imports in `tools/extract_teams.py`, `tools/merge_teams.py`, and `tools/format_matches.py`. Updated `tools/merge_teams.py` to skip its own generated files (`all_teams.txt`, `all_teams_with_stats.txt`), ignore `#` comment lines, and suppress success output on `OSError`. Updated `tools/extract_teams.py` to skip Football.TXT `▪` round headers and keep two-letter club names (`AS`, `US`).
+
+**Why it was necessary:** Running `uv run python tools/<script>.py` failed with `ModuleNotFoundError: No module named 'tools'` because direct script execution puts `tools/` on `sys.path[0]` instead of the repository root. On a second run, `merge_teams.py` read its own `all_teams.txt` and `all_teams_with_stats.txt` outputs back as season inputs and included `#` comment headers as team names. `extract_teams.py` did not skip `▪` headings from Football.TXT exports and dropped valid two-character team names.
+
+**How the project did it:** Inserted the repository root into `sys.path` before importing `tools.shared` in all three scripts. Added `season_team_files()` and `_GENERATED_FILES` in `tools/merge_teams.py`, filtered `#` lines in `read_teams_from_file()`, and moved success prints inside `try:` blocks in `merge_teams.py` and `format_matches.py`. Updated `extract_teams_from_file()` to skip stripped lines starting with `▪` and to keep any non-empty team name. Added unit tests in `tests/unit/test_tools.py`.
+
+**Verification:** All CI checks pass (`ruff`, `basedpyright`, `sqlfluff`, `pytest tests/unit/test_tools.py`, and the full unit test suite).
+
+**Trade-offs:** The three scripts adjust `sys.path` at import time so both `uv run python tools/<script>.py` and `import tools.<script>` work across Windows, macOS, and Linux without packaging `tools/` into the main wheel.
+
 ## December 2026: Split RSSSF parser into patterns, competitions, and parser modules
 
 **What happened:** Split `src/african_football/sources/rsssf/parser.py` (1,494 lines) into three cohesive modules: `patterns.py` (regex constants, text cleaners, and line classifiers), `competitions.py` (competition splitting and top-league selection), and `parser.py` (line parsing, date windows, and `SourceMatch` conversion, ~692 lines). Re-exported the public symbols from `parser.py` for backwards compatibility and updated `tables.py` and `adapter.py` to import directly from `patterns.py` and `competitions.py`.
