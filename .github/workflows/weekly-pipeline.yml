@@ -106,12 +106,13 @@ jobs:
         run: uv run playwright install chromium
 
       - name: Restore the raw store
+        id: raw_restore
         uses: actions/cache/restore@v6
         with:
           path: |
             data/sources/soccerway/${{ matrix.code }}
             data/sources/rsssf/${{ matrix.code }}
-          key: raw-${{ matrix.code }}-${{ github.run_id }}
+          key: raw-${{ matrix.code }}-restore
           restore-keys: raw-${{ matrix.code }}-
 
       - name: Run the league
@@ -119,15 +120,39 @@ jobs:
         timeout-minutes: 320
         run: uv run python -m african_football.pipeline.scheduled league "$CODE" --summary "summaries/$CODE.json"
 
-      - name: Save the raw store
+      - name: Hash the raw store
+        id: raw_hash
         if: always()
+        run: |
+          set -euo pipefail
+          dirs=()
+          for d in "data/sources/soccerway/$CODE" "data/sources/rsssf/$CODE"; do
+            [ -d "$d" ] && dirs+=("$d")
+          done
+          manifests=""
+          if [ "${#dirs[@]}" -gt 0 ]; then
+            manifests=$(find "${dirs[@]}" -type f -name manifest.json | LC_ALL=C sort)
+          fi
+          if [ -z "$manifests" ]; then
+            echo "has_files=false" >> "$GITHUB_OUTPUT"
+          else
+            hash=$(printf '%s\n' "$manifests" | xargs -d '\n' sha256sum | sha256sum | cut -c1-16)
+            echo "has_files=true" >> "$GITHUB_OUTPUT"
+            echo "hash=$hash" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Save the raw store
+        if: >-
+          always()
+          && steps.raw_hash.outputs.has_files == 'true'
+          && steps.raw_restore.outputs.cache-matched-key != format('raw-{0}-{1}', matrix.code, steps.raw_hash.outputs.hash)
         continue-on-error: true
         uses: actions/cache/save@v6
         with:
           path: |
             data/sources/soccerway/${{ matrix.code }}
             data/sources/rsssf/${{ matrix.code }}
-          key: raw-${{ matrix.code }}-${{ github.run_id }}
+          key: raw-${{ matrix.code }}-${{ steps.raw_hash.outputs.hash }}
 
       - name: Upload the summary
         if: always()
