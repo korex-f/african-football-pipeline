@@ -13,6 +13,8 @@ Typical usage:
     logger.log_section("EXTRACTING STAGES")
 """
 
+import os
+import uuid
 from datetime import datetime
 from pathlib import Path
 
@@ -51,7 +53,10 @@ class PipelineLogger:
         self.log_dir.mkdir(parents=True, exist_ok=True)
 
         timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-        self.log_file = self.log_dir / f"pipeline_{timestamp}.log"
+        self.log_file = (
+            self.log_dir
+            / f"pipeline_{timestamp}_{os.getpid()}_{uuid.uuid4().hex[:6]}.log"
+        )
 
         with open(self.log_file, "w", encoding="utf-8") as file:
             file.write(
