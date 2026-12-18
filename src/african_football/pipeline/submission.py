@@ -46,7 +46,7 @@ from typing import Any
 import psycopg
 
 from african_football.config.config_loader import load_leagues, select_leagues
-from african_football.db.coverage import RUN_COUNTS, expected_matches
+from african_football.db.coverage import expected_matches
 from african_football.db.reader import read_season_matches
 from african_football.db.teams import LEAGUES_FILE, name_key
 from african_football.exports.football_txt import heading_title, render_season
@@ -71,13 +71,50 @@ MIN_TEAMS = 4
 # line '# Left out' (a replay of an abandoned match is a played match).
 FILE_STATUSES = frozenset({MatchStatus.PLAYED, MatchStatus.AWARDED})
 
-# The last succeeded run of each source of each season of a league.
-LAST_RUNS = """
-    SELECT s.label, s.start_year, s.end_year, r.source, max(r.run_id)
-    FROM seasons AS s
-    INNER JOIN collection_runs AS r ON s.season_id = r.season_id
-    WHERE s.league_code = %s AND r.status = 'succeeded'
-    GROUP BY s.label, s.start_year, s.end_year, r.source
+# Teams and played/awarded matches for the last succeeded run of each source
+# of each season of a league. Follows the team-id rule of coverage.RUN_COUNTS.
+LAST_RUN_COUNTS = """
+    WITH latest AS (
+        SELECT
+            s.season_id, s.label, s.start_year, s.end_year,
+            r.source, max(r.run_id) AS run_id
+        FROM seasons AS s
+        INNER JOIN collection_runs AS r ON s.season_id = r.season_id
+        WHERE s.league_code = %s AND r.status = 'succeeded'
+        GROUP BY s.season_id, s.label, s.start_year, s.end_year, r.source
+    ),
+    run_matches AS (
+        SELECT
+            l.run_id,
+            coalesce(m.home_team_id, 'raw:' || m.home_team_raw) AS home_team,
+            coalesce(m.away_team_id, 'raw:' || m.away_team_raw) AS away_team,
+            m.status
+        FROM latest AS l
+        INNER JOIN source_matches AS m ON m.last_run_id = l.run_id
+    ),
+    team_counts AS (
+        SELECT run_id, count(DISTINCT team) AS teams
+        FROM (
+            SELECT run_id, home_team AS team FROM run_matches
+            UNION
+            SELECT run_id, away_team FROM run_matches
+        ) AS t
+        GROUP BY run_id
+    ),
+    match_counts AS (
+        SELECT
+            run_id,
+            count(*) FILTER (WHERE status IN ('played', 'awarded')) AS found
+        FROM run_matches
+        GROUP BY run_id
+    )
+    SELECT
+        l.label, l.start_year, l.end_year, l.source,
+        coalesce(tc.teams, 0),
+        coalesce(mc.found, 0)
+    FROM latest AS l
+    LEFT JOIN team_counts AS tc ON l.run_id = tc.run_id
+    LEFT JOIN match_counts AS mc ON l.run_id = mc.run_id
 """
 
 # The pages of a season that are not match pages: the '# Source' lines.
@@ -239,13 +276,12 @@ def submission_seasons(
 ) -> tuple[list[SubmissionSeason], dict[str, str]]:
     """Give the seasons of the league that get a submission file, and the
     held-back seasons with the reason of each (hold_back())."""
-    runs = []
-    for label, start, end, source, run_id in conn.execute(
-        LAST_RUNS, (league.code,)
-    ).fetchall():
-        counts = conn.execute(RUN_COUNTS, {"run_id": run_id}).fetchone()
-        if counts is not None:
-            runs.append((label, start, end, source, (counts[0], counts[1])))
+    runs = [
+        (label, start, end, source, (teams, found))
+        for label, start, end, source, teams, found in conn.execute(
+            LAST_RUN_COUNTS, (league.code,)
+        ).fetchall()
+    ]
     chosen = choose_sources(runs, league.expected_matches)
     return hold_back(chosen, league.expected_matches, league.incomplete_seasons)
 
