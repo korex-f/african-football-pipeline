@@ -170,19 +170,25 @@ def source_facts(conn: psycopg.Connection, league_code: str) -> list[SourceFacts
             SELECT source_match_pk_b, same_status AND same_score
             FROM match_pairs
         ),
-        matches AS (
+        match_totals AS (
             SELECT
-                r.season_id, r.source, max(r.run_id) AS run_id,
-                count(DISTINCT r.source_match_pk) FILTER (WHERE r.counts) AS found,
+                season_id, source, max(run_id) AS run_id,
+                count(*) FILTER (WHERE counts) AS found,
                 coalesce(
-                    sum(r.home_goals + r.away_goals) FILTER (WHERE r.counts), 0
-                ) AS goals,
+                    sum(home_goals + away_goals) FILTER (WHERE counts), 0
+                ) AS goals
+            FROM run_matches
+            GROUP BY season_id, source
+        ),
+        pair_counts AS (
+            SELECT
+                r.season_id, r.source,
                 count(DISTINCT r.source_match_pk)
                     FILTER (WHERE r.counts AND p.equal) AS equal_pairs,
                 count(DISTINCT r.source_match_pk)
                     FILTER (WHERE NOT p.equal) AS unequal_pairs
             FROM run_matches AS r
-            LEFT JOIN paired AS p ON r.source_match_pk = p.pk
+            JOIN paired AS p ON r.source_match_pk = p.pk
             GROUP BY r.season_id, r.source
         ),
         tables AS (
@@ -197,11 +203,15 @@ def source_facts(conn: psycopg.Connection, league_code: str) -> list[SourceFacts
         )
         SELECT
             m.season_id, s.label, m.source, m.run_id, tm.teams, m.found,
-            m.goals, m.equal_pairs, m.unequal_pairs,
+            m.goals,
+            coalesce(pc.equal_pairs, 0),
+            coalesce(pc.unequal_pairs, 0),
             coalesce(tb.stages, 0), tb.goals_for, tb.goals_against
-        FROM matches AS m
+        FROM match_totals AS m
         JOIN seasons AS s ON m.season_id = s.season_id
         JOIN teams AS tm ON m.season_id = tm.season_id AND m.source = tm.source
+        LEFT JOIN pair_counts AS pc
+            ON m.season_id = pc.season_id AND m.source = pc.source
         LEFT JOIN tables AS tb
             ON m.season_id = tb.season_id AND m.source = tb.source
         ORDER BY m.season_id, m.source
