@@ -306,13 +306,25 @@ def sync_teams(conn: psycopg.Connection, files: dict[str, list[Team]]) -> None:
     aliases in the database. Thus an alias that a person removes from the
     file is also removed from the database, and its matches lose the team.
 
-    Raises TeamsError if a slug has another canonical name in the database
-    (from the file of another league), or if one alias is a name of two
-    teams of one league in the same season (check_aliases). The database
-    has the same rule as an exclusion constraint (migration 004).
+    A canonical name change updates the teams row when no other league outside
+    ``files`` still references that slug in team_aliases. Raises TeamsError if
+    a slug has another canonical name in another league, or if one alias is a
+    name of two teams of one league in the same season (check_aliases). The
+    database has the same alias rule as an exclusion constraint (migration 004).
     """
+    canonical_by_id: dict[str, tuple[str, str]] = {}
     for league_code, teams in files.items():
         check_aliases(league_code, teams)
+        for team in teams:
+            known = canonical_by_id.setdefault(
+                team.team_id, (team.canonical_name, league_code)
+            )
+            if known[0] != team.canonical_name:
+                raise TeamsError(
+                    f"The slug {team.team_id!r} is {known[0]!r} in {known[1]} "
+                    f"and {team.canonical_name!r} in {league_code}"
+                )
+    synced_leagues = list(files)
     with conn.transaction():
         for league_code, teams in files.items():
             for team in teams:
@@ -326,9 +338,24 @@ def sync_teams(conn: psycopg.Connection, files: dict[str, list[Team]]) -> None:
                 ).fetchone()
                 assert row is not None
                 if row[0] != team.canonical_name:
-                    raise TeamsError(
-                        f"The slug {team.team_id!r} is {row[0]!r} in the database "
-                        f"and {team.canonical_name!r} in the file of {league_code}"
+                    other = conn.execute(
+                        """
+                        SELECT league_code FROM team_aliases
+                        WHERE team_id = %s AND NOT (league_code = ANY(%s))
+                        LIMIT 1
+                        """,
+                        (team.team_id, synced_leagues),
+                    ).fetchone()
+                    if other is not None:
+                        raise TeamsError(
+                            f"The slug {team.team_id!r} is {row[0]!r} in the "
+                            f"database (used by {other[0]}) and "
+                            f"{team.canonical_name!r} in the file of "
+                            f"{league_code}"
+                        )
+                    conn.execute(
+                        "UPDATE teams SET canonical_name = %s WHERE team_id = %s",
+                        (team.canonical_name, team.team_id),
                     )
 
             conn.execute(
