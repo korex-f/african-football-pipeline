@@ -7,6 +7,10 @@ save_json and most save_txt checks are in the integration tests; the match
 lines of save_txt are tested here.
 """
 
+import json
+
+import pytest
+
 from african_football.models.league_model import LeagueConfig
 from african_football.utils.file_saver import (
     _build_json_path,
@@ -15,6 +19,7 @@ from african_football.utils.file_saver import (
     _format_round_header,
     _format_score,
     build_season_str,
+    save_json,
     save_txt,
 )
 
@@ -101,6 +106,15 @@ class TestComputeChecksum:
     def test_key_order_does_not_affect_checksum(self):
         data1 = {"a": 1, "b": 2}
         data2 = {"b": 2, "a": 1}
+        assert _compute_checksum(data1) == _compute_checksum(data2)
+
+    def test_volatile_fields_do_not_affect_checksum(self):
+        data1 = {
+            "season": "2024-25",
+            "scraped_at": "2026-01-01T00:00:00",
+            "checksum": "old",
+        }
+        data2 = {"season": "2024-25", "scraped_at": "2026-12-31T23:59:59"}
         assert _compute_checksum(data1) == _compute_checksum(data2)
 
 
@@ -295,3 +309,76 @@ class TestTxtMatchLines:
         assert "# Matches    1\n" in text
         assert "# Left out   Wikki v Nasarawa  06.10.2017 (cancelled)\n" in text
         assert "Wikki" not in text.split("\n\n", 1)[1]
+
+    def test_dates_sort_chronologically_and_unknown_last(self, ghana_pl, tmp_path):
+        def _m(date_str: str | None, home: str) -> dict:
+            return {
+                "round": "Round 1",
+                "round_number": 1,
+                "date": date_str,
+                "home_team": home,
+                "away_team": "Kotoko",
+                "home_score": "1",
+                "away_score": "0",
+                "half_time_score": None,
+                "awarded": False,
+                "penalty_shootout": False,
+                "full_time_score": None,
+            }
+
+        data = {
+            "season": "2017",
+            "stages": [
+                {
+                    "stage_name": "",
+                    "total_matches": 3,
+                    "matches": [
+                        _m(None, "NoDate FC"),
+                        _m("05.03.2017", "March FC"),
+                        _m("12.02.2017", "Feb FC"),
+                    ],
+                }
+            ],
+        }
+        path = save_txt(data, ghana_pl, 2017, 2017, tmp_path)
+        text = path.read_text(encoding="utf-8")
+        assert text.index("12.02.2017") < text.index("05.03.2017")
+        assert text.index("05.03.2017") < text.index("Unknown")
+
+    def test_save_txt_propagates_os_error(self, ghana_pl, tmp_path):
+        target = _build_txt_path(ghana_pl, 2017, 2017, tmp_path)
+        target.mkdir(parents=True)
+        with pytest.raises(OSError):
+            save_txt(_txt_data("05.03.2017"), ghana_pl, 2017, 2017, tmp_path)
+
+
+class TestSaveJsonHardening:
+    """Tests for save_json sorting, immutability, and error propagation."""
+
+    def test_handles_none_date_and_round_without_mutating_input(
+        self, ghana_pl, tmp_path
+    ):
+        original = {
+            "season": "2017",
+            "scraped_at": "2026-01-01T00:00:00",
+            "stages": [
+                {
+                    "stage_name": "",
+                    "matches": [
+                        {"round_number": None, "date": None, "home_team": "A"},
+                        {"round_number": 1, "date": "05.03.2017", "home_team": "B"},
+                    ],
+                }
+            ],
+        }
+        path = save_json(original, ghana_pl, 2017, 2017, base_dir=tmp_path)
+        saved = json.loads(path.read_text(encoding="utf-8"))
+        assert [m["home_team"] for m in saved["stages"][0]["matches"]] == ["B", "A"]
+        # Caller's list was not mutated.
+        assert [m["home_team"] for m in original["stages"][0]["matches"]] == ["A", "B"]
+
+    def test_save_json_propagates_os_error(self, ghana_pl, tmp_path):
+        target = _build_json_path(ghana_pl, 2017, 2017, tmp_path)
+        target.mkdir(parents=True)
+        with pytest.raises(OSError):
+            save_json({"stages": []}, ghana_pl, 2017, 2017, base_dir=tmp_path)
