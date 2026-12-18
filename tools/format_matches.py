@@ -214,11 +214,10 @@ def format_file(input_file: str, output_file: Optional[str] = None):
             for line in lines:
                 file.write(line + "\n")
         print(f"✅ Formatted: {output_file}")
+        print(f"   Max home team: {max_home} chars")
+        print(f"   Max away team: {max_away} chars")
     except OSError as e:
         print(f"Error writing to {output_file}: {e}")
-
-    print(f"   Max home team: {max_home} chars")
-    print(f"   Max away team: {max_away} chars")
 
 
 def main():

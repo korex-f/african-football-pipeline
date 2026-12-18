@@ -48,18 +48,18 @@ def extract_teams_from_file(filepath: str) -> set[str]:
     try:
         with open(filepath, "r", encoding="utf-8") as file:
             for line in file:
-                if line.startswith(("=", "#", "»")):
+                stripped = line.strip()
+                if not stripped or stripped.startswith(("=", "#", "»", "▪")):
                     continue
 
                 if any(
                     keyword in line.lower()
                     for keyword in ["group", "stage", "playoff", "round", "phase"]
                 ):
-                    if len(line.strip()) < 50 and " v " not in line:
+                    if len(stripped) < 50 and " v " not in line:
                         continue
 
-                stripped = line.strip()
-                if stripped and len(stripped) < 15 and " v " not in line:
+                if len(stripped) < 15 and " v " not in line:
                     continue
 
                 if " v " in line:
@@ -75,9 +75,9 @@ def extract_teams_from_file(filepath: str) -> set[str]:
                             r"\s{2,}|\s+\d+-\d+|\s+vs\s+|\s+\[", away_section
                         )[0].strip()
 
-                        if home_team and len(home_team) > 2:
+                        if home_team:
                             teams.add(home_team)
-                        if away_team and len(away_team) > 2:
+                        if away_team:
                             teams.add(away_team)
     except FileNotFoundError:
         print(f"File not found: {filepath}")

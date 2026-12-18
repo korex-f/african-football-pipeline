@@ -23,24 +23,35 @@ if _PROJECT_ROOT not in sys.path:
 
 from tools.shared import DATA_DIR, find_available_files, select_league  # noqa: E402
 
+_GENERATED_FILES = frozenset({"all_teams.txt", "all_teams_with_stats.txt"})
 
-def read_teams_from_file(filepath: str) -> set:
-    """
-    Read team names from a single teams file
+
+def season_team_files(files: list[str]) -> list[str]:
+    """Return per-season *_teams.txt paths, excluding generated merged outputs."""
+    return [
+        path
+        for path in files
+        if Path(path).name.endswith("_teams.txt")
+        and Path(path).name not in _GENERATED_FILES
+    ]
+
+
+def read_teams_from_file(filepath: str) -> set[str]:
+    """Read team names from a single teams file, ignoring blank and comment lines.
 
     Args:
-        filepath: Path to the teams file
+        filepath: Path to the teams file.
 
     Returns:
-        Set of team names
+        Set of team names.
     """
-    teams = set()
+    teams: set[str] = set()
 
     try:
         with open(filepath, "r", encoding="utf-8") as file:
             for line in file:
                 team = line.strip()
-                if team:  # Skip empty lines
+                if team and not team.startswith("#"):
                     teams.add(team)
     except FileNotFoundError:
         print(f"File not found: {Path(filepath).name}")
@@ -50,15 +61,13 @@ def read_teams_from_file(filepath: str) -> set:
     return teams
 
 
-def save_all_teams(teams: set, output_file: str, league_name: str) -> None:
-    """
-    Save all unique teams to file with statistics
+def save_all_teams(teams: set[str], output_file: str, league_name: str) -> None:
+    """Save all unique teams to a file in alphabetical order.
 
     Args:
-        teams: Set of all unique team names
-        output_file: Path to output file
-        team_appearances: Dictionary mapping team names to list of seasons
-        league_name: Name of the league (NPFL or NNL)
+        teams: Set of all unique team names.
+        output_file: Path to output file.
+        league_name: Name of the league.
     """
     output_path = Path(output_file)
     output_path.parent.mkdir(parents=True, exist_ok=True)
@@ -74,23 +83,21 @@ def save_all_teams(teams: set, output_file: str, league_name: str) -> None:
 
             for team in sorted_teams:
                 file.write(f"{team}\n")
+        print(f"✅ Saved {len(sorted_teams)} unique teams to: {output_file}")
     except OSError as e:
         print(f"Error writing to {output_file}: {e}")
 
-    print(f"✅ Saved {len(sorted_teams)} unique teams to: {output_file}")
-
 
 def save_teams_with_stats(
-    teams: set, output_file: str, team_appearances: dict, league_name: str
+    teams: set[str], output_file: str, team_appearances: dict, league_name: str
 ) -> None:
-    """
-    Save all teams with statistics about their appearances
+    """Save all teams with season appearance statistics.
 
     Args:
-        teams: Set of all unique team names
-        output_file: Path to output file
-        team_appearances: Dictionary mapping team names to list of seasons
-        league_name: Name of the league (NPFL or NNL)
+        teams: Set of all unique team names.
+        output_file: Path to output file.
+        team_appearances: Dictionary mapping team names to lists of seasons.
+        league_name: Name of the league.
     """
     output_path = Path(output_file)
     output_path.parent.mkdir(parents=True, exist_ok=True)
@@ -111,10 +118,9 @@ def save_teams_with_stats(
 
                 file.write(f"{team}\n")
                 file.write(f"  Seasons: {season_count} ({seasons_str})\n\n")
+        print(f"✅ Saved detailed statistics to: {output_file}")
     except OSError as e:
         print(f"Error writing to {output_file}: {e}")
-
-    print(f"✅ Saved detailed statistics to: {output_file}")
 
 
 def main():
@@ -126,8 +132,8 @@ def main():
     print(f"\n📋 Selected: {league['name']}")
     print("=" * 70)
 
-    # Find all teams files
-    teams_files = find_available_files(league, subfolder="teams")
+    # Find per-season teams files (ignore generated merged outputs)
+    teams_files = season_team_files(find_available_files(league, subfolder="teams"))
 
     if not teams_files:
         exports_path = (
