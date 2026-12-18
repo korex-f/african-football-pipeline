@@ -47,7 +47,11 @@ class RsssfError(Exception):
     """An RSSSF page could not be read."""
 
 
-class RsssfPageNotFound(RsssfError):
+class RsssfClientError(RsssfError):
+    """The server returned a permanent 4xx client error for an RSSSF page."""
+
+
+class RsssfPageNotFound(RsssfClientError):
     """The server gave 404 for an RSSSF page."""
 
 
@@ -98,7 +102,7 @@ class RsssfHttp:
                 self._sleep(wait)
             try:
                 return self._get_once(url)
-            except RsssfPageNotFound:
+            except RsssfClientError:
                 raise
             except (requests.RequestException, RsssfError) as error:
                 last_error = error
@@ -113,6 +117,10 @@ class RsssfHttp:
         self._last_request = self._clock()
         if response.status_code == 404:
             raise RsssfPageNotFound(f"{url}: 404")
+        if response.status_code == 429:
+            raise RsssfError(f"{url}: rate limited (429)")
+        if 400 <= response.status_code < 500:
+            raise RsssfClientError(f"{url}: client error {response.status_code}")
         if response.status_code >= 500:
             raise RsssfError(f"{url}: server error {response.status_code}")
         response.raise_for_status()
