@@ -374,33 +374,46 @@ def season_text(
     return render_season(title, kept, left_out, sources)
 
 
+def _write_league_submission(
+    conn: psycopg.Connection,
+    league: LeagueConfig,
+    out_dir: Path,
+    canonical_dir: Path,
+) -> SubmissionResult:
+    files: list[Path] = []
+    seasons, held = submission_seasons(conn, league)
+    for season in seasons:
+        path = submission_path(league, season, out_dir)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(
+            season_text(conn, league, season, canonical_dir), encoding="utf-8"
+        )
+        files.append(path)
+    return SubmissionResult(files, held)
+
+
 def write_submission(
     database_url: str,
     league: LeagueConfig,
     out_dir: Path = SUBMISSION_DIR,
     canonical_dir: Path = CANONICAL_TEAMS_DIR,
+    conn: psycopg.Connection | None = None,
 ) -> SubmissionResult:
     """Write the submission file of each complete season of the league.
 
     The files are in the Football.TXT format of openfootball/world
     (season_text(), decision 47). A held-back season gets no file
-    (hold_back()).
+    (hold_back()). Reuses ``conn`` when provided; otherwise opens a short
+    connection to ``database_url``.
 
     Returns:
         The files that the function wrote (oldest season first) and the
         held-back seasons.
     """
-    files: list[Path] = []
-    with psycopg.connect(database_url) as conn:
-        seasons, held = submission_seasons(conn, league)
-        for season in seasons:
-            path = submission_path(league, season, out_dir)
-            path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(
-                season_text(conn, league, season, canonical_dir), encoding="utf-8"
-            )
-            files.append(path)
-    return SubmissionResult(files, held)
+    if conn is not None:
+        return _write_league_submission(conn, league, out_dir, canonical_dir)
+    with psycopg.connect(database_url) as active:
+        return _write_league_submission(active, league, out_dir, canonical_dir)
 
 
 def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
@@ -426,11 +439,12 @@ def main(argv: Sequence[str] | None = None) -> int:
         leagues = select_leagues(load_leagues(LEAGUES_FILE), args.league)
     except ValueError as e:
         sys.exit(str(e))
-    for league in leagues:
-        result = write_submission(database_url, league)
-        print(f"{league.code}: {len(result.files)} submission file(s)")
-        for label, reason in result.held_back.items():
-            print(f"  held back: {label} ({reason})")
+    with psycopg.connect(database_url) as conn:
+        for league in leagues:
+            result = write_submission(database_url, league, conn=conn)
+            print(f"{league.code}: {len(result.files)} submission file(s)")
+            for label, reason in result.held_back.items():
+                print(f"  held back: {label} ({reason})")
     return 0
 
 
