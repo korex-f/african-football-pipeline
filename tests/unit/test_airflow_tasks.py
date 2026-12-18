@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 
 import pytest
+import yaml
 
 from african_football.pipeline import airflow_tasks
 from african_football.pipeline.airflow_tasks import (
@@ -27,6 +28,7 @@ from african_football.pipeline.source_manager import (
 DAG_FILE = (
     Path(__file__).parents[2] / "airflow" / "dags" / "african_football_pipeline.py"
 )
+COMPOSE_FILE = Path(__file__).parents[2] / "airflow" / "docker-compose.yaml"
 
 
 def _summary(league: str, **changes) -> dict:
@@ -165,3 +167,22 @@ def test_the_dag_file_loads_with_its_tasks_in_order(tmp_path, monkeypatch) -> No
     assert dag.get_task("run_league").max_active_tis_per_dag == 3
     assert dag.params["leagues"] == []
     assert os.path.basename(dag.fileloc) == DAG_FILE.name
+
+
+def test_compose_binds_web_ports_to_localhost_and_protects_project_config() -> None:
+    compose = yaml.safe_load(COMPOSE_FILE.read_text(encoding="utf-8"))
+    services = compose["services"]
+
+    assert services["airflow-apiserver"]["ports"] == ["127.0.0.1:8080:8080"]
+    assert services["flower"]["ports"] == ["127.0.0.1:5555:5555"]
+
+    volumes = compose["x-airflow-common"]["volumes"]
+    assert "../config:/opt/airflow/project/config:ro" in volumes
+
+    init_script = "\n".join(services["airflow-init"]["command"])
+    assert 'chown -R "${AIRFLOW_UID}:0" /opt/airflow/' not in init_script
+    assert (
+        'chown -v -R "${AIRFLOW_UID:-50000}:0" /opt/airflow/{logs,dags,plugins,config}'
+        in init_script
+    )
+    assert 'chown "${AIRFLOW_UID:-50000}:0" /opt/airflow/project/data' in init_script
