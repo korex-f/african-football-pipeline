@@ -451,6 +451,14 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     return parser.parse_args(argv)
 
 
+def _has_failures(reports: Sequence[LeagueReport]) -> bool:
+    """Return True if any league failed a season or failed discovery with no runs."""
+    return any(
+        r.failed or (r.discovery_errors and not r.outcomes and not r.skipped)
+        for r in reports
+    )
+
+
 async def run(argv: Sequence[str] | None = None) -> int:
     """The command line. Returns the exit code."""
     args = parse_args(argv)
@@ -487,8 +495,7 @@ async def run(argv: Sequence[str] | None = None) -> int:
 
     print(format_report(reports))
     print(f"Log file: {logger.log_file}")
-    failed = any(r.failed or (r.discovery_errors and not r.outcomes) for r in reports)
-    return 1 if failed else 0
+    return 1 if _has_failures(reports) else 0
 
 
 if __name__ == "__main__":

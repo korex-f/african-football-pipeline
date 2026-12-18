@@ -16,6 +16,7 @@ from african_football.models.season_model import SeasonRecord, SeasonStatus
 from african_football.pipeline import run as run_module
 from african_football.pipeline.run import (
     LeagueReport,
+    _has_failures,
     done_labels,
     export_season,
     format_report,
@@ -369,3 +370,20 @@ def test_run_league_syncs_teams_once_per_league(monkeypatch, ghana_pl, logger) -
 
     assert synced == ["gh_pl"]
     assert len(runner.calls) == 2
+
+
+def test_has_failures_matches_airflow_rule_for_skipped_seasons(ghana_pl) -> None:
+    # Partial discovery error while all seasons from the other source were skipped.
+    skipped_report = LeagueReport(
+        ghana_pl,
+        skipped=["2016", "2017"],
+        discovery_errors={"soccerway": "timeout"},
+    )
+    assert _has_failures([skipped_report]) is False
+
+    # Discovery failed and nothing ran or was skipped.
+    empty_report = LeagueReport(
+        ghana_pl,
+        discovery_errors={"rsssf": "timeout"},
+    )
+    assert _has_failures([empty_report]) is True

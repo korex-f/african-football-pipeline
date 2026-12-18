@@ -10,6 +10,7 @@ import pytest
 import requests
 
 from african_football.sources.rsssf.http import (
+    RsssfClientError,
     RsssfError,
     RsssfHttp,
     RsssfPageNotFound,
@@ -150,6 +151,28 @@ def test_404_is_not_retried():
     with pytest.raises(RsssfPageNotFound):
         http.get("https://www.rsssf.org/missing.html")
     assert http.requests_sent == 1
+
+
+@pytest.mark.parametrize("status", [400, 403, 410])
+def test_permanent_4xx_errors_are_not_retried(status: int):
+    fake_time = FakeTime()
+    session = FakeSession([FakeResponse(status)])
+    http = _http(session, fake_time, retry_waits=(5.0, 15.0))
+
+    with pytest.raises(RsssfClientError, match=str(status)):
+        http.get("https://www.rsssf.org/forbidden.html")
+    assert http.requests_sent == 1
+    assert fake_time.waits == []
+
+
+def test_429_rate_limit_is_retried():
+    fake_time = FakeTime()
+    session = FakeSession([FakeResponse(429), FakeResponse(content=b"ok")])
+    http = _http(session, fake_time, retry_waits=(5.0,))
+
+    assert http.get("https://www.rsssf.org/a.html") == "ok"
+    assert http.requests_sent == 2
+    assert fake_time.waits == [5.0]
 
 
 def test_error_after_all_retries():

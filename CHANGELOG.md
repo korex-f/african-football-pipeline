@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Locale-independent OpenFootball dates and runtime reliability fixes
+
+**What happened:** Replaced locale-dependent `strftime("%a %b")` dates in `exports/football_txt.py` with fixed English abbreviations and allowed Unicode country letters in `_HEADING_STAGE`. Aligned the CLI failure check in `pipeline/run.py` with `airflow_tasks.summarise()` when all seasons were skipped. Stopped `RsssfHttp` from retrying permanent 4xx errors (while keeping retries on 429 and 5xx). Qualified `PipelineLogger` filenames with the process ID and a unique suffix.
+
+**Why it was necessary:** `strftime("%a %b")` produced non-English dates on non-English OS locales, breaking OpenFootball parsing. `_HEADING_STAGE` matched only ASCII letters, missing headings such as `"Côte d'Ivoire 2019/20"`. `pipeline/run.py` exited with status `1` on a partial discovery error even when all seasons from the other source were already skipped. `RsssfHttp` retried permanent 4xx responses for 8 minutes because `HTTPError` inherits from `RequestException`. Concurrent Airflow workers starting in the same second overwrote each other's `PipelineLogger` files.
+
+**How the project did it:** Added English `_WEEKDAYS` and `_MONTHS` tuples and Unicode letter matching to `exports/football_txt.py`. Added `_has_failures()` with `and not r.skipped` in `pipeline/run.py`. Added `RsssfClientError` (parent of `RsssfPageNotFound`) in `sources/rsssf/http.py` so non-429 4xx responses fail fast. Added `os.getpid()` and a 6-character hex suffix to `PipelineLogger.log_file` in `utils/logger.py`. Added unit tests for all four fixes.
+
+**Verification:** Ran targeted unit tests (`test_football_txt.py`, `test_pipeline_run.py`, `test_rsssf_http.py`, `test_logger.py`) and the full CI suite (`ruff`, `basedpyright`, `sqlfluff`, `pytest`).
+
+**Trade-offs:** Log filenames in `logs/` now include PID and a 6-character suffix (`pipeline_YYYYMMDD_HHMMSS_<pid>_<hex>.log`), making them slightly longer in exchange for collision-free concurrent runs.
+
 ## December 2026: Sync canonical teams once per league and allow safe renames
 
 **What happened:** Moved `sync_teams()` out of per-season `FootballScraper.scrape()` into a once-per-league `sync_league_teams()` call at the start of `run_league()` and before the season loop in `main.py`. Updated `sync_teams()` in `db/teams.py` to update `teams.canonical_name` when no league outside the current sync references that slug in `team_aliases`.
