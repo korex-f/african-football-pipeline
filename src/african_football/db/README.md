@@ -414,10 +414,10 @@ paired AS (
 )
 ```
 
-## 29. A status that only goes up: `UPDATE ... WHERE status <> 'verified'`
+## 29. A status that only goes up: `ON CONFLICT ... WHERE status <> 'verified'`
 
 **What:** `verify_league()` changes a season to 'verified'. The loader writes 'complete_single_source' or 'incomplete'.
 
 **Why:** Decision 7: incomplete data never replaces verified data. A later run with fewer matches must not remove a proof.
 
-**How:** Two `WHERE` conditions do it. The upsert of the loader has `WHERE season_coverage.status <> 'verified'` in its `DO UPDATE`. The `UPDATE` of `verify_league()` has `WHERE season_id = %s AND status <> 'verified'`, thus `rowcount` is 0 for a season that is already verified, and the count of the command is the number of new verified seasons.
+**How:** Two `WHERE` conditions do it. The upsert of the loader has `WHERE season_coverage.status <> 'verified'` in its `DO UPDATE`. `verify_league()` also uses `INSERT ... ON CONFLICT (season_id) DO UPDATE ... WHERE season_coverage.status <> 'verified'`. That inserts the row if `season_labels.py` removed it, and keeps `rowcount` at 0 when the season is already verified.

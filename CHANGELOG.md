@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Prevent goal double-counting and handle missing coverage in verification
+
+**What happened:** `source_facts()` in `db/verification.py` now aggregates match counts and goal sums before joining `match_pairs`. `verify_league()` now upserts `season_coverage` with `INSERT ... ON CONFLICT (season_id) DO UPDATE ... WHERE season_coverage.status <> 'verified'`.
+
+**Why it was necessary:** In `source_facts()`, `sum(r.home_goals + r.away_goals)` ran after `LEFT JOIN paired`. If one match appeared in two or more pairs, its goals were counted twice and `table_agrees()` failed falsely. In `verify_league()`, `UPDATE season_coverage` updated zero rows if `season_labels.py` had deleted the `season_coverage` row while keeping another source on that season.
+
+**How the project did it:** Split the `matches` CTE in `source_facts()` into `match_totals` (no pair join) and `pair_counts` (joined to `paired`). Replaced `UPDATE season_coverage` in `verify_league()` with an upsert that keeps `WHERE season_coverage.status <> 'verified'`. Added two database integration tests in `tests/integration/test_verification.py` and updated `src/african_football/db/README.md`.
+
+**Verification:** Ran `tests/integration/test_verification.py` and the full test suite against local PostgreSQL 18. All CI checks pass (`ruff`, `basedpyright`, `sqlfluff`, `pytest`).
+
+**Trade-offs:** None. Existing verified seasons still stay unchanged (`rowcount == 0`), and the `source_tables` join keeps `t.run_id = l.run_id` per decision 37.
+
 ## December 2026: Localhost port binding and safe mounts in Airflow Compose
 
 **What happened:** Bound the Airflow API server (`8080`) and Flower (`5555`) ports in `airflow/docker-compose.yaml` to `127.0.0.1`. Mounted `../config` read-only (`:ro`), removed the recursive `chown -R` over `/opt/airflow/` in `airflow-init`, and applied `${AIRFLOW_UID:-50000}:0` to Airflow's shared folders and the top-level `/opt/airflow/project/data` directory.

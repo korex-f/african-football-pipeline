@@ -234,3 +234,51 @@ def test_other_leagues_do_not_change(pipeline_database, nigeria_npfl):
     with psycopg.connect(pipeline_database) as conn:
         assert verify_league(conn, "gh_pl", {}) == 0
     assert _status(pipeline_database)[0] == "complete_single_source"
+
+
+def test_multiple_pairs_for_one_match_do_not_double_count_goals(
+    pipeline_database, nigeria_npfl
+):
+    _teams(pipeline_database)
+    _load(pipeline_database, nigeria_npfl, "rsssf", _season("rsssf"), _table())
+    _load(
+        pipeline_database,
+        nigeria_npfl,
+        "soccerway",
+        _season("soccerway", second_score=(2, 2)),
+    )
+    _load(
+        pipeline_database,
+        nigeria_npfl,
+        "third",
+        _season("third", second_score=(2, 2)),
+    )
+    _pairs(pipeline_database)
+
+    with psycopg.connect(pipeline_database) as conn:
+        facts_by_source = {f.source: f for f in source_facts(conn, "npfl")}
+    rsssf = facts_by_source["rsssf"]
+    # Each rsssf match has two pairs (soccerway and third), yet goals stay 4.
+    assert (rsssf.found, rsssf.goals, rsssf.equal_pairs, rsssf.unequal_pairs) == (
+        2,
+        4,
+        1,
+        1,
+    )
+    # The final table (4 goals) still verifies the season despite the two pairs.
+    assert _verify(pipeline_database) == 1
+    assert _status(pipeline_database) == ("verified", 2, 2)
+
+
+def test_verify_league_inserts_when_season_coverage_row_is_missing(
+    pipeline_database, nigeria_npfl
+):
+    _teams(pipeline_database)
+    _load(pipeline_database, nigeria_npfl, "rsssf", _season("rsssf"), _table())
+    # Simulate season_labels.py removing season_coverage while another source stays.
+    with psycopg.connect(pipeline_database, autocommit=True) as conn:
+        conn.execute("DELETE FROM season_coverage")
+
+    assert _verify(pipeline_database) == 1
+    assert _status(pipeline_database) == ("verified", 2, 2)
+    assert _verify(pipeline_database) == 0
