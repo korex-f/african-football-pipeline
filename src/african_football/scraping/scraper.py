@@ -216,7 +216,13 @@ class FootballScraper:
 
         with psycopg.connect(self.database_url, autocommit=True) as conn:
             try:
-                self.load_summary = recorder.load(documents, parsed, tables, conn=conn)
+                self.load_summary = recorder.load(
+                    documents,
+                    parsed,
+                    tables,
+                    conn=conn,
+                    pages_fetched=store.pages_saved,
+                )
             except BaseException as error:
                 self._record_failure(recorder, error)
                 raise

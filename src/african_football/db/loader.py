@@ -254,6 +254,7 @@ class RunRecorder:
         tables: Sequence[SourceTableRow] = (),
         *,
         conn: psycopg.Connection | None = None,
+        pages_fetched: int | None = None,
     ) -> LoadSummary:
         """Write the pages, the matches and the tables, and mark the run
         'succeeded'.
@@ -270,6 +271,10 @@ class RunRecorder:
 
         conn: a new connection with autocommit=True, or None to use the
         connection from start().
+
+        pages_fetched: exact count of pages fetched in this run (for example
+        ``store.pages_saved``), avoiding clock skew between Python and
+        PostgreSQL. When None, falls back to ``doc.fetched_at >= started_at``.
 
         This is one transaction. If a write fails, nothing of this method
         stays, and the run stays 'running'. Call fail() then.
@@ -358,8 +363,10 @@ class RunRecorder:
                         ),
                     )
 
-            pages_fetched = sum(
-                1 for doc in documents if doc.fetched_at >= self.started_at
+            fetched_count = (
+                pages_fetched
+                if pages_fetched is not None
+                else sum(1 for doc in documents if doc.fetched_at >= self.started_at)
             )
 
             # clock_timestamp() is the time now. now() would give the start
@@ -373,11 +380,11 @@ class RunRecorder:
                     matches_parsed = %s
                 WHERE run_id = %s
                 """,
-                (pages_fetched, len(matches), self.run_id),
+                (fetched_count, len(matches), self.run_id),
             )
 
         return LoadSummary(
-            pages_fetched=pages_fetched,
+            pages_fetched=fetched_count,
             documents_new=documents_new,
             matches_parsed=len(matches),
             matches_new=matches_new,
