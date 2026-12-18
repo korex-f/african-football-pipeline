@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Harden GitHub Actions workflows and hash raw-store cache keys
+
+**What happened:** Replaced inline tokens in GitHub remote URLs with scoped `GIT_CONFIG_*` `http.extraheader` credentials in `.github/workflows/weekly-pipeline.yml` and `.github/workflows/openfootball-pr.yml`. Changed the raw-store cache key in `weekly-pipeline.yml` from `github.run_id` to a SHA-256 hash of the league's `manifest.json` files. Scoped `DATABASE_URL` to only the database jobs (`prepare`, `league`, `report`) and hardened shell scripts (`jq --arg`, `set -euo pipefail`, temp-dir cleanup trap).
+
+**Why it was necessary:** Embedding tokens in `https://x-access-token:...@github.com` exposed them in process arguments, error traces, and `.git/config`. Keying caches on `github.run_id` uploaded 49 new caches every week even when no pages changed, accelerating eviction under GitHub's 10 GB cache limit. Top-level `env: DATABASE_URL` also exposed the database secret to `keep-cache`, which never connects to PostgreSQL.
+
+**How the project did it:** Exported `GIT_CONFIG_COUNT=1` with a repo-scoped `http.<url>.extraheader` and `::add-mask::` in both workflows. Added a `Hash the raw store` step before `Save the raw store` in `weekly-pipeline.yml` and skipped cache upload when `cache-matched-key` already matches. Moved `DATABASE_URL` into `prepare`, `league`, and `report`, switched `openfootball-pr.yml` to `jq --arg` and `while IFS= read -r`, and added regression assertions in `tests/unit/test_scheduled.py`.
+
+**Verification:** All CI checks pass (`ruff`, `basedpyright`, `sqlfluff`, `pytest tests/unit/test_scheduled.py`, and full unit suite).
+
+**Trade-offs:** The first run after this change saves one content-hashed cache per league (restoring seamlessly from the previous `raw-<code>-` cache via `restore-keys`), after which unchanged leagues skip cache uploads entirely.
+
 ## December 2026: RawStore hardening, clock-skew-free page counts, and file_saver fixes
 
 **What happened:** Hardened `RawStore` (`sources/raw_store.py`) with strict path containment in `save()` and `load()`, atomic `.gz` writes, and a `pages_saved` counter. Updated `RunRecorder.load()` and `FootballScraper.scrape()` to record `pages_fetched` from `store.pages_saved`. Fixed `file_saver.py` to exclude `scraped_at` and `checksum` from `_compute_checksum()`, sort `None` values and `DD.MM.YYYY` dates safely, avoid mutating caller data, and propagate `OSError`.
