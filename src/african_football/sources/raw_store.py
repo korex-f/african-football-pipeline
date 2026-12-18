@@ -17,7 +17,7 @@ import gzip
 import hashlib
 import json
 from datetime import UTC, datetime
-from pathlib import Path, PurePosixPath
+from pathlib import Path, PurePosixPath, PureWindowsPath
 from typing import Optional
 
 from african_football.sources.base import RawDocument
@@ -51,6 +51,8 @@ class RawStore:
         self._folder = root / source / league_code / season.replace("/", "-")
         # Key: URL. A dict keeps the insertion sequence.
         self._documents: dict[str, RawDocument] = {}
+        # Number of pages written by save() during this run (excludes cached manifest entries).
+        self.pages_saved = 0
 
         manifest = self._folder / MANIFEST_NAME
         if manifest.exists():
@@ -84,6 +86,25 @@ class RawStore:
         """Return all stored documents, in the sequence of save()."""
         return list(self._documents.values())
 
+    def _resolve_safe_path(self, rel_path: str) -> Path:
+        """Resolve a relative path inside self._folder and reject escapes."""
+        if not rel_path or "\\" in rel_path:
+            raise RawStoreError(f"Invalid rawstore path: {rel_path!r}")
+        posix = PurePosixPath(rel_path)
+        win = PureWindowsPath(rel_path)
+        if (
+            posix.is_absolute()
+            or win.is_absolute()
+            or bool(win.drive)
+            or ".." in posix.parts
+        ):
+            raise RawStoreError(f"Invalid rawstore path: {rel_path!r}")
+        base = self._folder.resolve()
+        target = (base / rel_path).resolve()
+        if target == base or not target.is_relative_to(base):
+            raise RawStoreError(f"Invalid rawstore path: {rel_path!r}")
+        return target
+
     def save(self, url: str, name: str, html: str, timezone: str) -> RawDocument:
         """Keep a page and add it to the manifest. Return its document.
 
@@ -93,21 +114,20 @@ class RawStore:
           - Raise RawStoreError if `name` is not safe.
           - Calculate sha256 from the HTML text (UTF-8), not from the
             compressed file.
-          - Write the page file first. Then write the manifest.
+          - Write the page file atomically first. Then write the manifest.
           - Write the manifest atomically.
           - If the URL is in the manifest, replace its entry.
         """
-        p = PurePosixPath(name)
-        if not name or p.is_absolute() or ".." in p.parts:
-            raise RawStoreError(f"Invalid rawstore path: {name!r}")
-
+        self._resolve_safe_path(name)
         path = name + ".gz"
-        file = self._folder / path
+        file = self._resolve_safe_path(path)
         file.parent.mkdir(parents=True, exist_ok=True)
 
         data = html.encode("utf-8")
         sha256 = hashlib.sha256(data).hexdigest()
-        file.write_bytes(gzip.compress(data))
+        tmp = file.parent / f"{file.name}.tmp"
+        tmp.write_bytes(gzip.compress(data))
+        tmp.replace(file)
 
         doc = RawDocument(
             source=self._source,
@@ -121,6 +141,7 @@ class RawStore:
         self._documents[url] = doc
 
         self._write_manifest()
+        self.pages_saved += 1
 
         return doc
 
@@ -144,10 +165,10 @@ class RawStore:
     def load(self, document: RawDocument) -> str:
         """Return the HTML text of a stored page.
 
-        Raise RawStoreError if the file is missing, or if its sha256
-        value is not the value in the document.
+        Raise RawStoreError if the path is unsafe, if the file is missing,
+        or if its sha256 value is not the value in the document.
         """
-        file = self._folder / document.path
+        file = self._resolve_safe_path(document.path)
         if not file.exists():
             raise RawStoreError(f"File does not exist: {file}")
 

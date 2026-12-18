@@ -240,6 +240,17 @@ def test_pages_fetched_counts_only_the_pages_of_this_run(conn, ghana_pl):
     assert _one(conn, "SELECT pages_fetched FROM collection_runs") == (1,)
 
 
+def test_pages_fetched_uses_explicit_count_regardless_of_clock_skew(conn, ghana_pl):
+    recorder = _start(conn, ghana_pl)
+    # Simulate clock skew where Python's fetched_at is earlier than Postgres started_at.
+    skewed_docs = [_document("a", "a"), _document("b", "b")]
+
+    summary = recorder.load(skewed_docs, [], pages_fetched=2)
+
+    assert summary.pages_fetched == 2
+    assert _one(conn, "SELECT pages_fetched FROM collection_runs") == (2,)
+
+
 def test_second_run_with_the_same_data_changes_nothing(conn, ghana_pl):
     _start(conn, ghana_pl).load([_document("results")], [_match("m1")])
     before = _one(conn, "SELECT first_seen_at, updated_at FROM source_matches")

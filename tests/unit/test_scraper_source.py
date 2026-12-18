@@ -81,13 +81,15 @@ def _make_fake_db(monkeypatch):
             self.load_conn: _FakeConn | None = None
             self.fail_conn: _FakeConn | None = None
 
-        def load(self, documents, matches, tables=(), *, conn=None) -> LoadSummary:
+        def load(
+            self, documents, matches, tables=(), *, conn=None, pages_fetched=None
+        ) -> LoadSummary:
             assert conn is not None and not conn.closed
             assert conn is not self.start_conn
             self.load_conn = conn
             events.append(f"load:{conn.index}")
             return LoadSummary(
-                pages_fetched=0,
+                pages_fetched=pages_fetched or 0,
                 documents_new=0,
                 matches_parsed=0,
                 matches_new=0,

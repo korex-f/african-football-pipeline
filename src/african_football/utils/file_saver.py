@@ -15,6 +15,7 @@ Typical usage:
     save_txt(data, league_config, start_year, end_year)
 """
 
+import copy
 import hashlib
 import json
 from collections import defaultdict
@@ -55,12 +56,17 @@ def build_season_str(start_year: int, end_year: int) -> str:
     return f"{start_year}-{str(end_year)[-2:]}"
 
 
+# Keys excluded from the CDC checksum so identical match data produces the
+# same digest across runs regardless of scrape timestamp.
+_VOLATILE_CHECKSUM_KEYS = frozenset({"scraped_at", "checksum"})
+
+
 def _compute_checksum(data: dict) -> str:
     """
     Compute a SHA256 checksum of the serialised match data.
 
-    Used to detect whether scraped content has changed between runs,
-    supporting the CDC (Change Data Capture) strategy in later phases.
+    Excludes volatile metadata keys (scraped_at, checksum) so re-scraping
+    identical data produces the same checksum for CDC.
 
     Args:
         data: The scraped match data dictionary to checksum.
@@ -68,7 +74,8 @@ def _compute_checksum(data: dict) -> str:
     Returns:
         A hex-encoded SHA256 digest string.
     """
-    serialised = json.dumps(data, sort_keys=True, ensure_ascii=False)
+    payload = {k: v for k, v in data.items() if k not in _VOLATILE_CHECKSUM_KEYS}
+    serialised = json.dumps(payload, sort_keys=True, ensure_ascii=False)
     return hashlib.sha256(serialised.encode("utf-8")).hexdigest()
 
 
@@ -173,7 +180,7 @@ def save_json(
     output_path = _build_json_path(league, start_year, end_year, base_dir, source)
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
-    data_copy = data.copy()
+    data_copy = copy.deepcopy(data)
 
     # Sort matches within each stage by round number, None values last
     for stage in data_copy.get("stages", []):
@@ -181,20 +188,16 @@ def save_json(
             stage["matches"],
             key=lambda m: (
                 m.get("round_number") is None,
-                m.get("round_number", 999),
-                m.get("date", ""),
+                m.get("round_number") if m.get("round_number") is not None else 999,
+                m.get("date") or "",
             ),
         )
 
     # Attach checksum for CDC and auditability
     data_copy["checksum"] = _compute_checksum(data_copy)
 
-    try:
-        with open(output_path, "w", encoding="utf-8") as file:
-            json.dump(data_copy, file, indent=2, ensure_ascii=False)
-    except OSError as e:
-        print(f"Error writing to {output_path}: {e}")
-        return output_path
+    with open(output_path, "w", encoding="utf-8") as file:
+        json.dump(data_copy, file, indent=2, ensure_ascii=False)
 
     return output_path
 
@@ -242,67 +245,79 @@ def save_txt(
         m["away_team"] for m in all_matches
     }
 
-    try:
-        with open(output_path, "w", encoding="utf-8") as file:
-            file.write(f"= {data['season']}\n")
-            file.write(f"# Teams      {len(teams)}\n")
-            file.write(f"# Matches    {len(all_matches)}\n")
+    with open(output_path, "w", encoding="utf-8") as file:
+        file.write(f"= {data['season']}\n")
+        file.write(f"# Teams      {len(teams)}\n")
+        file.write(f"# Matches    {len(all_matches)}\n")
 
+        if len(data["stages"]) > 1:
+            stage_info = "  ".join(
+                f"{s['stage_name']} ({s['total_matches']})"
+                for s in reversed(data["stages"])
+            )
+            file.write(f"# Stages     {stage_info}\n")
+
+        for m in data.get("left_out", []):
+            date = m["date"].split()[0] if m["date"] else "no date"
+            file.write(
+                f"# Left out   {m['home_team']} v {m['away_team']}  "
+                f"{date} ({m['left_out_reason']})\n"
+            )
+
+        file.write("\n")
+
+        for stage in reversed(data["stages"]):
             if len(data["stages"]) > 1:
-                stage_info = "  ".join(
-                    f"{s['stage_name']} ({s['total_matches']})"
-                    for s in reversed(data["stages"])
-                )
-                file.write(f"# Stages     {stage_info}\n")
+                sep = "=" * 70
+                file.write(f"\n{sep}\n  {stage['stage_name'].upper()}\n{sep}\n\n")
 
-            for m in data.get("left_out", []):
-                date = m["date"].split()[0] if m["date"] else "no date"
-                file.write(
-                    f"# Left out   {m['home_team']} v {m['away_team']}  "
-                    f"{date} ({m['left_out_reason']})\n"
-                )
+            rounds = defaultdict(list)
+            for m in stage["matches"]:
+                round_key = m.get("round") or "Unknown Round"
+                rounds[round_key].append(m)
 
-            file.write("\n")
+            sorted_rounds = sorted(
+                rounds.items(),
+                key=lambda item: _round_sort_key(item[0], item[1]),
+            )
 
-            for stage in reversed(data["stages"]):
-                if len(data["stages"]) > 1:
-                    sep = "=" * 70
-                    file.write(f"\n{sep}\n  {stage['stage_name'].upper()}\n{sep}\n\n")
+            for round_name, round_matches in sorted_rounds:
+                file.write(f"» {_format_round_header(round_name)}\n")
 
-                rounds = defaultdict(list)
-                for m in stage["matches"]:
-                    round_key = m.get("round") or "Unknown Round"
-                    rounds[round_key].append(m)
+                dates = defaultdict(list)
+                for m in sorted(round_matches, key=lambda x: x.get("date") or ""):
+                    date = m["date"].split()[0] if m["date"] else "Unknown"
+                    dates[date].append(m)
 
-                sorted_rounds = sorted(
-                    rounds.items(),
-                    key=lambda item: _round_sort_key(item[0], item[1]),
-                )
-
-                for round_name, round_matches in sorted_rounds:
-                    file.write(f"» {_format_round_header(round_name)}\n")
-
-                    dates = defaultdict(list)
-                    for m in sorted(round_matches, key=lambda x: x.get("date") or ""):
-                        date = m["date"].split()[0] if m["date"] else "Unknown"
-                        dates[date].append(m)
-
-                    for date in sorted(dates.keys()):
-                        file.write(f"  {date}\n")
-                        for m in dates[date]:
-                            parts = m["date"].split() if m["date"] else []
-                            # No time from the source: no time in the line.
-                            time = f"{parts[1]:6} " if len(parts) > 1 else ""
-                            score = _format_score(m)
-                            file.write(
-                                f"    {time}{m['home_team']:24} v "
-                                f"{m['away_team']:24} {score}\n"
-                            )
-                    file.write("\n")
-    except OSError as e:
-        print(f"Error writing to {output_path}: {e}")
+                for date in sorted(dates.keys(), key=_date_sort_key):
+                    file.write(f"  {date}\n")
+                    for m in dates[date]:
+                        parts = m["date"].split() if m["date"] else []
+                        # No time from the source: no time in the line.
+                        time = f"{parts[1]:6} " if len(parts) > 1 else ""
+                        score = _format_score(m)
+                        file.write(
+                            f"    {time}{m['home_team']:24} v "
+                            f"{m['away_team']:24} {score}\n"
+                        )
+                file.write("\n")
 
     return output_path
+
+
+def _date_sort_key(date_str: str) -> tuple[int, tuple[int, int, int], str]:
+    """Sort 'DD.MM.YYYY' and 'YYYY-MM-DD' dates chronologically, 'Unknown' last."""
+    parts = date_str.split(".")
+    if len(parts) == 3 and all(p.isdigit() for p in parts):
+        day, month, year = int(parts[0]), int(parts[1]), int(parts[2])
+        return (0, (year, month, day), date_str)
+    iso = date_str.split("-")
+    if len(iso) == 3 and all(p.isdigit() for p in iso):
+        year, month, day = int(iso[0]), int(iso[1]), int(iso[2])
+        return (0, (year, month, day), date_str)
+    if date_str == "Unknown":
+        return (2, (9999, 99, 99), date_str)
+    return (1, (9999, 99, 99), date_str)
 
 
 def _round_sort_key(round_name: str, matches: list) -> tuple:

@@ -106,11 +106,45 @@ def test_same_html_gives_same_sha256(store):
 
 @pytest.mark.parametrize(
     "name",
-    ["../escape.html", "/etc/escape.html", "matches/../../escape.html", ""],
+    [
+        "../escape.html",
+        "/etc/escape.html",
+        "matches/../../escape.html",
+        "..\\escape.html",
+        "C:/escape.html",
+        "C:escape.html",
+        ".",
+        "",
+    ],
 )
 def test_unsafe_name_is_rejected(store, name):
     with pytest.raises(RawStoreError):
         store.save(URL, name, HTML, TZ)
+
+
+def test_load_rejects_unsafe_document_path(store, tmp_path):
+    doc = store.save(URL, "results.html", HTML, TZ)
+    escaped = type(doc)(
+        source=doc.source,
+        url=doc.url,
+        path="../outside.html.gz",
+        fetched_at=doc.fetched_at,
+        sha256=doc.sha256,
+        timezone=doc.timezone,
+    )
+    with pytest.raises(RawStoreError):
+        store.load(escaped)
+
+
+def test_pages_saved_counts_only_current_run_saves(store, tmp_path):
+    assert store.pages_saved == 0
+    store.save(URL, "results.html", HTML, TZ)
+    store.save(URL + "&x", "other.html", HTML, TZ)
+    assert store.pages_saved == 2
+
+    reopened = RawStore(tmp_path, "soccerway", "gh_pl", "2023/2024")
+    assert reopened.pages_saved == 0
+    assert len(reopened.documents()) == 2
 
 
 def test_load_detects_damaged_file(store):

@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: RawStore hardening, clock-skew-free page counts, and file_saver fixes
+
+**What happened:** Hardened `RawStore` (`sources/raw_store.py`) with strict path containment in `save()` and `load()`, atomic `.gz` writes, and a `pages_saved` counter. Updated `RunRecorder.load()` and `FootballScraper.scrape()` to record `pages_fetched` from `store.pages_saved`. Fixed `file_saver.py` to exclude `scraped_at` and `checksum` from `_compute_checksum()`, sort `None` values and `DD.MM.YYYY` dates safely, avoid mutating caller data, and propagate `OSError`.
+
+**Why it was necessary:** `RawStore.save()` missed backslash and Windows drive paths, `RawStore.load()` did not validate `document.path`, and `.gz` writes were non-atomic. `RunRecorder.load()` previously compared Python `doc.fetched_at` against PostgreSQL `started_at`, which breaks under clock skew between host and Neon. In `file_saver.py`, `scraped_at` changed the CDC checksum on every run, `None` dates caused `TypeError` during sorting, `DD.MM.YYYY` dates sorted alphabetically in `save_txt()`, and `OSError` was swallowed silently.
+
+**How the project did it:** Added `_resolve_safe_path()` and `.tmp` + `replace()` writes in `sources/raw_store.py`, plus `self.pages_saved`. Added optional `pages_fetched: int | None = None` to `RunRecorder.load()` and passed `store.pages_saved` from `FootballScraper.scrape()`. Updated `utils/file_saver.py` to deep-copy data, filter `_VOLATILE_CHECKSUM_KEYS`, sort dates via `_date_sort_key()`, and let `OSError` propagate. Added unit and PostgreSQL integration tests.
+
+**Verification:** Ran `test_raw_store.py`, `test_file_saver.py`, `test_loader.py`, and the full CI suite (`ruff`, `basedpyright`, `sqlfluff`, `pytest`) against local PostgreSQL 18.
+
+**Trade-offs:** Callers of `save_json()` and `save_txt()` now receive `OSError` on failed writes instead of a silent stdout message.
+
 ## December 2026: Locale-independent OpenFootball dates and runtime reliability fixes
 
 **What happened:** Replaced locale-dependent `strftime("%a %b")` dates in `exports/football_txt.py` with fixed English abbreviations and allowed Unicode country letters in `_HEADING_STAGE`. Aligned the CLI failure check in `pipeline/run.py` with `airflow_tasks.summarise()` when all seasons were skipped. Stopped `RsssfHttp` from retrying permanent 4xx errors (while keeping retries on 429 and 5xx). Qualified `PipelineLogger` filenames with the process ID and a unique suffix.
