@@ -6,6 +6,8 @@ This folder has the adapter for RSSSF, the Rec.Sport.Soccer Statistics Foundatio
 |---|---|
 | `index.py` | Reads a list of champions, and gives one `IndexEntry` for each season line |
 | `http.py` | Gets pages: one at a time, with an interval, with retries |
+| `patterns.py` | Shared regex constants, month lookups, HTML cleaners and result-line classifiers |
+| `competitions.py` | Splits a season page into competitions and chooses the national league ([decision 24](../../../../docs/decisions/0024-choose-the-national-league.md)) |
 | `parser.py` | Reads the matches of the top league from a season page ([decision 22](../../../../docs/decisions/0022-rsssf-parser.md)) |
 | `tables.py` | Reads the final tables of the top league, and compares a table with the matches ([decision 23](../../../../docs/decisions/0023-final-tables-and-the-table-check.md)) |
 | `adapter.py` | `RsssfAdapter`: `discover_seasons`, `fetch` and `parse` |

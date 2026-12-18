@@ -50,6 +50,8 @@ src/african_football/
 │       ├── README.md             ← The techniques of the module
 │       ├── adapter.py            ← RsssfAdapter: discover seasons, fetch pages (plain HTTP)
 │       ├── index.py              ← Reads an RSSSF list of champions
+│       ├── patterns.py           ← Regex vocabulary, text cleaners and result-line classifiers
+│       ├── competitions.py       ← Splits a season page into competitions and chooses the top league
 │       ├── parser.py             ← Reads the matches of the top league from a season page
 │       ├── tables.py             ← Reads the final tables, and compares them with the matches
 │       └── http.py               ← One request at a time, with an interval and retries

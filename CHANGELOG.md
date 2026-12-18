@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Split RSSSF parser into patterns, competitions, and parser modules
+
+**What happened:** Split `src/african_football/sources/rsssf/parser.py` (1,494 lines) into three cohesive modules: `patterns.py` (regex constants, text cleaners, and line classifiers), `competitions.py` (competition splitting and top-league selection), and `parser.py` (line parsing, date windows, and `SourceMatch` conversion, ~692 lines). Re-exported the public symbols from `parser.py` for backwards compatibility and updated `tables.py` and `adapter.py` to import directly from `patterns.py` and `competitions.py`.
+
+**Why it was necessary:** At 1,494 lines, `parser.py` combined four distinct concerns in one file, and `tables.py` had to import private regex constants and competition helpers from `parser.py`. Separating the modules establishes a clean dependency order (`patterns` → `competitions` → `tables` and `parser`) with no behavior change.
+
+**How the project did it:** Extracted the regex vocabulary, `_month()`, `_clean()`, `_clean_line()`, and line classifiers into `sources/rsssf/patterns.py`. Extracted `Competition`, `LeagueChoice`, `split_competitions()`, `choose_league()`, and `top_league()` into `sources/rsssf/competitions.py`. Kept public re-exports in `parser.py`, updated imports in `tables.py` and `adapter.py`, and updated `README.md` and `src/african_football/sources/rsssf/README.md`.
+
+**Verification:** All CI checks pass (`ruff`, `basedpyright`, `sqlfluff`, and the full unit test suite including all 346 RSSSF tests).
+
+**Trade-offs:** `parser.py` keeps thin re-exports of competition types and functions so existing callers and tests do not need import changes.
+
 ## December 2026: Harden GitHub Actions workflows and hash raw-store cache keys
 
 **What happened:** Replaced inline tokens in GitHub remote URLs with scoped `GIT_CONFIG_*` `http.extraheader` credentials in `.github/workflows/weekly-pipeline.yml` and `.github/workflows/openfootball-pr.yml`. Changed the raw-store cache key in `weekly-pipeline.yml` from `github.run_id` to a SHA-256 hash of the league's `manifest.json` files. Scoped `DATABASE_URL` to only the database jobs (`prepare`, `league`, `report`) and hardened shell scripts (`jq --arg`, `set -euo pipefail`, temp-dir cleanup trap).

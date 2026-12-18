@@ -44,6 +44,12 @@ from african_football.models.source_match import SourceMatch
 from african_football.models.source_table import SourceTableRow
 from african_football.sources.base import RawDocument
 from african_football.sources.raw_store import RawStore
+from african_football.sources.rsssf.competitions import (
+    LeagueChoice,
+    anchored_page,
+    choose_league,
+    split_competitions,
+)
 from african_football.sources.rsssf.http import BASE_URL, RsssfHttp
 from african_football.sources.rsssf.index import (
     IndexEntry,
@@ -51,11 +57,7 @@ from african_football.sources.rsssf.index import (
     select_section,
 )
 from african_football.sources.rsssf.parser import (
-    LeagueChoice,
-    anchored_page,
-    choose_league,
     parse_page,
-    split_competitions,
     swap_teams,
     title_years,
 )

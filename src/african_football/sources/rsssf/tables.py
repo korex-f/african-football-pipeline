@@ -37,15 +37,17 @@ from pydantic import ValidationError
 
 from african_football.models.source_match import MatchStatus, SourceMatch
 from african_football.models.source_table import SourceTableRow
-from african_football.sources.rsssf.parser import (
-    _STAGE_TAG,
-    _TABLE_ROW,
-    _clean,
-    _clean_line,
+from african_football.sources.rsssf.competitions import (
     _has_results,
     anchored_page,
     choose_league,
     split_competitions,
+)
+from african_football.sources.rsssf.patterns import (
+    _STAGE_TAG,
+    _TABLE_ROW,
+    _clean,
+    _clean_line,
 )
 
 # The heading of a final table: 'Final Table:', 'Final Tables:',
