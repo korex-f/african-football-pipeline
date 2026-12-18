@@ -13,7 +13,7 @@ import pytest
 from african_football.db.loader import RunRecorder
 from african_football.models.season_model import SeasonRecord, SeasonStatus
 from african_football.models.source_match import MatchStatus, SourceMatch
-from african_football.pipeline.submission import write_submission
+from african_football.pipeline.submission import submission_seasons, write_submission
 
 pytestmark = pytest.mark.db
 
@@ -134,3 +134,79 @@ def test_write_submission_writes_each_complete_season(
     )
     assert again.files == files
     assert files[1].read_text(encoding="utf-8") == text
+
+
+def test_submission_seasons_collapses_team_ids_and_ignores_empty_runs(
+    pipeline_database, ghana_pl
+):
+    with psycopg.connect(pipeline_database, autocommit=True) as conn:
+        for team_id, name in [("hearts", "Hearts of Oak"), ("kotoko", "Asante Kotoko")]:
+            conn.execute(
+                "INSERT INTO teams (team_id, canonical_name) VALUES (%s, %s)",
+                (team_id, name),
+            )
+        for alias, team_id in [
+            ("Hearts", "hearts"),
+            ("Hearts of Oak", "hearts"),
+            ("Kotoko", "kotoko"),
+        ]:
+            conn.execute(
+                "INSERT INTO team_aliases (league_code, alias, team_id) "
+                "VALUES ('gh_pl', %s, %s)",
+                (alias, team_id),
+            )
+
+        # Two raw names for one club collapse to 2 teams and 2 matches.
+        _load(
+            conn,
+            ghana_pl,
+            _season("2016", 2016, 2016),
+            "rsssf",
+            [
+                _match("rsssf", "2016", 1, "Hearts", "Kotoko"),
+                _match("rsssf", "2016", 2, "Kotoko", "Hearts of Oak"),
+            ],
+        )
+        # A succeeded run with zero matches is not selected.
+        _load(conn, ghana_pl, _season("2017", 2017, 2017), "rsssf", [])
+
+        league = replace(ghana_pl, expected_matches={"2016": 2})
+        seasons, held = submission_seasons(conn, league)
+
+    assert len(seasons) == 1
+    assert (seasons[0].label, seasons[0].teams, seasons[0].found) == ("2016", 2, 2)
+    assert held == {}
+
+
+def test_write_submission_reuses_provided_connection(
+    pipeline_database, ghana_pl, tmp_path, monkeypatch
+):
+    with psycopg.connect(pipeline_database, autocommit=True) as conn:
+        _load(
+            conn,
+            ghana_pl,
+            _season("2016", 2016, 2016),
+            "rsssf",
+            [
+                _match("rsssf", "2016", 1, "Hearts", "Kotoko"),
+                _match("rsssf", "2016", 2, "Kotoko", "Hearts"),
+            ],
+        )
+
+    league = replace(ghana_pl, expected_matches={"2016": 2})
+    with psycopg.connect(pipeline_database) as shared_conn:
+
+        def _forbid_connect(*args: Any, **kwargs: Any) -> Any:
+            raise AssertionError("write_submission should reuse the given connection")
+
+        monkeypatch.setattr(psycopg, "connect", _forbid_connect)
+        result = write_submission(
+            pipeline_database,
+            league,
+            tmp_path,
+            canonical_dir=tmp_path / "none",
+            conn=shared_conn,
+        )
+        assert not shared_conn.closed
+
+    assert result.files == [tmp_path / "ghana" / "gh_pl" / "2016_gh1.txt"]

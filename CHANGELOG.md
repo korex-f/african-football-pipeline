@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Hot lookup indexes and batched submission queries
+
+**What happened:** Added migration `007_indexes.sql` with indexes on `source_matches (last_run_id)`, `collection_runs (season_id, source, status, run_id)` and `raw_documents (season_id, source)`. Replaced the per-run `RUN_COUNTS` loop in `submission_seasons()` with one `LAST_RUN_COUNTS` query per league, and updated `submission.main()` to reuse one PostgreSQL connection across all leagues.
+
+**Why it was necessary:** Coverage, verification, reader and submission queries filtered `source_matches.last_run_id`, `collection_runs (season_id, source, status)` and `raw_documents (season_id, source)` without indexes. Also, `submission_seasons()` ran one `RUN_COUNTS` query for every season and source, and `submission.main()` opened a new database connection for each of the 49 leagues.
+
+**How the project did it:** Added `src/african_football/db/migrations/007_indexes.sql` with plain `CREATE INDEX` statements so `migrate.py` applies it inside its migration transaction. Replaced `LAST_RUNS` and the `RUN_COUNTS` loop in `pipeline/submission.py` with `LAST_RUN_COUNTS`, preserving the exact team-id counting rule. Added an optional `conn` parameter to `write_submission()` and opened one shared connection in `submission.main()`. Added database tests in `tests/integration/test_migrate.py` and `tests/integration/test_submission.py`.
+
+**Verification:** Verified `007_indexes.sql` with `sqlfluff` and `test_migrate.py`, and ran `tests/integration/test_submission.py` plus the full test suite against local PostgreSQL 18. All CI checks pass (`ruff`, `basedpyright`, `sqlfluff`, `pytest`).
+
+**Trade-offs:** Adding three B-tree indexes adds minor write overhead during loads and a small amount of storage, in return for faster reads and fewer round trips during exports and verification.
+
 ## December 2026: Prevent goal double-counting and handle missing coverage in verification
 
 **What happened:** `source_facts()` in `db/verification.py` now aggregates match counts and goal sums before joining `match_pairs`. `verify_league()` now upserts `season_coverage` with `INSERT ... ON CONFLICT (season_id) DO UPDATE ... WHERE season_coverage.status <> 'verified'`.

@@ -70,7 +70,8 @@ src/african_football/
 │       ├── 003_teams.sql         ← Canonical teams, aliases and match team IDs
 │       ├── 004_season_scoped_aliases.sql ← Season-scoped aliases with a btree_gist exclusion constraint
 │       ├── 005_season_links.sql  ← Season links between sources
-│       └── 006_match_pairs.sql   ← Match pairs and comparison flags
+│       ├── 006_match_pairs.sql   ← Match pairs and comparison flags
+│       └── 007_indexes.sql       ← Indexes for latest-run, match and document lookups
 ├── pipeline/
 │   ├── source_manager.py         ← Gets each season with fallback (Soccerway → RSSSF) and retries
 │   ├── run.py                    ← Runs all steps for leagues without menus (discover → collect → check → export)
