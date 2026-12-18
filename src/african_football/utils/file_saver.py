@@ -15,6 +15,7 @@ Typical usage:
     save_txt(data, league_config, start_year, end_year)
 """
 
+import copy
 import hashlib
 import json
 from collections import defaultdict
@@ -55,12 +56,17 @@ def build_season_str(start_year: int, end_year: int) -> str:
     return f"{start_year}-{str(end_year)[-2:]}"
 
 
+# Keys excluded from the CDC checksum so identical match data produces the
+# same digest across runs regardless of scrape timestamp.
+_VOLATILE_CHECKSUM_KEYS = frozenset({"scraped_at", "checksum"})
+
+
 def _compute_checksum(data: dict) -> str:
     """
     Compute a SHA256 checksum of the serialised match data.
 
-    Used to detect whether scraped content has changed between runs,
-    supporting the CDC (Change Data Capture) strategy in later phases.
+    Excludes volatile metadata keys (scraped_at, checksum) so re-scraping
+    identical data produces the same checksum for CDC.
 
     Args:
         data: The scraped match data dictionary to checksum.
@@ -68,7 +74,8 @@ def _compute_checksum(data: dict) -> str:
     Returns:
         A hex-encoded SHA256 digest string.
     """
-    serialised = json.dumps(data, sort_keys=True, ensure_ascii=False)
+    payload = {k: v for k, v in data.items() if k not in _VOLATILE_CHECKSUM_KEYS}
+    serialised = json.dumps(payload, sort_keys=True, ensure_ascii=False)
     return hashlib.sha256(serialised.encode("utf-8")).hexdigest()
 
 
@@ -173,7 +180,7 @@ def save_json(
     output_path = _build_json_path(league, start_year, end_year, base_dir, source)
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
-    data_copy = data.copy()
+    data_copy = copy.deepcopy(data)
 
     # Sort matches within each stage by round number, None values last
     for stage in data_copy.get("stages", []):
@@ -181,20 +188,16 @@ def save_json(
             stage["matches"],
             key=lambda m: (
                 m.get("round_number") is None,
-                m.get("round_number", 999),
-                m.get("date", ""),
+                m.get("round_number") if m.get("round_number") is not None else 999,
+                m.get("date") or "",
             ),
         )
 
     # Attach checksum for CDC and auditability
     data_copy["checksum"] = _compute_checksum(data_copy)
 
-    try:
-        with open(output_path, "w", encoding="utf-8") as file:
-            json.dump(data_copy, file, indent=2, ensure_ascii=False)
-    except OSError as e:
-        print(f"Error writing to {output_path}: {e}")
-        return output_path
+    with open(output_path, "w", encoding="utf-8") as file:
+        json.dump(data_copy, file, indent=2, ensure_ascii=False)
 
     return output_path
 
