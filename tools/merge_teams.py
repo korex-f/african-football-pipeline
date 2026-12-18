@@ -13,10 +13,15 @@ Output:
     data/exports/{country}/{league}/teams/all_teams_with_stats.txt
 """
 
+import sys
 from collections import defaultdict
 from pathlib import Path
 
-from tools.shared import DATA_DIR, find_available_files, select_league
+_PROJECT_ROOT = str(Path(__file__).resolve().parent.parent)
+if _PROJECT_ROOT not in sys.path:
+    sys.path.insert(0, _PROJECT_ROOT)
+
+from tools.shared import DATA_DIR, find_available_files, select_league  # noqa: E402
 
 
 def read_teams_from_file(filepath: str) -> set:

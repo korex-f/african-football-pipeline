@@ -20,7 +20,16 @@ import sys
 from pathlib import Path
 from typing import Optional
 
-from tools.shared import DATA_DIR, find_available_files, select_file, select_league
+_PROJECT_ROOT = str(Path(__file__).resolve().parent.parent)
+if _PROJECT_ROOT not in sys.path:
+    sys.path.insert(0, _PROJECT_ROOT)
+
+from tools.shared import (  # noqa: E402
+    DATA_DIR,
+    find_available_files,
+    select_file,
+    select_league,
+)
 
 
 def is_stage_header(line: str) -> bool:
