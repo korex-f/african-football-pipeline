@@ -245,67 +245,79 @@ def save_txt(
         m["away_team"] for m in all_matches
     }
 
-    try:
-        with open(output_path, "w", encoding="utf-8") as file:
-            file.write(f"= {data['season']}\n")
-            file.write(f"# Teams      {len(teams)}\n")
-            file.write(f"# Matches    {len(all_matches)}\n")
+    with open(output_path, "w", encoding="utf-8") as file:
+        file.write(f"= {data['season']}\n")
+        file.write(f"# Teams      {len(teams)}\n")
+        file.write(f"# Matches    {len(all_matches)}\n")
 
+        if len(data["stages"]) > 1:
+            stage_info = "  ".join(
+                f"{s['stage_name']} ({s['total_matches']})"
+                for s in reversed(data["stages"])
+            )
+            file.write(f"# Stages     {stage_info}\n")
+
+        for m in data.get("left_out", []):
+            date = m["date"].split()[0] if m["date"] else "no date"
+            file.write(
+                f"# Left out   {m['home_team']} v {m['away_team']}  "
+                f"{date} ({m['left_out_reason']})\n"
+            )
+
+        file.write("\n")
+
+        for stage in reversed(data["stages"]):
             if len(data["stages"]) > 1:
-                stage_info = "  ".join(
-                    f"{s['stage_name']} ({s['total_matches']})"
-                    for s in reversed(data["stages"])
-                )
-                file.write(f"# Stages     {stage_info}\n")
+                sep = "=" * 70
+                file.write(f"\n{sep}\n  {stage['stage_name'].upper()}\n{sep}\n\n")
 
-            for m in data.get("left_out", []):
-                date = m["date"].split()[0] if m["date"] else "no date"
-                file.write(
-                    f"# Left out   {m['home_team']} v {m['away_team']}  "
-                    f"{date} ({m['left_out_reason']})\n"
-                )
+            rounds = defaultdict(list)
+            for m in stage["matches"]:
+                round_key = m.get("round") or "Unknown Round"
+                rounds[round_key].append(m)
 
-            file.write("\n")
+            sorted_rounds = sorted(
+                rounds.items(),
+                key=lambda item: _round_sort_key(item[0], item[1]),
+            )
 
-            for stage in reversed(data["stages"]):
-                if len(data["stages"]) > 1:
-                    sep = "=" * 70
-                    file.write(f"\n{sep}\n  {stage['stage_name'].upper()}\n{sep}\n\n")
+            for round_name, round_matches in sorted_rounds:
+                file.write(f"» {_format_round_header(round_name)}\n")
 
-                rounds = defaultdict(list)
-                for m in stage["matches"]:
-                    round_key = m.get("round") or "Unknown Round"
-                    rounds[round_key].append(m)
+                dates = defaultdict(list)
+                for m in sorted(round_matches, key=lambda x: x.get("date") or ""):
+                    date = m["date"].split()[0] if m["date"] else "Unknown"
+                    dates[date].append(m)
 
-                sorted_rounds = sorted(
-                    rounds.items(),
-                    key=lambda item: _round_sort_key(item[0], item[1]),
-                )
-
-                for round_name, round_matches in sorted_rounds:
-                    file.write(f"» {_format_round_header(round_name)}\n")
-
-                    dates = defaultdict(list)
-                    for m in sorted(round_matches, key=lambda x: x.get("date") or ""):
-                        date = m["date"].split()[0] if m["date"] else "Unknown"
-                        dates[date].append(m)
-
-                    for date in sorted(dates.keys()):
-                        file.write(f"  {date}\n")
-                        for m in dates[date]:
-                            parts = m["date"].split() if m["date"] else []
-                            # No time from the source: no time in the line.
-                            time = f"{parts[1]:6} " if len(parts) > 1 else ""
-                            score = _format_score(m)
-                            file.write(
-                                f"    {time}{m['home_team']:24} v "
-                                f"{m['away_team']:24} {score}\n"
-                            )
-                    file.write("\n")
-    except OSError as e:
-        print(f"Error writing to {output_path}: {e}")
+                for date in sorted(dates.keys(), key=_date_sort_key):
+                    file.write(f"  {date}\n")
+                    for m in dates[date]:
+                        parts = m["date"].split() if m["date"] else []
+                        # No time from the source: no time in the line.
+                        time = f"{parts[1]:6} " if len(parts) > 1 else ""
+                        score = _format_score(m)
+                        file.write(
+                            f"    {time}{m['home_team']:24} v "
+                            f"{m['away_team']:24} {score}\n"
+                        )
+                file.write("\n")
 
     return output_path
+
+
+def _date_sort_key(date_str: str) -> tuple[int, tuple[int, int, int], str]:
+    """Sort 'DD.MM.YYYY' and 'YYYY-MM-DD' dates chronologically, 'Unknown' last."""
+    parts = date_str.split(".")
+    if len(parts) == 3 and all(p.isdigit() for p in parts):
+        day, month, year = int(parts[0]), int(parts[1]), int(parts[2])
+        return (0, (year, month, day), date_str)
+    iso = date_str.split("-")
+    if len(iso) == 3 and all(p.isdigit() for p in iso):
+        year, month, day = int(iso[0]), int(iso[1]), int(iso[2])
+        return (0, (year, month, day), date_str)
+    if date_str == "Unknown":
+        return (2, (9999, 99, 99), date_str)
+    return (1, (9999, 99, 99), date_str)
 
 
 def _round_sort_key(round_name: str, matches: list) -> tuple:
