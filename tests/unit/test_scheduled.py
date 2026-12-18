@@ -161,7 +161,9 @@ def test_the_openfootball_pr_workflow_only_prepares_a_branch() -> None:
     lines = [line.strip() for s in steps for line in s.get("run", "").splitlines()]
     assert not any(line.startswith("gh pr create") for line in lines)
     pushes = [s["run"] for s in steps if " push --quiet" in s.get("run", "")]
-    assert len(pushes) == 1 and "x-access-token:${TOKEN}" in pushes[0]
+    assert len(pushes) == 1
+    assert "http.https://github.com/${OWNER}/world.git.extraheader" in pushes[0]
+    assert "@github.com" not in pushes[0]
 
 
 def test_the_weekly_comparison_also_writes_json() -> None:
@@ -199,3 +201,30 @@ def test_submitted_files_are_found_before_the_branches_are_made() -> None:
     assert all(
         step.get("if") == "steps.token.outputs.ok == 'true'" for step in steps[1:]
     )
+
+
+def test_workflows_never_embed_tokens_in_git_urls() -> None:
+    for name in ("weekly-pipeline.yml", "openfootball-pr.yml"):
+        text = (WORKFLOW.parent / name).read_text(encoding="utf-8")
+        assert "@github.com" not in text
+        assert "GIT_CONFIG_KEY_0=" in text
+        assert "::add-mask::$auth" in text
+
+
+def test_weekly_workflow_uses_content_hashed_cache_keys_and_scoped_db_secret() -> None:
+    workflow = yaml.safe_load(WORKFLOW.read_text(encoding="utf-8"))
+    # DATABASE_URL is scoped only to jobs that connect to PostgreSQL.
+    assert "DATABASE_URL" not in workflow.get("env", {})
+    jobs = workflow["jobs"]
+    for db_job in ("prepare", "league", "report"):
+        assert jobs[db_job]["env"]["DATABASE_URL"] == "${{ secrets.DATABASE_URL }}"
+    for non_db_job in ("keep-cache", "openfootball-prs"):
+        assert "DATABASE_URL" not in jobs[non_db_job].get("env", {})
+
+    steps = {s["name"]: s for s in jobs["league"]["steps"]}
+    assert "Hash the raw store" in steps
+    save_step = steps["Save the raw store"]
+    assert save_step["with"]["key"] == (
+        "raw-${{ matrix.code }}-${{ steps.raw_hash.outputs.hash }}"
+    )
+    assert "cache-matched-key" in save_step["if"]
