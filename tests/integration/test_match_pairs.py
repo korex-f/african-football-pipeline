@@ -416,3 +416,49 @@ def test_other_leagues_keep_their_pairs(pipeline_database, nigeria_npfl, ghana_p
     # The npfl pairs are written again. The gh_pl pair stays.
     _write(pipeline_database, "npfl")
     assert len(_pairs(pipeline_database)) == 2
+
+
+def test_multiple_season_links_sharing_target_or_chained_do_not_fan_out(
+    pipeline_database, nigeria_npfl
+):
+    season_alt = SeasonRecord(
+        season="2023-alt",
+        start_year=2023,
+        end_year=2023,
+        status=SeasonStatus.COMPLETED,
+        url="https://example.com/results/",
+    )
+    _teams(pipeline_database)
+    _load(
+        pipeline_database,
+        nigeria_npfl,
+        "rsssf",
+        [_match("rsssf", "r1", date(2023, 9, 3), season="2023")],
+        season=SEASON_2023,
+    )
+    _load(
+        pipeline_database,
+        nigeria_npfl,
+        "rsssf",
+        [],
+        season=season_alt,
+    )
+    _load(
+        pipeline_database,
+        nigeria_npfl,
+        "soccerway",
+        [_match("soccerway", "s1", date(2023, 9, 3))],
+    )
+
+    # Link both SEASON_2023 and season_alt to SEASON (shared season_id_b),
+    # and chain SEASON_2023 -> season_alt -> SEASON.
+    _link(pipeline_database, "2023", "2023-alt")
+    _link(pipeline_database, "2023-alt", "2023/2024")
+    _link(pipeline_database, "2023", "2023/2024")
+
+    with psycopg.connect(pipeline_database) as conn:
+        rows = fixture_rows(conn, "npfl")
+    assert len(rows) == 2
+    assert len({row[0] for row in rows}) == 1
+    assert _write(pipeline_database) == 1
+    assert _pairs(pipeline_database) == [("r1", "s1", 0, True, True)]

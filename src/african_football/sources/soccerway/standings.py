@@ -161,10 +161,17 @@ def parse_standings_page(
     """
     soup = BeautifulSoup(html, "html.parser")
     rows: list[SourceTableRow] = []
+    used_stages: set[str] = set()
     for table in soup.select(TABLE):
         header = table.select_one(TABLE_STAGE)
         header_text = header.get_text(strip=True) if header else UNNAMED_STAGE
-        stage = default_stage if header_text == UNNAMED_STAGE else header_text
+        base_stage = default_stage if header_text == UNNAMED_STAGE else header_text
+        stage = base_stage
+        suffix = 2
+        while stage in used_stages:
+            stage = f"{base_stage} ({suffix})"
+            suffix += 1
+        used_stages.add(stage)
         for row_number, row in enumerate(table.select(TABLE_ROW), start=1):
             rows.append(
                 _parse_row(

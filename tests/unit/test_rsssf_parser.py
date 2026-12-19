@@ -1417,3 +1417,18 @@ def test_a_swap_without_a_match_is_a_problem():
     changed, problems = swap_teams(matches, [swap])
     assert changed == matches
     assert len(problems) == 1 and "0 matches" in problems[0]
+
+
+def test_new_bracketed_note_after_unclosed_note_is_preserved():
+    rows = _rows(
+        """
+Round 1 [Sep 10]
+Enyimba         1-0 Pillars      [abandoned at 60'
+Rangers         0-0 Shooting     [awarded 3-0]
+""",
+        2023,
+        2024,
+    )
+    assert len(rows) == 2
+    assert rows[0].note == "abandoned at 60'"
+    assert rows[1].note == "awarded 3-0"

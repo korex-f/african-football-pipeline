@@ -342,7 +342,10 @@ def parse_match_page(html: str) -> MatchPage:
     kickoff = None
     kickoff_text = parse_kickoff(_text(soup, KICKOFF_TIME))
     if kickoff_text:
-        kickoff = datetime.strptime(kickoff_text, "%d.%m.%Y %H:%M")
+        try:
+            kickoff = datetime.strptime(kickoff_text, "%d.%m.%Y %H:%M")
+        except ValueError:
+            kickoff = None
 
     return MatchPage(halftime=halftime, kickoff=kickoff)
 
@@ -384,7 +387,12 @@ def row_datetime(
     if found is None:
         return None, None
     day, month, year, hour, minute = found.groups()
-    kickoff = time(int(hour), int(minute)) if hour is not None else None
+    kickoff: Optional[time] = None
+    if hour is not None:
+        try:
+            kickoff = time(int(hour), int(minute))
+        except ValueError:
+            kickoff = None
 
     if year is not None:
         years = [int(year)]

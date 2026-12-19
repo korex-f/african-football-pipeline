@@ -287,14 +287,16 @@ def parse_lines(
 
         rest = row.rest
         note: Optional[str] = None
-        if open_note:
-            # The rest is the next part of an open note, in a column at the
-            # right of this result line.
-            continue_note(rest)
-        elif rest.startswith("["):
+        if rest.startswith("["):
+            # A new bracketed note on this result line starts fresh and
+            # replaces any unclosed note from an earlier line.
             note = rest[1:].split("]", 1)[0].strip()
             open_note = "]" not in rest
             note_row = len(result.rows) if open_note else None
+        elif open_note:
+            # The rest is the next part of an open note, in a column at the
+            # right of this result line.
+            continue_note(rest)
         result.rows.append(
             ResultRow(
                 stage=stage,

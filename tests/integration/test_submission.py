@@ -210,3 +210,52 @@ def test_write_submission_reuses_provided_connection(
         assert not shared_conn.closed
 
     assert result.files == [tmp_path / "ghana" / "gh_pl" / "2016_gh1.txt"]
+
+
+def test_write_submission_prunes_stale_season_files(
+    pipeline_database, ghana_pl, tmp_path
+):
+    with psycopg.connect(pipeline_database, autocommit=True) as conn:
+        _load(
+            conn,
+            ghana_pl,
+            _season("2016", 2016, 2016),
+            "rsssf",
+            [
+                _match("rsssf", "2016", 1, "Hearts", "Kotoko"),
+                _match("rsssf", "2016", 2, "Kotoko", "Hearts"),
+            ],
+        )
+        _load(
+            conn,
+            ghana_pl,
+            _season("2017", 2017, 2017),
+            "rsssf",
+            [
+                _match("rsssf", "2017", 1, "Hearts", "Kotoko"),
+                _match("rsssf", "2017", 2, "Kotoko", "Hearts"),
+            ],
+        )
+
+    league = replace(ghana_pl, expected_matches={"2016": 2, "2017": 2})
+    write_submission(
+        pipeline_database, league, tmp_path, canonical_dir=tmp_path / "none"
+    )
+    league_dir = tmp_path / "ghana" / "gh_pl"
+    assert sorted(p.name for p in league_dir.glob("*.txt")) == [
+        "2016_gh1.txt",
+        "2017_gh1.txt",
+    ]
+    note_file = league_dir / "README.md"
+    note_file.write_text("keep", encoding="utf-8")
+
+    # Mark 2017 as incomplete: its stale .txt file must be removed, while
+    # 2016 and non-.txt files remain.
+    updated = replace(league, incomplete_seasons={"2017": "missing rounds"})
+    result = write_submission(
+        pipeline_database, updated, tmp_path, canonical_dir=tmp_path / "none"
+    )
+
+    assert [p.name for p in result.files] == ["2016_gh1.txt"]
+    assert sorted(p.name for p in league_dir.glob("*.txt")) == ["2016_gh1.txt"]
+    assert note_file.exists()

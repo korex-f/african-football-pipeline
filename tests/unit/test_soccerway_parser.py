@@ -286,3 +286,14 @@ def test_parse_round(text, expected):
 )
 def test_parse_kickoff(text, expected):
     assert parse_kickoff(text) == expected
+
+
+@pytest.mark.parametrize("bad_kickoff", ["31.02.2024 15:00", "12.03.2024 25:00"])
+def test_parse_match_page_ignores_invalid_kickoff(bad_kickoff):
+    html = f'<div class="duelParticipant__startTime"><div>{bad_kickoff}</div></div>'
+    page = parse_match_page(html)
+    assert page.kickoff is None
+
+
+def test_row_datetime_ignores_invalid_clock_time():
+    assert row_datetime("15.09.2023 25:00", "2023/2024") == (date(2023, 9, 15), None)

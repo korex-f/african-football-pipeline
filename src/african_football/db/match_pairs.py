@@ -205,23 +205,36 @@ def fixture_rows(conn: psycopg.Connection, league_code: str) -> list[FixtureRow]
         each row, in the order of the season key, the teams, the source and
         the source_match_pk.
     """
-    # The LEFT JOIN keeps the rows of a season without a link. For them,
-    # sl.season_id_a is NULL, and coalesce() gives the season_id of the row.
+    # Resolve transitive links (season_id_a < season_id_b) and collapse
+    # multiple links sharing season_id_b so each match joins at most one root.
     rows = conn.execute(
         """
-        WITH latest AS (
+        WITH RECURSIVE latest AS (
             SELECT season_id, source, max(run_id) AS run_id
             FROM collection_runs
             WHERE status = 'succeeded'
             GROUP BY season_id, source
+        ),
+        link_root(season_id, root_id) AS (
+            SELECT season_id_b, season_id_a
+            FROM season_links
+            UNION
+            SELECT lr.season_id, sl.season_id_a
+            FROM link_root AS lr
+            JOIN season_links AS sl ON sl.season_id_b = lr.root_id
+        ),
+        canonical_link AS (
+            SELECT season_id, min(root_id) AS season_id_a
+            FROM link_root
+            GROUP BY season_id
         )
-        SELECT  coalesce(sl.season_id_a, m.season_id) AS season_key,
+        SELECT  coalesce(cl.season_id_a, m.season_id) AS season_key,
                 m.source, m.home_team_id, m.away_team_id, m.source_match_pk,
                 m.match_date, m.home_goals, m.away_goals, m.status
         FROM source_matches AS m
         JOIN latest AS l ON m.last_run_id = l.run_id
         JOIN seasons AS s ON m.season_id = s.season_id
-        LEFT JOIN season_links AS sl ON sl.season_id_b = m.season_id
+        LEFT JOIN canonical_link AS cl ON cl.season_id = m.season_id
         WHERE s.league_code = %s AND m.home_team_id IS NOT NULL
         AND m.away_team_id IS NOT NULL
         ORDER BY season_key, m.home_team_id,
