@@ -11,6 +11,7 @@ from pathlib import Path
 
 import pytest
 
+from african_football.config.paths import ProjectPaths
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord, SeasonStatus
 from african_football.pipeline import run as run_module
@@ -387,3 +388,62 @@ def test_has_failures_matches_airflow_rule_for_skipped_seasons(ghana_pl) -> None
         discovery_errors={"rsssf": "timeout"},
     )
     assert _has_failures([empty_report]) is True
+
+
+def test_run_league_threads_project_paths(
+    monkeypatch, ghana_pl, logger, tmp_path
+) -> None:
+    paths = ProjectPaths(tmp_path / "project")
+    recorded: dict[str, Path | None] = {}
+
+    async def fake_discover(league, logger, headless=True, raw_root=None):
+        recorded["raw_root"] = raw_root
+        return {"rsssf": [_season("2016", 2016, 2016)]}, {}
+
+    def fake_sync(url, league, *, canonical_dir):
+        recorded["sync_canonical_dir"] = canonical_dir
+
+    def fake_export(outcome, league, *, canonical_dir, json_dir):
+        recorded["export_canonical_dir"] = canonical_dir
+        recorded["json_dir"] = json_dir
+        return []
+
+    def fake_submission(url, league, out_dir, *, canonical_dir):
+        recorded["submission_dir"] = out_dir
+        recorded["submission_canonical_dir"] = canonical_dir
+        return SubmissionResult([], {})
+
+    monkeypatch.setattr(run_module, "discover_all", fake_discover)
+    monkeypatch.setattr(run_module, "sync_league_teams", fake_sync)
+    monkeypatch.setattr(run_module, "load_done_labels", lambda url, league: set())
+    monkeypatch.setattr(
+        run_module, "remove_old_rsssf_labels", lambda url, league, seasons: []
+    )
+    monkeypatch.setattr(run_module, "export_season", fake_export)
+    monkeypatch.setattr(run_module, "write_submission", fake_submission)
+    monkeypatch.setattr(
+        run_module,
+        "run_checks",
+        lambda url, league: {"links": 0, "pairs": 0, "verified": 0},
+    )
+    runner = _FakeRunner({("rsssf", "2016"): AttemptStatus.COMPLETE})
+
+    asyncio.run(
+        run_league(
+            ghana_pl,
+            database_url="x",
+            logger=logger,
+            runner=runner,
+            export=True,
+            paths=paths,
+        )
+    )
+
+    assert recorded == {
+        "raw_root": paths.raw_sources_dir,
+        "sync_canonical_dir": paths.canonical_teams_dir,
+        "export_canonical_dir": paths.canonical_teams_dir,
+        "json_dir": paths.json_dir,
+        "submission_dir": paths.submission_dir,
+        "submission_canonical_dir": paths.canonical_teams_dir,
+    }
