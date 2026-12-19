@@ -29,6 +29,7 @@ licence of the pages permits copies if the authors are acknowledged.
 
 import asyncio
 import re
+from dataclasses import replace
 from datetime import date
 from pathlib import Path
 from urllib.parse import urldefrag, urljoin
@@ -106,7 +107,13 @@ class RsssfAdapter:
         # The league choice of the last parse() (decision 24).
         self.league_choice: LeagueChoice | None = None
 
-    async def discover_seasons(self, league: LeagueConfig) -> list[SeasonRecord]:
+    async def discover_seasons(
+        self,
+        league: LeagueConfig,
+        *,
+        only_labels: set[str] | None = None,
+        done_labels: set[str] | None = None,
+    ) -> list[SeasonRecord]:
         """Give the seasons of the league that RSSSF has, oldest first.
 
         Only seasons with a page are in the result. An ONGOING season (no
@@ -117,6 +124,11 @@ class RsssfAdapter:
         the title of the page (decision 54). If the adapter cannot get the
         page, the season is not in the result: with the label of the list,
         the season could get a second row in the database.
+
+        When ``only_labels`` is given (for example ``--season``), entries whose
+        candidate labels are not requested are skipped without fetching their
+        pages. When ``done_labels`` is given, past seasons already present in
+        ``done_labels`` reuse their known label without fetching the page.
         """
         if not league.rsssf_index:
             raise RsssfConfigError(f"League '{league.code}' has no rsssf_index")
@@ -134,16 +146,46 @@ class RsssfAdapter:
             record = self._season_record(entry, index_url, league.rsssf_labels)
             if record is None:
                 continue
-            if self._needs_title(record):
-                try:
-                    record = await self._title_record(record, league)
-                except Exception as e:
-                    self.logger.log(
-                        f"RSSSF: season {record.season}: cannot read the title "
-                        f"of {record.url}, thus the season is not used: {e}",
-                        level="WARNING",
-                    )
+            needs_title = self._needs_title(record)
+            two_years = (
+                season_label(record.end_year - 1, record.end_year)
+                if needs_title
+                else None
+            )
+            if only_labels is not None:
+                candidates = {record.season}
+                if two_years is not None:
+                    candidates.add(two_years)
+                if not (candidates & only_labels):
                     continue
+            if needs_title:
+                if (
+                    done_labels is not None
+                    and record.end_year < self.today.year
+                    and two_years is not None
+                    and two_years in done_labels
+                ):
+                    record = replace(
+                        record,
+                        season=two_years,
+                        start_year=record.end_year - 1,
+                    )
+                elif (
+                    done_labels is not None
+                    and record.end_year < self.today.year
+                    and record.season in done_labels
+                ):
+                    pass
+                else:
+                    try:
+                        record = await self._title_record(record, league)
+                    except Exception as e:
+                        self.logger.log(
+                            f"RSSSF: season {record.season}: cannot read the title "
+                            f"of {record.url}, thus the season is not used: {e}",
+                            level="WARNING",
+                        )
+                        continue
             if record.season in seasons:
                 self.logger.log(
                     f"RSSSF: season {record.season} is in the list two times; "

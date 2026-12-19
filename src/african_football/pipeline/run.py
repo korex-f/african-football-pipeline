@@ -155,6 +155,9 @@ async def discover_all(
     headless: bool = True,
     raw_root: Path = DEFAULT_RAW_ROOT,
     browser: Browser | None = None,
+    *,
+    only_labels: set[str] | None = None,
+    done_labels: set[str] | None = None,
 ) -> tuple[dict[str, list[SeasonRecord]], dict[str, str]]:
     """Give the seasons of each source that has the league.
 
@@ -182,7 +185,9 @@ async def discover_all(
     if league.rsssf_index:
         try:
             rsssf = RsssfAdapter(logger, raw_root=raw_root)
-            seasons["rsssf"] = await rsssf.discover_seasons(league)
+            seasons["rsssf"] = await rsssf.discover_seasons(
+                league, only_labels=only_labels, done_labels=done_labels
+            )
         except Exception as e:
             errors["rsssf"] = str(e)
     for source, error in errors.items():
@@ -377,20 +382,29 @@ async def run_league(
     else:
         sync_league_teams(database_url, league)
 
+    done = load_done_labels(database_url, league) if resume else set()
+
     async with AsyncExitStack() as stack:
         browser = (
             await stack.enter_async_context(_shared_browser(league, headless))
             if runner is None
             else None
         )
-        by_source, report.discovery_errors = (
-            await discover_all(
-                league, logger, headless, effective_raw_root, browser=browser
-            )
-            if browser is not None
-            else await discover_all(league, logger, headless, effective_raw_root)
+        discover_kwargs: dict[str, object] = {}
+        if browser is not None:
+            discover_kwargs["browser"] = browser
+        if labels is not None:
+            discover_kwargs["only_labels"] = labels
+        if done:
+            discover_kwargs["done_labels"] = done
+        by_source, report.discovery_errors = await discover_all(
+            league,
+            logger,
+            headless,
+            effective_raw_root,
+            **discover_kwargs,  # type: ignore[arg-type]
         )
-        if "rsssf" in by_source:
+        if "rsssf" in by_source and labels is None:
             removed = remove_old_rsssf_labels(database_url, league, by_source["rsssf"])
             if removed:
                 logger.log(
@@ -403,7 +417,6 @@ async def run_league(
                 p for p in plans if any(s.season in labels for s in p.seasons.values())
             ]
         if resume:
-            done = load_done_labels(database_url, league)
             when = today or date.today()
             report.skipped = [p.label for p in plans if is_done(p, done, when)]
             plans = [p for p in plans if p.label not in report.skipped]

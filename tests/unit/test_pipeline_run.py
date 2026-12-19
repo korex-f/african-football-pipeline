@@ -107,7 +107,7 @@ def _patch_discovery(
     seasons: dict[str, list[SeasonRecord]],
     done: set[str] | None = None,
 ) -> None:
-    async def fake(league, logger, headless=True, raw_root=None):
+    async def fake(league, logger, headless=True, raw_root=None, **_kwargs):
         return seasons, {}
 
     monkeypatch.setattr(run_module, "discover_all", fake)
