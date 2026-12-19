@@ -53,6 +53,7 @@ from african_football.db.verification import verify_league
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord
 from african_football.pipeline.source_manager import (
+    DEFAULT_RAW_ROOT,
     AttemptStatus,
     Runner,
     SeasonOutcome,
@@ -64,16 +65,11 @@ from african_football.pipeline.source_manager import (
 from african_football.pipeline.submission import (
     CANONICAL_TEAMS_DIR,
     SUBMISSION_DIR,
-    normalise_team_names,
     write_submission,
 )
-from african_football.scraping.scraper import DEFAULT_RAW_ROOT
 from african_football.scraping.season_discoverer import SeasonDiscoverer
 from african_football.sources.rsssf.adapter import RsssfAdapter
-from african_football.utils.file_saver import save_json
 from african_football.utils.logger import PipelineLogger
-
-JSON_DIR = Path("data/raw")
 
 # The coverage row of each season of a league (decision 41: resume).
 COVERAGE_OF_LEAGUE = """
@@ -94,7 +90,6 @@ class LeagueReport:
         discovery_errors: The error of each source whose discovery failed.
         checks:     The counts of the checks: season links, match pairs and
                     new verified seasons.
-        files:      The files that the run wrote.
         skipped:    The labels of the seasons that were done before the run
                     (decision 41: resume).
         submission: The OpenFootball files of the complete seasons of the
@@ -107,7 +102,6 @@ class LeagueReport:
     outcomes: list[SeasonOutcome] = field(default_factory=list)
     discovery_errors: dict[str, str] = field(default_factory=dict)
     checks: dict[str, int] = field(default_factory=dict)
-    files: list[Path] = field(default_factory=list)
     skipped: list[str] = field(default_factory=list)
     submission: list[Path] = field(default_factory=list)
     held_back: dict[str, str] = field(default_factory=dict)
@@ -301,39 +295,6 @@ def run_checks(database_url: str, league: LeagueConfig) -> dict[str, int]:
     return {"links": links, "pairs": pairs, "verified": verified}
 
 
-def export_season(
-    outcome: SeasonOutcome,
-    league: LeagueConfig,
-    *,
-    canonical_dir: Path = CANONICAL_TEAMS_DIR,
-    json_dir: Path = JSON_DIR,
-) -> list[Path]:
-    """Write the JSON file of the chosen data of one season.
-
-    Each season with a chosen source gets its JSON file, also an incomplete
-    season. The OpenFootball TXT files come from the database after the
-    checks (write_submission(), decision 42).
-
-    Returns:
-        The files that the function wrote.
-    """
-    chosen = outcome.chosen
-    if chosen is None or chosen.data is None or chosen.season is None:
-        return []
-    season = chosen.season
-    data = normalise_team_names(chosen.data, league, season, canonical_dir)
-    return [
-        save_json(
-            data,
-            league,
-            season.start_year,
-            season.end_year,
-            base_dir=json_dir,
-            source=chosen.source,
-        )
-    ]
-
-
 async def run_league(
     league: LeagueConfig,
     *,
@@ -439,18 +400,6 @@ async def run_league(
             logger.log_section(f"SEASON: {league.code} {plan.label}")
             outcome = await run_season(league, plan, runner)
             report.outcomes.append(outcome)
-            if export:
-                if paths is not None:
-                    report.files.extend(
-                        export_season(
-                            outcome,
-                            league,
-                            canonical_dir=paths.canonical_teams_dir,
-                            json_dir=paths.json_dir,
-                        )
-                    )
-                else:
-                    report.files.extend(export_season(outcome, league))
 
     if any(o.chosen is not None for o in report.outcomes):
         report.checks = run_checks(database_url, league)

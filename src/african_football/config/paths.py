@@ -41,10 +41,6 @@ class ProjectPaths:
         return self.root / "data" / "sources"
 
     @property
-    def json_dir(self) -> Path:
-        return self.root / "data" / "raw"
-
-    @property
     def submission_dir(self) -> Path:
         return self.root / "data" / "submission"
 

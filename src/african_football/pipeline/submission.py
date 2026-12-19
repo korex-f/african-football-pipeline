@@ -40,7 +40,6 @@ import sys
 from collections.abc import Sequence
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any
 
 import psycopg
 
@@ -51,13 +50,20 @@ from african_football.db.reader import read_season_matches
 from african_football.db.teams import LEAGUES_FILE, name_key
 from african_football.exports.football_txt import heading_title, render_season
 from african_football.models.league_model import LeagueConfig
-from african_football.models.season_model import SeasonRecord
 from african_football.models.source_match import MatchStatus, SourceMatch
 from african_football.pipeline.source_manager import SOURCE_PRIORITY
-from african_football.utils.file_saver import build_season_str
 from african_football.utils.team_normalizer import TeamNormalizer
 
 SUBMISSION_DIR = Path("data/submission")
+
+
+def build_season_str(start_year: int, end_year: int) -> str:
+    """Format season years for filenames: '2024-25' for split, '2019' for single."""
+    if start_year == end_year:
+        return str(start_year)
+    return f"{start_year}-{str(end_year)[-2:]}"
+
+
 CANONICAL_TEAMS_DIR = Path("config/canonical_teams")
 REVIEW_DIR = Path("data/logs/unmatched_teams")
 
@@ -237,40 +243,6 @@ def hold_back(
     return kept, held
 
 
-def normalise_team_names(
-    data: dict[str, Any],
-    league: LeagueConfig,
-    season: SeasonRecord,
-    canonical_dir: Path = CANONICAL_TEAMS_DIR,
-    review_dir: Path = REVIEW_DIR,
-) -> dict[str, Any]:
-    """Change the team names of the exported data to the canonical names.
-
-    The data of a league without a file of canonical teams does not change.
-    A name without a canonical team stays, and goes to a review file.
-    """
-    canonical_path = canonical_dir / f"{league.country}_{league.code}.yaml"
-    if not canonical_path.exists():
-        return data
-    season_str = build_season_str(season.start_year, season.end_year)
-    review_path = review_dir / f"{league.country}_{league.code}_{season_str}.txt"
-    normalizer = TeamNormalizer(canonical_path, review_path, season.start_year)
-    matches = [m for stage in data.get("stages", []) for m in stage["matches"]]
-    for match in matches + data.get("left_out", []):
-        home_raw = match["home_team"]
-        away_raw = match["away_team"]
-        home = normalizer.resolve(home_raw)
-        away = normalizer.resolve(away_raw)
-        if name_key(home) == name_key(away):
-            raise ValueError(
-                f"{league.code} {season.season}: {home_raw!r} and {away_raw!r} "
-                f"both resolved to {home!r}"
-            )
-        match["home_team"] = home
-        match["away_team"] = away
-    return data
-
-
 def submission_seasons(
     conn: psycopg.Connection, league: LeagueConfig
 ) -> tuple[list[SubmissionSeason], dict[str, str]]:
@@ -311,7 +283,7 @@ def canonical_matches(
 
     The matches of a league without a file of canonical teams do not
     change. A name without a canonical team stays, and goes to a review
-    file (as in normalise_team_names()).
+    file.
     """
     canonical_path = canonical_dir / f"{league.country}_{league.code}.yaml"
     if not canonical_path.exists():
