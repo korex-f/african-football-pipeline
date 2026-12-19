@@ -61,6 +61,8 @@ jobs:
         env:
           TOKEN: ${{ secrets.OPENFOOTBALL_TOKEN }}
         run: |
+          safe_league=$(printf '%s' "$LEAGUE" | tr -cs 'A-Za-z0-9_-' '-' | sed 's/^-//; s/-$//')
+          echo "artifact_league=${safe_league:-all}" >> "$GITHUB_OUTPUT"
           if [ -z "$TOKEN" ]; then
             echo "::warning::The secret OPENFOOTBALL_TOKEN is not set: no branches. Refer to decision 50."
             echo "ok=false" >> "$GITHUB_OUTPUT"
@@ -70,18 +72,18 @@ jobs:
 
       - name: Checkout repository
         if: steps.token.outputs.ok == 'true'
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Checkout the submission files
         if: steps.token.outputs.ok == 'true'
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: submission-files
           path: submission
 
       - name: Install uv
         if: steps.token.outputs.ok == 'true'
-        uses: astral-sh/setup-uv@v10.4.2
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: true
 
@@ -177,9 +179,9 @@ jobs:
 
       - name: Upload the pull request texts
         if: steps.token.outputs.ok == 'true'
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
-          name: openfootball-pr-${{ inputs.league }}
+          name: openfootball-pr-${{ steps.token.outputs.artifact_league }}
           path: pr/
           if-no-files-found: ignore
           retention-days: 30

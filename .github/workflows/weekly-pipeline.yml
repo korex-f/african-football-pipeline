@@ -42,10 +42,10 @@ jobs:
       codes: ${{ steps.codes.outputs.codes }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v10.4.2
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: true
 
@@ -92,10 +92,10 @@ jobs:
       CODE: ${{ matrix.code }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v10.4.2
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: true
 
@@ -107,7 +107,7 @@ jobs:
 
       - name: Restore the raw store
         id: raw_restore
-        uses: actions/cache/restore@v6
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: |
             data/sources/soccerway/${{ matrix.code }}
@@ -147,7 +147,7 @@ jobs:
           && steps.raw_hash.outputs.has_files == 'true'
           && steps.raw_restore.outputs.cache-matched-key != format('raw-{0}-{1}', matrix.code, steps.raw_hash.outputs.hash)
         continue-on-error: true
-        uses: actions/cache/save@v6
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: |
             data/sources/soccerway/${{ matrix.code }}
@@ -156,7 +156,7 @@ jobs:
 
       - name: Upload the summary
         if: always()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: summary-${{ matrix.code }}
           path: summaries/
@@ -165,7 +165,7 @@ jobs:
 
       - name: Upload the log
         if: always()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: log-${{ matrix.code }}
           path: data/logs/
@@ -183,10 +183,10 @@ jobs:
       contents: write
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v10.4.2
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: true
 
@@ -195,7 +195,7 @@ jobs:
 
       - name: Download the summaries
         continue-on-error: true
-        uses: actions/download-artifact@v8
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
         with:
           pattern: summary-*
           path: summaries
@@ -206,7 +206,7 @@ jobs:
         run: uv run python -m african_football.pipeline.submission --all
 
       - name: Upload the submission files
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: submission-files
           path: data/submission/
@@ -216,7 +216,7 @@ jobs:
       # A file that the parser of OpenFootball cannot read must not go to the
       # branch (decision 48). The artifact above keeps it for the examination.
       - name: Install Ruby
-        uses: ruby/setup-ruby@v1
+        uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1
         with:
           ruby-version: "3.3"
 
@@ -318,7 +318,7 @@ jobs:
     steps:
       - name: Read the raw-store cache
         continue-on-error: true
-        uses: actions/cache/restore@v6
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: |
             data/sources/soccerway/${{ matrix.code }}
