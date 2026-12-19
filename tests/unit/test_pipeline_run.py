@@ -19,7 +19,6 @@ from african_football.pipeline.run import (
     LeagueReport,
     _has_failures,
     done_labels,
-    export_season,
     format_report,
     is_done,
     parse_args,
@@ -46,43 +45,6 @@ def _season(label: str, start: int, end: int) -> SeasonRecord:
     )
 
 
-# The form of the output of FootballScraper.scrape() (the keys that the
-# exports read).
-DATA = {
-    "league": "gh_pl",
-    "league_name": "Ghana Premier League",
-    "country": "ghana",
-    "season": "2017",
-    "start_year": 2017,
-    "end_year": 2017,
-    "source": "rsssf",
-    "stages": [
-        {
-            "stage_name": "Premier League",
-            "matches": [
-                {
-                    "date": "2023-09-15",
-                    "kickoff": None,
-                    "round": "Round 1",
-                    "home_team": "Home",
-                    "away_team": "Away",
-                    "home_score": "1",
-                    "away_score": "0",
-                    "halftime_home": None,
-                    "halftime_away": None,
-                    "penalties_home": None,
-                    "penalties_away": None,
-                    "status": "played",
-                    "is_awarded": False,
-                }
-            ],
-            "total_matches": 1,
-        }
-    ],
-    "total_matches": 1,
-}
-
-
 @pytest.fixture
 def logger(tmp_path: Path) -> PipelineLogger:
     return PipelineLogger(tmp_path / "logs")
@@ -99,7 +61,7 @@ class _FakeRunner:
         self.calls.append((source, season.season))
         status = self.results[(source, season.season)]
         found = 240 if status is AttemptStatus.COMPLETE else 100
-        return Attempt(source, season, status, found=found, expected=240, data=DATA)
+        return Attempt(source, season, status, found=found, expected=240)
 
 
 def _patch_discovery(
@@ -196,28 +158,9 @@ def test_run_league_without_loaded_data_runs_no_checks(
 
 def _outcome(status: AttemptStatus) -> SeasonOutcome:
     attempt = Attempt(
-        "rsssf", _season("2017", 2017, 2017), status, found=240, expected=240, data=DATA
+        "rsssf", _season("2017", 2017, 2017), status, found=240, expected=240
     )
     return SeasonOutcome("gh_pl", "2017", (attempt,), attempt)
-
-
-@pytest.mark.parametrize("status", [AttemptStatus.COMPLETE, AttemptStatus.SHORT])
-def test_each_season_with_data_gets_only_json(ghana_pl, tmp_path, status) -> None:
-    # The TXT files come from the database after the checks (decision 42).
-    files = export_season(
-        _outcome(status),
-        ghana_pl,
-        canonical_dir=tmp_path / "none",
-        json_dir=tmp_path / "json",
-    )
-    assert [f.suffix for f in files] == [".json"]
-    assert files[0].exists()
-
-
-def test_a_season_without_data_gets_no_file(ghana_pl, tmp_path) -> None:
-    failed = Attempt("rsssf", _season("2017", 2017, 2017), AttemptStatus.FAILED)
-    outcome = SeasonOutcome("gh_pl", "2017", (failed,), None)
-    assert export_season(outcome, ghana_pl, json_dir=tmp_path) == []
 
 
 def test_report_has_a_line_for_each_season(ghana_pl) -> None:
@@ -403,11 +346,6 @@ def test_run_league_threads_project_paths(
     def fake_sync(url, league, *, canonical_dir):
         recorded["sync_canonical_dir"] = canonical_dir
 
-    def fake_export(outcome, league, *, canonical_dir, json_dir):
-        recorded["export_canonical_dir"] = canonical_dir
-        recorded["json_dir"] = json_dir
-        return []
-
     def fake_submission(url, league, out_dir, *, canonical_dir):
         recorded["submission_dir"] = out_dir
         recorded["submission_canonical_dir"] = canonical_dir
@@ -419,7 +357,6 @@ def test_run_league_threads_project_paths(
     monkeypatch.setattr(
         run_module, "remove_old_rsssf_labels", lambda url, league, seasons: []
     )
-    monkeypatch.setattr(run_module, "export_season", fake_export)
     monkeypatch.setattr(run_module, "write_submission", fake_submission)
     monkeypatch.setattr(
         run_module,
@@ -442,8 +379,6 @@ def test_run_league_threads_project_paths(
     assert recorded == {
         "raw_root": paths.raw_sources_dir,
         "sync_canonical_dir": paths.canonical_teams_dir,
-        "export_canonical_dir": paths.canonical_teams_dir,
-        "json_dir": paths.json_dir,
         "submission_dir": paths.submission_dir,
         "submission_canonical_dir": paths.canonical_teams_dir,
     }

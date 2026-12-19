@@ -6,7 +6,7 @@ the pipeline to represent discovered seasons and their scraping state.
 
 SeasonRecord is populated in two phases:
     1. Discovery phase — SeasonDiscoverer populates core fields
-    2. Post-scrape phase — FootballScraper populates ingestion metadata
+    2. Post-scrape phase — optional ingestion metadata fields
 """
 
 from dataclasses import dataclass

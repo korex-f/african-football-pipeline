@@ -1,6 +1,6 @@
 # African Football Data Pipeline
 
-This pipeline collects historical football data for African domestic leagues. It collects the match results for each season. It normalises the team names, validates the data, and exports the data as JSON and as OpenFootball text.
+This pipeline collects historical football data for African domestic leagues. It collects match results and final tables from Soccerway and RSSSF, stores them in PostgreSQL, reconciles and verifies them across sources, normalises team names, and exports complete seasons as OpenFootball Football.TXT files.
 
 The pipeline uses Python, Playwright, Airflow, and PostgreSQL. PostgreSQL is the central store of the pipeline data. It runs on a local computer (the Airflow DAG), and each week by itself on GitHub Actions with a free Neon PostgreSQL database ([decision 46](docs/decisions/0046-github-actions-weekly-run.md)). Paid cloud platforms (S3, Snowflake, Databricks) are not in the scope of the project. For the reasons, refer to [decision 1](docs/decisions/0001-no-cloud-platforms.md).
 
@@ -10,6 +10,7 @@ The code uses typed Python, automated tests, and conventional commits. The tests
 
 - [Architecture](#architecture)
 - [Data Flow](#data-flow)
+- [Database Schema](#database-schema)
 - [Getting Started](#getting-started)
 - [Data Quality](#data-quality)
 - [Retry Logic](#retry-logic)
@@ -28,20 +29,21 @@ config/
     └── ...
 
 src/african_football/
+├── __init__.py                   ← Package version (__version__ = 2.0.0)
 ├── models/
 │   ├── league_model.py           ← LeagueConfig dataclass with capability flags and overrides
-│   ├── season_model.py           ← SeasonStatus enum + SeasonRecord (two-phase population)
+│   ├── season_model.py           ← SeasonStatus enum + SeasonRecord
 │   ├── source_match.py           ← SourceMatch: the match record of one source (Pydantic)
 │   └── source_table.py           ← SourceTableRow: one row of a final table (Pydantic)
 ├── config/
-│   └── config_loader.py          ← YAML → validated LeagueConfig objects
+│   ├── config_loader.py          ← YAML → validated LeagueConfig objects
+│   └── paths.py                  ← ProjectPaths dataclass for explicit repository paths
 ├── scraping/
-│   ├── url_builder.py            ← URL construction + archive URL builder
-│   ├── season_discoverer.py      ← Discovers seasons + champions from Soccerway archive pages
-│   └── scraper.py                ← FootballScraper: single-source runner (fetch → parse → DB → export)
+│   ├── url_builder.py            ← Soccerway archive URL builder
+│   └── season_discoverer.py      ← Discovers seasons + champions from Soccerway archive pages
 ├── sources/
 │   ├── base.py                   ← SourceAdapter Protocol + RawDocument
-│   ├── raw_store.py              ← RawStore: stored pages + manifest.json
+│   ├── raw_store.py              ← RawStore: stored pages + manifest.json (atomic writes, path checks)
 │   ├── soccerway/
 │   │   ├── adapter.py            ← SoccerwayAdapter: fetch with Playwright, parse matches and tables
 │   │   ├── parser.py             ← Reads stored HTML with BeautifulSoup
@@ -56,9 +58,10 @@ src/african_football/
 │       ├── tables.py             ← Reads the final tables, and compares them with the matches
 │       └── http.py               ← One request at a time, with an interval and retries
 ├── db/
-│   ├── README.md                 ← The SQL techniques of the module (upsert, xmax, IS DISTINCT FROM)
-│   ├── migrate.py                ← Migration runner (python -m african_football.db.migrate)
-│   ├── loader.py                 ← RunRecorder: writes each run, its pages, its matches and its tables
+│   ├── README.md                 ← Database ERD and SQL techniques (upsert, xmax, IS DISTINCT FROM)
+│   ├── migrate.py                ← Migration runner (af-migrate)
+│   ├── queries.py                ← connect_db() with keepalives/retry, require_database_url(), shared CTE
+│   ├── loader.py                 ← RunRecorder: writes each run, pages, matches, tables; fails stale runs
 │   ├── reader.py                 ← Reads the latest matches and final tables from PostgreSQL
 │   ├── coverage.py               ← Calculates expected matches, found matches and season coverage
 │   ├── teams.py                  ← Writes canonical teams and aliases to the database; sets match team IDs
@@ -75,22 +78,19 @@ src/african_football/
 │       ├── 006_match_pairs.sql   ← Match pairs and comparison flags
 │       └── 007_indexes.sql       ← Indexes for latest-run, match and document lookups
 ├── pipeline/
-│   ├── source_manager.py         ← Gets each season with fallback (Soccerway → RSSSF) and retries
-│   ├── run.py                    ← Runs all steps for leagues without menus (discover → collect → check → export)
-│   ├── submission.py             ← Exports complete seasons from the database to OpenFootball TXT files
+│   ├── source_manager.py         ← collect_season() + fallback (Soccerway → RSSSF) and retries
+│   ├── run.py                    ← CLI (af-run): discover → collect → check → export
+│   ├── submission.py             ← CLI (af-submission): exports complete seasons to OpenFootball TXT
 │   ├── airflow_tasks.py          ← Task functions that the Airflow DAG and scheduled.py call
-│   ├── scheduled.py              ← CLI for the weekly run on GitHub Actions
+│   ├── scheduled.py              ← CLI (af-scheduled) for the weekly run on GitHub Actions
 │   ├── openfootball_compare.py   ← Compares the submission files with openfootball/world
 │   └── openfootball_prepare.py   ← Prepares branches and pull request texts for NEW OpenFootball seasons
 ├── exports/
-│   ├── football_txt.py           ← SourceMatch → the Football.TXT text of OpenFootball (the submission files)
-│   └── legacy.py                 ← SourceMatch → the legacy JSON match format
+│   └── football_txt.py           ← SourceMatch → the Football.TXT text of OpenFootball
 └── utils/
-    ├── logger.py                 ← PipelineLogger (console + file)
-    ├── file_saver.py             ← Legacy JSON/TXT export with SHA256 checksums
+    ├── logger.py                 ← PipelineLogger (console + PID-qualified file)
     └── team_normalizer.py        ← Exact alias matching with review log
 
-main.py                           ← Interactive CLI orchestrator with batch selection + retry logic
 tools/                            ← Standalone utilities (extract, merge, format teams)
 
 airflow/
@@ -122,8 +122,6 @@ tests/
 data/
 ├── sources/{source}/{league}/{season}/ ← Raw pages (.html.gz) + manifest.json
 ├── submission/{country}/{league}/      ← OpenFootball Football.TXT submission files
-├── raw/{country}/{league}/             ← Immutable JSON snapshots
-├── exports/{country}/{league}/         ← Legacy human-readable TXT exports
 └── logs/unmatched_teams/               ← Flagged names for manual curation
 ```
 
@@ -158,11 +156,169 @@ Checks in PostgreSQL
     │
     ▼
 Exports (read from PostgreSQL via db/reader.py)
-    ├──→ pipeline/submission.py + exports/football_txt.py
-    │        ──→ data/submission/{country}/{league}/{season}_{code}.txt (OpenFootball)
-    └──→ exports/legacy.py + file_saver.py
-             ──→ data/raw/{country}/{league}/{season}.json    (immutable, checksummed)
-             ──→ data/exports/{country}/{league}/{season}.txt (main.py legacy TXT)
+    └──→ pipeline/submission.py + exports/football_txt.py
+             ──→ data/submission/{country}/{league}/{season}_{code}.txt (OpenFootball)
+```
+
+## Database Schema
+
+PostgreSQL 18 stores all collection metadata, matches, final tables, canonical teams, and cross-source reconciliation records. For SQL conventions and migration details, refer to [db/README.md](src/african_football/db/README.md) and [The Pipeline Database](docs/database.md).
+
+```mermaid
+erDiagram
+    leagues {
+        text league_code PK
+        text name
+        text country
+        text timezone
+    }
+
+    seasons {
+        bigint season_id PK
+        text league_code FK,UK
+        text label UK
+        int start_year
+        int end_year
+    }
+
+    collection_runs {
+        bigint run_id PK
+        bigint season_id FK
+        text source
+        text pipeline_version
+        timestamptz started_at
+        timestamptz finished_at
+        text status
+        int pages_fetched
+        int matches_parsed
+        text error
+    }
+
+    raw_documents {
+        bigint raw_document_id PK
+        bigint season_id FK
+        bigint first_run_id FK
+        text source
+        text url UK
+        text path
+        text timezone
+        text sha256 UK
+        timestamptz fetched_at
+    }
+
+    source_matches {
+        bigint source_match_pk PK
+        bigint season_id FK
+        bigint last_run_id FK
+        text source UK
+        text source_match_id UK
+        int page_position
+        text stage
+        text round_name
+        int round_number
+        date match_date
+        time kickoff_local
+        text timezone
+        text home_team_raw
+        text away_team_raw
+        text home_team_key
+        text away_team_key
+        text home_team_id FK
+        text away_team_id FK
+        smallint home_goals
+        smallint away_goals
+        smallint ht_home
+        smallint ht_away
+        smallint pen_home
+        smallint pen_away
+        text status
+        text_array raw_documents
+        timestamptz first_seen_at
+        timestamptz updated_at
+    }
+
+    source_tables {
+        bigint source_table_pk PK
+        bigint season_id FK
+        bigint run_id FK
+        text source
+        text stage
+        smallint row_number
+        smallint position
+        text team_raw
+        smallint played
+        smallint won
+        smallint drawn
+        smallint lost
+        smallint goals_for
+        smallint goals_against
+        smallint points
+        text note
+    }
+
+    season_coverage {
+        bigint season_id PK,FK
+        int expected_matches
+        int found_matches
+        text status
+        bigint last_run_id FK
+        timestamptz updated_at
+    }
+
+    teams {
+        text team_id PK
+        text canonical_name
+    }
+
+    team_aliases {
+        text league_code
+        text alias
+        text alias_key
+        text team_id FK
+        int from_start_year
+        int to_start_year
+    }
+
+    season_links {
+        bigint season_id_a PK,FK
+        bigint season_id_b PK,FK
+        text method
+        timestamptz created_at
+    }
+
+    match_pairs {
+        bigint source_match_pk_a PK,FK
+        bigint source_match_pk_b PK,FK
+        int days_apart
+        boolean same_status
+        boolean same_score
+        timestamptz created_at
+    }
+
+    schema_migrations {
+        text version PK
+        text name
+        text checksum
+        timestamptz applied_at
+    }
+
+    leagues ||--o{ seasons : "has"
+    seasons ||--o{ collection_runs : "recorded by"
+    seasons ||--o{ raw_documents : "stores"
+    collection_runs ||--o{ raw_documents : "first fetched"
+    seasons ||--o{ source_matches : "contains"
+    collection_runs ||--o{ source_matches : "last seen in"
+    seasons ||--o{ source_tables : "has table"
+    collection_runs ||--o{ source_tables : "written by"
+    seasons ||--o| season_coverage : "tracked by"
+    collection_runs ||--o{ season_coverage : "last run"
+    teams ||--o{ team_aliases : "known as"
+    teams ||--o{ source_matches : "home team"
+    teams ||--o{ source_matches : "away team"
+    seasons ||--o{ season_links : "season A"
+    seasons ||--o{ season_links : "season B"
+    source_matches ||--o{ match_pairs : "match A"
+    source_matches ||--o{ match_pairs : "match B"
 ```
 
 ## Getting Started
@@ -193,7 +349,7 @@ cp .env.example .env
 
 # Start the pipeline database and make the tables
 docker compose up -d --wait
-uv run --env-file .env python -m african_football.db.migrate
+uv run --env-file .env af-migrate
 ```
 
 The pipeline database is a PostgreSQL 18 container (`pipeline-db`, `localhost:5433`). For the connection, the migrations and the use with Airflow, refer to [The Pipeline Database](docs/database.md).
@@ -203,48 +359,31 @@ The pipeline database is a PostgreSQL 18 container (`pipeline-db`, `localhost:54
 ```bash
 # The pipeline database must run (docker compose up -d)
 
-# Without questions (roadmap step 6): all the steps, both sources with fallback
-uv run --env-file .env python -m african_football.pipeline.run --all
-uv run --env-file .env python -m african_football.pipeline.run --league gh_pl
-uv run --env-file .env python -m african_football.pipeline.run --league gh_pl --season 2023/2024
-uv run --env-file .env python -m african_football.pipeline.run --all --no-resume   # also the seasons that are done
+# Run all steps (discover → collect with fallback → reconcile → verify → export)
+uv run --env-file .env af-run --all
+uv run --env-file .env af-run --league gh_pl
+uv run --env-file .env af-run --league gh_pl --season 2023/2024
+uv run --env-file .env af-run --all --no-resume   # also the seasons that are done
 
-# With menus: one source, the seasons that you choose
-uv run --env-file .env python main.py                  # Soccerway (the default)
-uv run --env-file .env python main.py --source rsssf   # RSSSF
+# Export OpenFootball TXT files again from PostgreSQL without scraping
+uv run --env-file .env af-submission --all
 ```
 
-`pipeline.run` gets each season from Soccerway, and from RSSSF when Soccerway has no page for the season, fails, or gives fewer matches than expected ([decision 39](docs/decisions/0039-source-manager.md)). Then it runs the season links, the match pairs and the verification, writes the files, and prints a report. Each complete season gets one OpenFootball TXT file in `data/submission/{country}/{league_code}/`, from its first complete source ([decision 42](docs/decisions/0042-submission-files.md)), in the Football.TXT form of [openfootball/world](https://github.com/openfootball/world) ([decision 47](docs/decisions/0047-openfootball-format.md)). The parser of OpenFootball checks the files in the CI and in the weekly run: `scripts/check_football_txt.sh FOLDER` ([decision 48](docs/decisions/0048-openfootball-parser-check.md)). An incomplete season gets no file, also if its count of matches is complete: a season in `incomplete_seasons` of `config/leagues.yaml`, or a season with very few teams, for example a page with only the final ([decision 44](docs/decisions/0044-incomplete-seasons.md)). A second run skips the seasons that are done: verified, or complete and not in this year ([decision 41](docs/decisions/0041-pipeline-resume.md)). To write the TXT files again without a run: `uv run --env-file .env python -m african_football.pipeline.submission --all`.
+`af-run` (`african_football.pipeline.run`) gets each season from Soccerway, and falls back to RSSSF when Soccerway has no page for the season, fails, or gives fewer matches than expected ([decision 39](docs/decisions/0039-source-manager.md)). It shares one Playwright browser per league, closes the database connection during page fetches, and then runs season linking, match pairing, verification, and submission export. Each complete season gets one OpenFootball TXT file in `data/submission/{country}/{league_code}/`, from its first complete source ([decision 42](docs/decisions/0042-submission-files.md)), in the Football.TXT form of [openfootball/world](https://github.com/openfootball/world) ([decision 47](docs/decisions/0047-openfootball-format.md)). The OpenFootball parser checks the files in CI and in the weekly run: `scripts/check_football_txt.sh FOLDER` ([decision 48](docs/decisions/0048-openfootball-parser-check.md)). An incomplete season gets no file, also if its count of matches is complete: a season in `incomplete_seasons` of `config/leagues.yaml`, or a season with very few teams, for example a page with only the final ([decision 44](docs/decisions/0044-incomplete-seasons.md)). A second run skips seasons that are done: verified, or complete and not in the current year ([decision 41](docs/decisions/0041-pipeline-resume.md)).
 
-**The weekly run.** Each Monday the workflow `weekly-pipeline.yml` runs all the leagues on GitHub Actions, with the Neon database (the repository secret `DATABASE_URL`). The newest submission files are on the branch [`submission-files`](../../tree/submission-files) and in the artifact of each run. The branch also has `COMPARISON.md`: which seasons are new to openfootball/world, which are the same, and which are different ([decision 49](docs/decisions/0049-openfootball-comparison.md)). After each weekly run, the workflow Prepare OpenFootball PR puts the NEW seasons that are not submitted on branches of the fork of openfootball/world, and its run summary gives the links to open the pull requests ([decisions 50](docs/decisions/0050-openfootball-pr-workflow.md) and [51](docs/decisions/0051-openfootball-auto-prepare.md)). It can also run by hand for one league. To run it now: Actions > Weekly pipeline > Run workflow (the input `leagues` chooses leagues). For the setup (Neon, the first load, the secret), refer to [decision 46](docs/decisions/0046-github-actions-weekly-run.md). To see the Neon data from your computer, refer to [The Neon database](docs/database.md#the-neon-database).
-
-The pipeline writes each run to the database, and makes the JSON and TXT files from the matches in the database. Without `DATABASE_URL`, `main.py` stops with a message. If the database does not have all the migrations, `main.py` stops and gives the command that applies them.
-
-The files of RSSSF are in a subfolder `rsssf/` (for example `data/raw/nigeria/npfl/rsssf/2023-24.json`). Thus an RSSSF run does not replace the Soccerway file of the same season. For the reasons, refer to [decision 30](docs/decisions/0030-rsssf-in-the-pipeline.md).
-
-The CLI presents interactive menus:
-
-1. **Select leagues** — pick one, multiple (`1,3,5`), a range (`1-5`), or all (`all`)
-2. **For each league**, the pipeline discovers the available seasons: the Soccerway archive, or the RSSSF list of champions (`rsssf_index` in `config/leagues.yaml`)
-3. **Select seasons** — same flexible input format
-4. **Pipeline runs**: scrape → write to the database → read back → normalise → save → report statistics
+**The weekly run.** Each Monday the workflow `weekly-pipeline.yml` runs all the leagues on GitHub Actions with `af-scheduled` and the Neon database (the repository secret `DATABASE_URL`). The newest submission files are on the branch [`submission-files`](../../tree/submission-files) and in the artifact of each run. The branch also has `COMPARISON.md`: which seasons are new to openfootball/world, which are the same, and which are different ([decision 49](docs/decisions/0049-openfootball-comparison.md)). After each weekly run, the workflow Prepare OpenFootball PR puts the NEW seasons that are not submitted on branches of the fork of openfootball/world, and its run summary gives the links to open the pull requests ([decisions 50](docs/decisions/0050-openfootball-pr-workflow.md) and [51](docs/decisions/0051-openfootball-auto-prepare.md)). It can also run by hand for one league. To run it now: Actions > Weekly pipeline > Run workflow (the input `leagues` chooses leagues). For the setup (Neon, the first load, the secret), refer to [decision 46](docs/decisions/0046-github-actions-weekly-run.md). To see the Neon data from your computer, refer to [The Neon database](docs/database.md#the-neon-database).
 
 ### Example Output
 
 ```
 ======================================================================
-  PIPELINE RUN SUMMARY
+  PIPELINE REPORT
 ======================================================================
-  Total seasons:    1
-  Succeeded:        1
-  Failed:           0
-  Total matches:    240
-  Elapsed time:     0:24:35
-  ──────────────────────────────────────────────────────────────────
-  SUCCEEDED:
-    Ghana Premier League 2016/2017 — 240 matches
-      JSON: data/raw/ghana/gh_pl/2016-17.json
-      TXT:  data/exports/ghana/gh_pl/2016-17_gh1.txt
+  gh_pl (Ghana Premier League):
+    collected: 1 (1 complete, 0 short, 0 failed)
+    skipped:   25
+    checks:    0 links, 240 pairs, 1 newly verified
+    files:     26 submission files written
 ======================================================================
 ```
 
@@ -300,11 +439,11 @@ uv run python tools/format_matches.py
 
 ### Validation
 
-Every scrape run validates all matches for required fields (home/away teams, scores, date, round, stage). Missing data is logged with match details and URL for manual investigation.
+Every collection run validates parsed matches and standings rows with strict Pydantic models (`SourceMatch` and `SourceTableRow`) and repeats key structural rules as PostgreSQL `CHECK` constraints (`001_initial.sql`, `002_source_tables.sql`).
 
 ### Change Detection
 
-Raw JSON files include a SHA256 checksum computed from the serialised match data. When the same season is re-scraped, compare the checksums to find if the data changed. If the data did not change, you can ignore the new scrape.
+`raw_documents` deduplicates stored HTML pages by `(url, sha256)`. On re-collection, `RunRecorder.load()` updates `source_matches.updated_at` only when a match field changes (`IS DISTINCT FROM`) and logs new, changed, and missing match counts.
 
 ### Team Name Normalisation
 
@@ -326,17 +465,17 @@ uv run --env-file .env python -m african_football.db.teams sync
 
 ### Awarded Matches
 
-The scraper finds walkover matches and marks them with `awarded: true`. It does not get halftime scores for these matches. The TXT export shows these matches as `3-0 (awarded)`. If the source shows no score, the TXT export shows `awarded`. This is usual for walkovers in cups.
+The parsers detect walkover and awarded matches and record `status = MatchStatus.AWARDED` (`'awarded'` in PostgreSQL). Soccerway does not fetch halftime scores for these matches. The Football.TXT submission file formats them as `3-0 (awd.)`.
 
 ### Penalty Shootouts
 
-For a match with a penalty shootout, `home_score` and `away_score` contain the shootout score. `full_time_score` contains the score before the penalties. The TXT export shows `3-4 pen (0-0)`. If the halftime score is known, the TXT export shows `3-4 pen (0-0 aet; 0-0)`.
+For a match with a penalty shootout, `home_goals` / `away_goals` hold the regular or extra-time score and `pen_home` / `pen_away` hold the shootout score. The Football.TXT export writes the shootout and halftime scores in OpenFootball format.
 
 ## Retry Logic
 
 Season-level retry with backoff: attempt 1 (immediate) → attempt 2 (10s delay) → attempt 3 (30s delay). If all attempts fail, the pipeline logs the failure and continues to the next season. The run summary shows what succeeded and what failed.
 
-The RSSSF client also retries each page: after 5, 15, 45, 120 and 300 seconds (about 8 minutes), because DNS failures on the network can last some minutes. A page that does not exist (404) is not retried.
+The RSSSF client also retries transient HTTP and network errors after 5, 15, 45, 120 and 300 seconds (about 8 minutes). HTTP 4xx client errors (400, 403, 404, 410) are not retried. `connect_db()` retries transient PostgreSQL `OperationalError` connections with TCP keepalives to handle Neon compute cold starts.
 
 ## Currently Supported Leagues
 
@@ -429,10 +568,10 @@ At the end of each step, the pipeline works.
 | 1 | Repair the Soccerway scraper with stable selectors and saved-page fixtures | ✅ Done |
 | 2 | Make a source-neutral match model and an adapter interface. Change Soccerway to fetch, parse, and raw storage. The output does not change. | ✅ Done |
 | 3 | Add the PostgreSQL schema and loading. Make the exports from the database. Add a season coverage table. | ✅ Done |
-| 4 | Add an RSSSF adapter. Start with the NPFL. Read multiple page formats and the final tables. | ✅ Done (`main.py --source rsssf`; the fixes from the Africa survey) |
+| 4 | Add an RSSSF adapter. Start with the NPFL. Read multiple page formats and the final tables. | ✅ Done (RSSSF adapter and fixes from the Africa survey) |
 | 5 | Add reconciliation between sources, validation rules, and season statuses | ✅ Done (canonical teams, season links, match pairs, verified seasons, Soccerway final tables: decisions 31 to 38) |
 | 6 | Add the Source Manager with fallback and resume. The Airflow DAG calls the library. | ✅ Done (decisions 39 to 46): the weekly run on GitHub Actions writes the submission files to the branch `submission-files` |
-| 7 | Add more leagues from RSSSF, and federation and league sites | In progress: DR Congo (decision 53) |
+| 7 | Add more leagues from RSSSF, and retire the legacy JSON/TXT export path (`v2.0.0`) | ✅ Done (DR Congo added, decision 53; federation scrapers out of scope; legacy `main.py`, `FootballScraper`, `exports/legacy.py`, and `utils/file_saver.py` retired) |
 
 ## Tech Stack
 

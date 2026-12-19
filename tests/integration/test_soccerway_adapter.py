@@ -21,7 +21,7 @@ import pytest
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord, SeasonStatus
 from african_football.models.source_match import MatchStatus
-from african_football.scraping.scraper import PIPELINE_VERSION, FootballScraper
+from african_football.pipeline.source_manager import PIPELINE_VERSION, collect_season
 from african_football.sources.raw_store import RawStore
 from african_football.sources.soccerway import adapter as adapter_module
 from african_football.sources.soccerway.adapter import SoccerwayAdapter
@@ -322,12 +322,11 @@ def test_damaged_match_page_is_fetched_again(league, season, store):
 
 
 @pytest.mark.db
-def test_football_scraper_uses_the_stored_pages(
+def test_collect_season_uses_the_stored_pages(
     league, season, tmp_path, pipeline_database
 ):
-    # Fill the raw store with complete pages. Then the scraper does not
-    # need the network. The scraper writes the matches to the database, and
-    # makes the output from the matches that it reads back.
+    # Fill the raw store with complete pages. Then collect_season() does not
+    # need the network and writes the parsed matches and table to PostgreSQL.
     raw_root = tmp_path / "sources"
     store = RawStore(raw_root, "soccerway", "npfl", "2023/2024")
     asyncio.run(_fetch(league, season, store, _FakeSite()))
@@ -339,34 +338,40 @@ def test_football_scraper_uses_the_stored_pages(
         TZ,
     )
 
-    async def scrape():
-        async with FootballScraper(
+    summary = asyncio.run(
+        collect_season(
             league,
             season,
+            "soccerway",
             _RecordingLogger(),  # type: ignore[arg-type]
-            raw_root=raw_root,
             database_url=pipeline_database,
-        ) as scraper:
-            return await scraper.scrape()
+            raw_root=raw_root,
+        )
+    )
 
-    data = asyncio.run(scrape())
-
-    assert data["total_matches"] == 3
-    assert data["pipeline_version"] == PIPELINE_VERSION
-    [stage] = data["stages"]
-    assert stage["stage_name"] == "NPFL"
-    first = stage["matches"][0]
-    assert first["date"] == "23.06.2024 16:00"
-    assert first["half_time_score"] == "2 - 1"
-    assert data["statistics"]["ht_scores_found"] == 2
-    assert data["statistics"]["ht_scores_failed"] == []
-    assert season.records_extracted == 3
+    assert summary.matches_parsed == 3
+    assert summary.table_rows == 18
 
     with psycopg.connect(pipeline_database) as conn:
+        run_version = conn.execute(
+            "SELECT pipeline_version FROM collection_runs"
+        ).fetchone()
+        ht_count = conn.execute(
+            "SELECT count(*) FROM source_matches"
+            " WHERE ht_home IS NOT NULL AND ht_away IS NOT NULL"
+        ).fetchone()
+        first_match = conn.execute(
+            "SELECT kickoff_local, ht_home, ht_away FROM source_matches"
+            " WHERE source_match_id = %s",
+            (AKWA,),
+        ).fetchone()
         count, stages, sources = conn.execute(
             "SELECT count(*), array_agg(DISTINCT stage), array_agg(DISTINCT source)"
             " FROM source_tables"
         ).fetchone()  # type: ignore[misc]
+    assert run_version == (PIPELINE_VERSION,)
+    assert ht_count == (2,)
+    assert first_match == (time(16, 0), 2, 1)
     assert count == 18
     assert stages == ["Nigeria Professional Football League"]
     assert sources == ["soccerway"]

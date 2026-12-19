@@ -5,16 +5,181 @@ This folder has the code that writes to the pipeline database (PostgreSQL 18). F
 | File | What it does |
 |---|---|
 | `migrations/001_initial.sql` | The first schema: six tables with constraints ([decision 16](../../../docs/decisions/0016-database-repeats-sourcematch-rules.md)) |
-| `migrate.py` | Applies the new migration files, and records them in `schema_migrations` ([decision 15](../../../docs/decisions/0015-plain-sql-migrations-not-alembic.md)) |
-| `loader.py` | Writes one collection run: the league, the season, the run, the stored pages and the matches ([decision 18](../../../docs/decisions/0018-loader-records-each-run.md)) |
-| `reader.py` | Reads the matches of the latest succeeded run of a season for the exports ([decision 19](../../../docs/decisions/0019-exports-read-from-the-database.md)) |
 | `migrations/002_source_tables.sql` | The final tables of the seasons ([decision 23](../../../docs/decisions/0023-final-tables-and-the-table-check.md)) |
-| `coverage.py` | The SQL of the season coverage, and `refresh_coverage()`: writes the coverage of a league again after a sync of the teams |
+| `migrations/003_teams.sql` | Canonical teams, aliases, generated match keys, and team IDs ([decision 31](../../../docs/decisions/0031-canonical-teams-in-the-database.md)) |
+| `migrations/004_season_scoped_aliases.sql` | Season-scoped aliases with a `btree_gist` exclusion constraint ([decision 34](../../../docs/decisions/0034-season-scoped-aliases.md)) |
 | `migrations/005_season_links.sql`, `season_links.py` | Two season rows of one league that are one season ([decision 35](../../../docs/decisions/0035-season-links.md)) |
 | `migrations/006_match_pairs.sql`, `match_pairs.py` | Two match rows of two sources that are one match, and their differences ([decision 36](../../../docs/decisions/0036-match-pairs.md)) |
 | `migrations/007_indexes.sql` | Indexes on `source_matches (last_run_id)`, `collection_runs (season_id, source, status, run_id)` and `raw_documents (season_id, source)` |
+| `migrate.py` | Applies the new migration files, and records them in `schema_migrations` ([decision 15](../../../docs/decisions/0015-plain-sql-migrations-not-alembic.md)) |
+| `queries.py` | Shared connection helper (`connect_db()` with TCP keepalives and retry), `require_database_url()`, and the latest-run SQL CTE |
+| `loader.py` | Writes one collection run: the league, the season, the run, the stored pages and the matches; marks stale `running` rows `failed` ([decision 18](../../../docs/decisions/0018-loader-records-each-run.md)) |
+| `reader.py` | Reads the matches of the latest succeeded run of a season for the exports ([decision 19](../../../docs/decisions/0019-exports-read-from-the-database.md)) |
+| `coverage.py` | The SQL of the season coverage, and `refresh_coverage()`: writes the coverage of a league again after a sync of the teams |
+| `teams.py` | Syncs canonical team files into `teams` and `team_aliases`, sets `home_team_id` / `away_team_id`, and lists unmatched names |
 | `verification.py` | Changes a season to 'verified' when the count is exact and a second source or the final table agrees ([decision 37](../../../docs/decisions/0037-verified-seasons.md)) |
 | `season_labels.py` | Removes the RSSSF data of a season label that the page title changed, for example `2018` after `2017/2018` ([decision 54](../../../docs/decisions/0054-rsssf-labels-from-the-page-title.md)) |
+
+## Database Schema (ERD)
+
+The diagram below shows all tables created by migrations `001` through `007`, plus `schema_migrations` created by `migrate.py`.
+
+```mermaid
+erDiagram
+    leagues {
+        text league_code PK
+        text name
+        text country
+        text timezone
+    }
+
+    seasons {
+        bigint season_id PK
+        text league_code FK,UK
+        text label UK
+        int start_year
+        int end_year
+    }
+
+    collection_runs {
+        bigint run_id PK
+        bigint season_id FK
+        text source
+        text pipeline_version
+        timestamptz started_at
+        timestamptz finished_at
+        text status
+        int pages_fetched
+        int matches_parsed
+        text error
+    }
+
+    raw_documents {
+        bigint raw_document_id PK
+        bigint season_id FK
+        bigint first_run_id FK
+        text source
+        text url UK
+        text path
+        text timezone
+        text sha256 UK
+        timestamptz fetched_at
+    }
+
+    source_matches {
+        bigint source_match_pk PK
+        bigint season_id FK
+        bigint last_run_id FK
+        text source UK
+        text source_match_id UK
+        int page_position
+        text stage
+        text round_name
+        int round_number
+        date match_date
+        time kickoff_local
+        text timezone
+        text home_team_raw
+        text away_team_raw
+        text home_team_key
+        text away_team_key
+        text home_team_id FK
+        text away_team_id FK
+        smallint home_goals
+        smallint away_goals
+        smallint ht_home
+        smallint ht_away
+        smallint pen_home
+        smallint pen_away
+        text status
+        text_array raw_documents
+        timestamptz first_seen_at
+        timestamptz updated_at
+    }
+
+    source_tables {
+        bigint source_table_pk PK
+        bigint season_id FK
+        bigint run_id FK
+        text source
+        text stage
+        smallint row_number
+        smallint position
+        text team_raw
+        smallint played
+        smallint won
+        smallint drawn
+        smallint lost
+        smallint goals_for
+        smallint goals_against
+        smallint points
+        text note
+    }
+
+    season_coverage {
+        bigint season_id PK,FK
+        int expected_matches
+        int found_matches
+        text status
+        bigint last_run_id FK
+        timestamptz updated_at
+    }
+
+    teams {
+        text team_id PK
+        text canonical_name
+    }
+
+    team_aliases {
+        text league_code
+        text alias
+        text alias_key
+        text team_id FK
+        int from_start_year
+        int to_start_year
+    }
+
+    season_links {
+        bigint season_id_a PK,FK
+        bigint season_id_b PK,FK
+        text method
+        timestamptz created_at
+    }
+
+    match_pairs {
+        bigint source_match_pk_a PK,FK
+        bigint source_match_pk_b PK,FK
+        int days_apart
+        boolean same_status
+        boolean same_score
+        timestamptz created_at
+    }
+
+    schema_migrations {
+        text version PK
+        text name
+        text checksum
+        timestamptz applied_at
+    }
+
+    leagues ||--o{ seasons : "has"
+    seasons ||--o{ collection_runs : "recorded by"
+    seasons ||--o{ raw_documents : "stores"
+    collection_runs ||--o{ raw_documents : "first fetched"
+    seasons ||--o{ source_matches : "contains"
+    collection_runs ||--o{ source_matches : "last seen in"
+    seasons ||--o{ source_tables : "has table"
+    collection_runs ||--o{ source_tables : "written by"
+    seasons ||--o| season_coverage : "tracked by"
+    collection_runs ||--o{ season_coverage : "last run"
+    teams ||--o{ team_aliases : "known as"
+    teams ||--o{ source_matches : "home team"
+    teams ||--o{ source_matches : "away team"
+    seasons ||--o{ season_links : "season A"
+    seasons ||--o{ season_links : "season B"
+    source_matches ||--o{ match_pairs : "match A"
+    source_matches ||--o{ match_pairs : "match B"
+```
 
 The sections below explain the techniques in this code. Each section gives what the technique is, why the code uses it, and how. The examples use the tables of `001_initial.sql`.
 
@@ -157,9 +322,9 @@ conn.execute(f"SELECT * FROM seasons WHERE label = '{label}'")     # type error
 
 ## 9. `BaseException`, not `Exception`
 
-**What:** `FootballScraper.scrape()` marks the run `failed` with `except BaseException`, and then raises the error again.
+**What:** `collect_season()` in `pipeline/source_manager.py` marks the run `failed` with `except BaseException`, and then raises the error again.
 
-**Why:** `KeyboardInterrupt` (Ctrl+C) and `asyncio.CancelledError` (Airflow cancels a task) are not subclasses of `Exception`. With `except Exception`, a cancelled run stays `running` for all time. A deliberate break proved this: `test_scraper_marks_a_cancelled_run` failed.
+**Why:** `KeyboardInterrupt` (Ctrl+C) and `asyncio.CancelledError` (Airflow cancels a task) are not subclasses of `Exception`. With `except Exception`, a cancelled run stays `running` for all time. A deliberate break proved this: `test_collect_marks_a_cancelled_run` failed.
 
 **How:** Catch `BaseException` only to record the failure, and always raise the error again. If the record of the failure also fails, for example because the database stopped, the scraper logs this second error. Then it raises the first error, because the first error is the cause.
 
@@ -258,13 +423,12 @@ INSERT INTO source_tables (...) VALUES (...);   -- one for each row
 
 - **One database for each test.** The fixture `empty_database` (`tests/conftest.py`) makes a new database with a random name, and removes it after the test (`DROP DATABASE ... WITH (FORCE)`). `pipeline_database` also applies the migrations. Thus a test cannot change the data of a different test or of `football`.
 - **A database constraint tested from Python.** `SourceMatch` does not allow a bad match. `model_copy(update={...})` makes a copy without the Pydantic checks, thus the test can give a bad match to the database, and the `CHECK` constraint must stop it.
-- **A fake adapter.** The scraper tests give `FootballScraper` an object with the adapter methods, and fixed data. They do not use a browser or the network.
-- **A test that proves the data path.** `test_scraper_exports_the_matches_from_the_database` replaces `read_season_matches` with a function that gives a different match than the parser. The output must show the match of the reader. Without this test, an export from the matches in memory gives the same output, and no test fails.
-- **Deliberate breaks.** For each important line, the project broke the code on purpose, and one test had to fail. For the loader: the transaction of `load()`, `IS DISTINCT FROM`, the `CASE` of `updated_at`, `BaseException`, and the count of `pages_fetched`. For the reader and the coverage: the export from memory, the `last_run_id` filter, `status = 'succeeded'`, `page_position`, the `WHERE` of the conditional upsert, `DO NOTHING` in `fail()`, and the count of postponed matches.
+- **A fake adapter.** The collection tests give `collect_season()` an object with the adapter methods, and fixed data. They do not use a browser or the network.
+- **Deliberate breaks.** For each important line, the project broke the code on purpose, and one test had to fail. For the loader: the transaction of `load()`, `IS DISTINCT FROM`, the `CASE` of `updated_at`, `BaseException`, and the count of `pages_fetched`. For the reader and the coverage: the `last_run_id` filter, `status = 'succeeded'`, `page_position`, the `WHERE` of the conditional upsert, `DO NOTHING` in `fail()`, and the count of postponed matches.
 
 ## 16. A check that only reads, before the work starts
 
-**What:** `pending(conn)` gives the migration files that the database does not have. `main.py` calls it before the menus ([decision 30](../../../docs/decisions/0030-rsssf-in-the-pipeline.md)).
+**What:** `pending(conn)` gives the migration files that the database does not have. Callers can check it before starting a run without modifying the schema ([decision 30](../../../docs/decisions/0030-rsssf-in-the-pipeline.md)).
 
 **Why:** The first live run of RSSSF found a database without migration 002. The error (`relation "source_tables" does not exist`) came in each season, after three attempts with waits. A check before the work gives one message with the command that corrects it.
 

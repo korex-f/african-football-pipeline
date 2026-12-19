@@ -22,26 +22,35 @@ pipeline, a fake in the tests.
 
 import asyncio
 from collections.abc import Awaitable, Callable
+from contextlib import AsyncExitStack
 from dataclasses import dataclass
 from enum import StrEnum
 from pathlib import Path
-from typing import Any
 
+import psycopg
 from playwright.async_api import Browser
 
+from african_football import __version__
 from african_football.db.coverage import expected_matches
-from african_football.db.loader import LoadSummary
+from african_football.db.loader import LoadSummary, RunRecorder
+from african_football.db.queries import connect_db
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord
-from african_football.scraping.scraper import (
-    DEFAULT_RAW_ROOT,
-    SOURCES,
-    FootballScraper,
-)
+from african_football.sources.base import SourceAdapter
+from african_football.sources.raw_store import RawStore
+from african_football.sources.rsssf.adapter import RsssfAdapter
+from african_football.sources.soccerway.adapter import SoccerwayAdapter
 from african_football.utils.logger import PipelineLogger
 
-# The order of the sources (decision 39). The names are the names of the
-# adapters (scraper.SOURCES).
+PIPELINE_VERSION = __version__
+
+# The default folder of the raw store, relative to the working directory.
+DEFAULT_RAW_ROOT = Path("data/sources")
+
+# The sources that the pipeline supports. The first is the default.
+SOURCES: tuple[str, ...] = ("soccerway", "rsssf")
+
+# The order of the sources (decision 39).
 SOURCE_PRIORITY: tuple[str, ...] = ("soccerway", "rsssf")
 
 # The pause (seconds) before each attempt of a run. Three attempts.
@@ -76,8 +85,6 @@ class Attempt:
         found:    The played and awarded matches of the run.
         expected: The expected number of matches. 0 if the source did not
                   load matches.
-        data:     The output of FootballScraper.scrape() for the exports,
-                  or None.
         error:    The error of the last attempt (FAILED), or None.
     """
 
@@ -86,7 +93,6 @@ class Attempt:
     status: AttemptStatus
     found: int = 0
     expected: int = 0
-    data: dict[str, Any] | None = None
     error: str | None = None
 
 
@@ -184,7 +190,6 @@ def judge(
     season: SeasonRecord,
     summary: LoadSummary,
     overrides: dict[str, int],
-    data: dict[str, Any] | None = None,
 ) -> Attempt:
     """Give the result of a run that succeeded.
 
@@ -197,7 +202,6 @@ def judge(
         season: The season record of the source.
         summary: What the run wrote to the database.
         overrides: The expected_matches of the league (leagues.yaml).
-        data: The output of the run for the exports.
     """
     expected = expected_matches(summary.run_teams, season.season, overrides)
     complete = summary.run_found > 0 and summary.run_found >= expected
@@ -207,7 +211,6 @@ def judge(
         status=AttemptStatus.COMPLETE if complete else AttemptStatus.SHORT,
         found=summary.run_found,
         expected=expected,
-        data=data,
     )
 
 
@@ -255,6 +258,122 @@ async def run_season(
     return SeasonOutcome(league.code, plan.label, tuple(attempts), choose(attempts))
 
 
+def _record_failure(
+    database_url: str,
+    recorder: RunRecorder,
+    error: BaseException,
+    logger: PipelineLogger,
+) -> None:
+    """Mark the run 'failed' on a fresh connection without hiding the first error."""
+    try:
+        with connect_db(database_url, autocommit=True) as conn:
+            recorder.fail(error, conn=conn)
+    except psycopg.Error as db_error:
+        logger.log(
+            f"Could not mark run {recorder.run_id} as failed: {db_error}",
+            level="ERROR",
+        )
+
+
+def _log_load_summary(logger: PipelineLogger, summary: LoadSummary) -> None:
+    """Write what the run wrote to the database to the log."""
+    logger.log(
+        f"Database: {summary.matches_parsed} matches "
+        f"({summary.matches_new} new, {summary.matches_changed} changed), "
+        f"{summary.documents_new} new pages, "
+        f"{summary.pages_fetched} pages fetched in this run",
+        level="SUCCESS",
+    )
+    logger.log(
+        f"Coverage: {summary.coverage_status} "
+        f"({summary.matches_parsed} matches, {summary.expected_matches} expected)",
+        level="SUCCESS"
+        if summary.coverage_status in ("complete_single_source", "verified")
+        else "WARNING",
+    )
+    if summary.matches_not_seen:
+        logger.log(
+            f"Database: {summary.matches_not_seen} matches of this season are "
+            "in the database, but the source does not show them now. "
+            "They stay in the database.",
+            level="WARNING",
+        )
+
+
+async def collect_season(
+    league: LeagueConfig,
+    season: SeasonRecord,
+    source: str,
+    logger: PipelineLogger,
+    *,
+    database_url: str,
+    raw_root: Path = DEFAULT_RAW_ROOT,
+    headless: bool = True,
+    browser: Browser | None = None,
+    adapter: SourceAdapter | None = None,
+) -> LoadSummary:
+    """Fetch, parse, and load one league season from one source into PostgreSQL."""
+    if source not in SOURCES:
+        raise ValueError(f"Unknown source {source!r}; use one of {SOURCES}")
+    if not database_url:
+        raise ValueError(
+            "collect_season needs the pipeline database. Set DATABASE_URL, "
+            "for example with 'uv run --env-file .env ...'."
+        )
+    if not season.url:
+        raise ValueError(
+            f"SeasonRecord for {season.season} has no URL. "
+            "Only COMPLETED seasons can be scraped."
+        )
+
+    logger.log(f"Scraping {season.season} — {league.name}")
+    logger.log(f"Source: {source}")
+
+    store = RawStore(raw_root, source, league.code, season.season)
+
+    # Close this connection before fetch(): a long scrape must not hold an idle
+    # database connection open while Neon or a firewall can drop it.
+    with connect_db(database_url, autocommit=True) as conn:
+        recorder = RunRecorder.start(conn, league, season, source, PIPELINE_VERSION)
+
+    async with AsyncExitStack() as stack:
+        active_adapter: SourceAdapter
+        if adapter is not None:
+            active_adapter = adapter
+        elif source == "rsssf":
+            active_adapter = RsssfAdapter(logger)
+        else:
+            active_adapter = await stack.enter_async_context(
+                SoccerwayAdapter(logger, headless, browser=browser)
+            )
+
+        # BaseException, not Exception: mark the run 'failed' on Ctrl+C or
+        # Airflow task cancellation too.
+        try:
+            documents = await active_adapter.fetch(league, season, store)
+            parsed = active_adapter.parse(league, season, documents, store)
+            tables = active_adapter.parse_tables(league, season, documents, store)
+        except BaseException as error:
+            _record_failure(database_url, recorder, error, logger)
+            raise
+
+    with connect_db(database_url, autocommit=True) as conn:
+        try:
+            summary = recorder.load(
+                documents,
+                parsed,
+                tables,
+                conn=conn,
+                pages_fetched=store.pages_saved,
+            )
+        except BaseException as error:
+            _record_failure(database_url, recorder, error, logger)
+            raise
+
+    _log_load_summary(logger, summary)
+    return summary
+
+
 async def scrape_season(
     league: LeagueConfig,
     season: SeasonRecord,
@@ -269,10 +388,9 @@ async def scrape_season(
 ) -> Attempt:
     """Get one season from one source, with a pause before each new attempt.
 
-    This is the runner of the pipeline. The run writes to the database
-    (FootballScraper). An error of one attempt is written to the log, and
-    the next attempt starts. The pages in the raw store are not fetched
-    again, thus a new attempt continues the work of the last one.
+    An error of one attempt is written to the log, and the next attempt
+    starts. The pages in the raw store are not fetched again, thus a new
+    attempt continues the work of the last one.
 
     Returns:
         The result of the run (judge()), or FAILED with the last error.
@@ -287,21 +405,17 @@ async def scrape_season(
             active_browser = (
                 browser if browser is not None and browser.is_connected() else None
             )
-            async with FootballScraper(
+            summary = await collect_season(
                 league,
                 season,
+                source,
                 logger,
-                headless,
-                raw_root=raw_root,
                 database_url=database_url,
-                source=source,
+                raw_root=raw_root,
+                headless=headless,
                 browser=active_browser,
-            ) as scraper:
-                data = await scraper.scrape()
-                summary = scraper.load_summary
-            if summary is None:
-                raise RuntimeError("the run wrote no load summary")
-            return judge(source, season, summary, league.expected_matches, data)
+            )
+            return judge(source, season, summary, league.expected_matches)
         except Exception as e:
             error = str(e)
             logger.log(
