@@ -136,6 +136,7 @@ class SoccerwayAdapter:
         logger: PipelineLogger,
         headless: bool = True,
         delay: tuple[float, float] = DEFAULT_DELAY,
+        browser: Browser | None = None,
     ) -> None:
         """
         Args:
@@ -143,6 +144,8 @@ class SoccerwayAdapter:
             headless: Run the browser without a window. Use False to see it.
             delay:    The minimum and maximum pause between two match pages.
                       The tests use (0, 0).
+            browser:  Optional open Playwright browser to reuse. When given,
+                      this adapter does not launch or close the browser.
         """
         self.logger = logger
         self.headless = headless
@@ -154,23 +157,31 @@ class SoccerwayAdapter:
         self._with_halftime = 0
         self._without_halftime: list[str] = []
         self._playwright: Optional[Playwright] = None
-        self._browser: Optional[Browser] = None
+        self._browser: Optional[Browser] = browser
+        self._owns_browser = browser is None
         # The parsed match pages, by sha256. A real match page has approximately
         # 450 KB of HTML and takes approximately 150 ms to parse. fetch and
         # parse both read the match pages, thus the cache prevents a second
         # parse. The sha256 identifies the content, thus the cache is safe.
+        # Cleared at the start of each fetch() and after parse() finishes.
         self._match_pages: dict[str, MatchPage] = {}
 
     async def __aenter__(self) -> "SoccerwayAdapter":
-        self._playwright = await async_playwright().start()
-        self._browser = await self._playwright.chromium.launch(headless=self.headless)
+        if self._browser is None:
+            self._playwright = await async_playwright().start()
+            self._browser = await self._playwright.chromium.launch(
+                headless=self.headless
+            )
         return self
 
     async def __aexit__(self, *args: Any) -> None:
-        if self._browser:
-            await self._browser.close()
-        if self._playwright:
-            await self._playwright.stop()
+        if self._owns_browser:
+            if self._browser is not None:
+                await self._browser.close()
+                self._browser = None
+            if self._playwright is not None:
+                await self._playwright.stop()
+                self._playwright = None
 
     # -----------------------------------------------------------------------
     # Step 1: discover_seasons
@@ -178,7 +189,9 @@ class SoccerwayAdapter:
 
     async def discover_seasons(self, league: LeagueConfig) -> list[SeasonRecord]:
         """Return the seasons of the league in the Soccerway archive."""
-        async with SeasonDiscoverer(league, self.logger, self.headless) as discoverer:
+        async with SeasonDiscoverer(
+            league, self.logger, self.headless, browser=self._browser
+        ) as discoverer:
             return await discoverer.discover()
 
     # -----------------------------------------------------------------------
@@ -223,6 +236,7 @@ class SoccerwayAdapter:
         self.missing_standings = []
         self._with_halftime = 0
         self._without_halftime = []
+        self._match_pages.clear()
         timezone = league.timezone
 
         # Show dates and kick-off times in the local timezone of the league.
@@ -553,35 +567,39 @@ class SoccerwayAdapter:
         Raises:
             ValueError: The documents do not contain the results page.
         """
-        by_url = {document.url: document for document in documents}
-        results = by_url.get(season.url or "")
-        if results is None:
-            raise ValueError(f"No stored results page for {season.season}.")
+        try:
+            by_url = {document.url: document for document in documents}
+            results = by_url.get(season.url or "")
+            if results is None:
+                raise ValueError(f"No stored results page for {season.season}.")
 
-        matches = []
-        # The date of the row above: a row date without the year (an awarded
-        # match has no match page) gets the year nearest to it.
-        near: Optional[date] = None
-        for row in parse_results_page(store.load(results)):
-            page = None
-            raw_documents: tuple[str, ...] = (results.sha256,)
-            match_document = by_url.get(row.url or "")
-            if league.fetch_halftime and match_document is not None:
-                page = self._match_page(store, match_document)
-                raw_documents += (match_document.sha256,)
+            matches = []
+            # The date of the row above: a row date without the year (an awarded
+            # match has no match page) gets the year nearest to it.
+            near: Optional[date] = None
+            for row in parse_results_page(store.load(results)):
+                page = None
+                raw_documents: tuple[str, ...] = (results.sha256,)
+                match_document = by_url.get(row.url or "")
+                if league.fetch_halftime and match_document is not None:
+                    page = self._match_page(store, match_document)
+                    raw_documents += (match_document.sha256,)
 
-            match = self._to_source_match(
-                league, season, row, page, raw_documents, near
-            )
-            if match is not None and match.match_date is not None:
-                near = match.match_date
-            if match is None:
-                self.logger.log(
-                    f"Skipping unparseable match row {row.match_id}", level="WARNING"
+                match = self._to_source_match(
+                    league, season, row, page, raw_documents, near
                 )
-                continue
-            matches.append(match)
-        return matches
+                if match is not None and match.match_date is not None:
+                    near = match.match_date
+                if match is None:
+                    self.logger.log(
+                        f"Skipping unparseable match row {row.match_id}",
+                        level="WARNING",
+                    )
+                    continue
+                matches.append(match)
+            return matches
+        finally:
+            self._match_pages.clear()
 
     def _to_source_match(
         self,

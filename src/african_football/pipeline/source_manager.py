@@ -27,6 +27,8 @@ from enum import StrEnum
 from pathlib import Path
 from typing import Any
 
+from playwright.async_api import Browser
+
 from african_football.db.coverage import expected_matches
 from african_football.db.loader import LoadSummary
 from african_football.models.league_model import LeagueConfig
@@ -263,6 +265,7 @@ async def scrape_season(
     raw_root: Path = DEFAULT_RAW_ROOT,
     headless: bool = True,
     retry_delays: tuple[int, ...] = RETRY_DELAYS,
+    browser: Browser | None = None,
 ) -> Attempt:
     """Get one season from one source, with a pause before each new attempt.
 
@@ -281,6 +284,9 @@ async def scrape_season(
         if delay:
             await asyncio.sleep(delay)
         try:
+            active_browser = (
+                browser if browser is not None and browser.is_connected() else None
+            )
             async with FootballScraper(
                 league,
                 season,
@@ -289,6 +295,7 @@ async def scrape_season(
                 raw_root=raw_root,
                 database_url=database_url,
                 source=source,
+                browser=active_browser,
             ) as scraper:
                 data = await scraper.scrape()
                 summary = scraper.load_summary
