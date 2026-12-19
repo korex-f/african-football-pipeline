@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Add coverage reporting, CLI scripts, unified version, and Ruby converter test
+
+**What happened:** Added `pytest-cov` and `[tool.coverage.*]` configuration in `pyproject.toml`, enabled `--cov=african_football --cov-report=term-missing` in `.github/workflows/ci.yml`, and added a test for `scripts/football_txt_to_json.rb` in `tests/unit/test_football_txt_to_json.py` (run in CI's `openfootball` job). Added `[project.scripts]` (`af-run`, `af-submission`, `af-scheduled`, `af-migrate`), unified the package version (`1.2.0`) through `src/african_football/__init__.py`, and added `--headless` and `raw_root=DEFAULT_RAW_ROOT` to `main.py`.
+
+**Why it was necessary:** CI previously had no line or branch coverage visibility and no automated test for `scripts/football_txt_to_json.rb`. Version numbers had drifted across `pyproject.toml` (`1.0.0`), `scraper.py` (`1.2.0`), and `rsssf/http.py` (`1.2`), CLI commands required long `python -m` invocations, and `main.py` hardcoded `HEADLESS = False` while omitting `raw_root` during RSSSF discovery.
+
+**How the project did it:** Added `pytest-cov` to `[dependency-groups] dev`, configured coverage and CI steps, created `src/african_football/__init__.py` backed by `importlib.metadata.version()`, exposed a synchronous `main()` wrapper in `pipeline/run.py`, updated `main.py`, and added unit tests in `tests/unit/test_main.py`.
+
+**Verification:** All CI checks pass (`ruff`, `basedpyright`, `sqlfluff`, `uv lock --check`, and the full unit test suite with `--cov=african_football`).
+
+**Trade-offs:** `tests/unit/test_football_txt_to_json.py` skips locally when the Ruby `fbtok` gem is not installed and runs unconditionally in CI's `openfootball` job where Ruby 3.3 and `fbtok` are installed.
+
 ## December 2026: Enable expanded Ruff lint ruleset
 
 **What happened:** Added `[tool.ruff.lint]` in `pyproject.toml` with `select = ["E", "F", "I", "B", "UP", "S", "PT"]` and `[tool.ruff.lint.isort]` (`combine-as-imports = true`). Resolved all findings across `src/`, `tools/`, and `tests/`, replacing 12 production `assert` checks with explicit `RuntimeError`/`ValueError` guards, adding explicit `strict=` arguments to `zip()` calls, fixing `re.split(..., maxsplit=1)` in `tools/format_matches.py`, simplifying a multi-statement `pytest.raises` block, and applying import sorting and Python 3.12 type-union upgrades.

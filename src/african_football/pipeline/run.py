@@ -579,5 +579,10 @@ async def run(argv: Sequence[str] | None = None) -> int:
     return 1 if _has_failures(reports) else 0
 
 
+def main(argv: Sequence[str] | None = None) -> int:
+    """Synchronous CLI entrypoint for ``af-run``."""
+    return asyncio.run(run(argv))
+
+
 if __name__ == "__main__":
-    sys.exit(asyncio.run(run()))
+    sys.exit(main())

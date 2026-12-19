@@ -38,6 +38,7 @@ from typing import Any
 import psycopg
 from playwright.async_api import Browser
 
+from african_football import __version__
 from african_football.db.loader import LoadSummary, RunRecorder
 from african_football.db.reader import read_season_matches
 from african_football.exports.legacy import to_legacy_stages
@@ -50,7 +51,7 @@ from african_football.sources.rsssf.adapter import RsssfAdapter
 from african_football.sources.soccerway.adapter import SoccerwayAdapter
 from african_football.utils.logger import PipelineLogger
 
-PIPELINE_VERSION = "1.2.0"
+PIPELINE_VERSION = __version__
 
 # The default folder of the raw store, relative to the working directory.
 DEFAULT_RAW_ROOT = Path("data/sources")

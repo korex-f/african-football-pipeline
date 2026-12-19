@@ -12,7 +12,10 @@ import pytest
 import yaml
 
 import main
+from african_football import __version__
 from african_football.models.league_model import LeagueConfig
+from african_football.scraping.scraper import DEFAULT_RAW_ROOT, PIPELINE_VERSION
+from african_football.sources.rsssf.http import USER_AGENT
 from african_football.utils.logger import PipelineLogger
 from main import normalise_team_names, parse_selection
 
@@ -150,6 +153,10 @@ class TestParseArgs:
         with pytest.raises(SystemExit):
             main.parse_args(["--source", "flashscore"])
 
+    def test_headless_flag(self):
+        assert main.parse_args([]).headless is False
+        assert main.parse_args(["--headless"]).headless is True
+
 
 # ----------------------------- discover ----------------------------------
 
@@ -166,3 +173,24 @@ def test_discover_soccerway_refuses_a_league_without_slug(tmp_path):
     logger = PipelineLogger(log_dir=tmp_path / "logs")
     with pytest.raises(ValueError, match="no Soccerway page"):
         asyncio.run(main.discover(league, logger, "soccerway"))
+
+
+def test_discover_rsssf_passes_default_raw_root(monkeypatch, ghana_pl, tmp_path):
+    seen_raw_roots = []
+
+    class _FakeRsssfAdapter:
+        def __init__(self, logger, raw_root=None):
+            seen_raw_roots.append(raw_root)
+
+        async def discover_seasons(self, league):
+            return []
+
+    monkeypatch.setattr(main, "RsssfAdapter", _FakeRsssfAdapter)
+    logger = PipelineLogger(log_dir=tmp_path / "logs")
+    asyncio.run(main.discover(ghana_pl, logger, "rsssf"))
+    assert seen_raw_roots == [DEFAULT_RAW_ROOT]
+
+
+def test_package_version_is_consistent_across_modules():
+    assert PIPELINE_VERSION == __version__
+    assert f"african-football-pipeline/{__version__}" in USER_AGENT

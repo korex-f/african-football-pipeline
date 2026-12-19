@@ -23,6 +23,8 @@ from collections.abc import Callable
 
 import requests
 
+from african_football import __version__
+
 BASE_URL = "https://www.rsssf.org/"
 
 # The minimum time between two requests, in seconds.
@@ -37,7 +39,7 @@ RETRY_WAITS = (5.0, 15.0, 45.0, 120.0, 300.0)
 TIMEOUT = 30.0
 
 USER_AGENT = (
-    "african-football-pipeline/1.2 "
+    f"african-football-pipeline/{__version__} "
     "(historical football data; one request every few seconds)"
 )
 
