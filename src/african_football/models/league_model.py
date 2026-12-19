@@ -41,10 +41,6 @@ class LeagueConfig:
         timezone:       The IANA timezone of the league, for example
                         'Africa/Accra'. The scraper shows all dates and
                         kick-off times in this timezone.
-        fetch_venue:     Whether to scrape match venue (stadium). Defaults to False.
-        fetch_lineups:   Whether to scrape match lineups. Defaults to False.
-        fetch_scorers:   Whether to scrape goalscorers. Defaults to False.
-        fetch_cards:     Whether to scrape bookings (yellow/red cards). Defaults to False.
         rsssf_index:     The RSSSF page with the list of champions, relative to
                          https://www.rsssf.org/, for example 'tablesn/nigchamp.html'.
                          Empty: the league has no RSSSF source.
@@ -92,10 +88,6 @@ class LeagueConfig:
     fetch_halftime: bool
     timezone: str
     submission_code: str = ""
-    fetch_venue: bool = False
-    fetch_lineups: bool = False
-    fetch_scorers: bool = False
-    fetch_cards: bool = False
     rsssf_index: str = ""
     rsssf_section: str | tuple[str, ...] = ""
     rsssf_league: str = ""

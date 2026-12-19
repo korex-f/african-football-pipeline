@@ -34,31 +34,6 @@ class TestLoadLeagues:
         assert league.slug == "npfl"
         assert league.fetch_halftime is True
 
-    def test_optional_flags_default_to_false(self, tmp_path, sample_league_yaml_data):
-        config_file = write_yaml(tmp_path, sample_league_yaml_data)
-        league = load_leagues(config_file)[0]
-        assert league.fetch_venue is False
-        assert league.fetch_lineups is False
-        assert league.fetch_scorers is False
-        assert league.fetch_cards is False
-
-    def test_optional_flags_load_when_present(self, tmp_path, sample_league_yaml_data):
-        data = sample_league_yaml_data.copy()
-        data["leagues"][0].update(
-            {
-                "fetch_venue": True,
-                "fetch_lineups": True,
-                "fetch_scorers": True,
-                "fetch_cards": True,
-            }
-        )
-        config_file = write_yaml(tmp_path, data)
-        league = load_leagues(config_file)[0]
-        assert league.fetch_venue is True
-        assert league.fetch_lineups is True
-        assert league.fetch_scorers is True
-        assert league.fetch_cards is True
-
     def test_rsssf_fields_default_to_empty(self, tmp_path, sample_league_yaml_data):
         league = load_leagues(write_yaml(tmp_path, sample_league_yaml_data))[0]
         assert (league.rsssf_index, league.rsssf_section, league.rsssf_league) == (
