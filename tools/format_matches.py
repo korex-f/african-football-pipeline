@@ -112,7 +112,7 @@ def parse_match_line(line: str) -> Optional[dict]:
     home_team = time_match.group(2).strip()
 
     # Extract away team and scores
-    away_parts = re.split(r"\s{2,}", away_section, 1)
+    away_parts = re.split(r"\s{2,}", away_section, maxsplit=1)
     if not away_parts:
         return None
 

@@ -336,7 +336,10 @@ def sync_teams(conn: psycopg.Connection, files: dict[str, list[Team]]) -> None:
                     """,
                     (team.team_id, team.canonical_name),
                 ).fetchone()
-                assert row is not None
+                if row is None:
+                    raise RuntimeError(
+                        f"INSERT INTO teams returned no row for {team.team_id}"
+                    )
                 if row[0] != team.canonical_name:
                     other = conn.execute(
                         """

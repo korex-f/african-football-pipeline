@@ -170,7 +170,8 @@ class RsssfAdapter:
 
         if store.has(page_url, league.timezone):
             document = store.get(page_url)
-            assert document is not None
+            if document is None:
+                raise RuntimeError(f"RawStore has {page_url} but get() returned None")
             return [document]
 
         self.logger.log(f"RSSSF: get {page_url}")
@@ -298,7 +299,8 @@ class RsssfAdapter:
         of one of the two labels). Else the adapter gets the page and keeps
         it in the folder of the label that the title gives.
         """
-        assert record.url is not None
+        if record.url is None:
+            raise RsssfConfigError(f"Season {record.season} has no RSSSF URL")
         page_url = urldefrag(record.url)[0]
         year = record.end_year
         two_years = season_label(year - 1, year)

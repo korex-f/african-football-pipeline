@@ -286,7 +286,8 @@ def render_season(
             last_day: date | None = None
             for match in ordered:
                 day = match.match_date
-                assert day is not None
+                if day is None:
+                    raise ValueError("Kept match is missing match_date")
                 if day != last_day:
                     lines.append(_date_line(day, with_year=day.year != last_year))
                     last_day, last_year = day, day.year

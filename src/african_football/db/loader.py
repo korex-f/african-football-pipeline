@@ -105,7 +105,7 @@ _UPSERT_MATCH = f"""
             ELSE source_matches.updated_at
         END
     RETURNING xmax = 0 AS inserted, updated_at = now() AS changed
-"""
+"""  # noqa: S608 — built from LiteralString column constants
 
 
 @dataclass(frozen=True)
@@ -169,7 +169,7 @@ _TABLE_COLUMNS: tuple[LiteralString, ...] = (
 _INSERT_TABLE_ROW = f"""
     INSERT INTO source_tables (season_id, run_id, source, {", ".join(_TABLE_COLUMNS)})
     VALUES (%s, %s, %s, {", ".join("%s" for _ in _TABLE_COLUMNS)})
-"""
+"""  # noqa: S608 — built from LiteralString column constants
 
 
 class RunRecorder:
@@ -232,7 +232,8 @@ class RunRecorder:
                 """,
                 (league.code, season.season, season.start_year, season.end_year),
             ).fetchone()
-            assert season_row is not None
+            if season_row is None:
+                raise RuntimeError("INSERT INTO seasons returned no season_id")
             season_id: int = season_row[0]
 
             run_row = conn.execute(
@@ -243,7 +244,8 @@ class RunRecorder:
                 """,
                 (season_id, source, pipeline_version),
             ).fetchone()
-            assert run_row is not None
+            if run_row is None:
+                raise RuntimeError("INSERT INTO collection_runs returned no run_id")
 
         return cls(conn, run_row[0], season_id, source, run_row[1])
 
@@ -311,7 +313,8 @@ class RunRecorder:
                     _UPSERT_MATCH,
                     (*self._match_values(match, position), self.run_id),
                 ).fetchone()
-                assert row is not None
+                if row is None:
+                    raise RuntimeError("UPSERT source_matches returned no row")
                 inserted, changed = row
                 if inserted:
                     matches_new += 1
@@ -329,7 +332,8 @@ class RunRecorder:
                 """,
                 (self.season_id, self.source, self.run_id),
             ).fetchone()
-            assert not_seen_row is not None
+            if not_seen_row is None:
+                raise RuntimeError("not_seen count query returned no row")
 
             coverage_row = active.execute(
                 UPSERT_COVERAGE,
@@ -342,10 +346,12 @@ class RunRecorder:
                     " WHERE season_id = %s",
                     (self.season_id,),
                 ).fetchone()
-                assert coverage_row is not None
+                if coverage_row is None:
+                    raise RuntimeError("season_coverage row missing after upsert")
 
             counts_row = active.execute(RUN_COUNTS, {"run_id": self.run_id}).fetchone()
-            assert counts_row is not None
+            if counts_row is None:
+                raise RuntimeError("RUN_COUNTS query returned no row")
 
             if tables:
                 active.execute(

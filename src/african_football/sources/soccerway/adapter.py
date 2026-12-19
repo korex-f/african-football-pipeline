@@ -544,7 +544,8 @@ class SoccerwayAdapter:
     async def _pause(self, factor: float = 1) -> None:
         low, high = self.delay
         if high > 0:
-            await asyncio.sleep(random.uniform(low * factor, high * factor))
+            # Non-cryptographic jitter to space out page loads politely.
+            await asyncio.sleep(random.uniform(low * factor, high * factor))  # noqa: S311
 
     # -----------------------------------------------------------------------
     # Step 3: parse

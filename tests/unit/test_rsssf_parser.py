@@ -1408,7 +1408,7 @@ def test_a_swap_changes_the_teams_and_the_scores():
         old.home_team_raw,
     )
     assert (new.home_goals, new.away_goals) == (old.away_goals, old.home_goals)
-    assert sum(a != b for a, b in zip(matches, changed)) == 1
+    assert sum(a != b for a, b in zip(matches, changed, strict=True)) == 1
 
 
 def test_a_swap_without_a_match_is_a_problem():

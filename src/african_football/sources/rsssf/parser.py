@@ -310,7 +310,9 @@ def parse_lines(
             )
         )
     dates = [r.match_date for r in result.rows if r.match_date is not None]
-    result.year_jumps = sum((a - b).days > 200 for a, b in zip(dates, dates[1:]))
+    result.year_jumps = sum(
+        (a - b).days > 200 for a, b in zip(dates, dates[1:], strict=False)
+    )
     return result
 
 
@@ -357,7 +359,9 @@ def _date_window(text: str, start_year: int, end_year: int) -> tuple[int, int]:
                     days.append(date(first_year, month, day))
                 else:
                     days.append(date(first_year + 1, month, day))
-            jumps = sum((a - b).days > 250 for a, b in zip(days, days[1:]))
+            jumps = sum(
+                (a - b).days > 250 for a, b in zip(days, days[1:], strict=False)
+            )
             outside = sum(not start_year <= d.year <= end_year for d in days)
             wrong_half = (
                 sum(d.year != (start_year if d.month >= 7 else end_year) for d in days)
@@ -370,7 +374,8 @@ def _date_window(text: str, start_year: int, end_year: int) -> tuple[int, int]:
             score = (jumps, outside, wrong_half, distance)
             if best is None or score < best[0]:
                 best = (score, (first_month, first_year))
-    assert best is not None
+    if best is None:
+        raise RuntimeError("Date window search evaluated no candidate windows")
     return best[1]
 
 
@@ -675,7 +680,9 @@ def parse_page(
             " have a wrong year"
         )
     matches = []
-    for row, match_id in zip(parsed.rows, match_ids(parsed.rows, league_code, season)):
+    for row, match_id in zip(
+        parsed.rows, match_ids(parsed.rows, league_code, season), strict=True
+    ):
         try:
             matches.append(
                 to_source_match(
