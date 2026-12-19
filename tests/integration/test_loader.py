@@ -16,7 +16,7 @@ from typing import Any, LiteralString
 import psycopg
 import pytest
 
-from african_football.db.loader import RunRecorder
+from african_football.db.loader import RunRecorder, fail_stale_runs
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord, SeasonStatus
 from african_football.models.source_match import MatchStatus, SourceMatch
@@ -659,3 +659,23 @@ def test_table_row_that_does_not_add_up_is_refused(conn, ghana_pl):
         recorder.load([], [], [bad])
 
     assert _one(conn, "SELECT count(*) FROM source_tables") == (0,)
+
+
+def test_fail_stale_runs_marks_old_running_rows_failed(conn, ghana_pl):
+    stale = RunRecorder.start(conn, ghana_pl, SEASON, "rsssf", PIPELINE_VERSION)
+    fresh = RunRecorder.start(conn, ghana_pl, SEASON, "soccerway", PIPELINE_VERSION)
+    conn.execute(
+        "UPDATE collection_runs SET started_at = now() - interval '24 hours'"
+        " WHERE run_id = %s",
+        (stale.run_id,),
+    )
+
+    updated = fail_stale_runs(conn, max_age=timedelta(hours=12))
+
+    assert updated == 1
+    assert _one(
+        conn, "SELECT status FROM collection_runs WHERE run_id = %s", (stale.run_id,)
+    ) == ("failed",)
+    assert _one(
+        conn, "SELECT status FROM collection_runs WHERE run_id = %s", (fresh.run_id,)
+    ) == ("running",)

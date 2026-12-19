@@ -427,3 +427,31 @@ def test_rsssf_league_of_leagues_yaml_is_used(logger, tmp_path):
     assert adapter.parse_tables(league, season, [document], store) == []
     assert adapter.league_choice is not None
     assert adapter.league_choice.reason == "leagues.yaml: no match"
+
+
+def test_discover_seasons_skips_title_fetches_for_unrequested_or_done_labels(logger):
+    pages = {
+        BOTSWANA_URL: BOTSWANA_INDEX,
+        PAGE_2018: "<title>Botswana 2017/18</title>",
+        PAGE_2019: "<title>Botswana 2018/19</title>",
+    }
+
+    # only_labels skips fetching 2018 when only 2018/2019 is requested.
+    adapter, http = _adapter(logger, pages)
+    seasons = asyncio.run(
+        adapter.discover_seasons(_botswana(), only_labels={"2018/2019"})
+    )
+    assert [s.season for s in seasons] == ["2018/2019"]
+    assert http.urls == [BOTSWANA_URL, PAGE_2019]
+
+    # done_labels reuses known past labels without fetching their season pages.
+    adapter2, http2 = _adapter(logger, pages)
+    seasons2 = asyncio.run(
+        adapter2.discover_seasons(_botswana(), done_labels={"2017/2018", "2018/2019"})
+    )
+    assert [(s.season, s.start_year, s.end_year) for s in seasons2] == [
+        ("1990", 1990, 1990),
+        ("2017/2018", 2017, 2018),
+        ("2018/2019", 2018, 2019),
+    ]
+    assert http2.urls == [BOTSWANA_URL]
