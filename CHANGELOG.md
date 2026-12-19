@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Enable expanded Ruff lint ruleset
+
+**What happened:** Added `[tool.ruff.lint]` in `pyproject.toml` with `select = ["E", "F", "I", "B", "UP", "S", "PT"]` and `[tool.ruff.lint.isort]` (`combine-as-imports = true`). Resolved all findings across `src/`, `tools/`, and `tests/`, replacing 12 production `assert` checks with explicit `RuntimeError`/`ValueError` guards, adding explicit `strict=` arguments to `zip()` calls, fixing `re.split(..., maxsplit=1)` in `tools/format_matches.py`, simplifying a multi-statement `pytest.raises` block, and applying import sorting and Python 3.12 type-union upgrades.
+
+**Why it was necessary:** Without `[tool.ruff.lint]`, CI enforced only Ruff's default `E4`/`E7`/`E9`/`F` checks and missed import drift, bugbear hazards, Bandit security checks, and production `assert` statements that `python -O` strips.
+
+**How the project did it:** Fixed all `B`, `S`, `PT`, and production `S101` findings first, added targeted `# noqa` annotations for the two `LiteralString` SQL builders in `db/loader.py` (`S608`) and the non-cryptographic scrape delay jitter in `sources/soccerway/adapter.py` (`S311`), applied `I` and `UP` autofixes, and enabled the ruleset in `pyproject.toml` with test-only ignores (`S101`, `S603`, `S608`, `PT011`, `PT018`).
+
+**Verification:** All CI checks pass (`ruff format --check .`, `ruff check .`, `basedpyright`, `sqlfluff`, and the full unit test suite).
+
+**Trade-offs:** `E501` stays ignored because `ruff format` manages line wrapping, and `tests/**` ignores pytest/Bandit noise (`S101`, `S603`, `S608`, `PT011`, `PT018`) so production security checks stay strict without noisy test annotations.
+
 ## December 2026: Replace os.chdir with explicit ProjectPaths
 
 **What happened:** Added a frozen `ProjectPaths` dataclass in `src/african_football/config/paths.py`, threaded optional `paths: ProjectPaths | None = None` through `pipeline/run.py` and `pipeline/airflow_tasks.py`, and replaced `project_dir()` (`os.chdir`) with `project_paths()` in `airflow/dags/african_football_pipeline.py`.

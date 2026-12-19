@@ -33,7 +33,7 @@ Typical usage:
 from contextlib import AsyncExitStack
 from datetime import datetime
 from pathlib import Path
-from typing import Any, Optional
+from typing import Any
 
 import psycopg
 from playwright.async_api import Browser
@@ -110,9 +110,9 @@ class FootballScraper:
         logger: PipelineLogger,
         headless: bool = True,
         raw_root: Path = DEFAULT_RAW_ROOT,
-        database_url: Optional[str] = None,
+        database_url: str | None = None,
         source: str = SOURCES[0],
-        browser: Optional[Browser] = None,
+        browser: Browser | None = None,
     ) -> None:
         if source not in SOURCES:
             raise ValueError(f"Unknown source {source!r}; use one of {SOURCES}")
@@ -128,10 +128,10 @@ class FootballScraper:
                 "for example with 'uv run --env-file .env ...'."
             )
         self.database_url: str = database_url
-        self.load_summary: Optional[LoadSummary] = None
-        self._stack: Optional[AsyncExitStack] = None
-        self._adapter: Optional[SourceAdapter] = None
-        self._browser: Optional[Browser] = browser
+        self.load_summary: LoadSummary | None = None
+        self._stack: AsyncExitStack | None = None
+        self._adapter: SourceAdapter | None = None
+        self._browser: Browser | None = browser
         self.stats: dict[str, Any] = {
             "total_matches": 0,
             "stages": [],

@@ -144,4 +144,4 @@ def read_season_tables(
         "source league_code season stage row_number position team_raw played "
         "won drawn lost goals_for goals_against points note"
     ).split()
-    return [SourceTableRow(**dict(zip(fields, row))) for row in rows]
+    return [SourceTableRow(**dict(zip(fields, row, strict=True))) for row in rows]

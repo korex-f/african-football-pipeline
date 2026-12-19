@@ -18,7 +18,6 @@ Usage:
 import re
 import sys
 from pathlib import Path
-from typing import Optional
 
 _PROJECT_ROOT = str(Path(__file__).resolve().parent.parent)
 if _PROJECT_ROOT not in sys.path:
@@ -91,7 +90,7 @@ def ensure_blank_lines(lines: list) -> list:
     return result
 
 
-def parse_match_line(line: str) -> Optional[dict]:
+def parse_match_line(line: str) -> dict | None:
     """Parse a match line into components"""
     if " v " not in line:
         return None
@@ -112,7 +111,7 @@ def parse_match_line(line: str) -> Optional[dict]:
     home_team = time_match.group(2).strip()
 
     # Extract away team and scores
-    away_parts = re.split(r"\s{2,}", away_section, 1)
+    away_parts = re.split(r"\s{2,}", away_section, maxsplit=1)
     if not away_parts:
         return None
 
@@ -158,7 +157,7 @@ def find_max_team_name_length(filepath: str) -> tuple:
     max_away = 0
 
     try:
-        with open(filepath, "r", encoding="utf-8") as file:
+        with open(filepath, encoding="utf-8") as file:
             for line in file:
                 match = parse_match_line(line)
                 if match:
@@ -172,7 +171,7 @@ def find_max_team_name_length(filepath: str) -> tuple:
     return max_home, max_away
 
 
-def format_file(input_file: str, output_file: Optional[str] = None):
+def format_file(input_file: str, output_file: str | None = None):
     """Format a match data file with aligned columns"""
     if output_file is None:
         output_file = input_file
@@ -186,7 +185,7 @@ def format_file(input_file: str, output_file: Optional[str] = None):
 
     # Read and format
     try:
-        with open(input_file, "r", encoding="utf-8") as file:
+        with open(input_file, encoding="utf-8") as file:
             for line in file:
                 if " v " not in line:
                     lines.append(line.rstrip("\n"))

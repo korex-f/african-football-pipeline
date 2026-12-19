@@ -3,7 +3,7 @@
 import gzip
 import hashlib
 import json
-from datetime import timezone
+from datetime import UTC
 
 import pytest
 
@@ -41,7 +41,7 @@ def test_save_returns_correct_document(store):
     assert doc.url == URL
     assert doc.timezone == TZ
     assert doc.sha256 == hashlib.sha256(HTML.encode("utf-8")).hexdigest()
-    assert doc.fetched_at.tzinfo == timezone.utc
+    assert doc.fetched_at.tzinfo == UTC
 
 
 def test_load_returns_same_html(store):

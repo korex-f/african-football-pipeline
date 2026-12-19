@@ -69,8 +69,6 @@ def test_ranges_that_touch_on_one_day_are_two_seasons() -> None:
 @pytest.mark.parametrize("bad_first", [True, False])
 def test_range_that_ends_before_it_starts_raises(bad_first: bool) -> None:
     bad = (date(2017, 3, 2), date(2017, 3, 1))
+    pair = (bad, GHANA_2017) if bad_first else (GHANA_2017, bad)
     with pytest.raises(ValueError):
-        if bad_first:
-            same_season(bad, GHANA_2017)
-        else:
-            same_season(GHANA_2017, bad)
+        same_season(*pair)

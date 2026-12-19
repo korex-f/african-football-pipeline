@@ -46,7 +46,7 @@ def extract_teams_from_file(filepath: str) -> set[str]:
     teams: set[str] = set()
 
     try:
-        with open(filepath, "r", encoding="utf-8") as file:
+        with open(filepath, encoding="utf-8") as file:
             for line in file:
                 stripped = line.strip()
                 if not stripped or stripped.startswith(("=", "#", "»", "▪")):

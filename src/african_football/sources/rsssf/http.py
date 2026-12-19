@@ -20,7 +20,6 @@ Latin-1 can decode all bytes, thus decode_page() never fails.
 
 import time
 from collections.abc import Callable
-from typing import Optional
 
 import requests
 
@@ -77,7 +76,7 @@ class RsssfHttp:
         self,
         interval: float = DEFAULT_INTERVAL,
         retry_waits: tuple[float, ...] = RETRY_WAITS,
-        session: Optional[requests.Session] = None,
+        session: requests.Session | None = None,
         sleep: Callable[[float], None] = time.sleep,
         clock: Callable[[], float] = time.monotonic,
     ) -> None:
@@ -87,7 +86,7 @@ class RsssfHttp:
         self.session.headers["User-Agent"] = USER_AGENT
         self._sleep = sleep
         self._clock = clock
-        self._last_request: Optional[float] = None
+        self._last_request: float | None = None
         self.requests_sent = 0
 
     def get(self, url: str) -> str:
@@ -96,7 +95,7 @@ class RsssfHttp:
         Raises RsssfPageNotFound for a 404, and RsssfError when all the
         retries failed.
         """
-        last_error: Optional[Exception] = None
+        last_error: Exception | None = None
         for wait in (0.0, *self.retry_waits):
             if wait:
                 self._sleep(wait)

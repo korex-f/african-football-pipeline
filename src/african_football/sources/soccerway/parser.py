@@ -25,7 +25,7 @@ without the hash ([class*=...]).
 import re
 from dataclasses import dataclass
 from datetime import date, datetime, time
-from typing import Any, Optional
+from typing import Any
 
 from bs4 import BeautifulSoup
 from bs4.element import Comment, NavigableString, Tag
@@ -64,7 +64,7 @@ ROW_DATE_PATTERN = re.compile(r"^(\d{2})\.(\d{2})\.(\d{4})?(?:\s+(\d{2}):(\d{2})
 # ---------------------------------------------------------------------------
 
 
-def clean_score(value: Optional[str]) -> Optional[str]:
+def clean_score(value: str | None) -> str | None:
     """Return the score if it is a number. If not (for example '-'), return None."""
     if value is None:
         return None
@@ -72,7 +72,7 @@ def clean_score(value: Optional[str]) -> Optional[str]:
     return value if value.isdigit() else None
 
 
-def parse_kickoff(text: Optional[str]) -> Optional[str]:
+def parse_kickoff(text: str | None) -> str | None:
     """
     Get the kick-off date and time from the text of a match page.
 
@@ -89,7 +89,7 @@ def parse_kickoff(text: Optional[str]) -> Optional[str]:
     return text if KICKOFF_PATTERN.match(text) else None
 
 
-def parse_round(round_text: str) -> Optional[int]:
+def parse_round(round_text: str) -> int | None:
     """
     Get the round number from a round header, for example 'Round 12'.
 
@@ -112,7 +112,7 @@ def parse_round(round_text: str) -> Optional[int]:
 # ---------------------------------------------------------------------------
 
 
-def _text(root: Tag, selector: str) -> Optional[str]:
+def _text(root: Tag, selector: str) -> str | None:
     """Return the stripped text of the first match of `selector`, or None.
 
     This is the same as `el.textContent.trim()` in JavaScript.
@@ -121,7 +121,7 @@ def _text(root: Tag, selector: str) -> Optional[str]:
     return el.get_text().strip() if el else None
 
 
-def _score(row: Tag, side: str) -> dict[str, Optional[str]]:
+def _score(row: Tag, side: str) -> dict[str, str | None]:
     """Return the main score and the penalty score of one side of a row.
 
     The main score is the direct text of the score element. The penalty
@@ -234,18 +234,18 @@ class ResultRow:
     """
 
     match_id: str
-    url: Optional[str]
+    url: str | None
     stage: str
-    round_name: Optional[str]
-    round_number: Optional[int]
-    date: Optional[str]
-    indicator: Optional[str]
-    home_team: Optional[str]
-    away_team: Optional[str]
-    home_score: Optional[str]
-    away_score: Optional[str]
-    home_pen: Optional[str]
-    away_pen: Optional[str]
+    round_name: str | None
+    round_number: int | None
+    date: str | None
+    indicator: str | None
+    home_team: str | None
+    away_team: str | None
+    home_score: str | None
+    away_score: str | None
+    home_pen: str | None
+    away_pen: str | None
 
 
 @dataclass(frozen=True)
@@ -258,11 +258,11 @@ class MatchPage:
         kickoff:  The kick-off date and time in the browser timezone, or None.
     """
 
-    halftime: Optional[tuple[int, int]]
-    kickoff: Optional[datetime]
+    halftime: tuple[int, int] | None
+    kickoff: datetime | None
 
 
-def _absolute_url(link: Optional[str]) -> Optional[str]:
+def _absolute_url(link: str | None) -> str | None:
     if not link:
         return None
     return link if link.startswith("http") else f"{BASE_URL}{link}"
@@ -283,8 +283,8 @@ def parse_results_page(html: str) -> list[ResultRow]:
     """
     rows = []
     for stage_name, elements in extract_stages(html):
-        round_name: Optional[str] = None
-        round_number: Optional[int] = None
+        round_name: str | None = None
+        round_number: int | None = None
         for el in elements:
             if el["type"] == "round":
                 round_name = el["text"]
@@ -355,7 +355,7 @@ def parse_match_page(html: str) -> MatchPage:
 # ---------------------------------------------------------------------------
 
 
-def _to_int(value: Optional[str]) -> Optional[int]:
+def _to_int(value: str | None) -> int | None:
     cleaned = clean_score(value)
     return int(cleaned) if cleaned is not None else None
 
@@ -366,8 +366,8 @@ def _season_years(season: str) -> list[int]:
 
 
 def row_datetime(
-    text: Optional[str], season: str, near: Optional[date] = None
-) -> tuple[Optional[date], Optional[time]]:
+    text: str | None, season: str, near: date | None = None
+) -> tuple[date | None, time | None]:
     """Give the date and the time of a results row.
 
     A row without the year ('03.04. 15:00') gets a year of the season label.
@@ -387,7 +387,7 @@ def row_datetime(
     if found is None:
         return None, None
     day, month, year, hour, minute = found.groups()
-    kickoff: Optional[time] = None
+    kickoff: time | None = None
     if hour is not None:
         try:
             kickoff = time(int(hour), int(minute))
@@ -415,14 +415,14 @@ def row_datetime(
 
 def to_source_match(
     row: ResultRow,
-    page: Optional[MatchPage],
+    page: MatchPage | None,
     *,
     league_code: str,
     season: str,
     timezone: str,
     raw_documents: tuple[str, ...] = (),
-    near: Optional[date] = None,
-) -> Optional[SourceMatch]:
+    near: date | None = None,
+) -> SourceMatch | None:
     """
     Make a SourceMatch from a results row and its match page.
 
@@ -470,8 +470,8 @@ def to_source_match(
         if pen_home is None or pen_away is None:
             pen_home = pen_away = None
 
-    match_date: Optional[date] = None
-    kickoff_local: Optional[time] = None
+    match_date: date | None = None
+    kickoff_local: time | None = None
     if page and page.kickoff:
         match_date, kickoff_local = page.kickoff.date(), page.kickoff.time()
     else:

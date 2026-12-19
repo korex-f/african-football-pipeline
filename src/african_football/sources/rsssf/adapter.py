@@ -31,7 +31,6 @@ import asyncio
 import re
 from datetime import date
 from pathlib import Path
-from typing import Optional
 from urllib.parse import urldefrag, urljoin
 
 from african_football.models.league_model import LeagueConfig
@@ -93,9 +92,9 @@ class RsssfAdapter:
     def __init__(
         self,
         logger: PipelineLogger,
-        http: Optional[RsssfHttp] = None,
-        today: Optional[date] = None,
-        raw_root: Optional[Path] = None,
+        http: RsssfHttp | None = None,
+        today: date | None = None,
+        raw_root: Path | None = None,
     ) -> None:
         self.logger = logger
         self.http = http or RsssfHttp()
@@ -105,7 +104,7 @@ class RsssfAdapter:
         # like a result but that the parser could not read.
         self.problems: list[str] = []
         # The league choice of the last parse() (decision 24).
-        self.league_choice: Optional[LeagueChoice] = None
+        self.league_choice: LeagueChoice | None = None
 
     async def discover_seasons(self, league: LeagueConfig) -> list[SeasonRecord]:
         """Give the seasons of the league that RSSSF has, oldest first.
@@ -170,7 +169,8 @@ class RsssfAdapter:
 
         if store.has(page_url, league.timezone):
             document = store.get(page_url)
-            assert document is not None
+            if document is None:
+                raise RuntimeError(f"RawStore has {page_url} but get() returned None")
             return [document]
 
         self.logger.log(f"RSSSF: get {page_url}")
@@ -298,7 +298,8 @@ class RsssfAdapter:
         of one of the two labels). Else the adapter gets the page and keeps
         it in the folder of the label that the title gives.
         """
-        assert record.url is not None
+        if record.url is None:
+            raise RsssfConfigError(f"Season {record.season} has no RSSSF URL")
         page_url = urldefrag(record.url)[0]
         year = record.end_year
         two_years = season_label(year - 1, year)
@@ -339,8 +340,8 @@ class RsssfAdapter:
         self,
         entry: IndexEntry,
         index_url: str,
-        labels: Optional[dict[str, str]] = None,
-    ) -> Optional[SeasonRecord]:
+        labels: dict[str, str] | None = None,
+    ) -> SeasonRecord | None:
         """Make a SeasonRecord from a line of the list, or give None.
 
         labels: the rsssf_labels of leagues.yaml. A label of the list that

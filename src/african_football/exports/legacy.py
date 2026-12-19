@@ -20,7 +20,7 @@ Do not use this format for new outputs. It is only for the current
 JSON and TXT files.
 """
 
-from typing import Any, Optional
+from typing import Any
 
 from african_football.models.source_match import MatchStatus, SourceMatch
 
@@ -35,7 +35,7 @@ def _legacy_date(match: SourceMatch) -> str:
     return text
 
 
-def _text(value: Optional[int]) -> Optional[str]:
+def _text(value: int | None) -> str | None:
     return str(value) if value is not None else None
 
 

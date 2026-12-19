@@ -30,7 +30,7 @@ Typical usage:
 import asyncio
 import random
 from datetime import date
-from typing import Any, Optional
+from typing import Any
 
 from playwright.async_api import (
     Browser,
@@ -156,8 +156,8 @@ class SoccerwayAdapter:
         # The halftime counts of the match pages that loaded in this fetch.
         self._with_halftime = 0
         self._without_halftime: list[str] = []
-        self._playwright: Optional[Playwright] = None
-        self._browser: Optional[Browser] = browser
+        self._playwright: Playwright | None = None
+        self._browser: Browser | None = browser
         self._owns_browser = browser is None
         # The parsed match pages, by sha256. A real match page has approximately
         # 450 KB of HTML and takes approximately 150 ms to parse. fetch and
@@ -544,7 +544,8 @@ class SoccerwayAdapter:
     async def _pause(self, factor: float = 1) -> None:
         low, high = self.delay
         if high > 0:
-            await asyncio.sleep(random.uniform(low * factor, high * factor))
+            # Non-cryptographic jitter to space out page loads politely.
+            await asyncio.sleep(random.uniform(low * factor, high * factor))  # noqa: S311
 
     # -----------------------------------------------------------------------
     # Step 3: parse
@@ -576,7 +577,7 @@ class SoccerwayAdapter:
             matches = []
             # The date of the row above: a row date without the year (an awarded
             # match has no match page) gets the year nearest to it.
-            near: Optional[date] = None
+            near: date | None = None
             for row in parse_results_page(store.load(results)):
                 page = None
                 raw_documents: tuple[str, ...] = (results.sha256,)
@@ -606,10 +607,10 @@ class SoccerwayAdapter:
         league: LeagueConfig,
         season: SeasonRecord,
         row: ResultRow,
-        page: Optional[MatchPage],
+        page: MatchPage | None,
         raw_documents: tuple[str, ...],
-        near: Optional[date] = None,
-    ) -> Optional[SourceMatch]:
+        near: date | None = None,
+    ) -> SourceMatch | None:
         """Call to_source_match. Return None if the data breaks a rule."""
         try:
             return to_source_match(

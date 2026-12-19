@@ -228,7 +228,7 @@ def compare_season(
     counts: Counter[str] = Counter()
     for key in sorted(our_pairs.keys() | their_pairs.keys()):
         mine, other = our_pairs.get(key, []), their_pairs.get(key, [])
-        for a, b in zip(mine, other):
+        for a, b in zip(mine, other, strict=False):
             if a["score"] != b["score"]:
                 counts["score"] += 1
                 if len(result.score_diff) < EXAMPLES:

@@ -108,7 +108,8 @@ def remove_old_labels(
             "SELECT season_id FROM seasons WHERE league_code = %s AND label = %s",
             (league_code, label),
         ).fetchone()
-        assert row is not None
+        if row is None:
+            raise RuntimeError(f"Season {league_code}/{label} vanished during cleanup")
         params = {"season_id": row[0]}
         for statement in _REMOVE_RSSSF + _REMOVE_EMPTY_SEASON:
             conn.execute(statement, params)  # pyright: ignore[reportArgumentType]

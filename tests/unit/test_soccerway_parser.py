@@ -7,7 +7,7 @@ browser or the network.
 
 from datetime import date, datetime, time
 from pathlib import Path
-from typing import Any, Optional
+from typing import Any
 
 import pytest
 from pydantic import ValidationError
@@ -29,9 +29,9 @@ FIXTURES = Path(__file__).parent.parent / "fixtures" / "soccerway"
 
 def _convert(
     row: ResultRow,
-    page: Optional[MatchPage] = None,
+    page: MatchPage | None = None,
     raw_documents: tuple[str, ...] = (),
-) -> Optional[SourceMatch]:
+) -> SourceMatch | None:
     """Call to_source_match with the league context of the tests."""
     return to_source_match(
         row,
@@ -45,7 +45,7 @@ def _convert(
 
 def _match(
     row: ResultRow,
-    page: Optional[MatchPage] = None,
+    page: MatchPage | None = None,
     raw_documents: tuple[str, ...] = (),
 ) -> SourceMatch:
     """Call _convert, and make sure that the result is a SourceMatch."""
