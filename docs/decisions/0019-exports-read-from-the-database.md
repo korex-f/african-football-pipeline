@@ -1,6 +1,6 @@
 # 19. The exports read from the database, and the coverage uses n × (n − 1)
 
-*Status: accepted (November 2026). [All decisions](README.md)*
+*Status: accepted (November 2026); legacy JSON/TXT export path and `FootballScraper` superseded by [decision 61](0061-retire-legacy-pipeline-v2.md). [All decisions](README.md)*
 
 - **What:** `FootballScraper` writes the run to the database, then reads the matches back with `read_season_matches()` (`db/reader.py`). The JSON and TXT exports use the matches from the database, not the matches in memory. Each successful run also writes `season_coverage`. The scraper needs `DATABASE_URL`.
 - **Why:** [Decision 5](0005-postgresql-after-source-neutral-model.md) makes PostgreSQL the single source of truth. If the exports used the data in memory, the files could show data that the database does not have, for example after a database error. Now the files show only what the database has.

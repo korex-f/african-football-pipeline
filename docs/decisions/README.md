@@ -60,3 +60,10 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 52 | [Wrong home teams and repeated lines of RSSSF](0052-swapped-and-repeated-matches.md) |
 | 53 | [DR Congo Linafoot: RSSSF labels by the last year, anchors in competition headings](0053-dr-congo-linafoot.md) |
 | 54 | [The RSSSF page title gives the label of a season over two years](0054-rsssf-labels-from-the-page-title.md) |
+| 55 | [Short-lived PostgreSQL connections, keepalives, retries, and stale-run cleanup](0055-short-lived-db-connections-and-resilience.md) |
+| 56 | [Exact season-scoped team matching in exports, once-per-league sync, and safe canonical renames](0056-exact-export-team-matching-and-league-sync.md) |
+| 57 | [Query indexes (migration 007), batched submission counts, and explicit ProjectPaths](0057-indexes-batched-submission-and-explicit-paths.md) |
+| 58 | [Shared Playwright browser per league and lazy RSSSF title discovery](0058-shared-browser-and-lazy-rsssf-discovery.md) |
+| 59 | [Security and supply-chain hardening for Airflow, GitHub Actions, and RawStore](0059-security-and-supply-chain-hardening.md) |
+| 60 | [Split the RSSSF parser, expand Ruff rules, and add coverage and CLI entrypoints](0060-rsssf-parser-split-and-quality-gates.md) |
+| 61 | [Retire the legacy JSON/TXT pipeline, main.py, and federation scrapers (v2.0.0)](0061-retire-legacy-pipeline-v2.md) |

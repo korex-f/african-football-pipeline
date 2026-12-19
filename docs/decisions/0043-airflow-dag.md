@@ -1,6 +1,6 @@
 # 43. The Airflow DAG calls the library: one task for each league
 
-*Status: accepted (December 2026). Roadmap step 6, part 5 (6.5). [All decisions](README.md)*
+*Status: accepted (December 2026). Roadmap step 6, part 5 (6.5). Path handling extended by [decision 57](0057-indexes-batched-submission-and-explicit-paths.md), security hardened by [decision 59](0059-security-and-supply-chain-hardening.md), and `main.py` superseded by [decision 61](0061-retire-legacy-pipeline-v2.md). [All decisions](README.md)*
 
 - **What:** A new DAG `african_football_pipeline` runs the pipeline each Monday at 03:00 (Africa/Lagos): the migrations, then each league (both sources, the checks, the submission files), then a report. The old DAG and its task code (`airflow/plugins/pipeline_tasks.py`) are removed.
 - **Why:** The old DAG had a copy of the pipeline from before step 6: Soccerway only, no checks, no resume, a TXT file for each season, and its own team-name code. A pipeline that runs without a person must use the same code as the command line.
