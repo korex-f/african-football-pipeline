@@ -20,12 +20,13 @@ To apply the migrations, run:
 """
 
 import hashlib
-import os
 import re
 from dataclasses import dataclass
 from pathlib import Path
 
 import psycopg
+
+from african_football.db.queries import require_database_url
 
 # The folder of the migration files of the pipeline.
 MIGRATIONS_DIR = Path(__file__).parent / "migrations"
@@ -236,9 +237,9 @@ def main() -> None:
     """
     # SystemExit with a text writes the text to stderr and stops the program
     # with exit code 1, without a traceback.
-    database_url = os.environ.get("DATABASE_URL")
-    if not database_url:
-        raise SystemExit("Error: DATABASE_URL environment variable is not set.")
+    database_url = require_database_url(
+        "Error: DATABASE_URL environment variable is not set."
+    )
 
     # autocommit=True gives each migration its own real transaction. See the
     # comment in migrate().

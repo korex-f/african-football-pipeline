@@ -17,14 +17,13 @@ proof.
 The functions at the start of the module do not use the database.
 """
 
-import os
-import sys
 from dataclasses import dataclass
 
 import psycopg
 
 from african_football.config.config_loader import load_leagues
 from african_football.db import coverage
+from african_football.db.queries import LATEST_SUCCEEDED_RUNS_CTE, require_database_url
 from african_football.db.teams import LEAGUES_FILE
 
 
@@ -135,13 +134,8 @@ def source_facts(conn: psycopg.Connection, league_code: str) -> list[SourceFacts
         order of the season and the source.
     """
     rows = conn.execute(
-        """
-        WITH latest AS (
-            SELECT season_id, source, max(run_id) AS run_id
-            FROM collection_runs
-            WHERE status = 'succeeded'
-            GROUP BY season_id, source
-        ),
+        f"""
+        WITH {LATEST_SUCCEEDED_RUNS_CTE},
         run_matches AS (
             SELECT
                 m.season_id, m.source, l.run_id, m.source_match_pk,
@@ -215,7 +209,7 @@ def source_facts(conn: psycopg.Connection, league_code: str) -> list[SourceFacts
         LEFT JOIN tables AS tb
             ON m.season_id = tb.season_id AND m.source = tb.source
         ORDER BY m.season_id, m.source
-        """,
+        """,  # noqa: S608 — built from LiteralString CTE constant
         (league_code,),
     ).fetchall()
     return [SourceFacts(*row) for row in rows]
@@ -284,9 +278,7 @@ def main() -> None:
     Run it after season_links and match_pairs. Each league has its own
     transaction. A line is printed only after the commit.
     """
-    url = os.environ.get("DATABASE_URL")
-    if not url:
-        sys.exit("DATABASE_URL is not set. Run uv run --env-file .env python -m ...")
+    url = require_database_url()
 
     leagues = load_leagues(LEAGUES_FILE)
 

@@ -31,7 +31,6 @@ its sources, or if the discovery of a league failed in all its sources.
 
 import argparse
 import asyncio
-import os
 import sys
 from collections.abc import AsyncIterator, Sequence
 from contextlib import AsyncExitStack, asynccontextmanager
@@ -47,6 +46,7 @@ from african_football.config.config_loader import load_leagues, select_leagues
 from african_football.config.paths import ProjectPaths
 from african_football.db.match_pairs import write_pairs
 from african_football.db.migrate import pending
+from african_football.db.queries import require_database_url
 from african_football.db.season_labels import remove_old_labels
 from african_football.db.season_links import link_overrides, link_seasons
 from african_football.db.teams import LEAGUES_FILE, read_team_files, sync_teams
@@ -543,9 +543,7 @@ def _has_failures(reports: Sequence[LeagueReport]) -> bool:
 async def run(argv: Sequence[str] | None = None) -> int:
     """The command line. Returns the exit code."""
     args = parse_args(argv)
-    database_url = os.environ.get("DATABASE_URL")
-    if not database_url:
-        sys.exit("DATABASE_URL is not set. Run: uv run --env-file .env python -m ...")
+    database_url = require_database_url()
     with psycopg.connect(database_url, connect_timeout=10) as conn:
         missing = pending(conn)
     if missing:
