@@ -36,6 +36,7 @@ from pathlib import Path
 from typing import Any, Optional
 
 import psycopg
+from playwright.async_api import Browser
 
 from african_football.db.loader import LoadSummary, RunRecorder
 from african_football.db.reader import read_season_matches
@@ -111,6 +112,7 @@ class FootballScraper:
         raw_root: Path = DEFAULT_RAW_ROOT,
         database_url: Optional[str] = None,
         source: str = SOURCES[0],
+        browser: Optional[Browser] = None,
     ) -> None:
         if source not in SOURCES:
             raise ValueError(f"Unknown source {source!r}; use one of {SOURCES}")
@@ -129,6 +131,7 @@ class FootballScraper:
         self.load_summary: Optional[LoadSummary] = None
         self._stack: Optional[AsyncExitStack] = None
         self._adapter: Optional[SourceAdapter] = None
+        self._browser: Optional[Browser] = browser
         self.stats: dict[str, Any] = {
             "total_matches": 0,
             "stages": [],
@@ -150,7 +153,7 @@ class FootballScraper:
             self._adapter = RsssfAdapter(self.logger)
         else:
             self._adapter = await self._stack.enter_async_context(
-                SoccerwayAdapter(self.logger, self.headless)
+                SoccerwayAdapter(self.logger, self.headless, browser=self._browser)
             )
         return self
 

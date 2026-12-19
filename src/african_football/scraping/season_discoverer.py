@@ -19,7 +19,7 @@ import re
 from datetime import date
 from typing import Any
 
-from playwright.async_api import Browser, Page, async_playwright
+from playwright.async_api import Browser, Page, Playwright, async_playwright
 
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import (
@@ -50,6 +50,7 @@ class SeasonDiscoverer:
         league: LeagueConfig,
         logger: PipelineLogger,
         headless: bool = True,
+        browser: Browser | None = None,
     ) -> None:
         """
         Initialise the SeasonDiscoverer.
@@ -60,23 +61,34 @@ class SeasonDiscoverer:
             headless: Whether to run the browser in headless mode.
                       Set to False during development for visibility.
                       Defaults to True for pipeline use.
+            browser:  Optional open Playwright browser to reuse. When given,
+                      this discoverer does not launch or close the browser.
         """
         self.league = league
         self.logger = logger
         self.headless = headless
-        self._browser: Browser | None = None
+        self._browser: Browser | None = browser
+        self._owns_browser = browser is None
+        self._playwright: Playwright | None = None
 
     async def __aenter__(self) -> "SeasonDiscoverer":
-        """Start the Playwright browser."""
-        self._playwright = await async_playwright().start()
-        self._browser = await self._playwright.chromium.launch(headless=self.headless)
+        """Start the Playwright browser when no shared browser was provided."""
+        if self._browser is None:
+            self._playwright = await async_playwright().start()
+            self._browser = await self._playwright.chromium.launch(
+                headless=self.headless
+            )
         return self
 
     async def __aexit__(self, *args: Any) -> None:
-        """Close the Playwright browser."""
-        if self._browser:
-            await self._browser.close()
-        await self._playwright.stop()
+        """Close the Playwright browser if this discoverer launched it."""
+        if self._owns_browser:
+            if self._browser is not None:
+                await self._browser.close()
+                self._browser = None
+            if self._playwright is not None:
+                await self._playwright.stop()
+                self._playwright = None
 
     async def discover(self) -> list[SeasonRecord]:
         """
