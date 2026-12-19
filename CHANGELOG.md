@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Remove dead code, validate rsssf_league regexes, and deduplicate DB helpers
+
+**What happened:** Removed unused code (`src/__init__.py`, `SeasonDiscoverer._is_ongoing()`, `url_builder.build_url_split()` / `build_url_single()` / `resolve_url()`, and unused `LeagueConfig.fetch_venue` / `fetch_lineups` / `fetch_scorers` / `fetch_cards`). Added `re.compile()` validation for `rsssf_league` in `config/config_loader.py`, shared `parse_season_label()` with `db/teams.py`, and extracted `require_database_url()` and `LATEST_SUCCEEDED_RUNS_CTE` into `src/african_football/db/queries.py`.
+
+**Why it was necessary:** Dead code obscured the real architecture and lowered test coverage. Invalid `rsssf_league` regexes were only caught mid-scrape instead of during configuration load. Duplicating `DATABASE_URL` checks across seven CLIs and repeating the `latest` succeeded-runs CTE across database modules increased drift risk.
+
+**How the project did it:** Deleted unused modules and attributes and updated affected unit tests. Added `parse_season_label()` and `rsssf_league` regex compilation in `config/config_loader.py`, switched `db/teams.py` to reuse `parse_season_label()`, created `db/queries.py` with `LATEST_SUCCEEDED_RUNS_CTE` (`LiteralString`) and `require_database_url()`, and wired both across `db/` and `pipeline/`.
+
+**Verification:** All CI checks pass (`ruff`, `basedpyright`, `sqlfluff`), plus the full unit test suite and PostgreSQL integration tests for `season_links`, `match_pairs`, `verification`, and `teams`.
+
+**Trade-offs:** `season_start_year()` in `db/teams.py` now requires four-digit split years (`2020/2021`) matching `config_loader.py` and all existing `config/canonical_teams/` files.
+
 ## December 2026: Add coverage reporting, CLI scripts, unified version, and Ruby converter test
 
 **What happened:** Added `pytest-cov` and `[tool.coverage.*]` configuration in `pyproject.toml`, enabled `--cov=african_football --cov-report=term-missing` in `.github/workflows/ci.yml`, and added a test for `scripts/football_txt_to_json.rb` in `tests/unit/test_football_txt_to_json.py` (run in CI's `openfootball` job). Added `[project.scripts]` (`af-run`, `af-submission`, `af-scheduled`, `af-migrate`), unified the package version (`1.2.0`) through `src/african_football/__init__.py`, and added `--headless` and `raw_root=DEFAULT_RAW_ROOT` to `main.py`.

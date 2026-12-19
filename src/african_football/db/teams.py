@@ -42,9 +42,6 @@ To list the names of a league that have no team:
 """
 
 import argparse
-import os
-import re
-import sys
 from dataclasses import dataclass
 from difflib import get_close_matches
 from pathlib import Path
@@ -52,8 +49,9 @@ from pathlib import Path
 import psycopg
 import yaml
 
-from african_football.config.config_loader import load_leagues
+from african_football.config.config_loader import load_leagues, parse_season_label
 from african_football.db.coverage import refresh_coverage
+from african_football.db.queries import require_database_url
 from african_football.models.league_model import LeagueConfig
 
 # The folder of the files of the canonical teams.
@@ -162,8 +160,6 @@ def read_team_files(
     return files
 
 
-_SEASON_LABEL = re.compile(r"(\d{4})(?:/\d{2,4})?")
-
 # The seasons of one name, as start years: (first, last), None for no limit.
 _Years = tuple[int | None, int | None]
 
@@ -174,10 +170,13 @@ def season_start_year(label: str) -> int:
 
     Raises TeamsError if the label has another form.
     """
-    found = _SEASON_LABEL.fullmatch(label.strip())
-    if found is None:
-        raise TeamsError(f"{label!r} is not a season label (for example 2020/2021)")
-    return int(found.group(1))
+    try:
+        start, _end = parse_season_label(label)
+    except ValueError as e:
+        raise TeamsError(
+            f"{label!r} is not a season label (for example 2020/2021)"
+        ) from e
+    return start
 
 
 def _years(first: str | None, last: str | None) -> _Years:
@@ -484,9 +483,7 @@ def main(argv: list[str] | None = None) -> None:
     review.add_argument("league", help="a league code, for example npfl")
     args = parser.parse_args(argv)
 
-    url = os.environ.get("DATABASE_URL")
-    if not url:
-        sys.exit("DATABASE_URL is not set. Run: uv run --env-file .env python -m ...")
+    url = require_database_url()
 
     with psycopg.connect(url, autocommit=True) as conn:
         if args.command == "sync":

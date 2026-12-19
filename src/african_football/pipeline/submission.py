@@ -35,7 +35,6 @@ Usage:
 """
 
 import argparse
-import os
 import statistics
 import sys
 from collections.abc import Sequence
@@ -47,6 +46,7 @@ import psycopg
 
 from african_football.config.config_loader import load_leagues, select_leagues
 from african_football.db.coverage import expected_matches
+from african_football.db.queries import require_database_url
 from african_football.db.reader import read_season_matches
 from african_football.db.teams import LEAGUES_FILE, name_key
 from african_football.exports.football_txt import heading_title, render_season
@@ -438,9 +438,7 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
 def main(argv: Sequence[str] | None = None) -> int:
     """The command line. Returns the exit code."""
     args = parse_args(argv)
-    database_url = os.environ.get("DATABASE_URL")
-    if not database_url:
-        sys.exit("DATABASE_URL is not set. Run: uv run --env-file .env python -m ...")
+    database_url = require_database_url()
     try:
         leagues = select_leagues(load_leagues(LEAGUES_FILE), args.league)
     except ValueError as e:

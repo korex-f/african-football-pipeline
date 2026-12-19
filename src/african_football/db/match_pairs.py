@@ -13,14 +13,13 @@ tests can give them the cases of the real data directly.
 """
 
 import itertools
-import os
-import sys
 from dataclasses import dataclass
 from datetime import date
 
 import psycopg
 
 from african_football.config.config_loader import load_leagues
+from african_football.db.queries import LATEST_SUCCEEDED_RUNS_CTE, require_database_url
 from african_football.db.teams import LEAGUES_FILE
 
 # One row of fixture_rows(): season_key, source, home_team_id, away_team_id,
@@ -208,13 +207,8 @@ def fixture_rows(conn: psycopg.Connection, league_code: str) -> list[FixtureRow]
     # Resolve transitive links (season_id_a < season_id_b) and collapse
     # multiple links sharing season_id_b so each match joins at most one root.
     rows = conn.execute(
-        """
-        WITH RECURSIVE latest AS (
-            SELECT season_id, source, max(run_id) AS run_id
-            FROM collection_runs
-            WHERE status = 'succeeded'
-            GROUP BY season_id, source
-        ),
+        f"""
+        WITH RECURSIVE {LATEST_SUCCEEDED_RUNS_CTE},
         link_root(season_id, root_id) AS (
             SELECT season_id_b, season_id_a
             FROM season_links
@@ -239,7 +233,7 @@ def fixture_rows(conn: psycopg.Connection, league_code: str) -> list[FixtureRow]
         AND m.away_team_id IS NOT NULL
         ORDER BY season_key, m.home_team_id,
         m.away_team_id, m.source, m.source_match_pk
-        """,
+        """,  # noqa: S608 — built from LiteralString CTE constant
         (league_code,),
     ).fetchall()
 
@@ -359,9 +353,7 @@ def main() -> None:
     Each league has its own transaction, as in season_links.main(). A line
     is printed only after the commit.
     """
-    url = os.environ.get("DATABASE_URL")
-    if not url:
-        sys.exit("DATABASE_URL is not set. Run uv run --env-file .env python -m ...")
+    url = require_database_url()
 
     leagues = load_leagues(LEAGUES_FILE)
 

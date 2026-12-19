@@ -10,7 +10,8 @@ from datetime import date
 
 import pytest
 
-from african_football.config.config_loader import load_leagues
+from african_football.config.config_loader import load_leagues, parse_season_label
+from african_football.db.queries import require_database_url
 from african_football.models.league_model import LeagueConfig, SwappedMatch
 from tests.helpers import write_yaml
 
@@ -33,31 +34,6 @@ class TestLoadLeagues:
         assert league.country == "nigeria"
         assert league.slug == "npfl"
         assert league.fetch_halftime is True
-
-    def test_optional_flags_default_to_false(self, tmp_path, sample_league_yaml_data):
-        config_file = write_yaml(tmp_path, sample_league_yaml_data)
-        league = load_leagues(config_file)[0]
-        assert league.fetch_venue is False
-        assert league.fetch_lineups is False
-        assert league.fetch_scorers is False
-        assert league.fetch_cards is False
-
-    def test_optional_flags_load_when_present(self, tmp_path, sample_league_yaml_data):
-        data = sample_league_yaml_data.copy()
-        data["leagues"][0].update(
-            {
-                "fetch_venue": True,
-                "fetch_lineups": True,
-                "fetch_scorers": True,
-                "fetch_cards": True,
-            }
-        )
-        config_file = write_yaml(tmp_path, data)
-        league = load_leagues(config_file)[0]
-        assert league.fetch_venue is True
-        assert league.fetch_lineups is True
-        assert league.fetch_scorers is True
-        assert league.fetch_cards is True
 
     def test_rsssf_fields_default_to_empty(self, tmp_path, sample_league_yaml_data):
         league = load_leagues(write_yaml(tmp_path, sample_league_yaml_data))[0]
@@ -326,3 +302,28 @@ class TestLoadLeagues:
         config_file = write_yaml(tmp_path, {"leagues": []})
         result = load_leagues(config_file)
         assert result == []
+
+    def test_raises_value_error_for_invalid_rsssf_league_regex(
+        self, tmp_path, sample_league_yaml_data
+    ):
+        sample_league_yaml_data["leagues"][0]["rsssf_league"] = "[unclosed"
+        config_file = write_yaml(tmp_path, sample_league_yaml_data)
+        with pytest.raises(ValueError, match="invalid rsssf_league regex"):
+            load_leagues(config_file)
+
+
+def test_parse_season_label_validates_single_and_split_years():
+    assert parse_season_label("2021") == (2021, 2021)
+    assert parse_season_label("2020/2021") == (2020, 2021)
+    with pytest.raises(ValueError, match="not a valid season label"):
+        parse_season_label("2020/2022")
+    with pytest.raises(ValueError, match="not a season label"):
+        parse_season_label("2020/21")
+
+
+def test_require_database_url_reads_env_or_exits(monkeypatch):
+    monkeypatch.setenv("DATABASE_URL", "postgresql://example")
+    assert require_database_url() == "postgresql://example"
+    monkeypatch.delenv("DATABASE_URL", raising=False)
+    with pytest.raises(SystemExit, match="DATABASE_URL"):
+        require_database_url()

@@ -20,7 +20,29 @@ import yaml
 from african_football.models.league_model import LeagueConfig, SwappedMatch
 
 # A season label of the pipeline: '2021' or '2020/2021' (decision 20).
-_SEASON_LABEL = re.compile(r"(?P<start>\d{4})(?:/(?P<end>\d{4}))?")
+SEASON_LABEL_RE = re.compile(r"(?P<start>\d{4})(?:/(?P<end>\d{4}))?")
+
+
+def parse_season_label(label: str) -> tuple[int, int]:
+    """Validate and split a season label into (start_year, end_year).
+
+    Accepts 'YYYY' or 'YYYY/YYYY' where end_year == start_year + 1.
+
+    Raises:
+        ValueError: The label does not match the expected format.
+    """
+    match = SEASON_LABEL_RE.fullmatch(label.strip())
+    if match is None:
+        raise ValueError(f"{label!r} is not a season label (for example 2020/2021)")
+    start = int(match["start"])
+    if match["end"] is None:
+        return start, start
+    end = int(match["end"])
+    if end != start + 1:
+        raise ValueError(
+            f"{label!r} is not a valid season label (end must follow start)"
+        )
+    return start, end
 
 
 def load_leagues(config_path: str | Path) -> list[LeagueConfig]:
@@ -103,6 +125,16 @@ def _parse_league_entry(entry: dict) -> LeagueConfig:
             f"League '{entry['code']}' has an unknown timezone: {entry['timezone']!r}"
         ) from e
 
+    rsssf_league = entry.get("rsssf_league", "")
+    if rsssf_league:
+        try:
+            re.compile(rsssf_league)
+        except re.error as e:
+            raise ValueError(
+                f"League '{entry['code']}' has an invalid rsssf_league regex "
+                f"{rsssf_league!r}: {e}"
+            ) from e
+
     return LeagueConfig(
         code=entry["code"],
         name=entry["name"],
@@ -111,13 +143,9 @@ def _parse_league_entry(entry: dict) -> LeagueConfig:
         fetch_halftime=entry["fetch_halftime"],
         timezone=entry["timezone"],
         submission_code=entry.get("submission_code", ""),
-        fetch_venue=entry.get("fetch_venue", False),
-        fetch_lineups=entry.get("fetch_lineups", False),
-        fetch_scorers=entry.get("fetch_scorers", False),
-        fetch_cards=entry.get("fetch_cards", False),
         rsssf_index=entry.get("rsssf_index", ""),
         rsssf_section=_section(entry.get("rsssf_section", "")),
-        rsssf_league=entry.get("rsssf_league", ""),
+        rsssf_league=rsssf_league,
         rsssf_labels=_rsssf_labels(entry.get("rsssf_labels")),
         season_links=_season_links(entry.get("season_links", [])),
         expected_matches=_expected_matches(entry.get("expected_matches")),
@@ -154,13 +182,12 @@ def _rsssf_labels(value: dict | None) -> dict[str, str]:
     for key, target in value.items():
         rsssf, season = str(key), str(target)
         for label in (rsssf, season):
-            match = _SEASON_LABEL.fullmatch(label)
-            # The second year must be the year after the first (decision 20).
-            if match is None or (
-                match["end"] is not None
-                and int(match["end"]) != int(match["start"]) + 1
-            ):
-                raise ValueError(f"rsssf_labels: {label!r} is not a season label.")
+            try:
+                parse_season_label(label)
+            except ValueError as e:
+                raise ValueError(
+                    f"rsssf_labels: {label!r} is not a season label."
+                ) from e
         if rsssf == season:
             raise ValueError(f"rsssf_labels: {rsssf!r} gives the same label.")
         if season in labels.values():

@@ -12,13 +12,12 @@ matches were played.
 """
 
 import itertools
-import os
-import sys
 from datetime import date
 
 import psycopg
 
 from african_football.config.config_loader import load_leagues
+from african_football.db.queries import LATEST_SUCCEEDED_RUNS_CTE, require_database_url
 from african_football.db.teams import LEAGUES_FILE
 
 # Two different seasons of one league share almost no days, and one season of
@@ -93,13 +92,8 @@ def season_ranges(
     # id is for one season and one source, thus the join on the run id is
     # sufficient: it keeps only the matches of that run.
     rows = conn.execute(
-        """
-        WITH latest AS (
-            SELECT season_id, source, max(run_id) AS run_id
-            FROM collection_runs
-            WHERE status = 'succeeded'
-            GROUP BY season_id, source
-        )
+        f"""
+        WITH {LATEST_SUCCEEDED_RUNS_CTE}
         SELECT m.season_id, m.source,
                min(m.match_date) AS first_date,
                max(m.match_date) AS last_date
@@ -109,7 +103,7 @@ def season_ranges(
         WHERE s.league_code = %s AND m.match_date IS NOT NULL
         GROUP BY m.season_id, m.source
         ORDER BY m.season_id, m.source
-        """,
+        """,  # noqa: S608 — built from LiteralString CTE constant
         (league_code,),
     ).fetchall()
 
@@ -260,9 +254,7 @@ def main() -> None:
     links of that league stay as they were, and the other leagues keep
     their new links. A line is printed only after the commit.
     """
-    url = os.environ.get("DATABASE_URL")
-    if not url:
-        sys.exit("DATABASE_URL is not set. Run uv run --env-file .env python -m ...")
+    url = require_database_url()
 
     leagues = load_leagues(LEAGUES_FILE)
 

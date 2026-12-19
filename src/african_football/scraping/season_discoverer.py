@@ -265,31 +265,6 @@ class SeasonDiscoverer:
         return False
 
     @staticmethod
-    def _is_ongoing(
-        end_year: int, champion: str | None, has_no_winner_text: bool
-    ) -> bool:
-        """
-        Determine if a season is currently ongoing.
-
-        A season is considered ongoing if:
-        - Its end year is the current year or later, AND
-        - It has no champion AND no explicit 'No winner' text
-        (which would indicate a historical voided season)
-
-        Args:
-            end_year:           The season's end year.
-            champion:           Champion name or None.
-            has_no_winner_text: Whether the row has explicit 'No winner' text.
-
-        Returns:
-            True if the season appears to be currently ongoing.
-        """
-        if end_year < date.today().year:
-            return False
-        # Current or future year with no winner and no explicit text -> ongoing
-        return champion is None and not has_no_winner_text
-
-    @staticmethod
     def _parse_years_from_href(href: str) -> tuple[int | None, int | None]:
         """
         Parse start and end years from a Soccerway season href.
