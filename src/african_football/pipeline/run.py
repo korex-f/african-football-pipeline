@@ -33,13 +33,15 @@ import argparse
 import asyncio
 import os
 import sys
-from collections.abc import Sequence
+from collections.abc import AsyncIterator, Sequence
+from contextlib import AsyncExitStack, asynccontextmanager
 from dataclasses import dataclass, field
 from datetime import date
 from functools import partial
 from pathlib import Path
 
 import psycopg
+from playwright.async_api import Browser, async_playwright
 
 from african_football.config.config_loader import load_leagues, select_leagues
 from african_football.db.match_pairs import write_pairs
@@ -116,11 +118,43 @@ class LeagueReport:
         return [o for o in self.outcomes if o.chosen is None]
 
 
+@asynccontextmanager
+async def _shared_browser(
+    league: LeagueConfig, headless: bool
+) -> AsyncIterator[Browser | None]:
+    """Launch one Playwright browser for all Soccerway work of a league.
+
+    Yields None when the league has no Soccerway slug or when Chromium fails
+    to launch, so discover_all() still records the Soccerway error and
+    continues with RSSSF.
+    """
+    if not league.slug:
+        yield None
+        return
+    playwright = None
+    browser: Browser | None = None
+    try:
+        playwright = await async_playwright().start()
+        browser = await playwright.chromium.launch(headless=headless)
+    except Exception:
+        if playwright is not None:
+            await playwright.stop()
+        yield None
+        return
+    try:
+        yield browser
+    finally:
+        if browser.is_connected():
+            await browser.close()
+        await playwright.stop()
+
+
 async def discover_all(
     league: LeagueConfig,
     logger: PipelineLogger,
     headless: bool = True,
     raw_root: Path = DEFAULT_RAW_ROOT,
+    browser: Browser | None = None,
 ) -> tuple[dict[str, list[SeasonRecord]], dict[str, str]]:
     """Give the seasons of each source that has the league.
 
@@ -139,7 +173,9 @@ async def discover_all(
     errors: dict[str, str] = {}
     if league.slug:
         try:
-            async with SeasonDiscoverer(league, logger, headless) as discoverer:
+            async with SeasonDiscoverer(
+                league, logger, headless, browser=browser
+            ) as discoverer:
                 seasons["soccerway"] = await discoverer.discover()
         except Exception as e:
             errors["soccerway"] = str(e)
@@ -326,46 +362,55 @@ async def run_league(
     logger.log_section(f"LEAGUE: {league.name} ({league.code})")
     sync_league_teams(database_url, league)
 
-    by_source, report.discovery_errors = await discover_all(
-        league, logger, headless, raw_root
-    )
-    if "rsssf" in by_source:
-        removed = remove_old_rsssf_labels(database_url, league, by_source["rsssf"])
-        if removed:
-            logger.log(
-                f"{league.code}: RSSSF data of the old labels removed: "
-                f"{', '.join(removed)} (decision 54)"
-            )
-    plans = plan_seasons(by_source)
-    if labels is not None:
-        plans = [
-            p for p in plans if any(s.season in labels for s in p.seasons.values())
-        ]
-    if resume:
-        done = load_done_labels(database_url, league)
-        when = today or date.today()
-        report.skipped = [p.label for p in plans if is_done(p, done, when)]
-        plans = [p for p in plans if p.label not in report.skipped]
-    logger.log(
-        f"{league.code}: {len(plans)} season(s) to run, "
-        f"{len(report.skipped)} done before"
-    )
-
-    if runner is None:
-        runner = partial(
-            scrape_season,
-            logger=logger,
-            database_url=database_url,
-            raw_root=raw_root,
-            headless=headless,
+    async with AsyncExitStack() as stack:
+        browser = (
+            await stack.enter_async_context(_shared_browser(league, headless))
+            if runner is None
+            else None
+        )
+        by_source, report.discovery_errors = (
+            await discover_all(league, logger, headless, raw_root, browser=browser)
+            if browser is not None
+            else await discover_all(league, logger, headless, raw_root)
+        )
+        if "rsssf" in by_source:
+            removed = remove_old_rsssf_labels(database_url, league, by_source["rsssf"])
+            if removed:
+                logger.log(
+                    f"{league.code}: RSSSF data of the old labels removed: "
+                    f"{', '.join(removed)} (decision 54)"
+                )
+        plans = plan_seasons(by_source)
+        if labels is not None:
+            plans = [
+                p for p in plans if any(s.season in labels for s in p.seasons.values())
+            ]
+        if resume:
+            done = load_done_labels(database_url, league)
+            when = today or date.today()
+            report.skipped = [p.label for p in plans if is_done(p, done, when)]
+            plans = [p for p in plans if p.label not in report.skipped]
+        logger.log(
+            f"{league.code}: {len(plans)} season(s) to run, "
+            f"{len(report.skipped)} done before"
         )
 
-    for plan in plans:
-        logger.log_section(f"SEASON: {league.code} {plan.label}")
-        outcome = await run_season(league, plan, runner)
-        report.outcomes.append(outcome)
-        if export:
-            report.files.extend(export_season(outcome, league))
+        if runner is None:
+            runner = partial(
+                scrape_season,
+                logger=logger,
+                database_url=database_url,
+                raw_root=raw_root,
+                headless=headless,
+                browser=browser,
+            )
+
+        for plan in plans:
+            logger.log_section(f"SEASON: {league.code} {plan.label}")
+            outcome = await run_season(league, plan, runner)
+            report.outcomes.append(outcome)
+            if export:
+                report.files.extend(export_season(outcome, league))
 
     if any(o.chosen is not None for o in report.outcomes):
         report.checks = run_checks(database_url, league)
