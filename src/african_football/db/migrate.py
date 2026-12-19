@@ -120,10 +120,10 @@ def pending(conn: psycopg.Connection, folder: Path = MIGRATIONS_DIR) -> list[str
     """Give the names of the migration files that the database does not have.
 
     The function only reads: it does not make schema_migrations. A database
-    without the table has none of the migrations. main.py calls it before a
-    run, thus a database without a new table (for example source_tables of
-    002) stops the run with one message, and not with an SQL error in each
-    season (roadmap step 4, part 4).
+    without the table has none of the migrations. Callers can run it before a
+    pipeline run, thus a database without a new table (for example
+    source_tables of 002) stops with one message instead of an SQL error in
+    each season (roadmap step 4, part 4).
     """
     exists = conn.execute("SELECT to_regclass('schema_migrations')").fetchone()
     applied: set[str] = set()

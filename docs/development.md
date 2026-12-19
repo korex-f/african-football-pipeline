@@ -6,7 +6,7 @@
 
 | Check | What it does |
 |-------|--------------|
-| `ruff check --fix` | Finds code errors. Corrects the errors that it can. |
+| `ruff check --fix` | Finds code errors (rules `E`, `F`, `I`, `B`, `UP`, `S`, `PT`). Corrects the errors that it can. |
 | `ruff format` | Formats the Python code. |
 | `sqlfluff fix` | Formats the SQL files: upper-case keywords, lower-case types and names, aligned column types, a maximum of 88 characters on a line. It stops the commit for a problem that it cannot correct. |
 | `check-yaml`, `check-toml` | Finds syntax errors in YAML and TOML files, for example `config/leagues.yaml`. |
@@ -27,8 +27,8 @@ uv run pre-commit run --all-files
 | Job | Steps | Time |
 |-----|-------|------|
 | `lint` | `ruff format --check`, `ruff check`, `basedpyright`, `sqlfluff lint` | Approximately 15 seconds |
-| `test` | Install Chromium, apply the migrations, then `pytest` | Approximately 1 minute |
-| `openfootball` | Install Ruby and `fbtok` 0.9.1, write sample Football.TXT files, check them with `scripts/check_football_txt.sh` | Approximately 30 seconds |
+| `test` | Install Chromium, apply the migrations, then `pytest --cov=african_football` | Approximately 1 minute |
+| `openfootball` | Install Ruby and `fbtok` 0.9.1, run `tests/unit/test_football_txt_to_json.py`, write sample Football.TXT files, check them with `scripts/check_football_txt.sh` | Approximately 30 seconds |
 
 The three jobs run at the same time. The `lint` job does not install a browser, thus it gives a result quickly. The `openfootball` job checks that the parser of OpenFootball (`fbtok`) reads each form that `exports/football_txt.py` writes ([decision 48](decisions/0048-openfootball-parser-check.md)). Because CI has no database data, `scripts/write_football_txt_samples.py` writes sample files for this check.
 

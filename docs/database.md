@@ -30,7 +30,7 @@ Do not change a file after the runner applied it. The runner records the sha256 
 
 **Airflow.** `airflow/docker-compose.yaml` includes the root `docker-compose.yaml`. Thus, `docker compose up` in `airflow/` also starts `pipeline-db`, and the Airflow tasks get `DATABASE_URL`. The two Compose projects use the same volume. Run only one `pipeline-db` at a time: do `docker compose down` in the root folder before you start Airflow.
 
-**Collection runs.** When `DATABASE_URL` is set, `FootballScraper` writes each scrape to the database ([decision 18](decisions/0018-loader-records-each-run.md)):
+**Collection runs.** `collect_season()` (`src/african_football/pipeline/source_manager.py`) writes each scrape to the database ([decision 18](decisions/0018-loader-records-each-run.md)). For the full table diagram (ERD), refer to [db/README.md](../src/african_football/db/README.md#database-schema-erd):
 
 - `collection_runs`: one row for each run, with the status `running`, `succeeded` or `failed`.
 - `raw_documents`: one row for each stored page (the HTML stays in `data/sources/`).
@@ -38,10 +38,10 @@ Do not change a file after the runner applied it. The runner records the sha256 
 - `source_tables`: the final table of each season and source ([decision 23](decisions/0023-final-tables-and-the-table-check.md)). A run with table rows replaces the table; a run without table rows does not change it.
 - `season_coverage`: one row for each season: the expected matches (n × (n − 1) for n teams), the found matches, and a status.
 
-The exports (JSON and TXT) use the matches of the latest succeeded run, in the sequence of the results page ([decision 19](decisions/0019-exports-read-from-the-database.md)). Thus the pipeline needs the database. Run the CLI with the settings file:
+The OpenFootball Football.TXT submission files read the matches of the latest succeeded run, in the sequence of the results page ([decision 19](decisions/0019-exports-read-from-the-database.md)). Thus the pipeline needs the database. Run the CLI with the settings file:
 
 ```bash
-uv run --env-file .env python main.py
+uv run --env-file .env af-run --league gh_pl
 ```
 
 Useful queries:

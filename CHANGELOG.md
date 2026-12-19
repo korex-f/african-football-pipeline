@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## v2.0.0 (December 2026): Retire legacy pipeline, bump version to 2.0.0, and add database ERD
+
+**What happened:** Retired the legacy JSON/TXT export path and interactive CLI (`main.py`, `src/african_football/scraping/scraper.py`, `src/african_football/exports/legacy.py`, `src/african_football/utils/file_saver.py`, `normalise_team_names()`, `export_season()`, and `ProjectPaths.json_dir`), moved single-season collection directly into `collect_season()` in `src/african_football/pipeline/source_manager.py`, bumped the pipeline version to `2.0.0`, and added a Mermaid Entity-Relationship Diagram (ERD) for all PostgreSQL tables in `README.md` and `src/african_football/db/README.md`.
+
+**Why it was necessary:** The codebase maintained two parallel export pipelines and two CLI entrypoints (`main.py` + `FootballScraper` + `exports/legacy.py` + `utils/file_saver.py` alongside `pipeline/run.py` + `pipeline/submission.py` + `exports/football_txt.py`). Retiring the legacy path removes 3,000+ lines of redundant code and tests, makes PostgreSQL plus OpenFootball Football.TXT the single pipeline path, and justifies a major version bump to `2.0.0`. Adding an ERD documents the full 12-table PostgreSQL schema directly in the repository.
+
+**How the project did it:** Moved `collect_season()`, `DEFAULT_RAW_ROOT`, `SOURCES`, and `PIPELINE_VERSION` into `pipeline/source_manager.py`, updated `scrape_season()` to call `collect_season()` directly, moved `build_season_str()` into `pipeline/submission.py`, and removed `export_season()` from `pipeline/run.py` and `json_dir` from `config/paths.py`. Deleted the retired modules and legacy-only tests, migrated the remaining unit and PostgreSQL integration tests to `collect_season()`, bumped the package version to `2.0.0` in `pyproject.toml`, `src/african_football/__init__.py`, and `uv.lock`, and updated `README.md`, `src/african_football/db/README.md`, `docs/database.md`, `docs/development.md`, and `docs/design.md`.
+
+**Verification:** `uv lock --check --offline`, `ruff format --check`, `ruff check`, `basedpyright`, `sqlfluff lint`, the full unit test suite, and the full PostgreSQL integration test suite all pass against local PostgreSQL 18.
+
+**Trade-offs:** Local JSON snapshots (`data/raw/`) and interactive menu scraping (`main.py`) are no longer available; all collection runs go through `af-run` (`african_football.pipeline.run`) into PostgreSQL, and `af-submission` exports OpenFootball Football.TXT files from PostgreSQL.
+
 ## December 2026: Add Neon connection resilience, stale run cleanup, and lazy RSSSF discovery
 
 **What happened:** Added `connect_db()` in `src/african_football/db/queries.py` with TCP keepalives and retry on `psycopg.OperationalError`, added `fail_stale_runs()` in `src/african_football/db/loader.py` (called automatically in `prepare_database()`), and added `only_labels` / `done_labels` support to `RsssfAdapter.discover_seasons()` so unrequested or already-done historical seasons skip eager RSSSF title HTTP fetches.
