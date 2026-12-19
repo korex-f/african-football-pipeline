@@ -39,14 +39,13 @@ from datetime import date
 from functools import partial
 from pathlib import Path
 
-import psycopg
 from playwright.async_api import Browser, async_playwright
 
 from african_football.config.config_loader import load_leagues, select_leagues
 from african_football.config.paths import ProjectPaths
 from african_football.db.match_pairs import write_pairs
 from african_football.db.migrate import pending
-from african_football.db.queries import require_database_url
+from african_football.db.queries import connect_db, require_database_url
 from african_football.db.season_labels import remove_old_labels
 from african_football.db.season_links import link_overrides, link_seasons
 from african_football.db.teams import LEAGUES_FILE, read_team_files, sync_teams
@@ -210,7 +209,7 @@ def remove_old_rsssf_labels(
     Returns:
         The labels that the function removed.
     """
-    with psycopg.connect(database_url, autocommit=True) as conn:
+    with connect_db(database_url, autocommit=True) as conn:
         with conn.transaction():
             return remove_old_labels(conn, league.code, {s.season for s in seasons})
 
@@ -254,13 +253,13 @@ def sync_league_teams(
     files = read_team_files([league], folder=canonical_dir)
     if not files:
         return
-    with psycopg.connect(database_url, autocommit=True) as conn:
+    with connect_db(database_url, autocommit=True) as conn:
         sync_teams(conn, files)
 
 
 def load_done_labels(database_url: str, league: LeagueConfig) -> set[str]:
     """Give the labels of the seasons of the league that are done."""
-    with psycopg.connect(database_url) as conn:
+    with connect_db(database_url) as conn:
         rows = conn.execute(COVERAGE_OF_LEAGUE, (league.code,)).fetchall()
     return done_labels(rows, league.expected_matches)
 
@@ -288,7 +287,7 @@ def run_checks(database_url: str, league: LeagueConfig) -> dict[str, int]:
         The counts: 'links' (overrides and dates links), 'pairs' and
         'verified' (the seasons that became verified in this run).
     """
-    with psycopg.connect(database_url, autocommit=True) as conn:
+    with connect_db(database_url, autocommit=True) as conn:
         with conn.transaction():
             links = link_overrides(conn, league.code, league.season_links)
             links += link_seasons(conn, league.code)
@@ -544,7 +543,7 @@ async def run(argv: Sequence[str] | None = None) -> int:
     """The command line. Returns the exit code."""
     args = parse_args(argv)
     database_url = require_database_url()
-    with psycopg.connect(database_url, connect_timeout=10) as conn:
+    with connect_db(database_url, connect_timeout=10) as conn:
         missing = pending(conn)
     if missing:
         sys.exit(

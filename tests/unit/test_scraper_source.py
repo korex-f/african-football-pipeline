@@ -68,7 +68,7 @@ def _make_fake_db(monkeypatch):
             open_conns.remove(self)
             events.append(f"close:{self.index}")
 
-    def _connect(url: str, *, autocommit: bool = False) -> _FakeConn:
+    def _connect(url: str, *, autocommit: bool = False, **_kwargs: Any) -> _FakeConn:
         assert autocommit is True
         conn = _FakeConn(len(connections) + 1)
         connections.append(conn)

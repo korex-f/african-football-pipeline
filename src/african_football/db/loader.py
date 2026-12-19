@@ -35,7 +35,7 @@ Typical usage:
 
 from collections.abc import Sequence
 from dataclasses import dataclass
-from datetime import datetime
+from datetime import datetime, timedelta
 from typing import LiteralString
 
 import psycopg
@@ -469,3 +469,31 @@ class RunRecorder:
             # changed into an array.
             list(match.raw_documents),
         )
+
+
+DEFAULT_STALE_RUN_AGE = timedelta(hours=12)
+
+
+def fail_stale_runs(
+    conn: psycopg.Connection,
+    *,
+    max_age: timedelta = DEFAULT_STALE_RUN_AGE,
+) -> int:
+    """Mark orphaned 'running' collection_runs older than max_age as 'failed'.
+
+    Returns:
+        The number of stale rows updated.
+    """
+    with conn.transaction():
+        cur = conn.execute(
+            """
+            UPDATE collection_runs SET
+                status = 'failed',
+                finished_at = clock_timestamp(),
+                error = 'Run timed out or process exited before completion'
+            WHERE status = 'running'
+              AND started_at < now() - %s
+            """,
+            (max_age,),
+        )
+    return cur.rowcount
