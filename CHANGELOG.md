@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Fix parser, submission pruning, and match-pairing edge cases
+
+**What happened:** Guarded Soccerway kickoff date and time parsing against `ValueError`, disambiguated duplicate stage names on Soccerway standings pages, gave new bracketed RSSSF result notes priority over unclosed earlier notes, pruned stale local `.txt` files in `write_submission()`, and collapsed `season_links` chains and shared targets in `match_pairs.fixture_rows()`.
+
+**Why it was necessary:** Malformed Soccerway kickoff strings raised unhandled `ValueError` exceptions and aborted season scrapes. Pages with two unnamed `"Team"` standings tables collided on `UNIQUE (season_id, source, stage, row_number)`. An unclosed `[` note on RSSSF could swallow a later `[awarded]` or `[pen]` match note. Local `write_submission()` runs left behind removed or relabeled `.txt` files. Multiple `season_links` rows targeting the same `season_id_b` caused join fan-out in `fixture_rows()`.
+
+**How the project did it:** Wrapped `datetime.strptime()` and `time()` in `sources/soccerway/parser.py`, tracked used stage names in `sources/soccerway/standings.py`, checked `rest.startswith("[")` before `open_note` in `sources/rsssf/parser.py`, unlinked obsolete `*.txt` files after writing in `pipeline/submission.py`, and replaced the direct `LEFT JOIN season_links` in `db/match_pairs.py` with a recursive `link_root` → `canonical_link` CTE. Added unit and PostgreSQL integration tests.
+
+**Verification:** All CI checks pass (`ruff`, `basedpyright`, `sqlfluff`), plus all unit and PostgreSQL integration tests against local PostgreSQL 18.
+
+**Trade-offs:** Duplicate standings tables on the same page receive a ` (2)` suffix instead of colliding in the database, preserving both tables without dropping rows.
+
 ## December 2026: Fix standalone CLI scripts in tools/
 
 **What happened:** Fixed direct CLI imports in `tools/extract_teams.py`, `tools/merge_teams.py`, and `tools/format_matches.py`. Updated `tools/merge_teams.py` to skip its own generated files (`all_teams.txt`, `all_teams_with_stats.txt`), ignore `#` comment lines, and suppress success output on `OSError`. Updated `tools/extract_teams.py` to skip Football.TXT `▪` round headers and keep two-letter club names (`AS`, `US`).

@@ -267,3 +267,17 @@ def test_parse_tables_with_an_unreadable_page_gives_nothing_and_warns(tmp_path):
     assert adapter.parse_tables(league, season, documents, store) == []
     assert adapter.missing_standings == [standings_url(RESULTS_URL)]
     assert any(level == "WARNING" for level, _ in logger.messages)
+
+
+def test_duplicate_unnamed_tables_get_distinct_stages():
+    html = (FIXTURES / "standings.html").read_text(encoding="utf-8")
+    rows = parse_standings_page(
+        html + html,
+        league_code="gha-premier",
+        season="2023/2024",
+        default_stage="Premier League",
+    )
+
+    assert len(rows) == 36
+    assert {r.stage for r in rows} == {"Premier League", "Premier League (2)"}
+    assert len({(r.stage, r.row_number) for r in rows}) == 36
