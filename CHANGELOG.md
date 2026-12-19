@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Share one Playwright browser per league and bound match-page cache
+
+**What happened:** Added an optional `browser: Browser | None = None` parameter to `SeasonDiscoverer`, `SoccerwayAdapter`, `FootballScraper`, `scrape_season()`, and `discover_all()`. Updated `pipeline/run.py` (`run_league()`) to launch one Chromium browser per Soccerway league and share it across discovery and all seasons. Cleared `SoccerwayAdapter._match_pages` at the start of `fetch()` and after `parse()` completes.
+
+**Why it was necessary:** Previously, a multi-season Soccerway league launched a separate Chromium process for `SeasonDiscoverer` and for every season's `FootballScraper`, adding startup overhead and memory churn. `SoccerwayAdapter.discover_seasons()` also spawned a second nested browser, and `SoccerwayAdapter._match_pages` retained parsed match pages indefinitely across seasons.
+
+**How the project did it:** Tracked browser ownership (`_owns_browser`) in `SeasonDiscoverer` and `SoccerwayAdapter` so shared browsers stay open on `__aexit__`. Added a `_shared_browser()` async context manager in `pipeline/run.py` that yields `None` for RSSSF-only leagues or launch failures, and checked `browser.is_connected()` in `scrape_season()` so retries fall back to a fresh browser if Chromium disconnects. Added unit tests in `tests/unit/test_browser_sharing.py`.
+
+**Verification:** All CI checks pass (`ruff`, `basedpyright`, `sqlfluff`, `pytest tests/unit/test_browser_sharing.py`, and the full unit test suite).
+
+**Trade-offs:** Keeping one Chromium process open across all seasons of a league reduces process churn; if Chromium crashes mid-league, `is_connected()` detects it and falls back to launching a fresh browser for subsequent attempts.
+
 ## December 2026: Install locked dependencies in Airflow Docker image and pin workflow actions
 
 **What happened:** Updated `airflow/Dockerfile` to export locked runtime dependencies and hashes from `uv.lock` before installing the package. Pinned every third-party GitHub Action across `.github/workflows/ci.yml`, `.github/workflows/weekly-pipeline.yml`, and `.github/workflows/openfootball-pr.yml` to a 40-character commit SHA. Sanitized `inputs.league` before embedding it in the uploaded artifact name in `openfootball-pr.yml`.
