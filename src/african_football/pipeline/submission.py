@@ -389,6 +389,12 @@ def _write_league_submission(
             season_text(conn, league, season, canonical_dir), encoding="utf-8"
         )
         files.append(path)
+    league_dir = out_dir / league.country / league.code
+    if league_dir.is_dir():
+        written_names = {path.name for path in files}
+        for stale in league_dir.glob("*.txt"):
+            if stale.name not in written_names:
+                stale.unlink()
     return SubmissionResult(files, held)
 
 
