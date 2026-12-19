@@ -16,6 +16,9 @@ venv/
 .idea/
 
 *.egg-info/
+.coverage
+.coverage.*
+htmlcov/
 
 # Neon CLI files (local setup only; the pipeline does not use them)
 .neon
