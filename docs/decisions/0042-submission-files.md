@@ -1,6 +1,6 @@
 # 42. The submission files: one TXT file for each complete season, from the database
 
-*Status: accepted (December 2026). Roadmap step 6, part 4 (6.4). [All decisions](README.md)*
+*Status: accepted (December 2026). Roadmap step 6, part 4 (6.4). Query batching extended by [decision 57](0057-indexes-batched-submission-and-explicit-paths.md); legacy JSON/TXT export notes superseded by [decision 61](0061-retire-legacy-pipeline-v2.md). [All decisions](README.md)*
 
 - **What:** A new module `pipeline/submission.py` writes the OpenFootball TXT file of each complete season of a league to one folder: `data/submission/{country}/{league_code}/{season}_{submission_code}.txt`. `pipeline.run` calls it for each league after the checks. A command writes the files without a run: `python -m african_football.pipeline.submission --all`.
 - **Why:** The goal of the project is the TXT files for the OpenFootball submission. Until now the TXT files came from each run, in a folder for each source (`data/exports/…` and `data/exports/…/rsssf/`), also for incomplete seasons. A person had to choose the file of each season.

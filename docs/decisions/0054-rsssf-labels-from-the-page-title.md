@@ -1,6 +1,6 @@
 # 54. The RSSSF page title gives the label of a season over two years
 
-*Status: accepted (December 2026). Roadmap step 7. Changes option 1 of [decision 29](0029-dates.md) for the labels. [All decisions](README.md)*
+*Status: accepted (December 2026). Roadmap step 7. Changes option 1 of [decision 29](0029-dates.md) for the labels; refined for targeted and resumed runs by [decision 58](0058-shared-browser-and-lazy-rsssf-discovery.md). [All decisions](README.md)*
 
 - **What:**
   - **The page title gives the label.** The RSSSF list of champions can give a season over two years by its last year: `2018` links the page "Botswana 2017/18". The discovery now reads the title of each season page with one year. If the title gives the year before and the year of the label, the label becomes `2017/2018`, with the start year 2017.

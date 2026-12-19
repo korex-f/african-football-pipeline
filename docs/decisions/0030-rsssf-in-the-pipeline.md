@@ -1,6 +1,6 @@
 # 30. RSSSF in the pipeline: a source option, a source folder for the files, and a check of the migrations
 
-*Status: accepted (November 2026). Ends roadmap step 4. [All decisions](README.md)*
+*Status: accepted (November 2026). Ends roadmap step 4. `main.py` and legacy `rsssf/` export paths superseded by [decision 61](0061-retire-legacy-pipeline-v2.md). [All decisions](README.md)*
 
 - **What:** `main.py --source rsssf` runs the pipeline with the RSSSF adapter: discovery from the list of champions, the pages, the matches and the final tables go to the pipeline database, and the JSON and TXT files come from the database. The RSSSF files are in a subfolder `rsssf/`. Before the menus, `main.py` stops if the database does not have all the migrations.
 - **Why:** Parts 1 to 3 of step 4 made the RSSSF adapter, but no part of the pipeline used it. The first live run of the NPFL found a second problem: the pipeline database of the project did not have migration 002 (`source_tables`). Each season with a final table failed three times with an SQL error, with waits between the attempts.

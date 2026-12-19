@@ -1,6 +1,6 @@
 # 47. The submission files have the Football.TXT format of openfootball/world
 
-*Status: accepted (December 2026). Roadmap step 6, the first of three parts of the OpenFootball submission. Replaces the TXT form of decisions 42 and 45 for the submission files. [All decisions](README.md)*
+*Status: accepted (December 2026). Roadmap step 6, the first of three parts of the OpenFootball submission. Replaces the TXT form of decisions 42 and 45 for the submission files; `main.py` legacy `save_txt()` note superseded by [decision 61](0061-retire-legacy-pipeline-v2.md). [All decisions](README.md)*
 
 - **What:** The submission files have the same form as the files in the repository [openfootball/world](https://github.com/openfootball/world) (folder `africa/<country>/`), which gets the submission:
   - The heading has the country and the league: `= Ghana | Premier League 2017`.

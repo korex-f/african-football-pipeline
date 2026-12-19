@@ -1,6 +1,6 @@
 # 40. The pipeline run: one command, no questions
 
-*Status: accepted (December 2026). Roadmap step 6, part 2 (6.2). [All decisions](README.md)*
+*Status: accepted (December 2026). Roadmap step 6, part 2 (6.2). Per-season JSON export and `main.py` superseded by [decision 61](0061-retire-legacy-pipeline-v2.md). [All decisions](README.md)*
 
 - **What:** A new command `python -m african_football.pipeline.run` runs all the steps for the leagues on the command line (`--all`, or `--league CODE`, with `--season LABEL` to run only some seasons). It asks no questions, prints a report, and gives the exit code 1 if a season failed in all its sources.
 - **Why:** Roadmap step 6 is a pipeline that runs without a person. `main.py` asks for the leagues and the seasons in menus, runs one source, and does not run the checks of decisions 35 to 37: a person ran three more commands.
