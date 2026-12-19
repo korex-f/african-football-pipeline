@@ -26,7 +26,11 @@ from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord
 from african_football.pipeline.run import sync_league_teams
 from african_football.pipeline.submission import normalise_team_names
-from african_football.scraping.scraper import SOURCES, FootballScraper
+from african_football.scraping.scraper import (
+    DEFAULT_RAW_ROOT,
+    SOURCES,
+    FootballScraper,
+)
 from african_football.scraping.season_discoverer import SeasonDiscoverer
 from african_football.sources.rsssf.adapter import RsssfAdapter
 from african_football.utils.file_saver import save_json, save_txt
@@ -265,6 +269,7 @@ async def run_single(
     season: SeasonRecord,
     logger: PipelineLogger,
     source: str = SOURCES[0],
+    headless: bool = HEADLESS,
 ) -> dict[str, Any]:
     """
     Run the full pipeline for a single league season.
@@ -273,11 +278,12 @@ async def run_single(
     JSON and TXT outputs, and returns a result summary.
 
     Args:
-        league: League configuration.
-        season: SeasonRecord to process.
-        logger: Pipeline logger instance.
-        source: 'soccerway' or 'rsssf'. The files of RSSSF are in a
-                subfolder 'rsssf'.
+        league:   League configuration.
+        season:   SeasonRecord to process.
+        logger:   Pipeline logger instance.
+        source:   'soccerway' or 'rsssf'. The files of RSSSF are in a
+                  subfolder 'rsssf'.
+        headless: Whether to run the browser without a window.
 
     Returns:
         A result dictionary with status, paths, and metadata.
@@ -295,7 +301,9 @@ async def run_single(
     logger.log_section(f"SCRAPING: {league.name} - {season.season}")
 
     # Scrape with retry
-    data, report = await retry_scrape(league, season, logger, source=source)
+    data, report = await retry_scrape(
+        league, season, logger, headless=headless, source=source
+    )
 
     if data is None:
         result["status"] = "failed"
@@ -381,7 +389,7 @@ def print_run_summary(results: list[dict[str, Any]], start_time: datetime) -> No
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
-    """Read the command line: the source of the run."""
+    """Read the command line: the source and browser mode of the run."""
     parser = argparse.ArgumentParser(description="African football pipeline")
     parser.add_argument(
         "--source",
@@ -389,11 +397,20 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         default=SOURCES[0],
         help="the source of the data (default: %(default)s)",
     )
+    parser.add_argument(
+        "--headless",
+        action="store_true",
+        default=HEADLESS,
+        help="run the Soccerway browser without a window",
+    )
     return parser.parse_args(argv)
 
 
 async def discover(
-    league: LeagueConfig, logger: PipelineLogger, source: str
+    league: LeagueConfig,
+    logger: PipelineLogger,
+    source: str,
+    headless: bool = HEADLESS,
 ) -> list[SeasonRecord]:
     """Give the seasons of a league from the source.
 
@@ -401,15 +418,17 @@ async def discover(
     list of champions in leagues.yaml (rsssf_index and rsssf_section).
     """
     if source == "rsssf":
-        return await RsssfAdapter(logger).discover_seasons(league)
+        return await RsssfAdapter(logger, raw_root=DEFAULT_RAW_ROOT).discover_seasons(
+            league
+        )
     # Soccerway has no page for some leagues (slug empty in leagues.yaml).
     if not league.slug:
         raise ValueError(f"League '{league.code}' has no Soccerway page (slug)")
-    async with SeasonDiscoverer(league, logger, headless=HEADLESS) as discoverer:
+    async with SeasonDiscoverer(league, logger, headless=headless) as discoverer:
         return await discoverer.discover()
 
 
-async def main(source: str = SOURCES[0]) -> None:
+async def main(source: str = SOURCES[0], headless: bool = HEADLESS) -> None:
     """
     Main entry point for the African football pipeline CLI.
 
@@ -468,7 +487,7 @@ async def main(source: str = SOURCES[0]) -> None:
 
         # Discover seasons
         try:
-            seasons = await discover(league, logger, source)
+            seasons = await discover(league, logger, source, headless=headless)
         except Exception as e:
             logger.log(
                 f"Failed to discover seasons for {league.name}: {e}",
@@ -500,7 +519,7 @@ async def main(source: str = SOURCES[0]) -> None:
 
         # Run pipeline for each selected season
         for season in selected_seasons:
-            result = await run_single(league, season, logger, source)
+            result = await run_single(league, season, logger, source, headless=headless)
             results.append(result)
 
     # Final summary
@@ -509,4 +528,5 @@ async def main(source: str = SOURCES[0]) -> None:
 
 
 if __name__ == "__main__":
-    asyncio.run(main(parse_args().source))
+    cli_args = parse_args()
+    asyncio.run(main(cli_args.source, headless=cli_args.headless))

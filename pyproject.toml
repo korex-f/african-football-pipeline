@@ -1,6 +1,6 @@
 [project]
 name = "african-football-leagues-pipeline"
-version = "1.0.0"
+version = "1.2.0"
 description = "Multi-source historical data pipeline for African domestic football leagues."
 readme = "README.md"
 requires-python = ">=3.12"
@@ -12,6 +12,12 @@ dependencies = [
     "pyyaml>=6.0.3",
     "requests>=2.32.5",
 ]
+
+[project.scripts]
+af-run = "african_football.pipeline.run:main"
+af-submission = "african_football.pipeline.submission:main"
+af-scheduled = "african_football.pipeline.scheduled:main"
+af-migrate = "african_football.db.migrate:main"
 
 [dependency-groups]
 dev = [
