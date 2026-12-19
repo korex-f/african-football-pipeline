@@ -4,6 +4,7 @@ decision 46) and for the structure of its workflow file.
 """
 
 import json
+import re
 from pathlib import Path
 
 import pytest
@@ -228,3 +229,41 @@ def test_weekly_workflow_uses_content_hashed_cache_keys_and_scoped_db_secret() -
         "raw-${{ matrix.code }}-${{ steps.raw_hash.outputs.hash }}"
     )
     assert "cache-matched-key" in save_step["if"]
+
+
+def test_all_third_party_workflow_actions_are_sha_pinned() -> None:
+    sha_ref = re.compile(
+        r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*@[0-9a-f]{40}$"
+    )
+    workflow_files = sorted(WORKFLOW.parent.glob("*.yml"))
+    assert workflow_files
+    for path in workflow_files:
+        data = yaml.safe_load(path.read_text(encoding="utf-8"))
+        for job in data.get("jobs", {}).values():
+            job_uses = job.get("uses")
+            if job_uses and not job_uses.startswith("./"):
+                assert sha_ref.match(job_uses), f"{path.name}: unpinned {job_uses}"
+            for step in job.get("steps", []):
+                uses = step.get("uses")
+                if uses and not uses.startswith("./"):
+                    assert sha_ref.match(uses), f"{path.name}: unpinned {uses}"
+
+
+def test_openfootball_pr_artifact_name_is_sanitized() -> None:
+    workflow = yaml.safe_load(
+        (WORKFLOW.parent / "openfootball-pr.yml").read_text(encoding="utf-8")
+    )
+    steps = {s["name"]: s for s in workflow["jobs"]["prepare"]["steps"]}
+    assert "artifact_league=" in steps["Check the token"]["run"]
+    assert steps["Upload the pull request texts"]["with"]["name"] == (
+        "openfootball-pr-${{ steps.token.outputs.artifact_league }}"
+    )
+
+
+def test_airflow_dockerfile_installs_locked_dependencies() -> None:
+    dockerfile = (Path(__file__).parents[2] / "airflow" / "Dockerfile").read_text(
+        encoding="utf-8"
+    )
+    assert "uv export --frozen --no-dev --no-emit-project" in dockerfile
+    assert "--require-hashes" in dockerfile
+    assert "pip install --no-cache-dir --no-deps ." in dockerfile

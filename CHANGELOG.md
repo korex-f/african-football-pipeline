@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Install locked dependencies in Airflow Docker image and pin workflow actions
+
+**What happened:** Updated `airflow/Dockerfile` to export locked runtime dependencies and hashes from `uv.lock` before installing the package. Pinned every third-party GitHub Action across `.github/workflows/ci.yml`, `.github/workflows/weekly-pipeline.yml`, and `.github/workflows/openfootball-pr.yml` to a 40-character commit SHA. Sanitized `inputs.league` before embedding it in the uploaded artifact name in `openfootball-pr.yml`.
+
+**Why it was necessary:** `airflow/Dockerfile` previously copied `uv.lock` but ran unpinned `pip install --no-cache-dir .`, allowing PyPI upgrades to drift away from tested versions and Playwright browser binaries. Pinning third-party GitHub Actions to commit SHAs protects CI runs if an upstream version tag is moved. Sanitizing `inputs.league` prevents spaces or invalid characters in a manual dispatch from breaking the artifact name.
+
+**How the project did it:** Copied `uv` from `ghcr.io/astral-sh/uv:0.13.12` into `airflow/Dockerfile`, ran `uv export --frozen --no-dev --no-emit-project`, and installed packages with `pip install --no-cache-dir --require-hashes --no-deps` followed by `pip install --no-cache-dir --no-deps .`. Resolved each workflow tag to its commit SHA with an inline version comment, computed a sanitized `artifact_league` output in `openfootball-pr.yml`, and added regression tests in `tests/unit/test_scheduled.py`.
+
+**Verification:** All CI checks pass (`ruff`, `basedpyright`, `sqlfluff`, `pytest tests/unit/test_scheduled.py`, and the full unit test suite).
+
+**Trade-offs:** Upgrading a GitHub Action now requires updating its commit SHA alongside its comment, and `airflow/Dockerfile` pulls the pinned `uv` binary image during builds.
+
 ## December 2026: Fix parser, submission pruning, and match-pairing edge cases
 
 **What happened:** Guarded Soccerway kickoff date and time parsing against `ValueError`, disambiguated duplicate stage names on Soccerway standings pages, gave new bracketed RSSSF result notes priority over unclosed earlier notes, pruned stale local `.txt` files in `write_submission()`, and collapsed `season_links` chains and shared targets in `match_pairs.fixture_rows()`.
