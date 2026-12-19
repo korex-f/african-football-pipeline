@@ -19,6 +19,7 @@ dev = [
     "basedpyright>=1.40.2",
     "pre-commit>=4.7.0",
     "pytest>=9.0.2",
+    "pytest-cov>=7.1.0",
     "ruff>=0.15.2",
     "sqlfluff>=4.5.0",
 ]
@@ -28,6 +29,13 @@ testpaths = ["tests"]
 markers = [
     "db: the test needs Postgres. It is skipped when DATABASE_URL is not set.",
 ]
+
+[tool.coverage.run]
+source = ["african_football"]
+branch = true
+
+[tool.coverage.report]
+skip_empty = true
 
 [build-system]
 requires = ["hatchling"]

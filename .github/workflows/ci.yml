@@ -54,7 +54,7 @@ jobs:
         run: uv run python -m african_football.db.migrate
 
       - name: Run tests
-        run: uv run pytest
+        run: uv run pytest --cov=african_football --cov-report=term-missing
 
 
   lint:
@@ -116,3 +116,6 @@ jobs:
 
       - name: Check the sample files with the parser
         run: scripts/check_football_txt.sh samples
+
+      - name: Test the Ruby JSON converter
+        run: uv run pytest tests/unit/test_football_txt_to_json.py -v
