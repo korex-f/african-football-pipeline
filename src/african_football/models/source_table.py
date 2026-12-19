@@ -11,7 +11,7 @@ from a source, thus each row is checked. A row where won + drawn + lost is
 not played is not a valid row.
 """
 
-from typing import Annotated, Optional
+from typing import Annotated
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
@@ -57,7 +57,7 @@ class SourceTableRow(BaseModel):
     goals_for: Count
     goals_against: Count
     points: int
-    note: Optional[str] = None
+    note: str | None = None
 
     @model_validator(mode="after")
     def _consistent(self) -> "SourceTableRow":

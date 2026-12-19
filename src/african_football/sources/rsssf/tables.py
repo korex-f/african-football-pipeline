@@ -31,7 +31,6 @@ names in a table ('Enyimba FC (Aba)') are often not the names in the results
 
 import re
 from dataclasses import dataclass
-from typing import Optional
 
 from pydantic import ValidationError
 
@@ -236,18 +235,18 @@ def parse_tables(
     # ('record:  12  1  4  7  9-15  7') is the note of the row above, not a
     # team. run has one (kind, line) for each line: kind "row" (the numbers of
     # a row), "none" (a team without data) or "note" (text inside the run).
-    run_base: Optional[int] = None
+    run_base: int | None = None
     run: list[tuple[str, str]] = []
 
     # A plain table ('Table:', 'Reported Table:', or a group heading outside
     # a final block) can be the final table of its stage (decision 26). The
     # last plain table of each stage is a candidate: (rows, all rows read).
-    plain_stage: Optional[str] = None
+    plain_stage: str | None = None
     plain_rows: list[SourceTableRow] = []
     plain_read = True
     candidates: dict[str, tuple[list[SourceTableRow], bool]] = {}
 
-    def flush_run(next_position: Optional[int]) -> None:
+    def flush_run(next_position: int | None) -> None:
         """Read the run of lines without a position number, and clear it.
 
         next_position is the position of the numbered row that ends the run.
@@ -279,7 +278,7 @@ def parse_tables(
         by_order = confirmed and not all_tied
         # The points and the position of the line above, or None if the
         # line above gave no row.
-        above: Optional[tuple[int, int]] = (current[-1].points, run_base)
+        above: tuple[int, int] | None = (current[-1].points, run_base)
         place = run_base
         stage_name = current[-1].stage
         for kind, text in run:
@@ -468,7 +467,7 @@ def parse_tables(
     return rows, list(dict.fromkeys(problems))
 
 
-def _tie_match(line: str) -> Optional[re.Match[str]]:
+def _tie_match(line: str) -> re.Match[str] | None:
     """Give the match of a tied row (no position number), or None.
 
     The line must have the full numbers of one of the row forms. Thus the
@@ -478,7 +477,7 @@ def _tie_match(line: str) -> Optional[re.Match[str]]:
     return next((m for m in (form.match(line) for form in _TIE_FORMS) if m), None)
 
 
-def _unranked_match(line: str) -> Optional[re.Match[str]]:
+def _unranked_match(line: str) -> re.Match[str] | None:
     """Give the match of a row with ' -.' in place of the position, or None."""
     return next((m for m in (form.match(line) for form in _UNRANKED_FORMS) if m), None)
 
@@ -489,9 +488,9 @@ def _table_row(
     season: str,
     stage: str,
     row_number: int,
-    tie_position: Optional[int] = None,
+    tie_position: int | None = None,
     unranked: bool = False,
-) -> tuple[Optional[SourceTableRow], Optional[str]]:
+) -> tuple[SourceTableRow | None, str | None]:
     """Give the SourceTableRow of a table line, or the problem of the line.
 
     The forms are tried in sequence: the main form, the goals in two
@@ -629,5 +628,5 @@ def _values(rows: list[SourceTableRow]) -> list[tuple]:
     ]
 
 
-def _goals(value: Optional[int]) -> int:
+def _goals(value: int | None) -> int:
     return value or 0

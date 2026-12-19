@@ -30,7 +30,6 @@ This module does not use the network. RsssfAdapter gives it the HTML.
 import html
 import re
 from dataclasses import dataclass
-from typing import Optional
 
 # A heading (<h1> to <h4>) or a <pre> block, in the sequence of the page.
 _BLOCK = re.compile(
@@ -84,10 +83,10 @@ class IndexEntry:
     label: str
     start_year: int
     end_year: int
-    champion: Optional[str]
+    champion: str | None
 
 
-def parse_season_years(label: str) -> Optional[tuple[int, int]]:
+def parse_season_years(label: str) -> tuple[int, int] | None:
     """Give the start year and the end year of an RSSSF season text.
 
     '2015' gives (2015, 2015). '2021/22' and '2021-22' give (2021, 2022).
@@ -153,7 +152,7 @@ def select_section(
     return [e for e in entries if _normal(e.section) in wanted]
 
 
-def _season_entry(line: str, section: str) -> Optional[IndexEntry]:
+def _season_entry(line: str, section: str) -> IndexEntry | None:
     """Make an IndexEntry from a season line, or give None."""
     match = _SEASON_LINE.match(line)
     if match is None:

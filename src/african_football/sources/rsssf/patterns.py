@@ -9,7 +9,6 @@ import html
 import re
 import unicodedata
 from dataclasses import dataclass
-from typing import Optional
 
 # ---------------------------------------------------------------------------
 # Page structure and competition headings
@@ -153,7 +152,7 @@ _MONTHS = {
 }
 
 
-def _month(word: str) -> Optional[int]:
+def _month(word: str) -> int | None:
     """Give the number of a month name ('Sep', 'Sept.', 'Mai', 'Févr',
     'Juin', 'Outubro'), or None."""
     text = "".join(
@@ -341,7 +340,7 @@ class _ResultParts:
     rest: str
 
 
-def _result_parts(line: str) -> Optional[_ResultParts]:
+def _result_parts(line: str) -> _ResultParts | None:
     """Give the parts of a result line, or None (decision 25).
 
     Two forms: 'Home  2-1 Away  [note]' and 'Home - Away  2-1'. A line is

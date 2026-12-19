@@ -10,7 +10,6 @@ names or short pages to one function.
 """
 
 from pathlib import Path
-from typing import Optional
 
 import pytest
 
@@ -43,7 +42,7 @@ def _choice(name: str, pattern: str = ""):
     return choose_league(split_competitions(_page(name)), pattern)
 
 
-def _name(choice: LeagueChoice) -> Optional[str]:
+def _name(choice: LeagueChoice) -> str | None:
     return choice.competition.name if choice.competition else None
 
 

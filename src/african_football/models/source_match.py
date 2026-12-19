@@ -14,7 +14,7 @@ silently become a different value.
 
 from datetime import date, time
 from enum import StrEnum
-from typing import Annotated, Optional
+from typing import Annotated
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
@@ -88,19 +88,19 @@ class SourceMatch(BaseModel):
     # Where the data came from
     source: Text
     source_match_id: Text
-    source_url: Optional[str] = None
+    source_url: str | None = None
     raw_documents: tuple[str, ...] = ()
 
     # Context
     league_code: Text
     season: Text
-    stage: Optional[str] = None
-    round_name: Optional[str] = None
-    round_number: Optional[Annotated[int, Field(ge=1)]] = None
+    stage: str | None = None
+    round_name: str | None = None
+    round_number: Annotated[int, Field(ge=1)] | None = None
 
     # When
-    match_date: Optional[date] = None
-    kickoff_local: Optional[time] = None
+    match_date: date | None = None
+    kickoff_local: time | None = None
     timezone: Text
 
     # Teams
@@ -108,12 +108,12 @@ class SourceMatch(BaseModel):
     away_team_raw: Text
 
     # Result
-    home_goals: Optional[Goals] = None
-    away_goals: Optional[Goals] = None
-    ht_home: Optional[Goals] = None
-    ht_away: Optional[Goals] = None
-    pen_home: Optional[Goals] = None
-    pen_away: Optional[Goals] = None
+    home_goals: Goals | None = None
+    away_goals: Goals | None = None
+    ht_home: Goals | None = None
+    ht_away: Goals | None = None
+    pen_home: Goals | None = None
+    pen_away: Goals | None = None
     status: MatchStatus
 
     @field_validator("timezone")
@@ -155,7 +155,7 @@ class SourceMatch(BaseModel):
         return self
 
 
-def _check_pair(name: str, home: Optional[int], away: Optional[int]) -> None:
+def _check_pair(name: str, home: int | None, away: int | None) -> None:
     """Raise an error if one value of a score pair is missing."""
     if (home is None) != (away is None):
         raise ValueError(f"the {name} score has only one value")

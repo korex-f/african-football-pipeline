@@ -10,7 +10,6 @@ Steps 1 and 2 of the RSSSF season parser (decisions 22 and 24):
 
 import re
 from dataclasses import dataclass
-from typing import Optional
 
 from african_football.sources.rsssf.patterns import (
     _AFTER_TABLE,
@@ -72,7 +71,7 @@ class LeagueChoice:
                   visible.
     """
 
-    competition: Optional[Competition]
+    competition: Competition | None
     reason: str
     alternatives: tuple[str, ...] = ()
 
@@ -228,7 +227,7 @@ def _continues_league(line: str) -> bool:
     )
 
 
-def season_part(page: str, anchor: str) -> Optional[str]:
+def season_part(page: str, anchor: str) -> str | None:
     """Give the part of a page with many seasons that is one season.
 
     The part starts at the anchor and stops at the next season anchor, a
@@ -254,7 +253,7 @@ def season_part(page: str, anchor: str) -> Optional[str]:
 
 def anchored_page(
     page: str, anchor: str, league_pattern: str = ""
-) -> Optional[tuple[str, str]]:
+) -> tuple[str, str] | None:
     """Give the page part and the league pattern for the anchor of a season URL.
 
     - No anchor: the page and league_pattern.
@@ -396,7 +395,7 @@ def choose_league(
     return LeagueChoice(None, "none", names)
 
 
-def top_league(page: str, league_pattern: str = "") -> Optional[Competition]:
+def top_league(page: str, league_pattern: str = "") -> Competition | None:
     """Give the competition of the page that is the national league, or
     None if the page has no competition with results."""
     choice = choose_league(split_competitions(page), league_pattern)

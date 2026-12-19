@@ -13,7 +13,7 @@ import asyncio
 import time as clock
 from datetime import time
 from pathlib import Path
-from typing import Any, Optional
+from typing import Any
 
 import psycopg
 import pytest
@@ -87,9 +87,9 @@ class _FakeSite:
 
     def __init__(
         self,
-        no_halftime: Optional[str] = None,
+        no_halftime: str | None = None,
         has_standings: bool = True,
-        empty: Optional[str] = None,
+        empty: str | None = None,
     ) -> None:
         self.no_halftime = no_halftime
         self.has_standings = has_standings
@@ -131,7 +131,7 @@ async def _fetch(
     season: SeasonRecord,
     store: RawStore,
     site: _FakeSite,
-    logger: Optional[_RecordingLogger] = None,
+    logger: _RecordingLogger | None = None,
 ) -> SoccerwayAdapter:
     """Run adapter.fetch with all requests sent to the fake site."""
     adapter = SoccerwayAdapter(logger or _RecordingLogger(), delay=(0, 0))  # type: ignore[arg-type]

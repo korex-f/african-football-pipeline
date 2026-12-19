@@ -18,7 +18,6 @@ import hashlib
 import json
 from datetime import UTC, datetime
 from pathlib import Path, PurePosixPath, PureWindowsPath
-from typing import Optional
 
 from african_football.sources.base import RawDocument
 
@@ -78,7 +77,7 @@ class RawStore:
         doc = self._documents.get(url)
         return doc is not None and doc.timezone == timezone
 
-    def get(self, url: str) -> Optional[RawDocument]:
+    def get(self, url: str) -> RawDocument | None:
         """Return the stored document for this URL, or None."""
         return self._documents.get(url)
 

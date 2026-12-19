@@ -45,7 +45,6 @@ import re
 from collections.abc import Sequence
 from dataclasses import dataclass, field, replace
 from datetime import date
-from typing import Optional
 
 from pydantic import ValidationError
 
@@ -114,13 +113,13 @@ class ResultRow:
     """
 
     stage: str
-    round_name: Optional[str]
-    round_number: Optional[int]
-    match_date: Optional[date]
+    round_name: str | None
+    round_number: int | None
+    match_date: date | None
     home: str
     away: str
     result: str
-    note: Optional[str]
+    note: str | None
 
 
 @dataclass
@@ -155,15 +154,15 @@ def parse_lines(
     """Read the result lines of a competition."""
     result = ParseResult()
     stage = competition.name
-    round_name: Optional[str] = None
-    round_number: Optional[int] = None
-    current_date: Optional[date] = None
+    round_name: str | None = None
+    round_number: int | None = None
+    current_date: date | None = None
     # The first month of the date window and its year (decision 29).
     first_month, first_year = _date_window(competition.text, start_year, end_year)
     open_note = False
     # The index in result.rows of the row whose note is open, or None (an
     # open list of scorers, or no open note).
-    note_row: Optional[int] = None
+    note_row: int | None = None
 
     def continue_note(text: str) -> None:
         """Add the next part of an open note to the note of its row."""
@@ -177,7 +176,7 @@ def parse_lines(
             open_note = False
             note_row = None
 
-    def to_date(match: re.Match[str]) -> Optional[date]:
+    def to_date(match: re.Match[str]) -> date | None:
         month = _month(match["mon"])
         if month is None:
             return None
@@ -286,7 +285,7 @@ def parse_lines(
             continue
 
         rest = row.rest
-        note: Optional[str] = None
+        note: str | None = None
         if rest.startswith("["):
             # A new bracketed note on this result line starts fresh and
             # replaces any unclosed note from an earlier line.
@@ -350,7 +349,7 @@ def _date_window(text: str, start_year: int, end_year: int) -> tuple[int, int]:
     if not dates:
         return 1, start_year
     page_first = dates[0][0]
-    best: Optional[tuple[tuple[int, int, int, int], tuple[int, int]]] = None
+    best: tuple[tuple[int, int, int, int], tuple[int, int]] | None = None
     for first_year in sorted({start_year - 1, start_year, end_year}):
         for first_month in range(1, 13):
             days: list[date] = []
@@ -600,7 +599,7 @@ def match_ids(rows: list[ResultRow], league_code: str, season: str) -> list[str]
     return ids
 
 
-def title_years(page: str) -> Optional[tuple[int, int]]:
+def title_years(page: str) -> tuple[int, int] | None:
     """Give the years of the season in the <title> of a season page, or None.
 
     The list of champions can give one year for a season over two years:

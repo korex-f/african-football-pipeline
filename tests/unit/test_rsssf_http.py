@@ -76,7 +76,7 @@ def test_decode_ascii():
 
 
 def test_decode_utf8():
-    assert decode_page("Espérance".encode("utf-8")) == "Espérance"
+    assert decode_page("Espérance".encode()) == "Espérance"
 
 
 def test_decode_windows_1252():

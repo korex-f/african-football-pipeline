@@ -48,7 +48,6 @@ import sys
 from dataclasses import dataclass
 from difflib import get_close_matches
 from pathlib import Path
-from typing import Optional, Union
 
 import psycopg
 import yaml
@@ -81,8 +80,8 @@ class Alias:
     """
 
     name: str
-    from_season: Optional[str] = None
-    to_season: Optional[str] = None
+    from_season: str | None = None
+    to_season: str | None = None
 
 
 @dataclass(frozen=True)
@@ -104,9 +103,9 @@ class Team:
 
     team_id: str
     canonical_name: str
-    aliases: tuple[Union[str, Alias], ...]
-    canonical_from: Optional[str] = None
-    canonical_to: Optional[str] = None
+    aliases: tuple[str | Alias, ...]
+    canonical_from: str | None = None
+    canonical_to: str | None = None
 
 
 @dataclass(frozen=True)
@@ -125,7 +124,7 @@ class UnmatchedName:
     name: str
     matches: int
     seasons: tuple[str, str]
-    suggestion: Optional[tuple[str, str]]
+    suggestion: tuple[str, str] | None
 
 
 def team_file(league: LeagueConfig, folder: Path = CANONICAL_TEAMS_DIR) -> Path:
@@ -166,7 +165,7 @@ def read_team_files(
 _SEASON_LABEL = re.compile(r"(\d{4})(?:/\d{2,4})?")
 
 # The seasons of one name, as start years: (first, last), None for no limit.
-_Years = tuple[Optional[int], Optional[int]]
+_Years = tuple[int | None, int | None]
 
 
 def season_start_year(label: str) -> int:
@@ -181,7 +180,7 @@ def season_start_year(label: str) -> int:
     return int(found.group(1))
 
 
-def _years(first: Optional[str], last: Optional[str]) -> _Years:
+def _years(first: str | None, last: str | None) -> _Years:
     """Give the start years of two optional season labels."""
     low = None if first is None else season_start_year(first)
     high = None if last is None else season_start_year(last)
@@ -263,7 +262,7 @@ def parse_team_file(path: Path) -> list[Team]:
     return teams
 
 
-def _label(path: Path, slug: str, value: object) -> Optional[str]:
+def _label(path: Path, slug: str, value: object) -> str | None:
     """Read an optional season label of a file. A year without quotes is a
     number in YAML, thus it also gives a label."""
     if value is None:
@@ -276,7 +275,7 @@ def _label(path: Path, slug: str, value: object) -> Optional[str]:
     return label
 
 
-def _parse_alias(path: Path, slug: str, alias: object) -> Union[str, Alias]:
+def _parse_alias(path: Path, slug: str, alias: object) -> str | Alias:
     """Read one alias: a text, or a mapping with 'name', 'from' and 'to'."""
     if isinstance(alias, str):
         return alias
@@ -417,8 +416,8 @@ _RESOLVE = """
 def resolve_team_ids(
     conn: psycopg.Connection,
     *,
-    league_code: Optional[str] = None,
-    run_id: Optional[int] = None,
+    league_code: str | None = None,
+    run_id: int | None = None,
 ) -> int:
     """Give the matches the ids of their teams, and give the number of
     matches that the statement changed.
@@ -476,7 +475,7 @@ def unmatched_names(conn: psycopg.Connection, league_code: str) -> list[Unmatche
     return result
 
 
-def main(argv: Optional[list[str]] = None) -> None:
+def main(argv: list[str] | None = None) -> None:
     """The command line: 'sync', or 'review LEAGUE'."""
     parser = argparse.ArgumentParser(description="The canonical teams")
     commands = parser.add_subparsers(dest="command", required=True)
