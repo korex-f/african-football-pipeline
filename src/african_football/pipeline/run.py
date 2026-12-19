@@ -44,6 +44,7 @@ import psycopg
 from playwright.async_api import Browser, async_playwright
 
 from african_football.config.config_loader import load_leagues, select_leagues
+from african_football.config.paths import ProjectPaths
 from african_football.db.match_pairs import write_pairs
 from african_football.db.migrate import pending
 from african_football.db.season_labels import remove_old_labels
@@ -239,14 +240,18 @@ def done_labels(
     return done
 
 
-def sync_league_teams(database_url: str, league: LeagueConfig) -> None:
+def sync_league_teams(
+    database_url: str,
+    league: LeagueConfig,
+    canonical_dir: Path = CANONICAL_TEAMS_DIR,
+) -> None:
     """Sync the canonical teams file of one league to the database once.
 
     Runs at the start of a league run so an invalid team file stops the run
     before scraping starts, and team IDs and coverage are current before
     load_done_labels() runs (decision 31).
     """
-    files = read_team_files([league])
+    files = read_team_files([league], folder=canonical_dir)
     if not files:
         return
     with psycopg.connect(database_url, autocommit=True) as conn:
@@ -331,12 +336,13 @@ async def run_league(
     database_url: str,
     logger: PipelineLogger,
     labels: set[str] | None = None,
-    raw_root: Path = DEFAULT_RAW_ROOT,
+    raw_root: Path | None = None,
     headless: bool = True,
     runner: Runner | None = None,
     export: bool = True,
     resume: bool = True,
     today: date | None = None,
+    paths: ProjectPaths | None = None,
 ) -> LeagueReport:
     """Run all the steps for one league.
 
@@ -346,7 +352,8 @@ async def run_league(
         logger: The pipeline logger.
         labels: Only the seasons with one of these labels (in any source).
             None: all the seasons.
-        raw_root: The root folder of the raw store.
+        raw_root: The root folder of the raw store. Defaults to
+            paths.raw_sources_dir when paths is given, else DEFAULT_RAW_ROOT.
         headless: Run the browser without a window.
         runner: Gets one season from one source. None: scrape_season().
         export: Write the JSON file of each season that ran, and the
@@ -354,13 +361,22 @@ async def run_league(
         resume: Skip the seasons that are done (decision 41). False: run
             all the seasons.
         today: The date of the run. None: the date of today.
+        paths: Optional ProjectPaths overriding config/ and data/ locations.
 
     Returns:
         What the run did for the league.
     """
+    effective_raw_root = (
+        raw_root
+        if raw_root is not None
+        else (paths.raw_sources_dir if paths is not None else DEFAULT_RAW_ROOT)
+    )
     report = LeagueReport(league)
     logger.log_section(f"LEAGUE: {league.name} ({league.code})")
-    sync_league_teams(database_url, league)
+    if paths is not None:
+        sync_league_teams(database_url, league, canonical_dir=paths.canonical_teams_dir)
+    else:
+        sync_league_teams(database_url, league)
 
     async with AsyncExitStack() as stack:
         browser = (
@@ -369,9 +385,11 @@ async def run_league(
             else None
         )
         by_source, report.discovery_errors = (
-            await discover_all(league, logger, headless, raw_root, browser=browser)
+            await discover_all(
+                league, logger, headless, effective_raw_root, browser=browser
+            )
             if browser is not None
-            else await discover_all(league, logger, headless, raw_root)
+            else await discover_all(league, logger, headless, effective_raw_root)
         )
         if "rsssf" in by_source:
             removed = remove_old_rsssf_labels(database_url, league, by_source["rsssf"])
@@ -400,7 +418,7 @@ async def run_league(
                 scrape_season,
                 logger=logger,
                 database_url=database_url,
-                raw_root=raw_root,
+                raw_root=effective_raw_root,
                 headless=headless,
                 browser=browser,
             )
@@ -410,13 +428,31 @@ async def run_league(
             outcome = await run_season(league, plan, runner)
             report.outcomes.append(outcome)
             if export:
-                report.files.extend(export_season(outcome, league))
+                if paths is not None:
+                    report.files.extend(
+                        export_season(
+                            outcome,
+                            league,
+                            canonical_dir=paths.canonical_teams_dir,
+                            json_dir=paths.json_dir,
+                        )
+                    )
+                else:
+                    report.files.extend(export_season(outcome, league))
 
     if any(o.chosen is not None for o in report.outcomes):
         report.checks = run_checks(database_url, league)
     if export:
         # From the database: also the seasons that this run skipped.
-        result = write_submission(database_url, league, SUBMISSION_DIR)
+        if paths is not None:
+            result = write_submission(
+                database_url,
+                league,
+                paths.submission_dir,
+                canonical_dir=paths.canonical_teams_dir,
+            )
+        else:
+            result = write_submission(database_url, league, SUBMISSION_DIR)
         report.submission = result.files
         report.held_back = result.held_back
     return report
