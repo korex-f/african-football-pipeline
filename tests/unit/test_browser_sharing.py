@@ -15,13 +15,10 @@ from african_football.pipeline.run import run_league
 from african_football.pipeline.source_manager import (
     Attempt,
     AttemptStatus,
+    collect_season,
     scrape_season,
 )
-from african_football.scraping import (
-    scraper as scraper_module,
-    season_discoverer as discoverer_module,
-)
-from african_football.scraping.scraper import FootballScraper
+from african_football.scraping import season_discoverer as discoverer_module
 from african_football.scraping.season_discoverer import SeasonDiscoverer
 from african_football.sources.raw_store import RawStore
 from african_football.sources.soccerway import adapter as adapter_module
@@ -155,12 +152,39 @@ def test_soccerway_adapter_reuses_browser_for_discovery_and_clears_cache(
     assert shared.closed is False
 
 
-def test_football_scraper_passes_shared_browser_to_soccerway_adapter(
+def test_collect_season_passes_shared_browser_to_soccerway_adapter(
     monkeypatch, ghana_pl: LeagueConfig, tmp_path: Path
 ) -> None:
     seen_browsers: list[Any] = []
 
+    class _FakeConn:
+        def __enter__(self) -> "_FakeConn":
+            return self
+
+        def __exit__(self, *args: Any) -> None:
+            return None
+
+    class _FakeRecorder:
+        run_id = 1
+
+        def load(self, *args: Any, **kwargs: Any) -> LoadSummary:
+            return LoadSummary(
+                pages_fetched=0,
+                documents_new=0,
+                matches_parsed=0,
+                matches_new=0,
+                matches_changed=0,
+                matches_not_seen=0,
+                expected_matches=0,
+                coverage_status="incomplete",
+                run_id=1,
+                run_teams=0,
+                run_found=0,
+            )
+
     class _RecordingAdapter:
+        name = "soccerway"
+
         def __init__(
             self,
             logger: PipelineLogger,
@@ -175,22 +199,38 @@ def test_football_scraper_passes_shared_browser_to_soccerway_adapter(
         async def __aexit__(self, *args: Any) -> None:
             return None
 
-    monkeypatch.setattr(scraper_module, "SoccerwayAdapter", _RecordingAdapter)
+        async def fetch(self, league, season, store):
+            return []
+
+        def parse(self, league, season, documents, store):
+            return []
+
+        def parse_tables(self, league, season, documents, store):
+            return []
+
+    monkeypatch.setattr(source_manager, "SoccerwayAdapter", _RecordingAdapter)
+    monkeypatch.setattr(
+        source_manager, "connect_db", lambda *args, **kwargs: _FakeConn()
+    )
+    monkeypatch.setattr(
+        source_manager.RunRecorder,
+        "start",
+        staticmethod(lambda *args, **kwargs: _FakeRecorder()),
+    )
     shared = _FakeBrowser()
     logger = PipelineLogger(tmp_path / "logs")
 
-    async def _run() -> None:
-        async with FootballScraper(
+    asyncio.run(
+        collect_season(
             ghana_pl,
             _season("2017", 2017),
+            "soccerway",
             logger,
+            raw_root=tmp_path / "raw",
             database_url="postgresql://example",
-            source="soccerway",
             browser=shared,  # type: ignore[arg-type]
-        ):
-            pass
-
-    asyncio.run(_run())
+        )
+    )
     assert seen_browsers == [shared]
     assert shared.closed is False
 
@@ -200,44 +240,33 @@ def test_scrape_season_falls_back_when_shared_browser_disconnected(
 ) -> None:
     received: list[Any] = []
 
-    class _FakeScraper:
-        def __init__(
-            self,
-            league: LeagueConfig,
-            season: SeasonRecord,
-            logger: PipelineLogger,
-            headless: bool = True,
-            *,
-            raw_root: Path,
-            database_url: str,
-            source: str,
-            browser: Any = None,
-        ) -> None:
-            received.append(browser)
-            self.load_summary = LoadSummary(
-                pages_fetched=1,
-                documents_new=1,
-                matches_parsed=2,
-                matches_new=2,
-                matches_changed=0,
-                matches_not_seen=0,
-                expected_matches=2,
-                coverage_status="complete_single_source",
-                run_id=1,
-                run_teams=2,
-                run_found=2,
-            )
+    async def _fake_collect(
+        league: LeagueConfig,
+        season: SeasonRecord,
+        source: str,
+        logger: PipelineLogger,
+        *,
+        database_url: str,
+        raw_root: Path,
+        headless: bool = True,
+        browser: Any = None,
+    ) -> LoadSummary:
+        received.append(browser)
+        return LoadSummary(
+            pages_fetched=1,
+            documents_new=1,
+            matches_parsed=2,
+            matches_new=2,
+            matches_changed=0,
+            matches_not_seen=0,
+            expected_matches=2,
+            coverage_status="complete_single_source",
+            run_id=1,
+            run_teams=2,
+            run_found=2,
+        )
 
-        async def __aenter__(self) -> "_FakeScraper":
-            return self
-
-        async def __aexit__(self, *args: Any) -> None:
-            return None
-
-        async def scrape(self) -> dict[str, Any]:
-            return {"stages": []}
-
-    monkeypatch.setattr(source_manager, "FootballScraper", _FakeScraper)
+    monkeypatch.setattr(source_manager, "collect_season", _fake_collect)
     logger = PipelineLogger(tmp_path / "logs")
     season = _season("2017", 2017)
 

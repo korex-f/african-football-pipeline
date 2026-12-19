@@ -1,11 +1,11 @@
 """
 Tests for the database loader in db/loader.py, and for its use in
-FootballScraper.
+collect_season() (pipeline/source_manager.py).
 
 All tests need Postgres. Each test gets a new database with the migrations
 (the pipeline_database fixture in tests/conftest.py). The tests use small
-SourceMatch and RawDocument values, not real pages. The FootballScraper tests
-use a fake adapter, thus they do not need a browser or the network.
+SourceMatch and RawDocument values, not real pages. The collect_season()
+tests use a fake adapter, thus they do not need a browser or the network.
 """
 
 import asyncio
@@ -21,8 +21,8 @@ from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord, SeasonStatus
 from african_football.models.source_match import MatchStatus, SourceMatch
 from african_football.models.source_table import SourceTableRow
-from african_football.scraping import scraper as scraper_module
-from african_football.scraping.scraper import PIPELINE_VERSION, FootballScraper
+from african_football.pipeline import source_manager as source_manager_module
+from african_football.pipeline.source_manager import PIPELINE_VERSION, collect_season
 from african_football.sources.base import RawDocument
 from african_football.utils.logger import PipelineLogger
 
@@ -336,7 +336,7 @@ def test_fail_records_the_error(conn, ghana_pl):
 
 
 # ---------------------------------------------------------------------------
-# FootballScraper with a fake adapter
+# collect_season() with a fake adapter
 # ---------------------------------------------------------------------------
 
 
@@ -365,17 +365,18 @@ class FakeAdapter:
         return []
 
 
-def _scraper(ghana_pl, logger, tmp_path: Path, adapter, database_url):
-    scraper = FootballScraper(
-        ghana_pl,
-        SeasonRecord(**vars(SEASON)),
-        logger,
-        raw_root=tmp_path,
-        database_url=database_url,
+def _collect(ghana_pl, logger, tmp_path: Path, adapter, database_url):
+    return asyncio.run(
+        collect_season(
+            ghana_pl,
+            SeasonRecord(**vars(SEASON)),
+            "soccerway",
+            logger,
+            database_url=database_url,
+            raw_root=tmp_path,
+            adapter=adapter,
+        )
     )
-    # scrape() needs only _adapter. Thus the test does not start a browser.
-    scraper._adapter = adapter  # pyright: ignore[reportAttributeAccessIssue]
-    return scraper
 
 
 @pytest.fixture
@@ -383,25 +384,22 @@ def logger(tmp_path):
     return PipelineLogger(log_dir=str(tmp_path / "logs"))
 
 
-def test_scraper_writes_the_run(pipeline_database, ghana_pl, logger, tmp_path):
+def test_collect_writes_the_run(pipeline_database, ghana_pl, logger, tmp_path):
     adapter = FakeAdapter([_match("m1"), _match("m2")])
-    scraper = _scraper(ghana_pl, logger, tmp_path, adapter, pipeline_database)
 
-    data = asyncio.run(scraper.scrape())
+    summary = _collect(ghana_pl, logger, tmp_path, adapter, pipeline_database)
 
-    assert data["total_matches"] == 2
-    assert scraper.load_summary is not None
-    assert scraper.load_summary.matches_new == 2
+    assert summary.matches_parsed == 2
+    assert summary.matches_new == 2
     with psycopg.connect(pipeline_database) as conn:
         assert _one(conn, "SELECT status FROM collection_runs") == ("succeeded",)
 
 
-def test_scraper_marks_a_failed_run(pipeline_database, ghana_pl, logger, tmp_path):
+def test_collect_marks_a_failed_run(pipeline_database, ghana_pl, logger, tmp_path):
     adapter = FakeAdapter([], error=TimeoutError("page did not load"))
-    scraper = _scraper(ghana_pl, logger, tmp_path, adapter, pipeline_database)
 
     with pytest.raises(TimeoutError):
-        asyncio.run(scraper.scrape())
+        _collect(ghana_pl, logger, tmp_path, adapter, pipeline_database)
 
     with psycopg.connect(pipeline_database) as conn:
         assert _one(conn, "SELECT status, error FROM collection_runs") == (
@@ -410,40 +408,18 @@ def test_scraper_marks_a_failed_run(pipeline_database, ghana_pl, logger, tmp_pat
         )
 
 
-def test_scraper_without_database_url_stops(ghana_pl, logger, tmp_path):
-    # Since step 3, part 3, the exports come from the database. Thus the
-    # scraper stops before it starts the browser.
+def test_collect_without_database_url_stops(ghana_pl, logger, tmp_path):
     with pytest.raises(ValueError, match="DATABASE_URL"):
-        _scraper(ghana_pl, logger, tmp_path, FakeAdapter([_match("m1")]), None)
+        _collect(ghana_pl, logger, tmp_path, FakeAdapter([_match("m1")]), "")
 
 
-def test_scraper_exports_the_matches_from_the_database(
-    pipeline_database, ghana_pl, logger, tmp_path, monkeypatch
-):
-    # The reader gives a different match than the parser. The output must
-    # show the match of the reader: the export comes from the database.
-    monkeypatch.setattr(
-        scraper_module,
-        "read_season_matches",
-        lambda conn, league_code, season, source: [_match("from_database")],
-    )
-    adapter = FakeAdapter([_match("from_parser")])
-    scraper = _scraper(ghana_pl, logger, tmp_path, adapter, pipeline_database)
-
-    data = asyncio.run(scraper.scrape())
-
-    [stage] = data["stages"]
-    assert [m["home_team"] for m in stage["matches"]] == ["Home from_database"]
-
-
-def test_scraper_marks_a_cancelled_run(pipeline_database, ghana_pl, logger, tmp_path):
+def test_collect_marks_a_cancelled_run(pipeline_database, ghana_pl, logger, tmp_path):
     # Airflow cancels a task with asyncio.CancelledError. It is a
     # BaseException, not an Exception.
     adapter = FakeAdapter([], error=asyncio.CancelledError())
-    scraper = _scraper(ghana_pl, logger, tmp_path, adapter, pipeline_database)
 
     with pytest.raises(asyncio.CancelledError):
-        asyncio.run(scraper.scrape())
+        _collect(ghana_pl, logger, tmp_path, adapter, pipeline_database)
 
     with psycopg.connect(pipeline_database) as conn:
         assert _one(conn, "SELECT status FROM collection_runs") == ("failed",)
@@ -473,13 +449,13 @@ def test_load_and_fail_accept_a_new_connection(pipeline_database, ghana_pl):
         ) == ("failed", "RuntimeError: network error")
 
 
-def test_scraper_closes_database_during_fetch(
+def test_collect_closes_database_during_fetch(
     pipeline_database, ghana_pl, logger, tmp_path, monkeypatch
 ):
     open_conns = 0
     opened = 0
     seen_during_fetch: list[int] = []
-    real_connect = psycopg.connect
+    real_connect = source_manager_module.connect_db
 
     class _TrackedConnection:
         def __init__(self, *args: Any, **kwargs: Any) -> None:
@@ -504,25 +480,24 @@ def test_scraper_closes_database_during_fetch(
             seen_during_fetch.append(open_conns)
             return await super().fetch(league, season, store)
 
-    monkeypatch.setattr(scraper_module.psycopg, "connect", _TrackedConnection)
-    scraper = _scraper(
+    monkeypatch.setattr(source_manager_module, "connect_db", _TrackedConnection)
+
+    _collect(
         ghana_pl, logger, tmp_path, _ObservingAdapter([_match("m1")]), pipeline_database
     )
-
-    asyncio.run(scraper.scrape())
 
     assert seen_during_fetch == [0]
     assert open_conns == 0
     assert opened == 2
 
 
-def test_scraper_records_failure_on_a_new_connection(
+def test_collect_records_failure_on_a_new_connection(
     pipeline_database, ghana_pl, logger, tmp_path, monkeypatch
 ):
     open_conns = 0
     opened = 0
     seen_during_fetch: list[int] = []
-    real_connect = psycopg.connect
+    real_connect = source_manager_module.connect_db
 
     class _TrackedConnection:
         def __init__(self, *args: Any, **kwargs: Any) -> None:
@@ -547,22 +522,21 @@ def test_scraper_records_failure_on_a_new_connection(
             seen_during_fetch.append(open_conns)
             return await super().fetch(league, season, store)
 
-    monkeypatch.setattr(scraper_module.psycopg, "connect", _TrackedConnection)
-    scraper = _scraper(
-        ghana_pl,
-        logger,
-        tmp_path,
-        _FailingAdapter([], error=TimeoutError("page did not load")),
-        pipeline_database,
-    )
+    monkeypatch.setattr(source_manager_module, "connect_db", _TrackedConnection)
 
     with pytest.raises(TimeoutError):
-        asyncio.run(scraper.scrape())
+        _collect(
+            ghana_pl,
+            logger,
+            tmp_path,
+            _FailingAdapter([], error=TimeoutError("page did not load")),
+            pipeline_database,
+        )
 
     assert seen_during_fetch == [0]
     assert open_conns == 0
     assert opened == 2
-    with real_connect(pipeline_database) as conn:
+    with psycopg.connect(pipeline_database) as conn:
         assert _one(conn, "SELECT status, error FROM collection_runs") == (
             "failed",
             "TimeoutError: page did not load",

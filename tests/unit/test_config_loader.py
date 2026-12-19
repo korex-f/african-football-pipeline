@@ -11,9 +11,12 @@ from datetime import date
 import psycopg
 import pytest
 
+from african_football import __version__
 from african_football.config.config_loader import load_leagues, parse_season_label
 from african_football.db.queries import connect_db, require_database_url
 from african_football.models.league_model import LeagueConfig, SwappedMatch
+from african_football.pipeline.source_manager import PIPELINE_VERSION
+from african_football.sources.rsssf.http import USER_AGENT
 from tests.helpers import write_yaml
 
 
@@ -351,3 +354,8 @@ def test_connect_db_retries_operational_error_with_keepalives(monkeypatch):
     assert calls[0]["keepalives"] == 1
     assert calls[0]["keepalives_idle"] == 30
     assert calls[0]["autocommit"] is True
+
+
+def test_package_version_is_consistent_across_modules():
+    assert PIPELINE_VERSION == __version__
+    assert f"african-football-pipeline/{__version__}" in USER_AGENT

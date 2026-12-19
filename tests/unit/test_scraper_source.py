@@ -1,5 +1,5 @@
 """
-Tests for FootballScraper source choice and database connection lifecycle.
+Tests for collect_season() source validation and database connection lifecycle.
 
 The tests do not use the network, the browser or the database.
 """
@@ -7,12 +7,13 @@ The tests do not use the network, the browser or the database.
 import asyncio
 from typing import Any
 
+import psycopg
 import pytest
 
 from african_football.db.loader import LoadSummary
 from african_football.models.season_model import SeasonRecord, SeasonStatus
-from african_football.scraping import scraper as scraper_module
-from african_football.scraping.scraper import FootballScraper
+from african_football.pipeline import source_manager
+from african_football.pipeline.source_manager import collect_season
 from african_football.utils.logger import PipelineLogger
 
 SEASON = SeasonRecord(
@@ -24,31 +25,23 @@ SEASON = SeasonRecord(
 )
 
 
-def _scraper(league, tmp_path, source: str) -> FootballScraper:
-    return FootballScraper(
-        league,
-        SEASON,
-        PipelineLogger(log_dir=str(tmp_path / "logs")),
-        raw_root=tmp_path,
-        database_url="postgresql://unused",
-        source=source,
-    )
-
-
 def test_unknown_source_stops(nigeria_npfl, tmp_path):
+    logger = PipelineLogger(log_dir=str(tmp_path / "logs"))
     with pytest.raises(ValueError, match="Unknown source"):
-        _scraper(nigeria_npfl, tmp_path, "flashscore")
-
-
-def test_rsssf_has_no_halftime_scores(nigeria_npfl, tmp_path):
-    # The NPFL collects halftime scores from Soccerway; RSSSF pages have none.
-    assert nigeria_npfl.fetch_halftime
-    assert _scraper(nigeria_npfl, tmp_path, "soccerway").halftime
-    assert not _scraper(nigeria_npfl, tmp_path, "rsssf").halftime
+        asyncio.run(
+            collect_season(
+                nigeria_npfl,
+                SEASON,
+                "flashscore",
+                logger,
+                raw_root=tmp_path,
+                database_url="postgresql://unused",
+            )
+        )
 
 
 def _make_fake_db(monkeypatch):
-    """Replace psycopg.connect and DB helpers with in-memory fakes."""
+    """Replace psycopg.connect and RunRecorder.start with in-memory fakes."""
     events: list[str] = []
     open_conns: list[object] = []
     connections: list[object] = []
@@ -117,20 +110,20 @@ def _make_fake_db(monkeypatch):
         events.append(f"start:{conn.index}")
         return recorder
 
-    monkeypatch.setattr(scraper_module.psycopg, "connect", _connect)
-    monkeypatch.setattr(scraper_module.RunRecorder, "start", staticmethod(_start))
-    monkeypatch.setattr(
-        scraper_module, "read_season_matches", lambda conn, code, season, source: []
-    )
+    monkeypatch.setattr(psycopg, "connect", _connect)
+    monkeypatch.setattr(source_manager.RunRecorder, "start", staticmethod(_start))
     return events, open_conns, recorders
 
 
-def test_scrape_closes_db_connection_during_fetch(ghana_pl, tmp_path, monkeypatch):
+def test_collect_closes_db_connection_during_fetch(ghana_pl, tmp_path, monkeypatch):
     events, open_conns, recorders = _make_fake_db(monkeypatch)
     seen_open: list[int] = []
 
     class _FakeAdapter:
         name = "soccerway"
+
+        async def discover_seasons(self, league):
+            return []
 
         async def fetch(self, league, season, store):
             seen_open.append(len(open_conns))
@@ -143,10 +136,18 @@ def test_scrape_closes_db_connection_during_fetch(ghana_pl, tmp_path, monkeypatc
         def parse_tables(self, league, season, documents, store):
             return []
 
-    scraper = _scraper(ghana_pl, tmp_path, "soccerway")
-    scraper._adapter = _FakeAdapter()  # pyright: ignore[reportAttributeAccessIssue]
-
-    asyncio.run(scraper.scrape())
+    logger = PipelineLogger(log_dir=str(tmp_path / "logs"))
+    asyncio.run(
+        collect_season(
+            ghana_pl,
+            SEASON,
+            "soccerway",
+            logger,
+            raw_root=tmp_path,
+            database_url="postgresql://unused",
+            adapter=_FakeAdapter(),
+        )
+    )
 
     assert seen_open == [0]
     assert open_conns == []
@@ -162,12 +163,15 @@ def test_scrape_closes_db_connection_during_fetch(ghana_pl, tmp_path, monkeypatc
     assert recorders[0].fail_conn is None
 
 
-def test_scrape_marks_failure_on_fresh_connection(ghana_pl, tmp_path, monkeypatch):
+def test_collect_marks_failure_on_fresh_connection(ghana_pl, tmp_path, monkeypatch):
     events, open_conns, recorders = _make_fake_db(monkeypatch)
     seen_open: list[int] = []
 
     class _FailingAdapter:
         name = "soccerway"
+
+        async def discover_seasons(self, league):
+            return []
 
         async def fetch(self, league, season, store):
             seen_open.append(len(open_conns))
@@ -180,11 +184,19 @@ def test_scrape_marks_failure_on_fresh_connection(ghana_pl, tmp_path, monkeypatc
         def parse_tables(self, league, season, documents, store):
             return []
 
-    scraper = _scraper(ghana_pl, tmp_path, "soccerway")
-    scraper._adapter = _FailingAdapter()  # pyright: ignore[reportAttributeAccessIssue]
-
+    logger = PipelineLogger(log_dir=str(tmp_path / "logs"))
     with pytest.raises(TimeoutError):
-        asyncio.run(scraper.scrape())
+        asyncio.run(
+            collect_season(
+                ghana_pl,
+                SEASON,
+                "soccerway",
+                logger,
+                raw_root=tmp_path,
+                database_url="postgresql://unused",
+                adapter=_FailingAdapter(),
+            )
+        )
 
     assert seen_open == [0]
     assert open_conns == []
@@ -198,37 +210,3 @@ def test_scrape_marks_failure_on_fresh_connection(ghana_pl, tmp_path, monkeypatc
         "close:2",
     ]
     assert recorders[0].fail_conn is not None
-
-
-def test_read_back_error_does_not_mark_succeeded_run_failed(
-    ghana_pl, tmp_path, monkeypatch
-):
-    events, open_conns, recorders = _make_fake_db(monkeypatch)
-
-    def _broken_read(conn, code, season, source):
-        raise ValueError("bad row in database")
-
-    monkeypatch.setattr(scraper_module, "read_season_matches", _broken_read)
-
-    class _FakeAdapter:
-        name = "soccerway"
-
-        async def fetch(self, league, season, store):
-            return []
-
-        def parse(self, league, season, documents, store):
-            return []
-
-        def parse_tables(self, league, season, documents, store):
-            return []
-
-    scraper = _scraper(ghana_pl, tmp_path, "soccerway")
-    scraper._adapter = _FakeAdapter()  # pyright: ignore[reportAttributeAccessIssue]
-
-    with pytest.raises(ValueError, match="bad row in database"):
-        asyncio.run(scraper.scrape())
-
-    assert open_conns == []
-    assert recorders[0].load_conn is not None
-    assert recorders[0].fail_conn is None
-    assert "fail:2" not in events and "fail:3" not in events

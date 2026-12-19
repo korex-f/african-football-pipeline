@@ -57,7 +57,6 @@ def test_project_paths_resolves_folder_and_env_without_chdir(
     assert explicit.leagues_file == tmp_path / "config" / "leagues.yaml"
     assert explicit.canonical_teams_dir == tmp_path / "config" / "canonical_teams"
     assert explicit.raw_sources_dir == tmp_path / "data" / "sources"
-    assert explicit.json_dir == tmp_path / "data" / "raw"
     assert explicit.submission_dir == tmp_path / "data" / "submission"
     assert explicit.logs_dir == tmp_path / "data" / "logs" / "pipeline"
     assert Path.cwd() == before
