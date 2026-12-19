@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Add Neon connection resilience, stale run cleanup, and lazy RSSSF discovery
+
+**What happened:** Added `connect_db()` in `src/african_football/db/queries.py` with TCP keepalives and retry on `psycopg.OperationalError`, added `fail_stale_runs()` in `src/african_football/db/loader.py` (called automatically in `prepare_database()`), and added `only_labels` / `done_labels` support to `RsssfAdapter.discover_seasons()` so unrequested or already-done historical seasons skip eager RSSSF title HTTP fetches.
+
+**Why it was necessary:** Neon free-tier compute suspends after ~5 minutes idle, so cold-start connection blips previously failed jobs immediately without retry. Process kills left orphaned `'running'` rows in `collection_runs` indefinitely. On a cold raw-store cache, `RsssfAdapter.discover_seasons()` fetched every historical single-year RSSSF page even during targeted `--season` runs or when old seasons were already complete in PostgreSQL.
+
+**How the project did it:** Wrapped `psycopg.connect()` in `connect_db()` with TCP keepalives and three retry attempts (`(0.0, 2.0, 5.0)` seconds) and wired it into `scraper.py`, `run.py`, `submission.py`, and `airflow_tasks.py`. Added `fail_stale_runs(conn, max_age=timedelta(hours=12))` and ran it after `migrate(conn)` in `prepare_database()`. Threaded `only_labels` and `done_labels` from `run_league()` into `discover_all()` and `RsssfAdapter.discover_seasons()`, guarding `remove_old_rsssf_labels()` when `labels is not None`. Added unit and PostgreSQL integration tests.
+
+**Verification:** All CI checks pass (`ruff`, `basedpyright`, `sqlfluff`), plus all unit tests and PostgreSQL integration tests against local PostgreSQL 18.
+
+**Trade-offs:** `done_labels` title skipping applies only to past seasons (`end_year < today.year`), so current-year seasons still check their titles fresh on every run.
+
 ## December 2026: Remove dead code, validate rsssf_league regexes, and deduplicate DB helpers
 
 **What happened:** Removed unused code (`src/__init__.py`, `SeasonDiscoverer._is_ongoing()`, `url_builder.build_url_split()` / `build_url_single()` / `resolve_url()`, and unused `LeagueConfig.fetch_venue` / `fetch_lineups` / `fetch_scorers` / `fetch_cards`). Added `re.compile()` validation for `rsssf_league` in `config/config_loader.py`, shared `parse_season_label()` with `db/teams.py`, and extracted `require_database_url()` and `LATEST_SUCCEEDED_RUNS_CTE` into `src/african_football/db/queries.py`.

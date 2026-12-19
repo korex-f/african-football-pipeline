@@ -40,6 +40,7 @@ from playwright.async_api import Browser
 
 from african_football import __version__
 from african_football.db.loader import LoadSummary, RunRecorder
+from african_football.db.queries import connect_db
 from african_football.db.reader import read_season_matches
 from african_football.exports.legacy import to_legacy_stages
 from african_football.models.league_model import LeagueConfig
@@ -201,7 +202,7 @@ class FootballScraper:
         # autocommit=True: RunRecorder needs it (see db/loader.py).
         # Close this connection before fetch(): a long scrape must not hold
         # an idle database connection open while Neon or a firewall can drop it.
-        with psycopg.connect(self.database_url, autocommit=True) as conn:
+        with connect_db(self.database_url, autocommit=True) as conn:
             recorder = RunRecorder.start(
                 conn, self.league, self.season, source.name, PIPELINE_VERSION
             )
@@ -218,7 +219,7 @@ class FootballScraper:
             self._record_failure(recorder, error)
             raise
 
-        with psycopg.connect(self.database_url, autocommit=True) as conn:
+        with connect_db(self.database_url, autocommit=True) as conn:
             try:
                 self.load_summary = recorder.load(
                     documents,
@@ -300,7 +301,7 @@ class FootballScraper:
         raises the first error, which is the cause of the failure.
         """
         try:
-            with psycopg.connect(self.database_url, autocommit=True) as conn:
+            with connect_db(self.database_url, autocommit=True) as conn:
                 recorder.fail(error, conn=conn)
         except psycopg.Error as db_error:
             self.logger.log(

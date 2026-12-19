@@ -286,6 +286,7 @@ def test_run_league_shares_one_browser_across_discovery_and_seasons(
         headless: bool = True,
         raw_root: Path = Path("data/sources"),
         browser: Any = None,
+        **_kwargs: Any,
     ) -> tuple[dict[str, list[SeasonRecord]], dict[str, str]]:
         discovery_browsers.append(browser)
         return {

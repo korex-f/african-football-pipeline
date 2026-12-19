@@ -8,10 +8,11 @@ and incomplete league entries.
 
 from datetime import date
 
+import psycopg
 import pytest
 
 from african_football.config.config_loader import load_leagues, parse_season_label
-from african_football.db.queries import require_database_url
+from african_football.db.queries import connect_db, require_database_url
 from african_football.models.league_model import LeagueConfig, SwappedMatch
 from tests.helpers import write_yaml
 
@@ -327,3 +328,26 @@ def test_require_database_url_reads_env_or_exits(monkeypatch):
     monkeypatch.delenv("DATABASE_URL", raising=False)
     with pytest.raises(SystemExit, match="DATABASE_URL"):
         require_database_url()
+
+
+def test_connect_db_retries_operational_error_with_keepalives(monkeypatch):
+    calls: list[dict] = []
+
+    def fake_connect(url: str, **kwargs):
+        calls.append({"url": url, **kwargs})
+        if len(calls) < 2:
+            raise psycopg.OperationalError("Neon compute waking up")
+        return "connected"
+
+    monkeypatch.setattr(psycopg, "connect", fake_connect)
+    result = connect_db(
+        "postgresql://example",
+        autocommit=True,
+        retry_waits=(0.0, 0.0),
+    )
+
+    assert result == "connected"
+    assert len(calls) == 2
+    assert calls[0]["keepalives"] == 1
+    assert calls[0]["keepalives_idle"] == 30
+    assert calls[0]["autocommit"] is True

@@ -46,7 +46,7 @@ import psycopg
 
 from african_football.config.config_loader import load_leagues, select_leagues
 from african_football.db.coverage import expected_matches
-from african_football.db.queries import require_database_url
+from african_football.db.queries import connect_db, require_database_url
 from african_football.db.reader import read_season_matches
 from african_football.db.teams import LEAGUES_FILE, name_key
 from african_football.exports.football_txt import heading_title, render_season
@@ -418,7 +418,7 @@ def write_submission(
     """
     if conn is not None:
         return _write_league_submission(conn, league, out_dir, canonical_dir)
-    with psycopg.connect(database_url) as active:
+    with connect_db(database_url) as active:
         return _write_league_submission(active, league, out_dir, canonical_dir)
 
 
@@ -443,7 +443,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         leagues = select_leagues(load_leagues(LEAGUES_FILE), args.league)
     except ValueError as e:
         sys.exit(str(e))
-    with psycopg.connect(database_url) as conn:
+    with connect_db(database_url) as conn:
         for league in leagues:
             result = write_submission(database_url, league, conn=conn)
             print(f"{league.code}: {len(result.files)} submission file(s)")

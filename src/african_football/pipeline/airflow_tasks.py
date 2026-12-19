@@ -24,11 +24,11 @@ from collections.abc import Sequence
 from pathlib import Path
 from typing import Any
 
-import psycopg
-
 from african_football.config.config_loader import load_leagues, select_leagues
 from african_football.config.paths import ProjectPaths
+from african_football.db.loader import fail_stale_runs
 from african_football.db.migrate import migrate
+from african_football.db.queries import connect_db
 from african_football.db.teams import LEAGUES_FILE
 from african_football.pipeline.run import LeagueReport, format_report, run_league
 from african_football.utils.logger import PipelineLogger
@@ -64,8 +64,10 @@ def prepare_database(database_url: str | None = None) -> list[str]:
     Returns:
         The versions that this task applied. [] if the database is current.
     """
-    with psycopg.connect(database_url or _database_url(), autocommit=True) as conn:
-        return migrate(conn)
+    with connect_db(database_url or _database_url(), autocommit=True) as conn:
+        applied = migrate(conn)
+        fail_stale_runs(conn)
+        return applied
 
 
 def league_codes(
