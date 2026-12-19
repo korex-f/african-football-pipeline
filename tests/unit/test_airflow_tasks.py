@@ -9,12 +9,13 @@ from pathlib import Path
 import pytest
 import yaml
 
+from african_football.config.paths import ProjectPaths
 from african_football.pipeline import airflow_tasks
 from african_football.pipeline.airflow_tasks import (
     PipelineRunFailed,
     league_codes,
     league_summary,
-    project_dir,
+    project_paths,
     run_one_league,
     summarise,
 )
@@ -47,17 +48,51 @@ def _summary(league: str, **changes) -> dict:
     return summary
 
 
-def test_project_dir_changes_the_folder_and_goes_back(tmp_path) -> None:
+def test_project_paths_resolves_folder_and_env_without_chdir(
+    tmp_path, monkeypatch
+) -> None:
     before = Path.cwd()
-    with project_dir(tmp_path) as folder:
-        assert Path.cwd() == tmp_path == folder
+    explicit = project_paths(tmp_path)
+    assert explicit == ProjectPaths(tmp_path)
+    assert explicit.leagues_file == tmp_path / "config" / "leagues.yaml"
+    assert explicit.canonical_teams_dir == tmp_path / "config" / "canonical_teams"
+    assert explicit.raw_sources_dir == tmp_path / "data" / "sources"
+    assert explicit.json_dir == tmp_path / "data" / "raw"
+    assert explicit.submission_dir == tmp_path / "data" / "submission"
+    assert explicit.logs_dir == tmp_path / "data" / "logs" / "pipeline"
+    assert Path.cwd() == before
+
+    monkeypatch.setenv("PROJECT_DIR", str(tmp_path))
+    assert project_paths() == ProjectPaths(tmp_path)
     assert Path.cwd() == before
 
 
-def test_project_dir_uses_the_environment(tmp_path, monkeypatch) -> None:
-    monkeypatch.setenv("PROJECT_DIR", str(tmp_path))
-    with project_dir():
-        assert Path.cwd() == tmp_path
+def test_tasks_work_from_another_cwd_using_project_paths(tmp_path, monkeypatch) -> None:
+    repo_root = Path(__file__).parents[2]
+    elsewhere = tmp_path / "elsewhere"
+    elsewhere.mkdir()
+    monkeypatch.chdir(elsewhere)
+
+    paths = ProjectPaths(repo_root)
+    assert league_codes(selected=["gh_pl"], paths=paths) == ["gh_pl"]
+
+    seen: list[tuple[str, ProjectPaths, Path]] = []
+
+    async def fake_run_league(league, *, database_url, logger, paths):
+        seen.append((league.code, paths, logger.log_dir))
+        return LeagueReport(league)
+
+    monkeypatch.setattr(airflow_tasks, "run_league", fake_run_league)
+    custom = ProjectPaths(tmp_path / "proj")
+    (custom.leagues_file.parent).mkdir(parents=True)
+    custom.leagues_file.write_text(
+        paths.leagues_file.read_text(encoding="utf-8"), encoding="utf-8"
+    )
+    summary = run_one_league("gh_pl", database_url="postgresql://x", paths=custom)
+
+    assert summary["league"] == "gh_pl"
+    assert seen == [("gh_pl", custom, custom.logs_dir)]
+    assert Path.cwd() == elsewhere
 
 
 def test_league_codes_in_the_file_order() -> None:

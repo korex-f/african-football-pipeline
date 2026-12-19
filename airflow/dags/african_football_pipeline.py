@@ -52,18 +52,21 @@ with DAG(
 
     @task()
     def league_codes(params: dict | None = None) -> list[str]:
-        from african_football.pipeline.airflow_tasks import league_codes, project_dir
+        from african_football.pipeline.airflow_tasks import league_codes, project_paths
 
-        with project_dir():
-            return league_codes(selected=(params or {}).get("leagues"))
+        return league_codes(
+            selected=(params or {}).get("leagues"), paths=project_paths()
+        )
 
     # A first run of a league with many seasons is long. Later runs are short.
     @task(max_active_tis_per_dag=3, execution_timeout=pendulum.duration(hours=8))
     def run_league(code: str) -> dict:
-        from african_football.pipeline.airflow_tasks import project_dir, run_one_league
+        from african_football.pipeline.airflow_tasks import (
+            project_paths,
+            run_one_league,
+        )
 
-        with project_dir():
-            return run_one_league(code)
+        return run_one_league(code, paths=project_paths())
 
     # all_done: the report runs also if a league task failed.
     # A league task that failed after its retry gives no summary: summarise()

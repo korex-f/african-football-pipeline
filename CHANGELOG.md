@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Replace os.chdir with explicit ProjectPaths
+
+**What happened:** Added a frozen `ProjectPaths` dataclass in `src/african_football/config/paths.py`, threaded optional `paths: ProjectPaths | None = None` through `pipeline/run.py` and `pipeline/airflow_tasks.py`, and replaced `project_dir()` (`os.chdir`) with `project_paths()` in `airflow/dags/african_football_pipeline.py`.
+
+**Why it was necessary:** Changing the process working directory with `os.chdir()` mutated global state across threads and made Airflow tasks depend on implicit relative paths (`config/`, `data/`). Explicit `ProjectPaths` make `league_codes()`, `run_one_league()`, and `run_league()` safe to invoke from any working directory without mutating `Path.cwd()`.
+
+**How the project did it:** Created `ProjectPaths` with `from_env()` and properties for `leagues_file`, `canonical_teams_dir`, `raw_sources_dir`, `json_dir`, `submission_dir`, and `logs_dir`. Added `canonical_dir` to `sync_league_teams()` and `paths` to `run_league()`, replaced `project_dir()` with `project_paths()` in `airflow_tasks.py` and the DAG, and added CWD-invariance unit tests in `test_airflow_tasks.py` and `test_pipeline_run.py`.
+
+**Verification:** All CI checks pass (`ruff`, `basedpyright`, `sqlfluff`, `pytest tests/unit/test_airflow_tasks.py`, `pytest tests/unit/test_pipeline_run.py`, and the full unit test suite including the Airflow DagBag parse test).
+
+**Trade-offs:** Callers that omit `paths` continue using the default relative paths so existing CLI commands and tests require no changes.
+
 ## December 2026: Share one Playwright browser per league and bound match-page cache
 
 **What happened:** Added an optional `browser: Browser | None = None` parameter to `SeasonDiscoverer`, `SoccerwayAdapter`, `FootballScraper`, `scrape_season()`, and `discover_all()`. Updated `pipeline/run.py` (`run_league()`) to launch one Chromium browser per Soccerway league and share it across discovery and all seasons. Cleared `SoccerwayAdapter._match_pages` at the start of `fetch()` and after `parse()` completes.

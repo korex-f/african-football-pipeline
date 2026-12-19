@@ -13,20 +13,21 @@ The tasks:
                         small summary for the next task.
     summarise()         the report of the run. It fails if a league failed.
 
-The functions use the paths of the project relative to the project folder
-(config/, data/). The tasks run them in project_dir().
+The functions accept explicit ProjectPaths derived from project_paths() so
+Airflow tasks read config/ and write data/ without changing the working
+directory.
 """
 
 import asyncio
 import os
-from collections.abc import Generator, Sequence
-from contextlib import contextmanager
+from collections.abc import Sequence
 from pathlib import Path
 from typing import Any
 
 import psycopg
 
 from african_football.config.config_loader import load_leagues, select_leagues
+from african_football.config.paths import ProjectPaths
 from african_football.db.migrate import migrate
 from african_football.db.teams import LEAGUES_FILE
 from african_football.pipeline.run import LeagueReport, format_report, run_league
@@ -48,20 +49,9 @@ def _database_url() -> str:
     return url
 
 
-@contextmanager
-def project_dir(folder: str | Path | None = None) -> Generator[Path]:
-    """Run the block in the project folder, then go back.
-
-    The pipeline reads config/leagues.yaml and writes data/ relative to the
-    project folder. An Airflow task starts in another folder.
-    """
-    target = Path(folder or os.environ.get("PROJECT_DIR", DEFAULT_PROJECT_DIR))
-    before = Path.cwd()
-    os.chdir(target)
-    try:
-        yield target
-    finally:
-        os.chdir(before)
+def project_paths(folder: str | Path | None = None) -> ProjectPaths:
+    """Build ProjectPaths from folder, PROJECT_DIR, or DEFAULT_PROJECT_DIR."""
+    return ProjectPaths.from_env(folder, default=DEFAULT_PROJECT_DIR)
 
 
 def prepare_database(database_url: str | None = None) -> list[str]:
@@ -79,19 +69,28 @@ def prepare_database(database_url: str | None = None) -> list[str]:
 
 
 def league_codes(
-    selected: Sequence[str] | None = None, leagues_file: Path = LEAGUES_FILE
+    selected: Sequence[str] | None = None,
+    leagues_file: Path | None = None,
+    paths: ProjectPaths | None = None,
 ) -> list[str]:
     """Give the codes of the leagues of the run, in the order of leagues.yaml.
 
     Args:
         selected: The codes of the DAG parameter 'leagues'. None or []: all
             the leagues.
+        leagues_file: Explicit leagues.yaml path. Overrides paths.leagues_file.
+        paths: Optional ProjectPaths for locating config/leagues.yaml.
 
     Raises:
         ValueError: A selected code is not in leagues.yaml.
     """
+    config_file = (
+        leagues_file
+        if leagues_file is not None
+        else (paths.leagues_file if paths is not None else LEAGUES_FILE)
+    )
     leagues = select_leagues(
-        load_leagues(leagues_file), list(selected) if selected else None
+        load_leagues(config_file), list(selected) if selected else None
     )
     return [league.code for league in leagues]
 
@@ -119,7 +118,8 @@ def league_summary(report: LeagueReport) -> dict[str, Any]:
 def run_one_league(
     code: str,
     database_url: str | None = None,
-    leagues_file: Path = LEAGUES_FILE,
+    leagues_file: Path | None = None,
+    paths: ProjectPaths | None = None,
 ) -> dict[str, Any]:
     """Run all the steps for one league, and give its summary.
 
@@ -127,12 +127,32 @@ def run_one_league(
     summarise() shows the failure. An error outside a season (for example
     the database is not available) stops the task, and Airflow retries it.
     """
-    (league,) = select_leagues(load_leagues(leagues_file), [code])
-    # In data/: the folder is mounted, thus the log stays after the task.
-    logger = PipelineLogger(Path("data/logs/pipeline"))
-    report = asyncio.run(
-        run_league(league, database_url=database_url or _database_url(), logger=logger)
+    config_file = (
+        leagues_file
+        if leagues_file is not None
+        else (paths.leagues_file if paths is not None else LEAGUES_FILE)
     )
+    (league,) = select_leagues(load_leagues(config_file), [code])
+    # In data/: the folder is mounted, thus the log stays after the task.
+    logs_dir = paths.logs_dir if paths is not None else Path("data/logs/pipeline")
+    logger = PipelineLogger(logs_dir)
+    if paths is not None:
+        report = asyncio.run(
+            run_league(
+                league,
+                database_url=database_url or _database_url(),
+                logger=logger,
+                paths=paths,
+            )
+        )
+    else:
+        report = asyncio.run(
+            run_league(
+                league,
+                database_url=database_url or _database_url(),
+                logger=logger,
+            )
+        )
     return league_summary(report)
 
 
