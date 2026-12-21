@@ -1046,15 +1046,15 @@ Team names (pipeline → OpenFootball):
 ### rwanda/2025-26_rw1.txt
 
 Only in the pipeline file:
-- 2025-12-29 AS Muhanga v Al Merreikh 0-0
 - 2026-01-18 APR FC v Al Merreikh 0-0
 - 2026-02-22 Kigali FC v Al Merreikh 0-1
-- 2026-05-03 Kigali FC v Al-Hilal Omdurman 0-2
-- 2026-05-07 APR FC v Al-Hilal Omdurman 0-4
+- 2026-05-03 Kigali FC v Al Hilal Omdurman 0-2
+- 2026-05-07 APR FC v Al Hilal Omdurman 0-4
+- 2026-05-10 AS Muhanga v Al Hilal Omdurman 0-2
 
 Team names (pipeline → OpenFootball):
 - Kigali FC → AS Kigali
-- Mukura Victory Sports FC → Mukura VS
+- Mukura Victory Sports → Mukura VS
 - Rayon Sports FC Kigali → Rayon Sports
 - SC Kiyovu Sport Kigali → Kiyovu Sports
 
@@ -1157,12 +1157,13 @@ Team names (pipeline → OpenFootball):
 
 Other date:
 - 2024-08-17 Choma Eagles v Kabwe Warriors 1-1 (OpenFootball: 2024-08-18)
-- 2024-08-17 Forest Rangers v Atletico Lusaka 3-1 (OpenFootball: 2024-08-18)
+- 2024-08-17 Forest Rangers v Atl. Lusaka 3-1 (OpenFootball: 2024-08-18)
 - 2024-08-17 Indeni v Zanaco 0-2 (OpenFootball: 2024-08-18)
-- 2025-03-13 Atletico Lusaka v Kabwe Warriors 0-0 (OpenFootball: 2025-03-12)
+- 2025-03-13 Atl. Lusaka v Kabwe Warriors 0-0 (OpenFootball: 2025-03-12)
 - 2025-03-13 Choma Eagles v Red Arrows 1-1 (OpenFootball: 2025-03-12)
 
 Team names (pipeline → OpenFootball):
+- Atl. Lusaka → Atletico Lusaka
 - Choma Eagles → Green Eagles
 - MUZA → FC MUZA
 - ZESCO → ZESCO United
@@ -1188,7 +1189,6 @@ Other score:
 Team names (pipeline → OpenFootball):
 - Black Rhinos → Black Rhinos FC
 - Bulawayo Chiefs → Bulawayo Chiefs FC
-- Bulawayo City → Bulawayo City FC
 - CAPS United → CAPS United FC
 - Chicken Inn → Chicken Inn FC
 - Cranborne Bullets → Cranborne Bullets FC
@@ -1198,7 +1198,7 @@ Team names (pipeline → OpenFootball):
 - Highlanders → Highlanders FC
 - Manica → Manica Diamonds FC
 - Ngezi Platinum → Ngezi Platinum Stars FC
-- Tenax → Tenax FC
+- Tenax CS → Tenax FC
 - Whawha → Whawha FC
 - Yadah → Yadah Stars FC
 
@@ -1206,7 +1206,7 @@ Team names (pipeline → OpenFootball):
 
 Other date:
 - 2025-05-24 Bikita Minerals v ZPC Kariba FC 0-0 (OpenFootball: 2025-05-23)
-- 2025-05-24 Green Fuel v MWOS FC 1-1 (OpenFootball: 2025-05-23)
+- 2025-05-24 GreenFuel v MWOS FC 1-1 (OpenFootball: 2025-05-23)
 - 2025-05-24 Kwekwe United FC v TelOne FC 0-1 (OpenFootball: 2025-05-23)
 - 2025-05-24 Ngezi Platinum v Dynamos 2-1 (OpenFootball: 2025-05-23)
 - 2025-05-24 Yadah v FC Platinum 0-0 (OpenFootball: 2025-05-23)
@@ -1216,7 +1216,7 @@ Team names (pipeline → OpenFootball):
 - CAPS United → CAPS United FC
 - Chicken Inn → Chicken Inn FC
 - Dynamos → Dynamos FC
-- Green Fuel → Green Fuel FC
+- GreenFuel → Green Fuel FC
 - Herentals College → Herentals College FC
 - Highlanders → Highlanders FC
 - Manica → Manica Diamonds FC

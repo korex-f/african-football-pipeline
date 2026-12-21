@@ -13,25 +13,25 @@
            Red Lions            v MAFCO                 3-0
   Sun Apr 28
            Nyasa Big Bullets    v Blantyre United       3-0
-           Envirom              v Civil Service United  0-0
+           Evirom               v Civil Service United  0-0
            Mighty Tigers        v MAFCO                 2-0
            Silver Strikers      v Civo Utd              1-0
   Wed May 1
            Mzuzu Warriors       v Blue Eagles           0-2
   Sat May 4
            Nyasa Big Bullets    v Mighty Wanderers      1-1
-           Blue Eagles          v Envirom               1-0
+           Blue Eagles          v Evirom                1-0
            Civo Utd             v Moyale Barracks       1-3
            Mighty Tigers        v Mponela United        1-0
   Sun May 5
            Blantyre United      v Mzuzu Warriors        2-2
            Civil Service United v Moyale Barracks       1-0
            Kamuzu Barracks      v Silver Strikers       0-0
-           MAFCO                v Envirom               1-1
+           MAFCO                v Evirom                1-1
            Red Lions            v Mponela United        1-0
   Sat May 11
            Blue Eagles          v Red Lions             0-0
-           Envirom              v Nyasa Big Bullets     0-1
+           Evirom               v Nyasa Big Bullets     0-1
            MAFCO                v Mighty Wanderers      0-0
            Mighty Tigers        v Civo Utd              0-0
            Mzuzu Warriors       v Silver Strikers       3-3
@@ -49,12 +49,12 @@
            Civo Utd             v Nyasa Big Bullets     0-1
   Sun Jun 23
            Civil Service United v Blantyre United       0-0
-           Envirom              v Mighty Wanderers      1-3
+           Evirom               v Mighty Wanderers      1-3
            Kamuzu Barracks      v Nyasa Big Bullets     1-1
   Sat Jun 29
            Blantyre United      v Moyale Barracks       0-5
            Civil Service United v Mzuzu Warriors        5-1
-           Envirom              v Red Lions             1-3
+           Evirom               v Red Lions             1-3
            Mighty Wanderers     v Blue Eagles           1-2
            Mponela United       v Civo Utd              0-4
   Sun Jun 30
@@ -76,12 +76,12 @@
            Moyale Barracks      v MAFCO                 0-1
            Red Lions            v Mighty Tigers         1-1
   Sun Jul 14
-           Blantyre United      v Envirom               2-1
+           Blantyre United      v Evirom                2-1
            Civo Utd             v Kamuzu Barracks       0-0
            Mzuzu Warriors       v MAFCO                 4-1
   Sat Jul 20
            Blue Eagles          v Kamuzu Barracks       0-3
-           Envirom              v Silver Strikers       1-0
+           Evirom               v Silver Strikers       1-0
            MAFCO                v Civo Utd              0-2
            Mighty Wanderers     v Mighty Tigers         1-0
   Sun Jul 21
@@ -92,7 +92,7 @@
            Mighty Wanderers     v Red Lions             2-1
            Silver Strikers      v Blantyre United       0-0
   Sun Jul 28
-           Envirom              v Mponela United        2-2
+           Evirom               v Mponela United        2-2
            MAFCO                v Blantyre United       4-3
            Mighty Tigers        v Mzuzu Warriors        3-0
            Red Lions            v Civil Service United  2-0
@@ -113,12 +113,12 @@
   Sat Aug 10
            Nyasa Big Bullets    v Civil Service United  0-1
            Kamuzu Barracks      v Mighty Tigers         1-1
-           Moyale Barracks      v Envirom               4-0
+           Moyale Barracks      v Evirom                4-0
            Silver Strikers      v Blue Eagles           0-1
   Sun Aug 11
            Mighty Wanderers     v Civo Utd              1-1
            Mponela United       v MAFCO                 1-1
-           Mzuzu Warriors       v Envirom               3-1
+           Mzuzu Warriors       v Evirom                3-1
            Red Lions            v Blantyre United       0-1
   Sat Aug 24
            Mighty Tigers        v Moyale Barracks       1-1
@@ -128,15 +128,15 @@
   Wed Aug 28
            Mponela United       v Silver Strikers       0-2
   Sat Aug 31
-           Civo Utd             v Envirom               3-1
+           Civo Utd             v Evirom                3-1
            Mzuzu Warriors       v Mighty Wanderers      1-3
   Sun Sep 1
            Blantyre United      v Mponela United        1-1
            Civil Service United v Civo Utd              3-0
-           Kamuzu Barracks      v Envirom               3-2
+           Kamuzu Barracks      v Evirom                3-2
            Moyale Barracks      v Mighty Wanderers      2-0
   Thu Sep 5
-           Envirom              v Mighty Tigers         1-0
+           Evirom               v Mighty Tigers         1-0
            MAFCO                v Civil Service United  4-2
   Sun Sep 8
            Mzuzu Warriors       v Red Lions             2-2
@@ -156,7 +156,7 @@
            Kamuzu Barracks      v Mighty Wanderers      0-0
            Mighty Tigers        v Silver Strikers       1-3
            Moyale Barracks      v Nyasa Big Bullets     1-0
-           Red Lions            v Envirom               2-1
+           Red Lions            v Evirom                2-1
   Mon Sep 30
            Mzuzu Warriors       v Nyasa Big Bullets     0-0
   Sat Oct 5
@@ -167,18 +167,18 @@
            Mponela United       v Red Lions             2-2
            Mzuzu Warriors       v Blantyre United       1-2
   Sun Oct 6
-           Envirom              v Civo Utd              1-0
+           Evirom               v Civo Utd              1-0
            Moyale Barracks      v Blantyre United       2-1
            Silver Strikers      v Red Lions             3-0
   Sat Oct 12
            Nyasa Big Bullets    v Kamuzu Barracks       2-1
            Blantyre United      v MAFCO                 1-0
            Civil Service United v Mponela United        4-2
-           Envirom              v Mzuzu Warriors        0-0
+           Evirom               v Mzuzu Warriors        0-0
            Silver Strikers      v Moyale Barracks       0-0
   Sun Oct 13
            Civo Utd             v Blue Eagles           1-1
-           Envirom              v Kamuzu Barracks       2-2
+           Evirom               v Kamuzu Barracks       2-2
            Mighty Wanderers     v MAFCO                 0-2
            Mponela United       v Moyale Barracks       3-1
            Red Lions            v Mzuzu Warriors        2-0
@@ -197,21 +197,21 @@
            Blantyre United      v Red Lions             1-2
            Moyale Barracks      v Mighty Tigers         1-1
   Mon Oct 28
-           Civil Service United v Envirom               3-1
+           Civil Service United v Evirom                3-1
   Tue Oct 29
            Blue Eagles          v Mzuzu Warriors        4-0
-           Mponela United       v Envirom               1-0
+           Mponela United       v Evirom                1-0
   Thu Oct 31
            Nyasa Big Bullets    v Mighty Tigers         1-1
            Mponela United       v Mzuzu Warriors        1-0
   Sat Nov 2
-           Envirom              v Blantyre United       1-0
+           Evirom               v Blantyre United       1-0
   Sun Nov 3
            Blue Eagles          v MAFCO                 0-2
            Kamuzu Barracks      v Civo Utd              0-1
   Sat Nov 9
            Civo Utd             v Silver Strikers       0-1
-           Envirom              v Nyasa Big Bullets     0-2
+           Evirom               v Nyasa Big Bullets     0-2
            Mighty Tigers        v Civil Service United  1-0
            Moyale Barracks      v Kamuzu Barracks       3-0
            Red Lions            v Mighty Wanderers      1-1
@@ -222,7 +222,7 @@
            Mzuzu Warriors       v Kamuzu Barracks       1-4
   Sat Nov 16
            Blue Eagles          v Moyale Barracks       0-1
-           Mighty Tigers        v Envirom               1-0
+           Mighty Tigers        v Evirom                1-0
   Sun Nov 17
            Nyasa Big Bullets    v Red Lions             2-3
            MAFCO                v Moyale Barracks       0-0
@@ -230,7 +230,7 @@
            Silver Strikers      v Kamuzu Barracks       2-1
   Wed Nov 20
            MAFCO                v Mzuzu Warriors        6-1
-           Mighty Wanderers     v Envirom               1-0
+           Mighty Wanderers     v Evirom                1-0
            Silver Strikers      v Mponela United        1-0
   Sat Nov 23
            Blantyre United      v Nyasa Big Bullets     1-1
@@ -242,14 +242,14 @@
            Mighty Wanderers     v Moyale Barracks       2-0
            Mponela United       v Mighty Tigers         3-1
   Sat Nov 30
-           Envirom              v Blue Eagles           2-1
+           Evirom               v Blue Eagles           2-1
            Mighty Tigers        v Kamuzu Barracks       0-1
            Mighty Wanderers     v Nyasa Big Bullets     0-0
            Mzuzu Warriors       v Civo Utd              0-3
   Sun Dec 1
            Blantyre United      v Blue Eagles           1-2
            Civil Service United v Silver Strikers       0-1
-           Envirom              v MAFCO                 2-4
+           Evirom               v MAFCO                 2-4
            Moyale Barracks      v Civo Utd              2-0
            Red Lions            v Kamuzu Barracks       1-2
   Sat Dec 7
@@ -272,14 +272,14 @@
            Silver Strikers      v Mzuzu Warriors        6-0
   Sun Dec 15
            Civil Service United v Mighty Wanderers      1-1
-           Envirom              v Moyale Barracks       0-3
+           Evirom               v Moyale Barracks       0-3
   Sat Dec 21
            Nyasa Big Bullets    v Mponela United        3-1
            Blantyre United      v Mighty Wanderers      0-1
            Kamuzu Barracks      v Civil Service United  2-0
            Red Lions            v Civo Utd              0-0
   Sun Dec 22
-           Silver Strikers      v Envirom               1-0
+           Silver Strikers      v Evirom                1-0
   Wed Dec 25
            Mighty Tigers        v Red Lions             2-1
            Mponela United       v Blantyre United       2-1

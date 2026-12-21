@@ -12,8 +12,8 @@
   Sat Nov 6
            Black Rhinos       v Highlanders         2-0
            Chicken Inn        v Cranborne Bullets   1-0
-           Ngezi Platinum     v Bulawayo City       5-0
-           FC Platinum        v Tenax               6-1
+           Ngezi Platinum     v Bulawayo City FC    5-0
+           FC Platinum        v Tenax CS            6-1
            ZPC Kariba FC      v CAPS United         0-0
   Sun Nov 7
            Bulawayo Chiefs    v Triangle United FC  1-0
@@ -24,10 +24,10 @@
   Fri Nov 26
            Cranborne Bullets  v Bulawayo Chiefs     0-0
   Sat Nov 27
-           Bulawayo City      v Manica              1-2
+           Bulawayo City FC   v Manica              1-2
            Herentals College  v Black Rhinos        1-1
            FC Platinum        v Chicken Inn         2-1
-           Tenax              v Whawha              2-2
+           Tenax CS           v Whawha              2-2
            Yadah              v ZPC Kariba FC       0-1
   Sun Nov 28
            CAPS United        v Harare City         0-0
@@ -40,13 +40,13 @@
   Fri Dec 17
            Harare City        v Yadah               1-1
   Sat Dec 18
-           Whawha             v Bulawayo City       3-3
+           Whawha             v Bulawayo City FC    3-3
            ZPC Kariba FC      v Triangle United FC  2-3
   Sun Dec 19
            Dynamos            v Cranborne Bullets   1-0
            Manica             v Highlanders         1-0
   Sat Feb 12 2022
-           Chicken Inn        v Tenax               3-0
+           Chicken Inn        v Tenax CS            3-0
   Sun Feb 13
            Black Rhinos       v CAPS United         1-1
            Bulawayo Chiefs    v FC Platinum         2-0
@@ -60,7 +60,7 @@
            Cranborne Bullets  v ZPC Kariba FC       0-0
            Herentals College  v Manica              2-1
            Highlanders        v Whawha              2-0
-           Tenax              v Bulawayo City       2-0
+           Tenax CS           v Bulawayo City FC    2-0
            Triangle United FC v Harare City         0-0
   Mon Feb 21
            CAPS United        v Ngezi Platinum      0-0
@@ -68,12 +68,12 @@
 ▪ Matchday 5
   Sat Feb 26
            Black Rhinos       v Triangle United FC  1-2
-           Bulawayo Chiefs    v Tenax               0-0
+           Bulawayo Chiefs    v Tenax CS            0-0
            Harare City        v Cranborne Bullets   3-1
            Ngezi Platinum     v Yadah               1-1
            ZPC Kariba FC      v FC Platinum         1-1
   Sun Feb 27
-           Bulawayo City      v Highlanders         1-0
+           Bulawayo City FC   v Highlanders         1-0
            Dynamos            v Chicken Inn         0-1
            Manica             v CAPS United         6-2
            Whawha             v Herentals College   0-3
@@ -81,25 +81,25 @@
 ▪ Matchday 6
   Sat Mar 5
            Bulawayo Chiefs    v Dynamos             0-2
-           Herentals College  v Bulawayo City       1-1
+           Herentals College  v Bulawayo City FC    1-1
            FC Platinum        v Harare City         1-0
            Yadah              v Manica              1-1
   Sun Mar 6
            CAPS United        v Whawha              6-0
            Chicken Inn        v ZPC Kariba FC       2-0
            Cranborne Bullets  v Black Rhinos        1-3
-           Tenax              v Highlanders         0-0
+           Tenax CS           v Highlanders         0-0
            Triangle United FC v Ngezi Platinum      1-0
 
 ▪ Matchday 7
   Sat Mar 12
            Black Rhinos       v FC Platinum         0-0
-           Bulawayo City      v CAPS United         0-1
+           Bulawayo City FC   v CAPS United         0-1
            Harare City        v Chicken Inn         0-0
            Ngezi Platinum     v Cranborne Bullets   3-1
            ZPC Kariba FC      v Bulawayo Chiefs     0-0
   Sun Mar 13
-           Dynamos            v Tenax               3-1
+           Dynamos            v Tenax CS            3-1
            Highlanders        v Herentals College   4-0
            Manica             v Triangle United FC  2-1
            Whawha             v Yadah               1-0
@@ -108,21 +108,21 @@
   Sat Mar 19
            Chicken Inn        v Black Rhinos        2-1
            Dynamos            v ZPC Kariba FC       2-0
-           Yadah              v Bulawayo City       0-0
+           Yadah              v Bulawayo City FC    0-0
            FC Platinum        v Ngezi Platinum      0-1
   Sun Mar 20
            Bulawayo Chiefs    v Harare City         1-2
            CAPS United        v Highlanders         1-1
            Cranborne Bullets  v Manica              1-1
-           Tenax              v Herentals College   0-2
+           Tenax CS           v Herentals College   0-2
            Triangle United FC v Whawha              4-1
 
 ▪ Matchday 9
   Sat Mar 26
            Black Rhinos       v Bulawayo Chiefs     2-1
-           Bulawayo City      v Triangle United FC  1-3
+           Bulawayo City FC   v Triangle United FC  1-3
            Herentals College  v CAPS United         2-3
-           ZPC Kariba FC      v Tenax               0-1
+           ZPC Kariba FC      v Tenax CS            0-1
            Ngezi Platinum     v Chicken Inn         0-2
   Sun Mar 27
            Harare City        v Dynamos             0-2
@@ -133,22 +133,22 @@
 ▪ Matchday 10
   Sat Apr 2
            Chicken Inn        v Manica              3-3
-           Cranborne Bullets  v Bulawayo City       2-1
+           Cranborne Bullets  v Bulawayo City FC    2-1
            FC Platinum        v Whawha              1-0
            ZPC Kariba FC      v Harare City         2-1
            Yadah              v Herentals College   2-1
   Sun Apr 3
            Bulawayo Chiefs    v Ngezi Platinum      1-1
            Dynamos            v Black Rhinos        2-1
-           Tenax              v CAPS United         2-1
+           Tenax CS           v CAPS United         2-1
            Triangle United FC v Highlanders         0-0
 
 ▪ Matchday 11
   Fri Apr 8
-           Harare City        v Tenax               1-1
+           Harare City        v Tenax CS            1-1
   Sat Apr 9
            Black Rhinos       v ZPC Kariba FC       2-1
-           Bulawayo City      v FC Platinum         0-2
+           Bulawayo City FC   v FC Platinum         0-2
            Herentals College  v Triangle United FC  1-0
            Ngezi Platinum     v Dynamos             0-0
            Whawha             v Chicken Inn         3-0
@@ -159,10 +159,10 @@
 
 ▪ Matchday 12
   Sat Apr 23
-           Chicken Inn        v Bulawayo City       1-0
+           Chicken Inn        v Bulawayo City FC    1-0
            Harare City        v Black Rhinos        0-0
            FC Platinum        v Highlanders         3-0 [awarded]
-           Tenax              v Yadah               1-3
+           Tenax CS           v Yadah               1-3
            ZPC Kariba FC      v Ngezi Platinum      0-1
   Sun Apr 24
            Bulawayo Chiefs    v Whawha              1-0
@@ -174,8 +174,8 @@
   Fri Apr 29
            Yadah              v Triangle United FC  1-1
   Sat Apr 30
-           Black Rhinos       v Tenax               3-2
-           Bulawayo City      v Bulawayo Chiefs     0-1
+           Black Rhinos       v Tenax CS            3-2
+           Bulawayo City FC   v Bulawayo Chiefs     0-1
            Herentals College  v FC Platinum         1-0
            Ngezi Platinum     v Harare City         0-1
            Whawha             v Dynamos             1-2
@@ -195,17 +195,17 @@
            ZPC Kariba FC      v Whawha              1-0
   Sun May 8
            Bulawayo Chiefs    v Highlanders         2-2
-           Dynamos            v Bulawayo City       1-1
-           Tenax              v Triangle United FC  1-1
+           Dynamos            v Bulawayo City FC    1-1
+           Tenax CS           v Triangle United FC  1-1
 
 ▪ Matchday 15
   Fri May 13
            Yadah              v FC Platinum         0-2
   Sat May 14
-           Bulawayo City      v ZPC Kariba FC       3-0
+           Bulawayo City FC   v ZPC Kariba FC       3-0
            Herentals College  v Bulawayo Chiefs     1-1
            Whawha             v Harare City         1-1
-           Ngezi Platinum     v Tenax               4-0
+           Ngezi Platinum     v Tenax CS            4-0
   Sun May 15
            CAPS United        v Chicken Inn         0-1
            Highlanders        v Dynamos             3-0 [awarded]
@@ -216,26 +216,26 @@
   Sat May 28
            Black Rhinos       v Whawha              1-0
            Chicken Inn        v Yadah               1-1
-           Harare City        v Bulawayo City       0-0
+           Harare City        v Bulawayo City FC    0-0
            Ngezi Platinum     v Manica              0-0
            FC Platinum        v Triangle United FC  4-0
            ZPC Kariba FC      v Highlanders         0-0
   Sun May 29
            Bulawayo Chiefs    v CAPS United         2-0
            Dynamos            v Herentals College   0-0
-           Tenax              v Cranborne Bullets   1-0
+           Tenax CS           v Cranborne Bullets   1-0
 
 ▪ Matchday 17
   Fri Jun 3
            Yadah              v Bulawayo Chiefs     0-1
   Sat Jun 4
-           Bulawayo City      v Black Rhinos        0-0
+           Bulawayo City FC   v Black Rhinos        0-0
            Cranborne Bullets  v FC Platinum         0-1
            Herentals College  v ZPC Kariba FC       0-0
   Sun Jun 5
            CAPS United        v Dynamos             0-3
            Highlanders        v Harare City         1-0
-           Manica             v Tenax               1-0
+           Manica             v Tenax CS            1-0
            Triangle United FC v Chicken Inn         0-1
            Whawha             v Ngezi Platinum      1-0
 
@@ -243,13 +243,13 @@
   Fri Jun 24
            Herentals College  v Harare City         2-0
   Sat Jun 25
-           Bulawayo City      v Ngezi Platinum      0-3
+           Bulawayo City FC   v Ngezi Platinum      0-3
            Cranborne Bullets  v Chicken Inn         1-4
            Yadah              v Dynamos             1-0
   Sun Jun 26
            CAPS United        v ZPC Kariba FC       0-1
            Highlanders        v Black Rhinos        3-2
-           Tenax              v FC Platinum         0-2
+           Tenax CS           v FC Platinum         0-2
            Triangle United FC v Bulawayo Chiefs     2-2
            Whawha             v Manica              0-1
 
@@ -262,27 +262,27 @@
   Sun Jul 3
            Bulawayo Chiefs    v Cranborne Bullets   0-1
            Dynamos            v Triangle United FC  0-0
-           Manica             v Bulawayo City       0-1
+           Manica             v Bulawayo City FC    0-1
            Ngezi Platinum     v Highlanders         1-1
-           Whawha             v Tenax               2-0
+           Whawha             v Tenax CS            2-0
 
 ▪ Matchday 20
   Fri Jul 8
            Yadah              v Harare City         1-1
   Sat Jul 9
-           Bulawayo City      v Whawha              3-1
+           Bulawayo City FC   v Whawha              3-1
            Cranborne Bullets  v Dynamos             1-0
            Herentals College  v Ngezi Platinum      3-0
            FC Platinum        v Bulawayo Chiefs     1-0
   Sun Jul 10
            CAPS United        v Black Rhinos        0-0
            Highlanders        v Manica              3-0
-           Tenax              v Chicken Inn         1-0
+           Tenax CS           v Chicken Inn         1-0
            Triangle United FC v ZPC Kariba FC       0-0
 
 ▪ Matchday 21
   Sat Jul 16
-           Bulawayo City      v Tenax               1-0
+           Bulawayo City FC   v Tenax CS            1-0
            Harare City        v Triangle United FC  1-0
            Manica             v Herentals College   1-1
            Ngezi Platinum     v CAPS United         2-2
@@ -303,20 +303,20 @@
            Yadah              v Ngezi Platinum      1-0
   Sun Jul 24
            CAPS United        v Manica              0-0
-           Highlanders        v Bulawayo City       1-0
-           Tenax              v Bulawayo Chiefs     0-2
+           Highlanders        v Bulawayo City FC    1-0
+           Tenax CS           v Bulawayo Chiefs     0-2
            Triangle United FC v Black Rhinos        1-0
 
 ▪ Matchday 23
   Sat Jul 30
            Black Rhinos       v Cranborne Bullets   1-0
-           Bulawayo City      v Herentals College   0-1
+           Bulawayo City FC   v Herentals College   0-1
            Harare City        v FC Platinum         0-2
            Whawha             v CAPS United         1-2
            ZPC Kariba FC      v Chicken Inn         0-0
   Sun Jul 31
            Dynamos            v Bulawayo Chiefs     2-0
-           Highlanders        v Tenax               0-0
+           Highlanders        v Tenax CS            0-0
            Manica             v Yadah               1-1
            Ngezi Platinum     v Triangle United FC  2-0
 
@@ -330,20 +330,20 @@
            FC Platinum        v Black Rhinos        1-1
   Sun Aug 14
            Bulawayo Chiefs    v ZPC Kariba FC       2-1
-           CAPS United        v Bulawayo City       1-0
-           Tenax              v Dynamos             0-2
+           CAPS United        v Bulawayo City FC    1-0
+           Tenax CS           v Dynamos             0-2
            Triangle United FC v Manica              1-1
 
 ▪ Matchday 25
   Sat Aug 27
            Black Rhinos       v Chicken Inn         2-1
-           Bulawayo City      v Yadah               2-0
+           Bulawayo City FC   v Yadah               2-0
            Harare City        v Bulawayo Chiefs     0-0
            Ngezi Platinum     v FC Platinum         0-0
            Whawha             v Triangle United FC  0-0
            ZPC Kariba FC      v Dynamos             0-0
   Sun Aug 28
-           Herentals College  v Tenax               3-1
+           Herentals College  v Tenax CS            3-1
            Highlanders        v CAPS United         2-1
            Manica             v Cranborne Bullets   2-1
 
@@ -358,20 +358,20 @@
   Sun Sep 4
            Bulawayo Chiefs    v Black Rhinos        1-0
            Dynamos            v Harare City         2-1
-           Tenax              v ZPC Kariba FC       0-2
-           Triangle United FC v Bulawayo City       3-0
+           Tenax CS           v ZPC Kariba FC       0-2
+           Triangle United FC v Bulawayo City FC    3-0
 
 ▪ Matchday 27
   Fri Sep 9
            Herentals College  v Yadah               0-0
   Sat Sep 10
-           Bulawayo City      v Cranborne Bullets   1-2
+           Bulawayo City FC   v Cranborne Bullets   1-2
            Harare City        v ZPC Kariba FC       0-0
            Ngezi Platinum     v Bulawayo Chiefs     1-0
            Whawha             v FC Platinum         1-2
   Sun Sep 11
            Black Rhinos       v Dynamos             1-1
-           CAPS United        v Tenax               0-0
+           CAPS United        v Tenax CS            0-0
            Highlanders        v Triangle United FC  2-0
   Tue Sep 13
            Manica             v Chicken Inn         0-1
@@ -380,8 +380,8 @@
   Sat Sep 24
            Chicken Inn        v Whawha              1-0
            Cranborne Bullets  v Highlanders         1-1
-           FC Platinum        v Bulawayo City       1-0
-           Tenax              v Harare City         1-0
+           FC Platinum        v Bulawayo City FC    1-0
+           Tenax CS           v Harare City         1-0
            Yadah              v CAPS United         1-0
            ZPC Kariba FC      v Black Rhinos        1-1
   Sun Sep 25
@@ -391,10 +391,10 @@
 
 ▪ Matchday 29
   Fri Sep 30
-           Yadah              v Tenax               0-1
+           Yadah              v Tenax CS            0-1
   Sat Oct 1
            Black Rhinos       v Harare City         1-2
-           Bulawayo City      v Chicken Inn         0-3
+           Bulawayo City FC   v Chicken Inn         0-3
            Herentals College  v Cranborne Bullets   1-0
            Ngezi Platinum     v ZPC Kariba FC       3-0
            Whawha             v Bulawayo Chiefs     0-2
@@ -405,10 +405,10 @@
 
 ▪ Matchday 30
   Sat Oct 8
-           Bulawayo Chiefs    v Bulawayo City       0-1
+           Bulawayo Chiefs    v Bulawayo City FC    0-1
            Harare City        v Ngezi Platinum      1-1
            FC Platinum        v Herentals College   1-0
-           Tenax              v Black Rhinos        0-2
+           Tenax CS           v Black Rhinos        0-2
            ZPC Kariba FC      v Manica              3-0
   Sun Oct 9
            Chicken Inn        v Highlanders         2-2
@@ -420,7 +420,7 @@
   Fri Oct 21
            Herentals College  v Chicken Inn         0-0
   Sat Oct 22
-           Bulawayo City      v Dynamos             1-0
+           Bulawayo City FC   v Dynamos             1-0
            Ngezi Platinum     v Black Rhinos        0-0
            Whawha             v ZPC Kariba FC       1-2
            Yadah              v Cranborne Bullets   1-1
@@ -428,7 +428,7 @@
            CAPS United        v FC Platinum         2-2
            Highlanders        v Bulawayo Chiefs     1-0
            Manica             v Harare City         2-0
-           Triangle United FC v Tenax               4-0
+           Triangle United FC v Tenax CS            4-0
 
 ▪ Matchday 32
   Sat Oct 29
@@ -436,8 +436,8 @@
            Chicken Inn        v CAPS United         2-1
            Harare City        v Whawha              1-1
            FC Platinum        v Yadah               1-0
-           Tenax              v Ngezi Platinum      0-5
-           ZPC Kariba FC      v Bulawayo City       0-1
+           Tenax CS           v Ngezi Platinum      0-5
+           ZPC Kariba FC      v Bulawayo City FC    0-1
   Sun Oct 30
            Bulawayo Chiefs    v Herentals College   2-1
            Cranborne Bullets  v Triangle United FC  0-0
@@ -447,9 +447,9 @@
   Fri Nov 4
            Yadah              v Chicken Inn         0-0
   Sat Nov 5
-           Bulawayo City      v Harare City         1-2
+           Bulawayo City FC   v Harare City         1-2
            CAPS United        v Bulawayo Chiefs     2-2
-           Cranborne Bullets  v Tenax               0-0
+           Cranborne Bullets  v Tenax CS            0-0
            Whawha             v Black Rhinos        3-2
   Sun Nov 6
            Herentals College  v Dynamos             1-0
@@ -462,10 +462,10 @@
            Chicken Inn        v Triangle United FC  1-0
            Harare City        v Highlanders         3-1
            Ngezi Platinum     v Whawha              5-0
-           Black Rhinos       v Bulawayo City       0-0
+           Black Rhinos       v Bulawayo City FC    0-0
            FC Platinum        v Cranborne Bullets   3-0
            ZPC Kariba FC      v Herentals College   3-1
   Sun Nov 13
            Bulawayo Chiefs    v Yadah               2-0
            Dynamos            v CAPS United         1-1
-           Tenax              v Manica              0-0
+           Tenax CS           v Manica              0-0
