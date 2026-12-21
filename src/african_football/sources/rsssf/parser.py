@@ -42,6 +42,7 @@ year.
 """
 
 import re
+from collections import defaultdict
 from collections.abc import Sequence
 from dataclasses import dataclass, field, replace
 from datetime import date
@@ -509,26 +510,69 @@ def supersede_replayed(rows: list[ResultRow]) -> list[ResultRow]:
     return rows
 
 
+def _single_fixture_rounds(
+    rows: Sequence[ResultRow],
+) -> set[tuple[str, str | None]]:
+    """Return numbered rounds where each team plays only one distinct opponent.
+
+    RSSSF pages sometimes stop writing Round N headers mid-season, leaving
+    the last round header active across multiple rounds. Checking that every
+    team in a numbered round faces only one distinct opponent separates real
+    single-round blocks from sticky multi-round headers.
+    """
+    opponents: dict[tuple[str, str | None], dict[str, set[str]]] = defaultdict(
+        lambda: defaultdict(set)
+    )
+    for row in rows:
+        if row.round_number is None or row.round_name is None:
+            continue
+        round_key = (row.stage, row.round_name)
+        opponents[round_key][row.home].add(row.away)
+        opponents[round_key][row.away].add(row.home)
+    return {
+        round_key
+        for round_key, teams in opponents.items()
+        if all(len(ops) == 1 for ops in teams.values())
+    }
+
+
 def drop_repeated(rows: list[ResultRow]) -> list[ResultRow]:
     """Remove a result line that the page gives again (decision 52).
 
     Nigeria 2004, round 34: the page gives 'Pillars 7-1 Gombe' and 'Wikki 3-0
-    Gabros' two times, because a long note is at the right of the lines. A
-    line is a repeat if the stage, the round, the date, the two teams and the
-    score are the same. A line without a date or a score is not removed.
+    Gabros' two times, because a long note is at the right of the lines.
+    Algeria 1969/70, round 10: the page repeats 'USM Bel-Abbès 0-0 NAA
+    Hussein Dey' under a second date in the same round.
+
+    A line is a repeat if the stage, the round, the date, the two teams and
+    the score are the same. Inside a numbered round where every team plays
+    only one distinct opponent, a second line with the same stage, round,
+    teams and score under a different date is also a repeat. A line without a
+    date or without a score is not removed.
     """
+    single_rounds = _single_fixture_rounds(rows)
     seen: set[tuple[object, ...]] = set()
     kept = []
     for row in rows:
-        key = (
-            row.stage,
-            row.round_name,
-            row.match_date,
-            row.home,
-            row.away,
-            row.result,
-        )
         if row.match_date is not None and _SCORE_RESULT.fullmatch(row.result):
+            round_key = (row.stage, row.round_name)
+            if round_key in single_rounds:
+                key: tuple[object, ...] = (
+                    row.stage,
+                    row.round_name,
+                    row.home,
+                    row.away,
+                    row.result,
+                )
+            else:
+                key = (
+                    row.stage,
+                    row.round_name,
+                    row.match_date,
+                    row.home,
+                    row.away,
+                    row.result,
+                )
             if key in seen:
                 continue
             seen.add(key)
@@ -664,7 +708,7 @@ def parse_page(
     # (decision 29). A page with many seasons has one title for all.
     years = (None if many_seasons else title_years(page)) or (start_year, end_year)
     parsed = parse_lines(competition, *years)
-    parsed.rows = supersede_replayed(drop_repeated(parsed.rows))
+    parsed.rows = drop_repeated(supersede_replayed(parsed.rows))
     problems = [f"not read: {line}" for line in parsed.unparsed]
     if parsed.grid_lines:
         problems.append(
