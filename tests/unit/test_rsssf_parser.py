@@ -157,8 +157,9 @@ def test_tabs_and_replays():
 def test_table_in_the_middle_does_not_end_the_league():
     # nig01 has 'Table:' after round 10 and after round 20.
     matches, _ = _parse("nig01.html", 2001, 2001)
-    # 242 played, 1 postponed ('ppd') and 1 annulled ('ann') match.
-    assert len(matches) == 244
+    # 241 played/awarded (after dropping Round 15 duplicate Katsina 1-0 Sharks),
+    # 1 postponed ('ppd'), and 1 annulled ('ann') match.
+    assert len(matches) == 243
     assert {m.stage for m in matches} == {"Nigeria 2001"}
 
 
@@ -1392,6 +1393,82 @@ Pillars         7-1 Gombe
         (34, "Pillars"),
         (34, "Wikki"),
         (35, "Pillars"),
+    ]
+
+
+def test_cross_date_repeat_in_single_numbered_round_drops_second_entry():
+    # Algeria 1969/70, round 10: USM Bel-Abbès 0-0 NAA Hussein Dey appears
+    # under Dec 28 and again under Feb 22 in the same round.
+    rows = _rows(
+        """
+Round 10 [Dec 28]
+JS Djidjelli     2-0 USM Alger
+USM Bel-Abbès    0-0 NAA Hussein Dey
+ES Guelma        1-0 USM Annaba
+[Feb 22]
+USM Bel-Abbès    0-0 NAA Hussein Dey
+""",
+        1969,
+        1970,
+    )
+    assert len(rows) == 4
+    kept = drop_repeated(rows)
+    assert [(r.match_date, r.home, r.away) for r in kept] == [
+        (date(1969, 12, 28), "JS Djidjelli", "USM Alger"),
+        (date(1969, 12, 28), "USM Bel-Abbès", "NAA Hussein Dey"),
+        (date(1969, 12, 28), "ES Guelma", "USM Annaba"),
+    ]
+
+
+def test_sticky_round_header_across_season_keeps_later_fixture_on_other_date():
+    # Kenya 2006 stops printing Round N headers after Round 3, so teams face
+    # multiple opponents under 'Round 3'. Return fixtures on later dates stay.
+    rows = _rows(
+        """
+Round 3 [Sep 25]
+Mathare U.       1-1 Kisumu Telkom
+[Oct 1]
+Mathare U.       2-0 Tusker
+[Mar 25]
+Mathare U.       1-1 Kisumu Telkom
+""",
+        2005,
+        2006,
+    )
+    kept = drop_repeated(rows)
+    assert len(kept) == 3
+
+
+def test_annulled_and_replayed_same_score_in_one_round_keeps_replay():
+    # Nigeria 2008/09, round 30: annulled 0-0 then replayed 0-0 on a later
+    # date. supersede_replayed() runs before drop_repeated(), so the replay
+    # is never dropped.
+    html = """
+<html><head><title>Nigeria 2008/09</title></head><body>
+<h4><a name="premier">Premier League</a></h4>
+<pre>
+Round 30
+[Mar 28]
+Kano Pillars     0-0 Ocean Boys         [annulled?!]
+[Apr 15]
+Kano Pillars     0-0 Ocean Boys         [replay?!]
+</pre>
+</body></html>
+"""
+    matches, problems = parse_page(
+        html,
+        league_code="npfl",
+        season="2008/2009",
+        start_year=2008,
+        end_year=2009,
+        timezone="Africa/Lagos",
+        source_url="https://www.rsssf.org/tablesn/nig09.html",
+        raw_documents=("a" * 64,),
+    )
+    assert problems == []
+    assert [(m.match_date, m.status) for m in matches] == [
+        (date(2009, 3, 28), MatchStatus.CANCELLED),
+        (date(2009, 4, 15), MatchStatus.PLAYED),
     ]
 
 

@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Drop cross-date repeated result lines inside single RSSSF rounds
+
+**What happened:** Updated `drop_repeated()` and its call order in `src/african_football/sources/rsssf/parser.py` so `supersede_replayed()` runs before `drop_repeated()`, and so a repeated `(stage, round_name, home, away, result)` line under a second date inside a single numbered round (where every team plays only one distinct opponent) drops the duplicate entry.
+
+**Why it was necessary:** RSSSF pages occasionally list the same match twice inside one round under two dates (for example, Algeria 1969/70 Round 10 `USM Bel-Abbès 0-0 NAA Hussein Dey` on Dec 28 and Feb 22, producing 133 matches instead of 132; Nigeria 2001 Round 15 `Katsina 1-0 Sharks`; and Niger 2015/16 Round 26 `Olympic FC 1-1 AS Police`). Because `drop_repeated()` always included `match_date` in its key, it missed these cross-date repeats.
+
+**How the project did it:** Added `_single_fixture_rounds()` in `sources/rsssf/parser.py` to identify numbered rounds (`round_number is not None`) where every team faces only one distinct opponent, separating real single-round blocks from sticky multi-round headers. Updated `drop_repeated()` to omit `match_date` from its deduplication key inside those single-fixture rounds, moved `supersede_replayed()` ahead of `drop_repeated()` in `parse_page()` so annulled+replayed same-score pairs are preserved, and added unit tests in `tests/unit/test_rsssf_parser.py`.
+
+**Verification:** Verified across all 2,319 RSSSF survey pages (drops the 3 real cross-date duplicates with 0 false positives), verified `alg70.html` parses to 132 matches, and ran `ruff`, `basedpyright`, and the full unit test suite.
+
+**Trade-offs:** If a single round also contains a genuine malformed extra match giving a team two distinct opponents, that round falls back to exact-date deduplication rather than risking dropping a real match.
+
 ## December 2026: Fix container shell and duplicate Git Authorization header in weekly workflows
 
 **What happened:** Set `defaults.run.shell: bash` on the containerized `league` job in `.github/workflows/weekly-pipeline.yml`, set `persist-credentials: false` on `actions/checkout` in `weekly-pipeline.yml` and `.github/workflows/openfootball-pr.yml`, ran `git ls-remote` outside the checked-out workspace, and checked `git ls-remote --exit-code` exit codes explicitly (`0` vs `2` vs error).
