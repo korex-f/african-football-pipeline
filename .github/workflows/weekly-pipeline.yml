@@ -23,6 +23,15 @@ on:
         description: "League codes, separated by spaces (empty: all leagues)"
         required: false
         default: ""
+      seasons:
+        description: "Season labels, separated by spaces (empty: all seasons)"
+        required: false
+        default: ""
+      no_resume:
+        description: "Re-run seasons that are already complete in the database"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -125,7 +134,18 @@ jobs:
       - name: Run the league
         # Less than the job timeout, thus the next steps still run.
         timeout-minutes: 320
-        run: uv run python -m african_football.pipeline.scheduled league "$CODE" --summary "summaries/$CODE.json"
+        env:
+          SEASONS: ${{ inputs.seasons }}
+          NO_RESUME: ${{ inputs.no_resume }}
+        run: |
+          args=(league "$CODE" --summary "summaries/$CODE.json")
+          if [ -n "$SEASONS" ]; then
+            args+=(--seasons "$SEASONS")
+          fi
+          if [ "$NO_RESUME" = "true" ]; then
+            args+=(--no-resume)
+          fi
+          uv run python -m african_football.pipeline.scheduled "${args[@]}"
 
       - name: Hash the raw store
         id: raw_hash

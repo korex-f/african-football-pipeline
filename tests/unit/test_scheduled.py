@@ -61,6 +61,33 @@ def test_league_writes_the_summary(monkeypatch, tmp_path) -> None:
     assert json.loads(target.read_text())["league"] == "gh_pl"
 
 
+def test_league_passes_seasons_and_no_resume(monkeypatch, tmp_path) -> None:
+    seen: list[tuple[str, set[str] | None, bool]] = []
+
+    def fake_run(code: str, *, labels: set[str] | None = None, resume: bool = True):
+        seen.append((code, labels, resume))
+        return _summary(code)
+
+    monkeypatch.setattr(scheduled, "run_one_league", fake_run)
+    target = tmp_path / "out" / "dz_l1.json"
+
+    assert (
+        main(
+            [
+                "league",
+                "dz_l1",
+                "--summary",
+                str(target),
+                "--seasons",
+                "1969/1970 1970/1971",
+                "--no-resume",
+            ]
+        )
+        == 0
+    )
+    assert seen == [("dz_l1", {"1969/1970", "1970/1971"}, False)]
+
+
 def test_read_summaries_reads_subfolders(tmp_path) -> None:
     (tmp_path / "a").mkdir()
     (tmp_path / "a" / "npfl.json").write_text(json.dumps(_summary("npfl")))
@@ -100,6 +127,8 @@ def test_the_workflow_has_the_schedule_and_the_jobs() -> None:
     crons = [entry["cron"] for entry in triggers["schedule"]]
     assert crons == ["0 2 * * 1", "0 2 * * 4"]
     assert "leagues" in triggers["workflow_dispatch"]["inputs"]
+    assert "seasons" in triggers["workflow_dispatch"]["inputs"]
+    assert triggers["workflow_dispatch"]["inputs"]["no_resume"]["default"] is False
 
     jobs = workflow["jobs"]
     assert set(jobs) == {

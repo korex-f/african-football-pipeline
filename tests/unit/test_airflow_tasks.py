@@ -148,6 +148,25 @@ def test_run_one_league_runs_the_league_of_the_code(monkeypatch, ghana_pl) -> No
     assert summary["league"] == "gh_pl"
 
 
+def test_run_one_league_forwards_labels_and_resume_false(monkeypatch) -> None:
+    seen: list[tuple[str, set[str] | None, bool]] = []
+
+    async def fake_run_league(
+        league, *, database_url, logger, labels=None, resume=True
+    ):
+        seen.append((league.code, labels, resume))
+        return LeagueReport(league)
+
+    monkeypatch.setattr(airflow_tasks, "run_league", fake_run_league)
+    run_one_league(
+        "gh_pl",
+        database_url="postgresql://x",
+        labels={"2023/2024"},
+        resume=False,
+    )
+    assert seen == [("gh_pl", {"2023/2024"}, False)]
+
+
 def test_run_one_league_refuses_an_unknown_code() -> None:
     with pytest.raises(ValueError, match="xx"):
         run_one_league("xx", database_url="postgresql://x")

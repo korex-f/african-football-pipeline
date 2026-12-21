@@ -57,6 +57,16 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     league.add_argument(
         "--summary", type=Path, required=True, help="the JSON file of the summary"
     )
+    league.add_argument(
+        "--seasons",
+        default="",
+        help="season labels, separated by spaces or commas (empty: all seasons)",
+    )
+    league.add_argument(
+        "--no-resume",
+        action="store_true",
+        help="run seasons that are already complete in the database",
+    )
 
     report = commands.add_parser("report", help="the report of the run")
     report.add_argument("folder", type=Path, help="the folder of the summaries")
@@ -103,7 +113,15 @@ def main(argv: Sequence[str] | None = None) -> int:
         return 0
 
     if args.command == "league":
-        summary = run_one_league(args.code)
+        labels = set(split_codes(args.seasons)) or None
+        if labels is None and not args.no_resume:
+            summary = run_one_league(args.code)
+        else:
+            summary = run_one_league(
+                args.code,
+                labels=labels,
+                resume=not args.no_resume,
+            )
         args.summary.parent.mkdir(parents=True, exist_ok=True)
         args.summary.write_text(json.dumps(summary, indent=2), encoding="utf-8")
         print(summary["report"])
