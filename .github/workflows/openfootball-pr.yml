@@ -73,6 +73,8 @@ jobs:
       - name: Checkout repository
         if: steps.token.outputs.ok == 'true'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
 
       - name: Checkout the submission files
         if: steps.token.outputs.ok == 'true'
@@ -80,6 +82,7 @@ jobs:
         with:
           ref: submission-files
           path: submission
+          persist-credentials: false
 
       - name: Install uv
         if: steps.token.outputs.ok == 'true'
@@ -160,9 +163,13 @@ jobs:
               if [ "$status" -ne 0 ]; then exit "$status"; fi
               branch=$(cat "$out/branch.txt")
               cat "$out/files.txt" >> pending.txt
-              if git ls-remote --exit-code --heads "$fork" "$branch" >/dev/null; then
+              ls_status=0
+              git -C world ls-remote --exit-code --heads "$fork" "$branch" >/dev/null || ls_status=$?
+              if [ "$ls_status" -eq 0 ]; then
                 echo "::warning::The fork has the branch $branch already: not replaced."
                 continue
+              elif [ "$ls_status" -ne 2 ]; then
+                exit "$ls_status"
               fi
               git -C world switch --quiet -c "$branch"
               git -C world add africa

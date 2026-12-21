@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Fix container shell and duplicate Git Authorization header in weekly workflows
+
+**What happened:** Set `defaults.run.shell: bash` on the containerized `league` job in `.github/workflows/weekly-pipeline.yml`, set `persist-credentials: false` on `actions/checkout` in `weekly-pipeline.yml` and `.github/workflows/openfootball-pr.yml`, ran `git ls-remote` outside the checked-out workspace, and checked `git ls-remote --exit-code` exit codes explicitly (`0` vs `2` vs error).
+
+**Why it was necessary:** In GitHub Actions container jobs, the default shell is `sh` (`dash`), not `bash`, so `Hash the raw store` failed on `set -euo pipefail` across all 49 leagues in weekly run `50756314280`. In `report`, `actions/checkout` persisted its own `http.https://github.com/.extraheader` in `.git/config`, which collided with `GIT_CONFIG_KEY_0` during `git ls-remote` and caused GitHub to return HTTP 400 `Duplicate header: "Authorization"`. Treating exit code `128` as a missing branch then ran `git init` and failed `git push` with `(fetch first)`.
+
+**How the project did it:** Added `defaults: run: shell: bash` to `league`, replaced `[ -d "$d" ] && dirs+=("$d")` with an explicit `if` block, added `persist-credentials: false` to `actions/checkout` in both workflows, moved `git ls-remote` out of the workspace repository (`cd "$dir"` in `weekly-pipeline.yml` and `git -C world` in `openfootball-pr.yml`), and handled exit codes `0` (exists), `2` (absent), and non-zero errors explicitly.
+
+**Verification:** `actionlint` passed with zero findings across all workflow files, YAML validation passed, and local bash execution of the raw-store hashing logic passed for both missing and existing source directories.
+
+**Trade-offs:** Setting `persist-credentials: false` means steps after `actions/checkout` in `report` and `prepare` cannot rely on implicit workspace Git credentials; both jobs already pass their scoped tokens explicitly via `GIT_CONFIG_KEY_0`.
+
 ## v2.0.0 (December 2026): Retire legacy pipeline, bump version to 2.0.0, and add database ERD
 
 **What happened:** Retired the legacy JSON/TXT export path and interactive CLI (`main.py`, `src/african_football/scraping/scraper.py`, `src/african_football/exports/legacy.py`, `src/african_football/utils/file_saver.py`, `normalise_team_names()`, `export_season()`, and `ProjectPaths.json_dir`), moved single-season collection directly into `collect_season()` in `src/african_football/pipeline/source_manager.py`, bumped the pipeline version to `2.0.0`, and added a Mermaid Entity-Relationship Diagram (ERD) for all PostgreSQL tables in `README.md` and `src/african_football/db/README.md`.
