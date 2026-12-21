@@ -122,6 +122,9 @@ def run_one_league(
     database_url: str | None = None,
     leagues_file: Path | None = None,
     paths: ProjectPaths | None = None,
+    *,
+    labels: set[str] | None = None,
+    resume: bool = True,
 ) -> dict[str, Any]:
     """Run all the steps for one league, and give its summary.
 
@@ -138,23 +141,17 @@ def run_one_league(
     # In data/: the folder is mounted, thus the log stays after the task.
     logs_dir = paths.logs_dir if paths is not None else Path("data/logs/pipeline")
     logger = PipelineLogger(logs_dir)
+    kwargs: dict[str, Any] = {
+        "database_url": database_url or _database_url(),
+        "logger": logger,
+    }
     if paths is not None:
-        report = asyncio.run(
-            run_league(
-                league,
-                database_url=database_url or _database_url(),
-                logger=logger,
-                paths=paths,
-            )
-        )
-    else:
-        report = asyncio.run(
-            run_league(
-                league,
-                database_url=database_url or _database_url(),
-                logger=logger,
-            )
-        )
+        kwargs["paths"] = paths
+    if labels is not None:
+        kwargs["labels"] = labels
+    if not resume:
+        kwargs["resume"] = False
+    report = asyncio.run(run_league(league, **kwargs))
     return league_summary(report)
 
 

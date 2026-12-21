@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Add optional seasons and no_resume inputs to Weekly pipeline workflow
+
+**What happened:** Added optional `--seasons` and `--no-resume` arguments to `scheduled.py league`, optional `labels` and `resume` keyword parameters to `run_one_league()` in `airflow_tasks.py`, and optional `seasons` and `no_resume` `workflow_dispatch` inputs to `.github/workflows/weekly-pipeline.yml`.
+
+**Why it was necessary:** After fixing a parser bug on an already-complete historical season (such as Algeria 1969/70 or Nigeria 2004), normal scheduled resume skips the season. Supporting targeted `seasons` and `no_resume` inputs on `workflow_dispatch` refreshes those seasons directly in Neon via GitHub Actions without storing Neon credentials locally.
+
+**How the project did it:** Threaded `labels` and `resume` from `scheduled.py` through `run_one_league()` into `run_league()`, passed them conditionally in `weekly-pipeline.yml` via a bash argument array, and added unit tests in `tests/unit/test_scheduled.py`.
+
+**Verification:** `actionlint`, `ruff`, `basedpyright`, and the full unit test suite pass.
+
+**Trade-offs:** When `seasons` is provided with multiple leagues in one dispatch, every listed league filters to those same season labels; targeted historical refreshes should normally pass one league at a time.
+
 ## December 2026: Drop cross-date repeated result lines inside single RSSSF rounds
 
 **What happened:** Updated `drop_repeated()` and its call order in `src/african_football/sources/rsssf/parser.py` so `supersede_replayed()` runs before `drop_repeated()`, and so a repeated `(stage, round_name, home, away, result)` line under a second date inside a single numbered round (where every team plays only one distinct opponent) drops the duplicate entry.
