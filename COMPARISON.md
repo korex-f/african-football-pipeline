@@ -14,8 +14,8 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | Status | Seasons |
 |---|---|
 | NEW | 658 |
-| SAME | 62 |
-| DIFFERENT | 27 |
+| SAME | 63 |
+| DIFFERENT | 26 |
 | ONLY OPENFOOTBALL | 16 |
 
 | Country | File | Pipeline | OpenFootball | Status | Differences |
@@ -538,7 +538,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | niger | 2024-25_ne1.txt | 239 | 0 | NEW |  |
 | niger | 2025-26_ne1.txt | 238 | 0 | NEW |  |
 | nigeria | 2003_ng1.txt | 306 | 306 | SAME |  |
-| nigeria | 2004_ng1.txt | 308 | 306 | DIFFERENT | 2 only ours |
+| nigeria | 2004_ng1.txt | 306 | 306 | SAME |  |
 | nigeria | 2005_ng1.txt | 380 | 380 | SAME |  |
 | nigeria | 2007-08_ng1.txt | 379 | 379 | SAME |  |
 | nigeria | 2008-09_ng1.txt | 380 | 380 | SAME |  |
@@ -916,12 +916,6 @@ Team names (pipeline → OpenFootball):
 - Sporting Club Chabab Mohammedia → Chabab Mohammédia
 - Union Touarga Sport → Union de Touarga
 - WAC Casablanca → Wydad AC
-
-### nigeria/2004_ng1.txt
-
-Only in the pipeline file:
-- 2004-09-22 Kano Pillars FC v Gombe United FC 7-1
-- 2004-09-22 Wikki Tourists FC v Ifeanyi Ubah FC 3-0
 
 ### nigeria/2009-10_ng1.txt
 

@@ -7961,20 +7961,15 @@
   {
     "country": "nigeria",
     "name": "2004_ng1.txt",
-    "status": "DIFFERENT",
-    "ours": 308,
+    "status": "SAME",
+    "ours": 306,
     "theirs": 306,
     "same": 306,
     "score_diff": [],
     "date_diff": [],
-    "only_ours": [
-      "2004-09-22 Kano Pillars FC v Gombe United FC 7-1",
-      "2004-09-22 Wikki Tourists FC v Ifeanyi Ubah FC 3-0"
-    ],
+    "only_ours": [],
     "only_theirs": [],
-    "counts": {
-      "only ours": 2
-    },
+    "counts": {},
     "renamed": {},
     "their_name": null
   },
