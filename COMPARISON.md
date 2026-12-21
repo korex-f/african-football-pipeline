@@ -25,7 +25,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | algeria | 1966-67_dz1.txt | 132 | 0 | NEW |  |
 | algeria | 1967-68_dz1.txt | 132 | 0 | NEW |  |
 | algeria | 1968-69_dz1.txt | 132 | 0 | NEW |  |
-| algeria | 1969-70_dz1.txt | 133 | 0 | NEW |  |
+| algeria | 1969-70_dz1.txt | 132 | 0 | NEW |  |
 | algeria | 1970-71_dz1.txt | 132 | 0 | NEW |  |
 | algeria | 1971-72_dz1.txt | 240 | 0 | NEW |  |
 | algeria | 1972-73_dz1.txt | 240 | 0 | NEW |  |

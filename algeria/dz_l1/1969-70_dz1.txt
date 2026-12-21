@@ -2,7 +2,7 @@
 
 # Date       Sun Oct 05 1969 - Sun May 10 1970 (217d)
 # Teams      12
-# Matches    133
+# Matches    132
 # Source     https://www.rsssf.org/tablesa/alg70.html
 
 
@@ -96,11 +96,9 @@
            ES Guelma      v USM Annaba      1-0
            RC Kouba       v ES Sétif        4-1
            MC Alger       v JS Kabylie      0-0
-  Sun Feb 22 1970
-           USM Bel Abbès  v NA Hussein Dey  0-0
 
 ▪ Matchday 11
-  Sun Jan 4
+  Sun Jan 4 1970
            USM Alger      v CR Belouizdad   2-2
            NA Hussein Dey v JS Jijel        3-0
            USM Annaba     v USM Bel Abbès   2-0
