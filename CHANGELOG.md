@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Prevent weekly workflow seasons input from leaking into openfootball-pr.yml
+
+**What happened:** Declared `seasons` (`required: false`, `default: ""`, `type: string`) under `workflow_call.inputs` in `.github/workflows/openfootball-pr.yml`, passed `seasons: ""` explicitly from the `openfootball-prs` job in `.github/workflows/weekly-pipeline.yml`, and updated the workflow tests in `tests/unit/test_scheduled.py`.
+
+**Why it was necessary:** When `weekly-pipeline.yml` ran via `workflow_dispatch` with `seasons: 1969/1970` (season labels), calling `openfootball-pr.yml` without a declared `workflow_call.inputs.seasons` caused GitHub Actions to pass the parent `workflow_dispatch` `inputs.seasons` value into `openfootball-pr.yml`, where `openfootball_prepare --seasons` expects submission filenames (`1969-70_dz1.txt`), resulting in zero branches created.
+
+**How the project did it:** Added `seasons` with empty default to `workflow_call.inputs` in `openfootball-pr.yml`, passed `seasons: ""` in `weekly-pipeline.yml`'s `openfootball-prs` job, and verified both in `tests/unit/test_scheduled.py`.
+
+**Verification:** `actionlint`, `ruff`, `basedpyright`, and `pytest tests/unit/test_scheduled.py` pass.
+
+**Trade-offs:** None. Manual `workflow_dispatch` runs of `openfootball-pr.yml` still accept filename filters in `inputs.seasons`, while `weekly-pipeline.yml` always prepares branches for all new unsubmitted seasons.
+
 ## December 2026: Add optional seasons and no_resume inputs to Weekly pipeline workflow
 
 **What happened:** Added optional `--seasons` and `--no-resume` arguments to `scheduled.py league`, optional `labels` and `resume` keyword parameters to `run_one_league()` in `airflow_tasks.py`, and optional `seasons` and `no_resume` `workflow_dispatch` inputs to `.github/workflows/weekly-pipeline.yml`.
