@@ -39,6 +39,7 @@ import statistics
 import sys
 from collections.abc import Sequence
 from dataclasses import dataclass
+from datetime import date
 from pathlib import Path
 
 import psycopg
@@ -133,6 +134,45 @@ SOURCE_PAGES = """
         s.league_code = %s AND s.label = %s AND d.source = %s
         AND d.path NOT LIKE 'matches/%%' AND d.path NOT LIKE 'standings%%'
     ORDER BY d.url
+"""
+
+# Missing or invalid dates on the chosen source filled from a paired match in
+# another source that agrees on both status and score (decision 36).
+PAIRED_DATES = """
+    WITH latest AS (
+        SELECT max(r.run_id) AS run_id
+        FROM collection_runs AS r
+        INNER JOIN seasons AS s ON r.season_id = s.season_id
+        WHERE
+            s.league_code = %s AND s.label = %s
+            AND r.source = %s AND r.status = 'succeeded'
+    ),
+    pairs AS (
+        SELECT
+            mp.source_match_pk_a AS target_pk,
+            mp.source_match_pk_b AS other_pk
+        FROM match_pairs AS mp
+        WHERE mp.same_status AND mp.same_score
+        UNION ALL
+        SELECT
+            mp.source_match_pk_b AS target_pk,
+            mp.source_match_pk_a AS other_pk
+        FROM match_pairs AS mp
+        WHERE mp.same_status AND mp.same_score
+    )
+    SELECT
+        target.source_match_id,
+        other.match_date,
+        other.source,
+        other.source_url
+    FROM latest AS l
+    INNER JOIN source_matches AS target ON target.last_run_id = l.run_id
+    INNER JOIN pairs AS p ON p.target_pk = target.source_match_pk
+    INNER JOIN source_matches AS other ON other.source_match_pk = p.other_pk
+    WHERE
+        target.match_date IS NULL
+        AND other.match_date IS NOT NULL
+        AND other.source <> target.source
 """
 
 
@@ -322,6 +362,48 @@ def submission_path(
     return out_dir / league.country / league.code / name
 
 
+def backfill_missing_dates(
+    conn: psycopg.Connection,
+    league: LeagueConfig,
+    season: SubmissionSeason,
+    matches: Sequence[SourceMatch],
+) -> tuple[list[SourceMatch], list[str]]:
+    """Fill missing match_date values from paired matches in another source.
+
+    Only uses pairs in match_pairs where same_status and same_score are both
+    true. Prefers sources in SOURCE_PRIORITY order when multiple pairs exist.
+
+    Returns:
+        The updated matches and any extra source URLs that supplied dates.
+    """
+    if all(m.match_date is not None for m in matches):
+        return list(matches), []
+
+    candidates: dict[str, list[tuple[int, date, str | None]]] = {}
+    priority = {src: idx for idx, src in enumerate(SOURCE_PRIORITY)}
+    for match_id, other_date, other_source, other_url in conn.execute(
+        PAIRED_DATES, (league.code, season.label, season.source)
+    ).fetchall():
+        rank = priority.get(other_source, len(SOURCE_PRIORITY))
+        candidates.setdefault(match_id, []).append((rank, other_date, other_url))
+
+    if not candidates:
+        return list(matches), []
+
+    updated: list[SourceMatch] = []
+    extra_sources: list[str] = []
+    for m in matches:
+        options = candidates.get(m.source_match_id) if m.match_date is None else None
+        if not options:
+            updated.append(m)
+            continue
+        _, chosen_date, other_url = min(options, key=lambda item: (item[0], item[1]))
+        updated.append(m.model_copy(update={"match_date": chosen_date}))
+        if other_url and other_url not in extra_sources:
+            extra_sources.append(other_url)
+    return updated, extra_sources
+
+
 def season_text(
     conn: psycopg.Connection,
     league: LeagueConfig,
@@ -330,10 +412,13 @@ def season_text(
 ) -> str:
     """Give the Football.TXT text of one season (decision 47).
 
-    The team names are the canonical names. The '# Source' lines are the
-    pages of the chosen source.
+    The team names are the canonical names. Missing dates on the chosen
+    source are filled from verified match_pairs in another source when
+    available. The '# Source' lines list the pages of the chosen source plus
+    any source URL that supplied a backfilled date.
     """
     matches = read_season_matches(conn, league.code, season.label, season.source)
+    matches, extra_sources = backfill_missing_dates(conn, league, season, matches)
     matches = canonical_matches(matches, league, season, canonical_dir)
     kept, left_out = split_matches(matches)
     sources = [
@@ -342,6 +427,9 @@ def season_text(
             SOURCE_PAGES, (league.code, season.label, season.source)
         ).fetchall()
     ]
+    for url in extra_sources:
+        if url not in sources:
+            sources.append(url)
     title = heading_title(league.name, league.country, season.label)
     return render_season(title, kept, left_out, sources)
 
