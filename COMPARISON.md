@@ -57,7 +57,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | algeria | 2007-08_dz1.txt | 240 | 0 | NEW |  |
 | algeria | 2008-09_dz1.txt | 272 | 0 | NEW |  |
 | algeria | 2009-10_dz1.txt | 305 | 0 | NEW |  |
-| algeria | 2010-11_dz1.txt | 239 | 0 | NEW |  |
+| algeria | 2010-11_dz1.txt | 240 | 0 | NEW |  |
 | algeria | 2011-12_dz1.txt | 240 | 0 | NEW |  |
 | algeria | 2012-13_dz1.txt | 240 | 0 | NEW |  |
 | algeria | 2013-14_dz1.txt | 240 | 0 | NEW |  |
@@ -236,7 +236,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | eswatini | 2003-04_sz1.txt | 122 | 0 | NEW |  |
 | eswatini | 2004-05_sz1.txt | 132 | 0 | NEW |  |
 | eswatini | 2005-06_sz1.txt | 132 | 0 | NEW |  |
-| eswatini | 2006-07_sz1.txt | 131 | 0 | NEW |  |
+| eswatini | 2006-07_sz1.txt | 132 | 0 | NEW |  |
 | eswatini | 2007-08_sz1.txt | 133 | 0 | NEW |  |
 | eswatini | 2008-09_sz1.txt | 132 | 0 | NEW |  |
 | eswatini | 2009-10_sz1.txt | 132 | 0 | NEW |  |
@@ -384,10 +384,10 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | lesotho | 2023-24_ls1.txt | 240 | 0 | NEW |  |
 | lesotho | 2024-25_ls1.txt | 240 | 0 | NEW |  |
 | lesotho | 2025-26_ls1.txt | 240 | 0 | NEW |  |
-| liberia | 2016-17_lr1.txt | 128 | 0 | NEW |  |
+| liberia | 2016-17_lr1.txt | 132 | 0 | NEW |  |
 | liberia | 2019_lr1.txt | 132 | 0 | NEW |  |
 | liberia | 2020-21_lr1.txt | 132 | 0 | NEW |  |
-| liberia | 2021-22_lr1.txt | 135 | 0 | NEW |  |
+| liberia | 2021-22_lr1.txt | 137 | 0 | NEW |  |
 | liberia | 2022-23_lr1.txt | 182 | 0 | NEW |  |
 | liberia | 2023-24_lr1.txt | 182 | 0 | NEW |  |
 | liberia | 2024-25_lr1.txt | 182 | 0 | NEW |  |
@@ -531,7 +531,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | namibia | 2023-24_na1.txt | 240 | 0 | NEW |  |
 | namibia | 2025-26_na1.txt | 240 | 0 | NEW |  |
 | niger | 2017-18_ne1.txt | 240 | 0 | NEW |  |
-| niger | 2018-19_ne1.txt | 178 | 0 | NEW |  |
+| niger | 2018-19_ne1.txt | 180 | 0 | NEW |  |
 | niger | 2020-21_ne1.txt | 178 | 0 | NEW |  |
 | niger | 2021-22_ne1.txt | 182 | 0 | NEW |  |
 | niger | 2023-24_ne1.txt | 272 | 0 | NEW |  |
@@ -687,7 +687,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | togo | 2006-07_tg1.txt | 240 | 0 | NEW |  |
 | togo | 2009_tg1.txt | 240 | 0 | NEW |  |
 | togo | 2013_tg1.txt | 240 | 0 | NEW |  |
-| togo | 2014_tg1.txt | 120 | 0 | NEW |  |
+| togo | 2014_tg1.txt | 124 | 0 | NEW |  |
 | togo | 2016-17_tg1.txt | 182 | 0 | NEW |  |
 | togo | 2017-18_tg1.txt | 240 | 0 | NEW |  |
 | togo | 2018-19_tg1.txt | 182 | 0 | NEW |  |
@@ -748,7 +748,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | zambia | 2014_zm1.txt | 240 | 0 | NEW |  |
 | zambia | 2015_zm1.txt | 240 | 0 | NEW |  |
 | zambia | 2016_zm1.txt | 306 | 0 | NEW |  |
-| zambia | 2017_zm1.txt | 370 | 0 | NEW |  |
+| zambia | 2017_zm1.txt | 379 | 0 | NEW |  |
 | zambia | 2018_zm1.txt | 380 | 0 | NEW |  |
 | zambia | 2019-20_zm1.txt | 243 | 0 | NEW |  |
 | zambia | 2020-21_zm1.txt | 306 | 0 | NEW |  |

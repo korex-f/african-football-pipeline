@@ -2,10 +2,10 @@
 
 # Date       Fri Dec 28 2018 - Mon Jun 24 2019 (178d)
 # Teams      14
-# Matches    178
+# Matches    180
 # Source     https://www.rsssf.org/tablesn/niger2019.html
-# No date    AS Police v Jangorzo FC  2-2
-# No date    Sahel SC v US Gendarmerie Nationale  3-1
+# Source     https://ng.soccerway.com/match/jangorzo-pp50v6Q9/police-nZojyofR/?mid=CvQBZkTI
+# Source     https://ng.soccerway.com/match/sahel-WKdnEd5s/us-gendarmerie-4OI9Vfj6/?mid=byM7zWDC
 # No date    AS Douanes v AS FAN  0-1
 # No date    Espoir FC v AS Racing FC de Boukoki  0-3
 
@@ -134,6 +134,9 @@
            AS SONIDEP               v Jangorzo FC               3-1
 
 ▪ Matchday 12
+  Sun Mar 24
+           AS Police                v Jangorzo FC               2-2
+           Sahel SC                 v US Gendarmerie Nationale  3-1
   Thu Mar 28
            Akokana FC               v AS SONIDEP                0-1
            Urana FC                 v AS GNN                    1-1

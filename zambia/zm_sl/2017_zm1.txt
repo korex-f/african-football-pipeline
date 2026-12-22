@@ -1,18 +1,18 @@
 = Zambia | Super League 2017
 
-# Date       Sat Apr 08 2017 - Sun Nov 26 2017 (232d)
+# Date       Sat Apr 08 2017 - Sat Dec 02 2017 (238d)
 # Teams      20
-# Matches    370
+# Matches    379
 # Source     https://www.rsssf.org/tablesz/zamb2017.html
-# No date    City of Lusaka v Red Arrows  1-2
-# No date    Green Buffaloes v Choma Eagles  0-1
-# No date    Kabwe Warriors v Power Dynamos  2-2
-# No date    Lumwana Radiants v Buildcon  1-2
-# No date    Lusaka Dynamos v NAPSA Stars  5-2
-# No date    Nchanga Rangers v Nakambala Leopards  2-3
-# No date    Nkana v Konkola Blades  4-0
-# No date    Real Nakonde v Nkwazi  2-0
-# No date    Zanaco v Forest Rangers  2-0
+# Source     https://ng.soccerway.com/match/city-of-lusaka-KQPWj60Q/red-arrows-40edj3GC/?mid=raMsVUSl
+# Source     https://ng.soccerway.com/match/green-buffaloes-fc-CffBeNbc/green-eagles-nRQlruHO/?mid=vRFjT8c1
+# Source     https://ng.soccerway.com/match/kabwe-nBcVV8UJ/power-dynamos-KlN00gNJ/?mid=6weklAZQ
+# Source     https://ng.soccerway.com/match/buildcon-UagyVOw7/lumwana-radiants-A5DsAtuJ/?mid=IHEfSSC7
+# Source     https://ng.soccerway.com/match/lusaka-dynamos-OnHb4ijb/napsa-stars-t8U62r2t/?mid=lxNwWADr
+# Source     https://ng.soccerway.com/match/nakambala-leopards-AmIJatna/nchanga-rangers-YThXPY0r/?mid=OWdGqUsr
+# Source     https://ng.soccerway.com/match/konkola-blades-GCFGgmS2/nkana-GdboAWKS/?mid=SndokjKK
+# Source     https://ng.soccerway.com/match/nkwazi-UFobNzSc/real-nakonde-ny4WV4O0/?mid=pO6tjW4E
+# Source     https://ng.soccerway.com/match/forest-rangers-0tsfOGCi/zanaco-UaYLa3g3/?mid=MkLoUlre
 # No date    ZESCO United v Mufulira Wanderers  4-2
 # Left out   Nakambala Leopards v Choma Eagles  2017-11-15 (abandoned)
 
@@ -561,3 +561,15 @@
            Buildcon           v Zanaco              1-2
            Choma Eagles       v ZESCO United        0-0
            Red Arrows         v Green Buffaloes     1-2
+
+▪ Matchday 38
+  Sat Dec 2
+           City of Lusaka     v Red Arrows          1-2
+           Green Buffaloes    v Choma Eagles        0-1
+           Kabwe Warriors     v Power Dynamos       2-2
+           Lumwana Radiants   v Buildcon            1-2
+           Lusaka Dynamos     v NAPSA Stars         5-2
+           Nchanga Rangers    v Nakambala Leopards  2-3
+           Nkana              v Konkola Blades      4-0
+           Real Nakonde       v Nkwazi              2-0
+           Zanaco             v Forest Rangers      2-0

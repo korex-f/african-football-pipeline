@@ -2,9 +2,9 @@
 
 # Date       Sat Sep 30 2006 - Sun May 20 2007 (232d)
 # Teams      12
-# Matches    131
+# Matches    132
 # Source     https://www.rsssf.org/tabless/swaz07.html
-# No date    Malanti Chiefs v Young Buffaloes  1-0
+# Source     https://ng.soccerway.com/match/malanti-chiefs-AsEjEjeR/young-buffaloes-Q7uAjorb/?mid=Wrl8hB9M
 # Left out   Mbabane Highlanders v Mbabane Midas City  2006-10-21 (abandoned)
 # Left out   Eleven Men In Flight v Manzini Wanderers  2007-04-21 (abandoned)
 # Left out   Mbabane Swallows v Mbabane Highlanders  2007-05-12 (cancelled)
@@ -199,6 +199,8 @@
            Malanti Chiefs       v Mbabane Highlanders   0-0
 
 ▪ Matchday 18
+  Fri Apr 13
+           Malanti Chiefs       v Young Buffaloes       1-0
   Sat Apr 14
            Eleven Men In Flight v Hub Sundowns          2-2
            Manzini Sundowns     v Manzini Wanderers     1-1

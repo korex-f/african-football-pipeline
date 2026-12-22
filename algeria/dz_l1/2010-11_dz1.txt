@@ -2,9 +2,9 @@
 
 # Date       Fri Sep 24 2010 - Fri Jul 08 2011 (287d)
 # Teams      16
-# Matches    239
+# Matches    240
 # Source     https://www.rsssf.org/tablesa/alg2011.html
-# No date    ES Sétif v MC Alger  2-2
+# Source     https://ng.soccerway.com/match/es-setif-EDgC6qYp/mc-alger-tnY2Lfcp/?mid=OK7im9Dh
 
 
 ▪ Matchday 1
@@ -100,6 +100,8 @@
            USM El Harrach        v JS Kabylie             1-0
   Tue Nov 30
            JSM Béjaïa            v MC Saïda               4-0
+  Fri Dec 31
+           ES Sétif              v MC Alger               2-2
 
 ▪ Matchday 9
   Fri Nov 26

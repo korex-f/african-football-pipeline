@@ -2,18 +2,18 @@
 
 # Date       Sat May 03 2014 - Sun Nov 02 2014 (183d)
 # Teams      12
-# Matches    120
+# Matches    124
 # Source     https://www.rsssf.org/tablest/togo2014.html
+# Source     https://ng.soccerway.com/match/agaza-fuYawKo7/gomido-t0uc2MBM/?mid=MVzyvmp5
+# Source     https://ng.soccerway.com/match/semassi-MVs3a18Q/unisport-8rx4xv1D/?mid=fqZrxREH
+# Source     https://ng.soccerway.com/match/maranatha-6HgFfsE3/semassi-MVs3a18Q/?mid=AH0N3Xvq
+# Source     https://ng.soccerway.com/match/dynamic-togolais-j5H4W5qD/gomido-t0uc2MBM/?mid=bwgz1VO1
 # No date    Maranatha FC de Fiokpo v Anges FC de Notsè  0-1
 # No date    AC Barracuda v Association Sportive Douanes de Lomé  1-0
-# No date    Gomido FC de Kpalimé v OC Agaza de Lomé  2-1
-# No date    AC Sèmassi FC v Unisport  0-0
 # No date    Association Sportive de la Kozah v Foadan FC de Dapaong  2-0
 # No date    Dynamic Togolais FC v Gbikinti FC  3-0
 # No date    Association Sportive Douanes de Lomé v Unisport  3-0
-# No date    Maranatha FC de Fiokpo v AC Sèmassi FC  1-3
 # No date    Anges FC de Notsè v OC Agaza de Lomé  0-0
-# No date    Dynamic Togolais FC v Gomido FC de Kpalimé  3-1
 # No date    AC Barracuda v Association Sportive de la Kozah  1-1
 # No date    Gbikinti FC v Foadan FC de Dapaong  3-1
 # Left out   Maranatha FC de Fiokpo v Gbikinti FC  2014-05-10 (abandoned)
@@ -127,6 +127,14 @@
   Thu Jun 12
            Gomido FC de Kpalimé                 v Foadan FC de Dapaong                  1-1
            Gbikinti FC                          v Association Sportive de la Kozah      2-0
+
+▪ Matchday 12
+  Sun Sep 7
+           Gomido FC de Kpalimé                 v OC Agaza de Lomé                      2-1
+           AC Sèmassi FC                        v Unisport                              0-0
+  Sun Sep 21
+           Maranatha FC de Fiokpo               v AC Sèmassi FC                         1-3
+           Dynamic Togolais FC                  v Gomido FC de Kpalimé                  3-1
 
 ▪ Matchday 13
   Sat Jul 19

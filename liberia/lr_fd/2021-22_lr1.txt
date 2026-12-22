@@ -2,11 +2,11 @@
 
 # Date       Wed Nov 03 2021 - Sun May 08 2022 (186d)
 # Teams      12
-# Matches    135
-# Stages     Regular Season (132)  Second Relegation Playoff (3)
+# Matches    137
+# Stages     Regular Season (132)  First Relegation Playoff (2)  Second Relegation Playoff (3)
 # Source     https://www.rsssf.org/tablesl/liber2022.html
-# No date    MC Breweries v Invincible Eleven  0-2
-# No date    Invincible Eleven v MC Breweries  2-3
+# Source     https://ng.soccerway.com/match/invincible-eleven-jgLfmOWs/mc-breweries-QgXQWuC1/?mid=jHNOmOWp
+# Source     https://ng.soccerway.com/match/invincible-eleven-jgLfmOWs/mc-breweries-QgXQWuC1/?mid=vXG6C79o
 
 
 ▪ Regular Season, Matchday 1
@@ -210,6 +210,12 @@
            LISCR FC          v Heaven Eleven      2-2
            LPRC Oilers       v Invincible Eleven  0-2
            Bea Mountain      v Freeport           2-1
+
+▪ First Relegation Playoff
+  Thu Apr 28
+           MC Breweries      v Invincible Eleven  0-2
+  Sun May 1
+           Invincible Eleven v MC Breweries       2-3
 
 ▪ Second Relegation Playoff
   Mon May 2

@@ -2,12 +2,12 @@
 
 # Date       Fri Dec 02 2016 - Wed Aug 09 2017 (250d)
 # Teams      12
-# Matches    128
+# Matches    132
 # Source     https://www.rsssf.org/tablesl/liber2017.html
-# No date    Keitrace v Barrack Young Controllers  0-2
-# No date    ELWA United v MC Breweries  1-2
-# No date    Watanga FC v Invincible Eleven  1-0
-# No date    Mighty Barrolle v LISCR FC  0-3
+# Source     https://ng.soccerway.com/match/barrack-young-controllers-I3hYX16U/keitrace-MJuIU9Gc/?mid=Q9Mnr9Dm
+# Source     https://ng.soccerway.com/match/elwa-united-z7VCaRuC/mc-breweries-QgXQWuC1/?mid=40LjsTSg
+# Source     https://ng.soccerway.com/match/invincible-eleven-jgLfmOWs/watanga-APknQoVS/?mid=bNKftmr0
+# Source     https://ng.soccerway.com/match/liberia-registry-4W0iZsfN/mighty-barrolle-fZeWTe8f/?mid=CQObu7c6
 
 
 ▪ Matchday 1
@@ -205,6 +205,10 @@
 
 ▪ Matchday 17
   Sun Jun 18
+           Keitrace                  v Barrack Young Controllers  0-2
+           ELWA United               v MC Breweries               1-2
+           Watanga FC                v Invincible Eleven          1-0
+           Mighty Barrolle           v LISCR FC                   0-3
            LPRC Oilers               v Nimba United               0-0
   Mon Jun 19
            Jubilee FC                v FC Fassell                 2-0 [awarded]
