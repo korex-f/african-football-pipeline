@@ -1509,3 +1509,20 @@ Rangers         0-0 Shooting     [awarded 3-0]
     assert len(rows) == 2
     assert rows[0].note == "abandoned at 60'"
     assert rows[1].note == "awarded 3-0"
+
+
+def test_round_heading_with_semicolon_note_parses_date():
+    # Ghana 2019 Playoff Stage: 'Semifinals [Jun 16; hosted by group winners]'.
+    rows = _rows(
+        """
+Semifinals [Jun 16; hosted by group winners]
+Hearts of Oak           1-1 Asante Kotoko           [4-5 pen (no extra time)]
+Ashanti Gold            0-1 Karela
+""",
+        2019,
+        2019,
+    )
+    assert [(r.round_name, r.match_date, r.home, r.away) for r in rows] == [
+        ("Semifinals", date(2019, 6, 16), "Hearts of Oak", "Asante Kotoko"),
+        ("Semifinals", date(2019, 6, 16), "Ashanti Gold", "Karela"),
+    ]

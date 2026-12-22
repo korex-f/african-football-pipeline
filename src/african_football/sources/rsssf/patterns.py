@@ -164,10 +164,10 @@ def _month(word: str) -> int | None:
 
 
 # The first day of a date in [ ]: [Sep 15], [Sep 15, 2023], [Mar 24,25],
-# [Feb 28/Mar 1?].
+# [Feb 28/Mar 1?], [Jun 16; hosted by group winners].
 _DATE = (
     r"\[(?P<mon>[^\W\d_]{3,9})\.? (?P<day>\d{1,2})"
-    r"(?:, ?(?P<year>\d{4}))?(?:[,/][^\]]*)?\??\]"
+    r"(?:, ?(?P<year>\d{4}))?(?:[,/;][^\]]*)?\??\]"
 )
 _DATE_LINE = re.compile(rf"^\s*{_DATE}")
 
