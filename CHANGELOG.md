@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Parse RSSSF bracketed dates followed by semicolon notes
+
+**What happened:** Updated `_DATE` in `src/african_football/sources/rsssf/patterns.py` to accept `;` in addition to `,` and `/` after the day inside bracketed dates (for example, `[Jun 16; hosted by group winners]`), and added a unit test in `tests/unit/test_rsssf_parser.py`.
+
+**Why it was necessary:** Ghana 2019 (`gha2019.html`) writes `Semifinals [Jun 16; hosted by group winners]`. Because `_DATE` only allowed `,` or `/` after the day, both semifinal matches lost their round name and date and ended up in `# No date` (99 dated matches instead of 101 in `2019_gh1.txt`).
+
+**How the project did it:** Changed `[,/]` to `[,/;]` in `_DATE` in `sources/rsssf/patterns.py` and added `test_round_heading_with_semicolon_note_parses_date()` in `tests/unit/test_rsssf_parser.py`.
+
+**Verification:** Verified `gha2019.html` parses both semifinals with `round_name = 'Semifinals'` and `match_date = 2019-06-16` (0 undated matches), and verified `ruff`, `basedpyright`, and the full unit test suite pass.
+
+**Trade-offs:** None. The trailing text after `;` is ignored in the same way as text after `,` or `/`.
+
 ## December 2026: Prevent weekly workflow seasons input from leaking into openfootball-pr.yml
 
 **What happened:** Declared `seasons` (`required: false`, `default: ""`, `type: string`) under `workflow_call.inputs` in `.github/workflows/openfootball-pr.yml`, passed `seasons: ""` explicitly from the `openfootball-prs` job in `.github/workflows/weekly-pipeline.yml`, and updated the workflow tests in `tests/unit/test_scheduled.py`.
