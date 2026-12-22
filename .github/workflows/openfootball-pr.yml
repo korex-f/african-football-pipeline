@@ -35,6 +35,10 @@ on:
         required: false
         default: all
         type: string
+      seasons:
+        required: false
+        default: ""
+        type: string
     secrets:
       OPENFOOTBALL_TOKEN:
         required: false

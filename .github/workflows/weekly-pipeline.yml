@@ -339,6 +339,7 @@ jobs:
     uses: ./.github/workflows/openfootball-pr.yml
     with:
       league: all
+      seasons: ""
     secrets:
       OPENFOOTBALL_TOKEN: ${{ secrets.OPENFOOTBALL_TOKEN }}
 
