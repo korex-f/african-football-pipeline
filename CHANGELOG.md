@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Backfill missing submission match dates from verified match_pairs
+
+**What happened:** Added `PAIRED_DATES` and `backfill_missing_dates()` in `src/african_football/pipeline/submission.py` so `season_text()` fills missing `match_date` values from a paired match in another source when `match_pairs` reports both `same_status = true` and `same_score = true`, appending the donor match's `source_url` to the `# Source` header lines.
+
+**Why it was necessary:** When the primary source (Soccerway) is incomplete for an older season (for example, Algeria `2010/2011`), the submission export falls back to RSSSF. If RSSSF omits a date or writes an impossible date like `[Nov 31]`, that match moves to `# No date` even though Soccerway already has the exact verified date in PostgreSQL.
+
+**How the project did it:** Checked `all(m.match_date is not None for m in matches)` as a fast path so seasons with complete dates run zero extra queries. Otherwise queried `match_pairs` symmetrically (`UNION ALL` across both `source_match_pk_a` and `source_match_pk_b`), ranked candidates by `SOURCE_PRIORITY`, updated `match_date` via `model_copy(update=...)`, and appended unique donor `source_url` values to `# Source`. Added PostgreSQL integration tests in `tests/integration/test_submission.py`.
+
+**Verification:** `ruff format --check`, `ruff check --no-fix`, `basedpyright`, the full unit test suite, and `tests/integration/test_submission.py` against local PostgreSQL 18 all pass.
+
+**Trade-offs:** Backfilled seasons include the extra donor match `# Source` URL in the Football.TXT header for provenance; matches whose paired score or status disagrees remain in `# No date`.
+
 ## December 2026: Parse RSSSF bracketed dates followed by semicolon notes
 
 **What happened:** Updated `_DATE` in `src/african_football/sources/rsssf/patterns.py` to accept `;` in addition to `,` and `/` after the day inside bracketed dates (for example, `[Jun 16; hosted by group winners]`), and added a unit test in `tests/unit/test_rsssf_parser.py`.
