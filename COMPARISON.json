@@ -4326,15 +4326,20 @@
   {
     "country": "ghana",
     "name": "2019_gh1.txt",
-    "status": "SAME",
-    "ours": 99,
+    "status": "DIFFERENT",
+    "ours": 101,
     "theirs": 99,
     "same": 99,
     "score_diff": [],
     "date_diff": [],
-    "only_ours": [],
+    "only_ours": [
+      "2019-06-16 Accra Hearts of Oak SC v Asante Kotoko SC 1-1",
+      "2019-06-16 Ashanti Gold SC v Karela United FC 0-1"
+    ],
     "only_theirs": [],
-    "counts": {},
+    "counts": {
+      "only ours": 2
+    },
     "renamed": {},
     "their_name": null
   },

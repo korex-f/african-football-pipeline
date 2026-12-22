@@ -14,8 +14,8 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | Status | Seasons |
 |---|---|
 | NEW | 658 |
-| SAME | 63 |
-| DIFFERENT | 26 |
+| SAME | 62 |
+| DIFFERENT | 27 |
 | ONLY OPENFOOTBALL | 16 |
 
 | Country | File | Pipeline | OpenFootball | Status | Differences |
@@ -302,7 +302,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | ghana | 2014-15_gh1.txt | 240 | 240 | SAME | OpenFootball name: 2015_gh1.txt |
 | ghana | 2016_gh1.txt | 240 | 240 | SAME |  |
 | ghana | 2017_gh1.txt | 240 | 240 | DIFFERENT | 1 date, 1 score |
-| ghana | 2019_gh1.txt | 99 | 99 | SAME |  |
+| ghana | 2019_gh1.txt | 101 | 99 | DIFFERENT | 2 only ours |
 | ghana | 2020-21_gh1.txt | 306 | 306 | SAME |  |
 | ghana | 2021-22_gh1.txt | 306 | 306 | SAME |  |
 | ghana | 2022-23_gh1.txt | 306 | 306 | SAME |  |
@@ -885,6 +885,12 @@ Team names (pipeline → OpenFootball):
 - Inter Allies FC → International Allies FC
 - Legon Cities FC → Wa All Stars FC
 - West African Football Academy → West Africa Football Academy
+
+### ghana/2019_gh1.txt
+
+Only in the pipeline file:
+- 2019-06-16 Accra Hearts of Oak SC v Asante Kotoko SC 1-1
+- 2019-06-16 Ashanti Gold SC v Karela United FC 0-1
 
 ### ghana/2023-24_gh1.txt
 

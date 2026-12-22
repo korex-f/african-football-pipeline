@@ -2,11 +2,9 @@
 
 # Date       Sat Mar 30 2019 - Sun Jun 23 2019 (85d)
 # Teams      15
-# Matches    99
-# Stages     Group A (North) (42)  Group B (South) (56)  Playoff Stage (1)
+# Matches    101
+# Stages     Group A (North) (42)  Group B (South) (56)  Playoff Stage (3)
 # Source     https://www.rsssf.org/tablesg/gha2019.html
-# No date    Accra Hearts of Oak SC v Asante Kotoko SC  1-1, 4-5 pen
-# No date    Ashanti Gold SC v Karela United FC  0-1
 # Left out   Techiman Eleven Wonders FC v Ashanti Gold SC  2019-05-23 (abandoned)
 # Left out   Cape Coast Ebusua Dwarfs v Dreams FC  2019-05-15 (abandoned)
 
@@ -198,6 +196,11 @@
            Dreams FC                     v Accra Hearts of Oak SC         1-0
            Elmina Sharks FC              v Inter Allies FC                1-0
            Liberty Professionals FC      v West African Football Academy  2-0
+
+▪ Playoff Stage, Semifinals
+  Sun Jun 16
+           Accra Hearts of Oak SC        v Asante Kotoko SC               1-1, 4-5 pen
+           Ashanti Gold SC               v Karela United FC               0-1
 
 ▪ Playoff Stage, Final
   Sun Jun 23
