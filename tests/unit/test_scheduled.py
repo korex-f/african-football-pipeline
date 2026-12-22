@@ -184,6 +184,7 @@ def test_the_openfootball_pr_workflow_only_prepares_a_branch() -> None:
     workflow = yaml.safe_load(text)
     assert set(workflow[True]) == {"workflow_dispatch", "workflow_call"}
     assert workflow[True]["workflow_call"]["inputs"]["league"]["default"] == "all"
+    assert workflow[True]["workflow_call"]["inputs"]["seasons"]["default"] == ""
     assert workflow["permissions"] == {"contents": "read"}
     assert "OPENFOOTBALL_TOKEN" in text
     steps = workflow["jobs"]["prepare"]["steps"]
@@ -211,7 +212,7 @@ def test_the_weekly_run_prepares_the_branches_after_the_report() -> None:
     assert job["needs"] == ["report"]
     assert job["if"] == "needs.report.result == 'success'"
     assert job["uses"] == "./.github/workflows/openfootball-pr.yml"
-    assert job["with"] == {"league": "all"}
+    assert job["with"] == {"league": "all", "seasons": ""}
 
 
 def test_submitted_files_are_found_before_the_branches_are_made() -> None:
