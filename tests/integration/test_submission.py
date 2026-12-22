@@ -259,3 +259,143 @@ def test_write_submission_prunes_stale_season_files(
     assert [p.name for p in result.files] == ["2016_gh1.txt"]
     assert sorted(p.name for p in league_dir.glob("*.txt")) == ["2016_gh1.txt"]
     assert note_file.exists()
+
+
+def test_write_submission_backfills_missing_date_from_matching_pair(
+    pipeline_database, ghana_pl, tmp_path
+):
+    s2010 = _season("2010/2011", 2010, 2011)
+    rsssf_missing = SourceMatch(
+        source="rsssf",
+        source_match_id="rsssf-2010-1",
+        source_url="https://www.rsssf.org/tablesg/gha2011.html",
+        league_code="gh_pl",
+        season="2010/2011",
+        stage="Premier League",
+        round_name="Round 8",
+        round_number=8,
+        timezone="Africa/Accra",
+        match_date=None,
+        home_team_raw="Hearts",
+        away_team_raw="Kotoko",
+        home_goals=2,
+        away_goals=2,
+        status=MatchStatus.PLAYED,
+    )
+    rsssf_other = _match("rsssf", "2010/2011", 2, "Kotoko", "Hearts").model_copy(
+        update={"match_date": date(2011, 3, 20)}
+    )
+    soccerway_dated = SourceMatch(
+        source="soccerway",
+        source_match_id="sw-2010-1",
+        source_url="https://ng.soccerway.com/match/hearts-kotoko/",
+        league_code="gh_pl",
+        season="2010/2011",
+        stage="Premier League",
+        round_name="Round 8",
+        round_number=8,
+        timezone="Africa/Accra",
+        match_date=date(2010, 11, 30),
+        home_team_raw="Hearts",
+        away_team_raw="Kotoko",
+        home_goals=2,
+        away_goals=2,
+        status=MatchStatus.PLAYED,
+    )
+    with psycopg.connect(pipeline_database, autocommit=True) as conn:
+        _load(conn, ghana_pl, s2010, "rsssf", [rsssf_missing, rsssf_other])
+        _load(conn, ghana_pl, s2010, "soccerway", [soccerway_dated])
+        rsssf_pk = conn.execute(
+            "SELECT source_match_pk FROM source_matches WHERE source_match_id = %s",
+            ("rsssf-2010-1",),
+        ).fetchone()
+        sw_pk = conn.execute(
+            "SELECT source_match_pk FROM source_matches WHERE source_match_id = %s",
+            ("sw-2010-1",),
+        ).fetchone()
+        assert rsssf_pk is not None and sw_pk is not None
+        conn.execute(
+            "INSERT INTO match_pairs "
+            "(source_match_pk_a, source_match_pk_b, days_apart, same_status, same_score) "
+            "VALUES (%s, %s, NULL, TRUE, TRUE)",
+            (rsssf_pk[0], sw_pk[0]),
+        )
+
+    league = replace(ghana_pl, expected_matches={"2010/2011": 2})
+    result = write_submission(
+        pipeline_database, league, tmp_path, canonical_dir=tmp_path / "none"
+    )
+    text = result.files[0].read_text(encoding="utf-8")
+    assert "# Matches    2\n" in text
+    assert "# No date" not in text
+    assert "Tue Nov 30 2010" in text
+    assert "# Source     https://ng.soccerway.com/match/hearts-kotoko/" in text
+
+
+def test_write_submission_skips_date_backfill_when_score_differs(
+    pipeline_database, ghana_pl, tmp_path
+):
+    s2010 = _season("2010/2011", 2010, 2011)
+    rsssf_missing = SourceMatch(
+        source="rsssf",
+        source_match_id="rsssf-2010-1",
+        league_code="gh_pl",
+        season="2010/2011",
+        stage="Premier League",
+        round_name="Round 8",
+        round_number=8,
+        timezone="Africa/Accra",
+        match_date=None,
+        home_team_raw="Hearts",
+        away_team_raw="Kotoko",
+        home_goals=2,
+        away_goals=2,
+        status=MatchStatus.PLAYED,
+    )
+    rsssf_other = _match("rsssf", "2010/2011", 2, "Kotoko", "Hearts").model_copy(
+        update={"match_date": date(2011, 3, 20)}
+    )
+    soccerway_mismatch = SourceMatch(
+        source="soccerway",
+        source_match_id="sw-2010-1",
+        source_url="https://ng.soccerway.com/match/hearts-kotoko/",
+        league_code="gh_pl",
+        season="2010/2011",
+        stage="Premier League",
+        round_name="Round 8",
+        round_number=8,
+        timezone="Africa/Accra",
+        match_date=date(2010, 11, 30),
+        home_team_raw="Hearts",
+        away_team_raw="Kotoko",
+        home_goals=1,
+        away_goals=0,
+        status=MatchStatus.PLAYED,
+    )
+    with psycopg.connect(pipeline_database, autocommit=True) as conn:
+        _load(conn, ghana_pl, s2010, "rsssf", [rsssf_missing, rsssf_other])
+        _load(conn, ghana_pl, s2010, "soccerway", [soccerway_mismatch])
+        rsssf_pk = conn.execute(
+            "SELECT source_match_pk FROM source_matches WHERE source_match_id = %s",
+            ("rsssf-2010-1",),
+        ).fetchone()
+        sw_pk = conn.execute(
+            "SELECT source_match_pk FROM source_matches WHERE source_match_id = %s",
+            ("sw-2010-1",),
+        ).fetchone()
+        assert rsssf_pk is not None and sw_pk is not None
+        conn.execute(
+            "INSERT INTO match_pairs "
+            "(source_match_pk_a, source_match_pk_b, days_apart, same_status, same_score) "
+            "VALUES (%s, %s, NULL, TRUE, FALSE)",
+            (rsssf_pk[0], sw_pk[0]),
+        )
+
+    league = replace(ghana_pl, expected_matches={"2010/2011": 2})
+    result = write_submission(
+        pipeline_database, league, tmp_path, canonical_dir=tmp_path / "none"
+    )
+    text = result.files[0].read_text(encoding="utf-8")
+    assert "# Matches    1\n" in text
+    assert "# No date    Hearts v Kotoko  2-2" in text
+    assert "soccerway.com" not in text
