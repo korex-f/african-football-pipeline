@@ -2,100 +2,126 @@
 
 # Date       Sat Jan 18 1997 - Sun May 25 1997 (127d)
 # Teams      14
-# Matches    91
+# Matches    182
 # Source     https://www.rsssf.org/tablest/tun97.html
-# No date    Espérance Sportive de Tunis v CO Transports  3-1
-# No date    Olympique du Kef v Étoile Sportive du Sahel  0-3
-# No date    Stade Tunisien Tunis v Espérance Sportive de Zarzis  2-0
-# No date    Jeunesse Sportive Kairouanaise v Olympique de Kerkennah  3-1
-# No date    Club Athlétique Bizertin v Club Africain  0-1
-# No date    Stade Soussien v Olympique de Béja  1-4
-# No date    Club Sportif Sfaxien v Avenir Sportif de La Marsa  0-0
-# No date    Club Africain v Stade Tunisien Tunis  4-1
-# No date    Olympique de Kerkennah v Espérance Sportive de Tunis  1-2
-# No date    CO Transports v Olympique de Béja  1-1
-# No date    Club Athlétique Bizertin v Olympique du Kef  3-2
-# No date    Avenir Sportif de La Marsa v Stade Soussien  1-0
-# No date    Étoile Sportive du Sahel v Jeunesse Sportive Kairouanaise  2-0
-# No date    Espérance Sportive de Zarzis v Club Sportif Sfaxien  1-0
-# No date    Espérance Sportive de Tunis v Étoile Sportive du Sahel  0-3
-# No date    Stade Tunisien Tunis v Club Athlétique Bizertin  1-1
-# No date    Avenir Sportif de La Marsa v CO Transports  3-0
-# No date    Olympique de Béja v Olympique de Kerkennah  2-0
-# No date    Stade Soussien v Espérance Sportive de Zarzis  0-1
-# No date    Jeunesse Sportive Kairouanaise v Olympique du Kef  3-1
-# No date    Club Sportif Sfaxien v Club Africain  2-0
-# No date    Olympique du Kef v Espérance Sportive de Tunis  0-0
-# No date    Stade Tunisien Tunis v Jeunesse Sportive Kairouanaise  1-1
-# No date    Espérance Sportive de Zarzis v Avenir Sportif de La Marsa  0-0
-# No date    Club Africain v Stade Soussien  4-3
-# No date    Olympique de Kerkennah v CO Transports  2-2
-# No date    Étoile Sportive du Sahel v Olympique de Béja  1-0
-# No date    Club Athlétique Bizertin v Club Sportif Sfaxien  1-0
-# No date    CO Transports v Étoile Sportive du Sahel  0-1
-# No date    Espérance Sportive de Tunis v Jeunesse Sportive Kairouanaise  4-1
-# No date    Olympique de Béja v Olympique du Kef  1-0
-# No date    Stade Soussien v Club Athlétique Bizertin  1-1
-# No date    Club Sportif Sfaxien v Stade Tunisien Tunis  2-0
-# No date    Espérance Sportive de Zarzis v Olympique de Kerkennah  0-0
-# No date    Avenir Sportif de La Marsa v Club Africain  4-1
-# No date    Club Africain v Espérance Sportive de Zarzis  2-0
-# No date    Stade Tunisien Tunis v Stade Soussien  2-0
-# No date    Club Athlétique Bizertin v Avenir Sportif de La Marsa  2-0
-# No date    Étoile Sportive du Sahel v Olympique de Kerkennah  1-0
-# No date    Olympique du Kef v CO Transports  2-1
-# No date    Jeunesse Sportive Kairouanaise v Olympique de Béja  2-1
-# No date    Club Sportif Sfaxien v Espérance Sportive de Tunis  0-0
-# No date    CO Transports v Jeunesse Sportive Kairouanaise  1-1
-# No date    Avenir Sportif de La Marsa v Stade Tunisien Tunis  0-0
-# No date    Olympique de Béja v Espérance Sportive de Tunis  3-3
-# No date    Olympique de Kerkennah v Olympique du Kef  3-0
-# No date    Espérance Sportive de Zarzis v Club Athlétique Bizertin  0-1
-# No date    Club Sportif Sfaxien v Stade Soussien  2-2
-# No date    Club Africain v Étoile Sportive du Sahel  2-1
-# No date    Espérance Sportive de Tunis v Club Africain  1-0
-# No date    Stade Tunisien Tunis v CO Transports  2-1
-# No date    Club Athlétique Bizertin v Olympique de Béja  2-2
-# No date    Olympique du Kef v Avenir Sportif de La Marsa  1-1
-# No date    Jeunesse Sportive Kairouanaise v Espérance Sportive de Zarzis  1-0
-# No date    Club Sportif Sfaxien v Olympique de Kerkennah  2-0
-# No date    Stade Soussien v Étoile Sportive du Sahel  1-2
-# No date    Espérance Sportive de Tunis v Club Athlétique Bizertin  2-1
-# No date    CO Transports v Club Sportif Sfaxien  2-1
-# No date    Olympique de Béja v Stade Tunisien Tunis  1-2
-# No date    Olympique du Kef v Espérance Sportive de Zarzis  3-1
-# No date    Olympique de Kerkennah v Stade Soussien  3-0
-# No date    Étoile Sportive du Sahel v Avenir Sportif de La Marsa  3-2
-# No date    Jeunesse Sportive Kairouanaise v Club Africain  1-1
-# No date    Stade Tunisien Tunis v Espérance Sportive de Tunis  1-1
-# No date    Club Africain v Olympique du Kef  1-1
-# No date    Avenir Sportif de La Marsa v Olympique de Kerkennah  1-0
-# No date    Club Athlétique Bizertin v Jeunesse Sportive Kairouanaise  0-0
-# No date    Stade Soussien v CO Transports  0-1
-# No date    Club Sportif Sfaxien v Olympique de Béja  2-1
-# No date    Espérance Sportive de Zarzis v Étoile Sportive du Sahel  0-0
-# No date    Espérance Sportive de Tunis v Espérance Sportive de Zarzis  2-0
-# No date    CO Transports v Club Athlétique Bizertin  2-2
-# No date    Olympique de Béja v Club Africain  1-0
-# No date    Olympique du Kef v Stade Soussien  1-0
-# No date    Étoile Sportive du Sahel v Club Sportif Sfaxien  1-0
-# No date    Jeunesse Sportive Kairouanaise v Avenir Sportif de La Marsa  1-0
-# No date    Olympique de Kerkennah v Stade Tunisien Tunis  0-0
-# No date    Avenir Sportif de La Marsa v Espérance Sportive de Tunis  0-0
-# No date    Club Africain v CO Transports  3-0
-# No date    Stade Tunisien Tunis v Étoile Sportive du Sahel  0-0
-# No date    Club Athlétique Bizertin v Olympique de Kerkennah  1-0
-# No date    Stade Soussien v Jeunesse Sportive Kairouanaise  1-1
-# No date    Club Sportif Sfaxien v Olympique du Kef  1-0
-# No date    Espérance Sportive de Zarzis v Olympique de Béja  1-1
-# No date    Espérance Sportive de Tunis v Stade Soussien  3-0
-# No date    CO Transports v Espérance Sportive de Zarzis  2-2
-# No date    Olympique de Béja v Avenir Sportif de La Marsa  3-1
-# No date    Olympique du Kef v Stade Tunisien Tunis  1-1
-# No date    Étoile Sportive du Sahel v Club Athlétique Bizertin  1-0
-# No date    Jeunesse Sportive Kairouanaise v Club Sportif Sfaxien  0-1
-# No date    Olympique de Kerkennah v Club Africain  0-1
 
+
+▪ Matchday 1
+           Espérance Sportive de Tunis    v CO Transports                   3-1
+           Olympique du Kef               v Étoile Sportive du Sahel        0-3
+           Stade Tunisien Tunis           v Espérance Sportive de Zarzis    2-0
+           Jeunesse Sportive Kairouanaise v Olympique de Kerkennah          3-1
+           Club Athlétique Bizertin       v Club Africain                   0-1
+           Stade Soussien                 v Olympique de Béja               1-4
+           Club Sportif Sfaxien           v Avenir Sportif de La Marsa      0-0
+
+▪ Matchday 2
+           Club Africain                  v Stade Tunisien Tunis            4-1
+           Olympique de Kerkennah         v Espérance Sportive de Tunis     1-2
+           CO Transports                  v Olympique de Béja               1-1
+           Club Athlétique Bizertin       v Olympique du Kef                3-2
+           Avenir Sportif de La Marsa     v Stade Soussien                  1-0
+           Étoile Sportive du Sahel       v Jeunesse Sportive Kairouanaise  2-0
+           Espérance Sportive de Zarzis   v Club Sportif Sfaxien            1-0
+
+▪ Matchday 3
+           Espérance Sportive de Tunis    v Étoile Sportive du Sahel        0-3
+           Stade Tunisien Tunis           v Club Athlétique Bizertin        1-1
+           Avenir Sportif de La Marsa     v CO Transports                   3-0
+           Olympique de Béja              v Olympique de Kerkennah          2-0
+           Stade Soussien                 v Espérance Sportive de Zarzis    0-1
+           Jeunesse Sportive Kairouanaise v Olympique du Kef                3-1
+           Club Sportif Sfaxien           v Club Africain                   2-0
+
+▪ Matchday 4
+           Olympique du Kef               v Espérance Sportive de Tunis     0-0
+           Stade Tunisien Tunis           v Jeunesse Sportive Kairouanaise  1-1
+           Espérance Sportive de Zarzis   v Avenir Sportif de La Marsa      0-0
+           Club Africain                  v Stade Soussien                  4-3
+           Olympique de Kerkennah         v CO Transports                   2-2
+           Étoile Sportive du Sahel       v Olympique de Béja               1-0
+           Club Athlétique Bizertin       v Club Sportif Sfaxien            1-0
+
+▪ Matchday 5
+           CO Transports                  v Étoile Sportive du Sahel        0-1
+           Espérance Sportive de Tunis    v Jeunesse Sportive Kairouanaise  4-1
+           Olympique de Béja              v Olympique du Kef                1-0
+           Stade Soussien                 v Club Athlétique Bizertin        1-1
+           Club Sportif Sfaxien           v Stade Tunisien Tunis            2-0
+           Espérance Sportive de Zarzis   v Olympique de Kerkennah          0-0
+           Avenir Sportif de La Marsa     v Club Africain                   4-1
+
+▪ Matchday 6
+           Club Africain                  v Espérance Sportive de Zarzis    2-0
+           Stade Tunisien Tunis           v Stade Soussien                  2-0
+           Club Athlétique Bizertin       v Avenir Sportif de La Marsa      2-0
+           Étoile Sportive du Sahel       v Olympique de Kerkennah          1-0
+           Olympique du Kef               v CO Transports                   2-1
+           Jeunesse Sportive Kairouanaise v Olympique de Béja               2-1
+           Club Sportif Sfaxien           v Espérance Sportive de Tunis     0-0
+
+▪ Matchday 7
+           CO Transports                  v Jeunesse Sportive Kairouanaise  1-1
+           Avenir Sportif de La Marsa     v Stade Tunisien Tunis            0-0
+           Olympique de Béja              v Espérance Sportive de Tunis     3-3
+           Olympique de Kerkennah         v Olympique du Kef                3-0
+           Espérance Sportive de Zarzis   v Club Athlétique Bizertin        0-1
+           Club Sportif Sfaxien           v Stade Soussien                  2-2
+           Club Africain                  v Étoile Sportive du Sahel        2-1
+
+▪ Matchday 8
+           Espérance Sportive de Tunis    v Club Africain                   1-0
+           Stade Tunisien Tunis           v CO Transports                   2-1
+           Club Athlétique Bizertin       v Olympique de Béja               2-2
+           Olympique du Kef               v Avenir Sportif de La Marsa      1-1
+           Jeunesse Sportive Kairouanaise v Espérance Sportive de Zarzis    1-0
+           Club Sportif Sfaxien           v Olympique de Kerkennah          2-0
+           Stade Soussien                 v Étoile Sportive du Sahel        1-2
+
+▪ Matchday 9
+           Espérance Sportive de Tunis    v Club Athlétique Bizertin        2-1
+           CO Transports                  v Club Sportif Sfaxien            2-1
+           Olympique de Béja              v Stade Tunisien Tunis            1-2
+           Olympique du Kef               v Espérance Sportive de Zarzis    3-1
+           Olympique de Kerkennah         v Stade Soussien                  3-0
+           Étoile Sportive du Sahel       v Avenir Sportif de La Marsa      3-2
+           Jeunesse Sportive Kairouanaise v Club Africain                   1-1
+
+▪ Matchday 10
+           Stade Tunisien Tunis           v Espérance Sportive de Tunis     1-1
+           Club Africain                  v Olympique du Kef                1-1
+           Avenir Sportif de La Marsa     v Olympique de Kerkennah          1-0
+           Club Athlétique Bizertin       v Jeunesse Sportive Kairouanaise  0-0
+           Stade Soussien                 v CO Transports                   0-1
+           Club Sportif Sfaxien           v Olympique de Béja               2-1
+           Espérance Sportive de Zarzis   v Étoile Sportive du Sahel        0-0
+
+▪ Matchday 11
+           Espérance Sportive de Tunis    v Espérance Sportive de Zarzis    2-0
+           CO Transports                  v Club Athlétique Bizertin        2-2
+           Olympique de Béja              v Club Africain                   1-0
+           Olympique du Kef               v Stade Soussien                  1-0
+           Étoile Sportive du Sahel       v Club Sportif Sfaxien            1-0
+           Jeunesse Sportive Kairouanaise v Avenir Sportif de La Marsa      1-0
+           Olympique de Kerkennah         v Stade Tunisien Tunis            0-0
+
+▪ Matchday 12
+           Avenir Sportif de La Marsa     v Espérance Sportive de Tunis     0-0
+           Club Africain                  v CO Transports                   3-0
+           Stade Tunisien Tunis           v Étoile Sportive du Sahel        0-0
+           Club Athlétique Bizertin       v Olympique de Kerkennah          1-0
+           Stade Soussien                 v Jeunesse Sportive Kairouanaise  1-1
+           Club Sportif Sfaxien           v Olympique du Kef                1-0
+           Espérance Sportive de Zarzis   v Olympique de Béja               1-1
+
+▪ Matchday 13
+           Espérance Sportive de Tunis    v Stade Soussien                  3-0
+           CO Transports                  v Espérance Sportive de Zarzis    2-2
+           Olympique de Béja              v Avenir Sportif de La Marsa      3-1
+           Olympique du Kef               v Stade Tunisien Tunis            1-1
+           Étoile Sportive du Sahel       v Club Athlétique Bizertin        1-0
+           Jeunesse Sportive Kairouanaise v Club Sportif Sfaxien            0-1
+           Olympique de Kerkennah         v Club Africain                   0-1
 
 ▪ Matchday 14
   Sat Jan 18 1997

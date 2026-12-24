@@ -2,16 +2,8 @@
 
 # Date       Sat Nov 07 1998 - Sat May 15 1999 (189d)
 # Teams      9
-# Matches    28
+# Matches    36
 # Source     https://www.rsssf.org/tablesm/mauri99.html
-# No date    Olympique de Moka v Faucon Flacq SC  3-1
-# No date    Cadets Club v Maurice Espoir  2-1
-# No date    RBBS/St.Martin v Police Club  1-0
-# No date    Scouts Club v US Beau-Bassin/Rose Hill  4-0
-# No date    Scouts Club v Maurice Espoir  2-1
-# No date    Fire Brigade SC v Police Club  1-0
-# No date    US Beau-Bassin/Rose Hill v Olympique de Moka  2-1
-# No date    RBBS/St.Martin v Faucon Flacq SC  1-1
 # No date    Scouts Club v Police Club  0-0
 # No date    Olympique de Moka v Fire Brigade SC  3-0
 # No date    Faucon Flacq SC v Cadets Club  2-0
@@ -49,6 +41,18 @@
 # No date    US Beau-Bassin/Rose Hill v RBBS/St.Martin  1-1
 # No date    Maurice Espoir v Faucon Flacq SC  0-0
 
+
+▪ Matchday 1
+           Olympique de Moka        v Faucon Flacq SC           3-1
+           Cadets Club              v Maurice Espoir            2-1
+           RBBS/St.Martin           v Police Club               1-0
+           Scouts Club              v US Beau-Bassin/Rose Hill  4-0
+
+▪ Matchday 2
+           Scouts Club              v Maurice Espoir            2-1
+           Fire Brigade SC          v Police Club               1-0
+           US Beau-Bassin/Rose Hill v Olympique de Moka         2-1
+           RBBS/St.Martin           v Faucon Flacq SC           1-1
 
 ▪ Matchday 3
   Sat Nov 7 1998
