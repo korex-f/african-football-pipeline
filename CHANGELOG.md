@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Season-scope St Louis aliases in Seychelles canonical teams
+
+**What happened:** Scoped the `St Louis` and `Saint Louis` aliases in `config/canonical_teams/seychelles_sc_pl.yaml` so seasons up to `2006` resolve to `St Louis FC` (`st-louis-victoria`) and seasons from `2007` onward resolve to `Saint Louis Suns United FC` (`saint-louis-suns-united`).
+
+**Why it was necessary:** St Louis FC and Sunshine SC merged in 2007 to form Saint Louis Suns United FC. Because `St Louis` and `Saint Louis` were previously unscoped on `saint-louis-suns-united`, `seychelles/sc_pl/2000_sc1.txt` matched one Matchday 27 fixture under `Saint Louis Suns United FC` instead of `St Louis FC`, reporting 9 teams instead of an 8-team, 112-match quadruple round-robin.
+
+**How the project did it:** Updated both entries in `config/canonical_teams/seychelles_sc_pl.yaml` using the existing `{name: ..., from: ...}` / `{name: ..., to: ...}` season-scoped alias syntax.
+
+**Verification:** Verified `seychelles_sc_pl.yaml` loads cleanly with `TeamNormalizer` and `db.teams.read_team_files()`, resolving `St Louis` and `Saint Louis` to `St Louis FC` for `2000` and `Saint Louis Suns United FC` for `2007`, and ran the unit test suite.
+
+**Trade-offs:** None. After merging, re-exporting `sc_pl` updates `2000_sc1.txt` to 8 teams.
+
 ## December 2026: Backfill missing submission match dates from verified match_pairs
 
 **What happened:** Added `PAIRED_DATES` and `backfill_missing_dates()` in `src/african_football/pipeline/submission.py` so `season_text()` fills missing `match_date` values from a paired match in another source when `match_pairs` reports both `same_status = true` and `same_score = true`, appending the donor match's `source_url` to the `# Source` header lines.
