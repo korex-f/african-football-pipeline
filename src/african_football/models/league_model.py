@@ -79,6 +79,8 @@ class LeagueConfig:
         swapped_matches: The matches that RSSSF gives with the wrong home
                          team, by season label. The RSSSF adapter changes the
                          two teams and their scores (decision 52).
+        gsa_url:         The Global Sports Archive competition URL for the
+                         league, or None when the league has no GSA source.
     """
 
     code: str
@@ -98,3 +100,4 @@ class LeagueConfig:
     expected_matches: dict[str, int] = field(default_factory=dict)
     incomplete_seasons: dict[str, str] = field(default_factory=dict)
     swapped_matches: dict[str, tuple[SwappedMatch, ...]] = field(default_factory=dict)
+    gsa_url: str | None = None
