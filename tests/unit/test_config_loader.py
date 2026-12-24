@@ -369,3 +369,27 @@ def test_connect_db_retries_operational_error_with_keepalives(monkeypatch):
 def test_package_version_is_consistent_across_modules():
     assert PIPELINE_VERSION == __version__
     assert f"african-football-pipeline/{__version__}" in USER_AGENT
+
+
+def test_gsa_url_defaults_to_none(tmp_path, sample_league_yaml_data):
+    league = load_leagues(write_yaml(tmp_path, sample_league_yaml_data))[0]
+    assert league.gsa_url is None
+
+
+def test_gsa_url_loads_when_present(tmp_path, sample_league_yaml_data):
+    data = sample_league_yaml_data.copy()
+    data["leagues"][0]["gsa_url"] = (
+        "  https://globalsportsarchive.com/competition/soccer/npfl/123/  "
+    )
+    league = load_leagues(write_yaml(tmp_path, data))[0]
+    assert (
+        league.gsa_url == "https://globalsportsarchive.com/competition/soccer/npfl/123/"
+    )
+
+
+@pytest.mark.parametrize("bad_url", ["", "   ", 123])
+def test_gsa_url_rejects_invalid_values(tmp_path, sample_league_yaml_data, bad_url):
+    data = sample_league_yaml_data.copy()
+    data["leagues"][0]["gsa_url"] = bad_url
+    with pytest.raises(ValueError, match="gsa_url"):
+        load_leagues(write_yaml(tmp_path, data))
