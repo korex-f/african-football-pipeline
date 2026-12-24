@@ -64,6 +64,7 @@ from african_football.sources.rsssf.competitions import (
 )
 from african_football.sources.rsssf.index import parse_season_years
 from african_football.sources.rsssf.patterns import (
+    _ANNULLED_NOTE,
     _AWARD_REVOKED,
     _AWARDED,
     _COLUMNS_ROW,
@@ -177,19 +178,56 @@ def parse_lines(
             open_note = False
             note_row = None
 
+    last_date: date | None = None
+    season_start: date | None = None
+    seen_first_year = False
+    seen_next_year = False
+
     def to_date(match: re.Match[str]) -> date | None:
+        nonlocal last_date, season_start, seen_first_year, seen_next_year
         month = _month(match["mon"])
         if month is None:
             return None
         # A window of 12 months from the first month: a month before the
         # first month is in the next year.
-        year = int(match["year"]) if match["year"] else None
+        explicit = match["year"] is not None
+        year = int(match["year"]) if explicit else None
         if year is None:
             year = first_year if month >= first_month else first_year + 1
         try:
-            return date(year, month, int(match["day"]))
+            parsed = date(year, month, int(match["day"]))
         except ValueError:
             return None
+        if not explicit:
+            if season_start is None:
+                season_start = parsed
+            # In a season longer than 12 months (for example, COVID-19 pauses),
+            # late rounds wrap past the 12-month window back into first_year
+            # after the sequence has passed through first_year and first_year + 1.
+            # Shift forward by one year when such a date falls more than 200 days
+            # before the anchor date, or more than 120 days before it and
+            # earlier than season_start.
+            if (
+                seen_first_year
+                and seen_next_year
+                and parsed.year == first_year
+                and last_date is not None
+            ):
+                back = (last_date - parsed).days
+                if back > 200 or (back > 120 and parsed < season_start):
+                    try:
+                        parsed = date(parsed.year + 1, parsed.month, parsed.day)
+                    except ValueError:
+                        return None
+            if parsed.year == first_year:
+                seen_first_year = True
+            elif parsed.year == first_year + 1:
+                seen_next_year = True
+            # Do not let one forward spike (>200 days, such as a postponed
+            # match) move the anchor date ahead of the next round.
+            if last_date is None or (parsed - last_date).days <= 200:
+                last_date = parsed
+        return parsed
 
     for raw_line in competition.text.splitlines():
         stage_tag = _STAGE_TAG.match(raw_line)
@@ -325,8 +363,9 @@ def _date_window(text: str, start_year: int, end_year: int) -> tuple[int, int]:
     month (1 to 12) and each first year (the year before the season, the
     start year, the end year). It keeps the window with:
 
-    1. the fewest jumps of more than 250 days back between two dates in
-       page sequence. A wrong year makes such a jump; a postponed match
+    1. the fewest dates more than 250 days before the highest earlier date
+       in page sequence. A wrong year makes such a jump (even when a
+       rescheduled round breaks it into smaller steps); a postponed match
        listed in its round makes a smaller one. A long gap forward is not
        a jump: a page can have rounds without dates. A date with its year
        on the page ('[Dec 28, 2008]') does not count: the window does not
@@ -359,9 +398,13 @@ def _date_window(text: str, start_year: int, end_year: int) -> tuple[int, int]:
                     days.append(date(first_year, month, day))
                 else:
                     days.append(date(first_year + 1, month, day))
-            jumps = sum(
-                (a - b).days > 250 for a, b in zip(days, days[1:], strict=False)
-            )
+            jumps = 0
+            running_max = days[0]
+            for d in days[1:]:
+                if d > running_max:
+                    running_max = d
+                elif (running_max - d).days > 250:
+                    jumps += 1
             outside = sum(not start_year <= d.year <= end_year for d in days)
             wrong_half = (
                 sum(d.year != (start_year if d.month >= 7 else end_year) for d in days)
@@ -478,10 +521,13 @@ def supersede_replayed(rows: list[ResultRow]) -> list[ResultRow]:
     - Its note starts with 'replay'. It replaces the last earlier row of the
       same teams. Nigeria 2008/09: 'Kano Pillars 0-0 Ocean Boys
       [annulled?!]', and later the same line with '[replay?!]'.
-    - The note of the earlier row says 'replay ordered'. The next row of the
-      same teams replaces it. Nigeria 2007/08: 'Kwara United awd Niger
-      Tornadoes [awarded 3-0, ...; later replay ordered]', and then
-      'Kwara United 3-1 Niger Tornadoes'.
+    - The note of the earlier row says 'replay ordered', or marks the match
+      as 'annulled' (not uncertain 'annulled?', and not a revoked award where
+      the original result stands). The next row of the same teams replaces
+      it. Nigeria 2007/08: 'Kwara United awd Niger Tornadoes [awarded 3-0,
+      ...; later replay ordered]', and then 'Kwara United 3-1 Niger
+      Tornadoes'. Swaziland 2007/08: 'Mbabane Swallows 2-1 Young Buffaloes
+      [annulled]', and then 'Mbabane Swallows 1-3 Young Buffaloes'.
     """
     rows = list(rows)
     for i, row in enumerate(rows):
@@ -499,7 +545,12 @@ def supersede_replayed(rows: list[ResultRow]) -> list[ResultRow]:
                     continue
                 rows[j] = replace(earlier, result="ann")
                 break
-        if _REPLAY_ORDERED.search(row.note or "") and _has_result(row):
+        note = row.note or ""
+        superseded_by_note = _REPLAY_ORDERED.search(note) is not None or (
+            _ANNULLED_NOTE.search(note) is not None
+            and _AWARD_REVOKED.search(note) is None
+        )
+        if superseded_by_note and _has_result(row):
             for later in rows[i + 1 :]:
                 if later.stage == row.stage and (later.home, later.away) == (
                     row.home,
@@ -650,7 +701,8 @@ def title_years(page: str) -> tuple[int, int] | None:
     '2019' links to the page 'Angola 2018/19' (375 seasons of the survey).
     The page title is exact. The parser uses it only for the year of the
     dates; the season label stays the label of the list (decision 29).
-    The last season text of the title is used.
+    The last season text of the title is used. A multi-year range such as
+    'Togo 2009-2011' gives None so callers keep the season's own years.
     """
     match = _PAGE_TITLE.search(page)
     if match is None:

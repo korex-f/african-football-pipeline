@@ -61,6 +61,12 @@ _LABEL = re.compile(r"^(?P<start>\d{4})(?:[/-](?P<end>\d{2}|\d{4}))?$")
 _TAG = re.compile(r"<[^>]+>")
 _NOTE = re.compile(r"\s*\[[^\]]*\]")
 _SPACES = re.compile(r"\s+")
+# Seasons that did not take place. Entries marked 'abandoned' stay because
+# their pages can hold matches (for example, 2019/20 COVID-19 pauses).
+_NO_COMPETITION = re.compile(
+    r"^(?:no competition|not held|not played)\b",
+    re.IGNORECASE,
+)
 
 
 @dataclass(frozen=True)
@@ -161,6 +167,8 @@ def _season_entry(line: str, section: str) -> IndexEntry | None:
     if years is None:
         return None
     champion = _NOTE.sub("", _clean(match["rest"])).strip()
+    if champion and _NO_COMPETITION.match(champion):
+        return None
     return IndexEntry(
         section=section,
         href=html.unescape(match["href"]),
