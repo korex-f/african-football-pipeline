@@ -19,9 +19,11 @@ for example africa/ghana/2017_gh1.txt:
                Medeama SC       v Tema Youth FC    3-0 [awarded]
 
 The rules of the format:
-    - A date line applies to all the match lines below it. Thus a match
-      without a date cannot be a match line: it gets a '# No date' comment
-      line in the header.
+    - A date line applies to all the match lines below it. The parser does
+      not clear the last date on a new round line. Thus a match without a
+      date can be a match line only when it is in a named round before the
+      first date line. An undated match after a date line, or without a
+      round name, gets a '# No date' comment line in the header.
     - The year is on the first date line and on each date line where the
       year changes.
     - A season with more than one stage has the stage in each round line,
@@ -36,7 +38,7 @@ The rules of the format:
 
 import re
 from collections.abc import Sequence
-from datetime import date
+from datetime import date, time
 
 from african_football.models.source_match import MatchStatus, SourceMatch
 
@@ -195,6 +197,33 @@ def _rounds(
     return sorted(items, key=first_day)
 
 
+def _dated_sort_key(match: SourceMatch) -> tuple[date, bool, time]:
+    """Give the sort key for a match that has a date."""
+    if match.match_date is None:
+        raise ValueError("Dated match is missing match_date")
+    return (
+        match.match_date,
+        match.kickoff_local is None,
+        match.kickoff_local or time.min,
+    )
+
+
+def _match_line(
+    match: SourceMatch, home_width: int, away_width: int, *, show_time: bool
+) -> str:
+    """Format one Football.TXT match line."""
+    kickoff = (
+        f"    {match.kickoff_local.strftime('%H:%M')}  "
+        if show_time and match.kickoff_local is not None
+        else " " * TIME_COLUMN
+    )
+    line = (
+        f"{kickoff}{match.home_team_raw:<{home_width}} v "
+        f"{match.away_team_raw:<{away_width}}  {match_score(match)}"
+    )
+    return line.rstrip()
+
+
 def render_season(
     title: str,
     matches: Sequence[SourceMatch],
@@ -232,17 +261,48 @@ def render_season(
         )
         for m in left_out
     ]
-    dated = [m for m in matches if m.match_date is not None]
-    undated = [m for m in matches if m.match_date is None]
-    stages = _stages(dated)
-    several_stages = len(stages) > 1
+
+    date_seen = False
+    round_blocks: list[
+        tuple[str | None, str | None, list[SourceMatch], list[SourceMatch]]
+    ] = []
+    emitted_stages: list[tuple[str | None, list[SourceMatch]]] = []
+    emitted: list[SourceMatch] = []
+    no_date_ids: set[int] = set()
+
+    for stage, stage_matches in _stages(matches):
+        stage_emitted: list[SourceMatch] = []
+        for round_name, round_matches in _rounds(stage_matches):
+            round_undated = [m for m in round_matches if m.match_date is None]
+            round_dated = [m for m in round_matches if m.match_date is not None]
+            # OpenFootball keeps the previous date across round headings.
+            # Emit undated matches only inside a named round before the first date line.
+            emit_undated: list[SourceMatch] = []
+            if not date_seen and round_name is not None and round_undated:
+                emit_undated = round_undated
+            else:
+                no_date_ids.update(id(m) for m in round_undated)
+
+            if round_dated:
+                date_seen = True
+
+            if emit_undated or round_dated:
+                round_blocks.append((stage, round_name, emit_undated, round_dated))
+                stage_emitted.extend(emit_undated)
+                stage_emitted.extend(round_dated)
+        if stage_emitted:
+            emitted_stages.append((stage, stage_emitted))
+            emitted.extend(stage_emitted)
+
+    no_date = [m for m in matches if id(m) in no_date_ids]
+    several_stages = len(emitted_stages) > 1
 
     teams = {m.home_team_raw for m in matches} | {m.away_team_raw for m in matches}
-    home_width = max((len(m.home_team_raw) for m in dated), default=0)
-    away_width = max((len(m.away_team_raw) for m in dated), default=0)
+    home_width = max((len(m.home_team_raw) for m in emitted), default=0)
+    away_width = max((len(m.away_team_raw) for m in emitted), default=0)
 
     lines = [f"= {title}", ""]
-    days = [m.match_date for m in dated if m.match_date is not None]
+    days = [m.match_date for m in emitted if m.match_date is not None]
     if days:
         first, last = min(days), max(days)
         lines.append(
@@ -250,12 +310,12 @@ def render_season(
             f"({(last - first).days}d)"
         )
     lines.append(f"# Teams      {len(teams)}")
-    lines.append(f"# Matches    {len(dated)}")
+    lines.append(f"# Matches    {len(emitted)}")
     if several_stages:
-        counts = "  ".join(f"{name} ({len(group)})" for name, group in stages)
+        counts = "  ".join(f"{name} ({len(group)})" for name, group in emitted_stages)
         lines.append(f"# Stages     {counts}")
     lines.extend(f"# Source     {url}" for url in sources)
-    for match in undated:
+    for match in no_date:
         lines.append(
             f"# No date    {match.home_team_raw} v {match.away_team_raw}  "
             f"{match_score(match)}".rstrip()
@@ -269,38 +329,28 @@ def render_season(
     lines.extend(["", ""])
 
     last_year: int | None = None
-    for stage, stage_matches in stages:
-        for round_name, round_matches in _rounds(stage_matches):
-            label = round_label(round_name)
-            if several_stages and stage:
-                header = f"{stage}, {label}" if label else stage
-            else:
-                header = label
-            if header:
-                lines.append(f"▪ {header}")
+    for stage, round_name, emit_undated, round_dated in round_blocks:
+        label = round_label(round_name)
+        if several_stages and stage:
+            header = f"{stage}, {label}" if label else stage
+        else:
+            header = label
+        if header:
+            lines.append(f"▪ {header}")
 
-            ordered = sorted(
-                round_matches,
-                key=lambda m: (m.match_date, m.kickoff_local is None, m.kickoff_local),
-            )
-            last_day: date | None = None
-            for match in ordered:
-                day = match.match_date
-                if day is None:
-                    raise ValueError("Kept match is missing match_date")
-                if day != last_day:
-                    lines.append(_date_line(day, with_year=day.year != last_year))
-                    last_day, last_year = day, day.year
-                time = (
-                    f"    {match.kickoff_local.strftime('%H:%M')}  "
-                    if match.kickoff_local is not None
-                    else " " * TIME_COLUMN
-                )
-                line = (
-                    f"{time}{match.home_team_raw:<{home_width}} v "
-                    f"{match.away_team_raw:<{away_width}}  {match_score(match)}"
-                )
-                lines.append(line.rstrip())
-            lines.append("")
+        for match in emit_undated:
+            lines.append(_match_line(match, home_width, away_width, show_time=False))
+
+        ordered = sorted(round_dated, key=_dated_sort_key)
+        last_day: date | None = None
+        for match in ordered:
+            day = match.match_date
+            if day is None:
+                raise ValueError("Kept match is missing match_date")
+            if day != last_day:
+                lines.append(_date_line(day, with_year=day.year != last_year))
+                last_day, last_year = day, day.year
+            lines.append(_match_line(match, home_width, away_width, show_time=True))
+        lines.append("")
 
     return "\n".join(lines).rstrip("\n") + "\n"
