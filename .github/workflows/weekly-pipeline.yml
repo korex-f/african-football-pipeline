@@ -9,7 +9,8 @@
 #           choose leagues (empty: all).
 #
 # The database is Neon (free plan). Its URL is the repository secret
-# DATABASE_URL.
+# DATABASE_URL (least-privilege worker role), with optional
+# MIGRATOR_DATABASE_URL for schema migrations in the prepare job.
 
 name: Weekly pipeline
 
@@ -46,7 +47,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     env:
-      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      DATABASE_URL: ${{ secrets.MIGRATOR_DATABASE_URL || secrets.DATABASE_URL }}
     outputs:
       codes: ${{ steps.codes.outputs.codes }}
     steps:
@@ -341,6 +342,7 @@ jobs:
       league: all
       seasons: ""
     secrets:
+      OPENFOOTBALL_APP_PRIVATE_KEY: ${{ secrets.OPENFOOTBALL_APP_PRIVATE_KEY }}
       OPENFOOTBALL_TOKEN: ${{ secrets.OPENFOOTBALL_TOKEN }}
 
   keep-cache:

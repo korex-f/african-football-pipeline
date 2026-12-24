@@ -229,8 +229,12 @@ def test_submitted_files_are_found_before_the_branches_are_made() -> None:
     )
     assert "--pending pending.txt" in make and '--max "$MAX_SEASONS"' in make
     # Without the secret, the workflow does nothing (no failure).
+    token_idx = names.index("Check the token")
+    assert names.index("Check GitHub App credentials") < token_idx
+    assert names.index("Mint GitHub App token") < token_idx
     assert all(
-        step.get("if") == "steps.token.outputs.ok == 'true'" for step in steps[1:]
+        step.get("if") == "steps.token.outputs.ok == 'true'"
+        for step in steps[token_idx + 1 :]
     )
 
 
@@ -247,7 +251,11 @@ def test_weekly_workflow_uses_content_hashed_cache_keys_and_scoped_db_secret() -
     # DATABASE_URL is scoped only to jobs that connect to PostgreSQL.
     assert "DATABASE_URL" not in workflow.get("env", {})
     jobs = workflow["jobs"]
-    for db_job in ("prepare", "league", "report"):
+    assert (
+        jobs["prepare"]["env"]["DATABASE_URL"]
+        == "${{ secrets.MIGRATOR_DATABASE_URL || secrets.DATABASE_URL }}"
+    )
+    for db_job in ("league", "report"):
         assert jobs[db_job]["env"]["DATABASE_URL"] == "${{ secrets.DATABASE_URL }}"
     for non_db_job in ("keep-cache", "openfootball-prs"):
         assert "DATABASE_URL" not in jobs[non_db_job].get("env", {})

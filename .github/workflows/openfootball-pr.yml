@@ -12,9 +12,11 @@ name: Prepare OpenFootball PR
 # - The weekly run calls this workflow for all the leagues (workflow_call).
 #
 # Setup (once): a fork of openfootball/world in the account of the owner of
-# this repository, and the repository secret OPENFOOTBALL_TOKEN (a
-# fine-grained token for only that fork, with "Contents: Read and write").
-# Without the secret, the workflow does nothing.
+# this repository, and a GitHub App installed on that fork with "Contents:
+# Read and write" (repository variable OPENFOOTBALL_APP_ID and repository
+# secret OPENFOOTBALL_APP_PRIVATE_KEY). A legacy fine-grained PAT in
+# OPENFOOTBALL_TOKEN still works as a fallback. Without either credential,
+# the workflow does nothing.
 
 on:
   workflow_dispatch:
@@ -40,6 +42,8 @@ on:
         default: ""
         type: string
     secrets:
+      OPENFOOTBALL_APP_PRIVATE_KEY:
+        required: false
       OPENFOOTBALL_TOKEN:
         required: false
 
@@ -60,15 +64,37 @@ jobs:
       SEASONS: ${{ inputs.seasons }}
       MAX_SEASONS: "15"
     steps:
+      - name: Check GitHub App credentials
+        id: app_creds
+        env:
+          APP_ID: ${{ vars.OPENFOOTBALL_APP_ID }}
+          APP_KEY: ${{ secrets.OPENFOOTBALL_APP_PRIVATE_KEY }}
+        run: |
+          if [ -n "$APP_ID" ] && [ -n "$APP_KEY" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Mint GitHub App token
+        id: app_token
+        if: steps.app_creds.outputs.ready == 'true'
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          app-id: ${{ vars.OPENFOOTBALL_APP_ID }}
+          private-key: ${{ secrets.OPENFOOTBALL_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: world
+
       - name: Check the token
         id: token
         env:
-          TOKEN: ${{ secrets.OPENFOOTBALL_TOKEN }}
+          TOKEN: ${{ steps.app_token.outputs.token || secrets.OPENFOOTBALL_TOKEN }}
         run: |
           safe_league=$(printf '%s' "$LEAGUE" | tr -cs 'A-Za-z0-9_-' '-' | sed 's/^-//; s/-$//')
           echo "artifact_league=${safe_league:-all}" >> "$GITHUB_OUTPUT"
           if [ -z "$TOKEN" ]; then
-            echo "::warning::The secret OPENFOOTBALL_TOKEN is not set: no branches. Refer to decision 50."
+            echo "::warning::Neither GitHub App credentials (OPENFOOTBALL_APP_ID + OPENFOOTBALL_APP_PRIVATE_KEY) nor OPENFOOTBALL_TOKEN are set: no branches. Refer to decision 50."
             echo "ok=false" >> "$GITHUB_OUTPUT"
           else
             echo "ok=true" >> "$GITHUB_OUTPUT"
@@ -131,7 +157,7 @@ jobs:
       - name: Prepare and push the branches
         if: steps.token.outputs.ok == 'true'
         env:
-          TOKEN: ${{ secrets.OPENFOOTBALL_TOKEN }}
+          TOKEN: ${{ steps.app_token.outputs.token || secrets.OPENFOOTBALL_TOKEN }}
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
