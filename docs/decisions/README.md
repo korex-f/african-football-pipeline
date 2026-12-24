@@ -67,3 +67,4 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 59 | [Security and supply-chain hardening for Airflow, GitHub Actions, and RawStore](0059-security-and-supply-chain-hardening.md) |
 | 60 | [Split the RSSSF parser, expand Ruff rules, and add coverage and CLI entrypoints](0060-rsssf-parser-split-and-quality-gates.md) |
 | 61 | [Retire the legacy JSON/TXT pipeline, main.py, and federation scrapers (v2.0.0)](0061-retire-legacy-pipeline-v2.md) |
+| 62 | [Short-lived GitHub App tokens and least-privilege PostgreSQL roles in CI](0062-ci-github-app-token-and-least-privilege-db-roles.md) |
