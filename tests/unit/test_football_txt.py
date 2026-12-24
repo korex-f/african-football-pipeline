@@ -179,17 +179,194 @@ def test_a_stage_without_rounds_has_its_name_as_the_round() -> None:
 
 
 def test_a_match_without_a_date_is_a_comment_line() -> None:
-    # A match line gets the date of the date line above it. Thus a match
-    # without a date is not a match line.
+    # A match line after a date line gets that date. Thus an undated match
+    # after a dated round is a '# No date' comment line.
     matches = [
         _match(1, date(2017, 2, 12)),
-        _match(2, None, "Hearts of Oak", "Asante Kotoko", goals=(1, 1)),
+        _match(
+            2,
+            None,
+            "Hearts of Oak",
+            "Asante Kotoko",
+            goals=(1, 1),
+            round_name="Round 2",
+            round_number=2,
+        ),
     ]
     text = render_season("T", matches)
     assert "# Matches    1\n" in text
     assert "# Teams      4\n" in text
     assert "# No date    Hearts of Oak v Asante Kotoko  1-1\n" in text
     assert "\n           Hearts of Oak" not in text
+
+
+def test_a_season_without_dates_emits_matchdays() -> None:
+    matches = [
+        _match(
+            1,
+            None,
+            "Costa do Sol",
+            "Ferroviario Maputo",
+            goals=(2, 1),
+            round_name="Round 1",
+            round_number=1,
+        ),
+        _match(
+            2,
+            None,
+            "Maxaquene",
+            "Matchedje",
+            goals=(1, 1),
+            round_name="Round 1",
+            round_number=1,
+        ),
+        _match(
+            3,
+            None,
+            "Ferroviario Maputo",
+            "Maxaquene",
+            goals=(0, 0),
+            round_name="Round 2",
+            round_number=2,
+        ),
+        _match(
+            4,
+            None,
+            "Matchedje",
+            "Costa do Sol",
+            goals=(1, 2),
+            round_name="Round 2",
+            round_number=2,
+        ),
+    ]
+    text = render_season("Mozambique | Mocambola 1980", matches)
+    assert text == (
+        "= Mozambique | Mocambola 1980\n"
+        "\n"
+        "# Teams      4\n"
+        "# Matches    4\n"
+        "\n"
+        "\n"
+        "▪ Matchday 1\n"
+        "           Costa do Sol       v Ferroviario Maputo  2-1\n"
+        "           Maxaquene          v Matchedje           1-1\n"
+        "\n"
+        "▪ Matchday 2\n"
+        "           Ferroviario Maputo v Maxaquene           0-0\n"
+        "           Matchedje          v Costa do Sol        1-2\n"
+    )
+    assert "# Date" not in text
+    assert "# No date" not in text
+
+
+def test_leading_undated_matchday_emits_before_first_date_and_trailing_goes_to_header() -> (
+    None
+):
+    matches = [
+        _match(
+            1,
+            None,
+            "Esperance de Tunis",
+            "Club Africain",
+            goals=(2, 0),
+            round_name="Round 1",
+            round_number=1,
+        ),
+        _match(
+            2,
+            date(1997, 2, 16),
+            "Etoile du Sahel",
+            "CS Sfaxien",
+            goals=(1, 0),
+            round_name="Round 2",
+            round_number=2,
+        ),
+        _match(
+            3,
+            None,
+            "Club Africain",
+            "Etoile du Sahel",
+            goals=(0, 1),
+            round_name="Round 3",
+            round_number=3,
+        ),
+    ]
+    text = render_season("Tunisia | Ligue 1 1996/1997", matches)
+    assert text == (
+        "= Tunisia | Ligue 1 1996/1997\n"
+        "\n"
+        "# Date       Sun Feb 16 1997 - Sun Feb 16 1997 (0d)\n"
+        "# Teams      4\n"
+        "# Matches    2\n"
+        "# No date    Club Africain v Etoile du Sahel  0-1\n"
+        "\n"
+        "\n"
+        "▪ Matchday 1\n"
+        "           Esperance de Tunis v Club Africain  2-0\n"
+        "\n"
+        "▪ Matchday 2\n"
+        "  Sun Feb 16 1997\n"
+        "           Etoile du Sahel    v CS Sfaxien     1-0\n"
+    )
+
+
+def test_undated_match_without_round_name_goes_to_header() -> None:
+    matches = [
+        _match(
+            1,
+            None,
+            "Hearts of Oak",
+            "Asante Kotoko",
+            goals=(1, 1),
+            round_name=None,
+            round_number=None,
+        ),
+    ]
+    text = render_season("T", matches)
+    assert "# Date" not in text
+    assert "# Matches    0\n" in text
+    assert "# Teams      2\n" in text
+    assert "# No date    Hearts of Oak v Asante Kotoko  1-1\n" in text
+    assert "\n           Hearts of Oak" not in text
+
+
+def test_mixed_round_before_first_date_emits_undated_match_first() -> None:
+    matches = [
+        _match(
+            1,
+            date(2017, 2, 12),
+            "Aduana FC",
+            "Medeama SC",
+            kickoff=time(15, 0),
+        ),
+        _match(
+            2,
+            None,
+            "Hearts of Oak",
+            "Asante Kotoko",
+            goals=(1, 1),
+        ),
+    ]
+    text = render_season("T", matches)
+    assert "# Matches    2\n" in text
+    assert "# No date" not in text
+    body = text.split("\n\n\n", 1)[1]
+    assert body.index("Hearts of Oak") < body.index("Sun Feb 12 2017")
+    assert "           Hearts of Oak v Asante Kotoko  1-1\n" in body
+    assert "    15:00  Aduana FC     v Medeama SC     1-0\n" in body
+
+
+def test_dated_stage_before_undated_stage_omits_empty_stage_from_header() -> None:
+    matches = [
+        _match(1, date(2019, 5, 1), stage="Group A"),
+        _match(2, None, "Hearts", "Kotoko", stage="Group B"),
+    ]
+    text = render_season("T", matches)
+    assert "# Stages" not in text
+    assert "# Matches    1\n" in text
+    assert "# No date    Hearts v Kotoko  1-0\n" in text
+    assert "▪ Matchday 1\n" in text
+    assert "Group B" not in text
 
 
 def test_a_left_out_match_is_a_comment_line() -> None:
