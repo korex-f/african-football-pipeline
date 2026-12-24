@@ -253,3 +253,25 @@ def test_season_line_forms(line, label):
 )
 def test_links_in_text_are_not_season_lines(line):
     assert parse_index(f"<pre>\n{line}\n</pre>") == []
+
+
+def test_no_competition_entries_are_skipped():
+    # Mauritius lists '2000 no competition' and '2001 Olympique de Moka' with
+    # the same href. 'abandoned' stays because its page can hold matches.
+    page = """
+<pre>
+<a href="mauri01.html">2000</a>        no competition
+<a href="mauri01.html">2001</a>      Olympique de Moka
+<a href="x02.html">2002</a>            not held
+<a href="x03.html">2003</a>            not played
+<a href="mauri70.html">1970</a>        no competition (other source: FC Dodo)
+<a href="mauri2020.html">2019/20</a>     abandoned
+<a href="egy2012.html">2011/12</a>       not finished (due to civil unrest)
+</pre>
+"""
+    entries = parse_index(page)
+    assert [(e.label, e.href, e.champion) for e in entries] == [
+        ("2001", "mauri01.html", "Olympique de Moka"),
+        ("2019/20", "mauri2020.html", "abandoned"),
+        ("2011/12", "egy2012.html", "not finished (due to civil unrest)"),
+    ]

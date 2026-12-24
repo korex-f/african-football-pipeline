@@ -1059,13 +1059,157 @@ def test_window_of_a_season_over_two_years(dates, years):
     assert [r.match_date.year for r in _rows(text, 2023, 2024)] == years  # pyright: ignore[reportOptionalMemberAccess]
 
 
-def test_season_longer_than_12_months_is_a_problem():
+def test_season_longer_than_12_months_wraps_late_rounds():
     # Egypt 2019/20: the league stopped in March 2020 and started again in
-    # August 2020. The window of 12 months cannot hold it.
+    # August 2020. Late dates wrap into 2020 instead of jumping back to 2019.
     dates = ["[Sep 20]", "[Dec 1]", "[Mar 10]", "[Aug 8]", "[Sep 12]"]
     text = "".join(f"{d}\nHome {i}   1-0 Away {i}\n" for i, d in enumerate(dates))
     parsed = parse_lines(Competition("League", text), 2019, 2020)
-    assert parsed.year_jumps == 1
+    assert [r.match_date for r in parsed.rows] == [
+        date(2019, 9, 20),
+        date(2019, 12, 1),
+        date(2020, 3, 10),
+        date(2020, 8, 8),
+        date(2020, 9, 12),
+    ]
+    assert parsed.year_jumps == 0
+
+
+def test_season_longer_than_12_months_keeps_postponed_matches_safe():
+    # Morocco 2019/20: a delayed Round 9 match was played on Jul 27 2020
+    # before Round 10 resumes on Dec 21 2019. Rounds 21-30 finish in Aug-Oct 2020.
+    rows = _rows(
+        "Round 1\n"
+        "[Sep 14]\n"
+        "A   1-0 B\n"
+        "Round 9\n"
+        "[Jan 5]\n"
+        "C   1-0 D\n"
+        "[Jul 27]\n"
+        "E   0-0 F\n"
+        "Round 10\n"
+        "[Dec 21]\n"
+        "G   2-1 H\n"
+        "Round 21\n"
+        "[Mar 13]\n"
+        "I   2-1 J\n"
+        "[Aug 10]\n"
+        "K   3-2 L\n"
+        "Round 30\n"
+        "[Oct 11]\n"
+        "M   1-0 N\n",
+        2019,
+        2020,
+    )
+    assert [r.match_date for r in rows] == [
+        date(2019, 9, 14),
+        date(2020, 1, 5),
+        date(2020, 7, 27),
+        date(2019, 12, 21),
+        date(2020, 3, 13),
+        date(2020, 8, 10),
+        date(2020, 10, 11),
+    ]
+
+
+def test_date_window_keeps_rescheduled_late_round_in_second_year():
+    # Somalia 2025/26: Round 20 starts with Feb 20-22 rescheduled fixtures
+    # before Aug 6-14 finish the season. August dates stay in 2026.
+    rows = _rows(
+        "Round 1\n"
+        "[Dec 31]\n"
+        "A   1-0 B\n"
+        "[Feb 11]\n"
+        "C   1-0 D\n"
+        "Round 19\n"
+        "[Jul 18]\n"
+        "E   1-0 F\n"
+        "Round 20\n"
+        "[Feb 20]\n"
+        "G   0-0 H\n"
+        "[Feb 22]\n"
+        "I   1-3 J\n"
+        "[Aug 6]\n"
+        "K   2-4 L\n"
+        "Round 22\n"
+        "[Aug 14]\n"
+        "M   0-0 N\n",
+        2025,
+        2026,
+    )
+    assert [r.match_date for r in rows] == [
+        date(2025, 12, 31),
+        date(2026, 2, 11),
+        date(2026, 7, 18),
+        date(2026, 2, 20),
+        date(2026, 2, 22),
+        date(2026, 8, 6),
+        date(2026, 8, 14),
+    ]
+
+
+def test_early_postponed_match_does_not_push_next_round_forward():
+    rows = _rows(
+        "Round 1\n"
+        "[Sep 15]\n"
+        "Home A   1-0 Away A\n"
+        "Round 2\n"
+        "[Sep 22]\n"
+        "Home B   1-0 Away B\n"
+        "[May 10]\n"
+        "Home C   1-0 Away C\n"
+        "Round 3\n"
+        "[Sep 20]\n"
+        "Home D   1-0 Away D\n",
+        2023,
+        2024,
+    )
+    assert [r.match_date for r in rows] == [
+        date(2023, 9, 15),
+        date(2023, 9, 22),
+        date(2024, 5, 10),
+        date(2023, 9, 20),
+    ]
+
+
+@pytest.mark.parametrize(
+    ("title", "expected"),
+    [
+        ("Togo 2009-2011", None),
+        ("Togo 2009-11", None),
+        ("Togo 2009–2011", None),
+        ("Nigeria 1970-1979", None),
+        ("Lesotho 2021-22", (2021, 2022)),
+        ("Angola 2018/19", (2018, 2019)),
+    ],
+)
+def test_title_years_multi_year_ranges(title, expected):
+    assert title_years(f"<TITLE>{title}</TITLE>") == expected
+
+
+def test_parse_page_uses_season_years_for_multi_year_title():
+    page = (
+        "<TITLE>Togo 2009-2011</TITLE>\n"
+        "<h4>Championnat National 2009</h4>\n"
+        "<pre>\n"
+        "Round 1 [Feb 22]\n"
+        "A   1-0 B\n"
+        "Round 30 [Aug 23]\n"
+        "C   2-1 D\n"
+        "</pre>"
+    )
+    matches, problems = parse_page(
+        page,
+        league_code="tg_cn",
+        season="2009",
+        start_year=2009,
+        end_year=2009,
+        timezone="Africa/Lome",
+        source_url="https://www.rsssf.org/tablest/togo09.html",
+        raw_documents=("a" * 64,),
+    )
+    assert problems == []
+    assert [m.match_date for m in matches] == [date(2009, 2, 22), date(2009, 8, 23)]
 
 
 # ---------------------------------------------------------------------------
@@ -1525,4 +1669,73 @@ Ashanti Gold            0-1 Karela
     assert [(r.round_name, r.match_date, r.home, r.away) for r in rows] == [
         ("Semifinals", date(2019, 6, 16), "Hearts of Oak", "Asante Kotoko"),
         ("Semifinals", date(2019, 6, 16), "Ashanti Gold", "Karela"),
+    ]
+
+
+def test_round_heading_with_hyphenated_date_range_parses_date():
+    # South Africa 1998/99 uses hyphen and en-dash ranges in round headings.
+    rows = _rows(
+        """
+Round 1 [Jul 31-Aug 2]
+Kaizer Chiefs           2-0 Orlando Pirates
+Round 11 [Nov 6-8]
+Mamelodi Sundowns       1-0 Ajax Cape Town
+Round 17 [Dec 12–13]
+Santos                  1-1 Jomo Cosmos
+""",
+        1998,
+        1999,
+    )
+    assert [(r.round_name, r.match_date) for r in rows] == [
+        ("Round 1", date(1998, 7, 31)),
+        ("Round 11", date(1998, 11, 6)),
+        ("Round 17", date(1998, 12, 12)),
+    ]
+
+
+def test_annulled_match_superseded_by_later_match_of_same_teams():
+    # Swaziland 2007/08 and Reunion 2001 list an earlier match with [annulled]
+    # followed later by the replay without a [replay] note.
+    rows = supersede_replayed(
+        _rows(
+            """
+Round 8
+[Jan 16]
+Mbabane Swallows        2-1 Young Buffaloes         [annulled]
+[May 20]
+Mbabane Swallows        1-3 Young Buffaloes
+Round 9
+Excelsior               2-0 Capricorne              [annulled]
+""",
+            2007,
+            2008,
+        )
+    )
+    assert [(r.home, r.result) for r in rows] == [
+        ("Mbabane Swallows", "ann"),
+        ("Mbabane Swallows", "1-3"),
+        ("Excelsior", "2-0"),
+    ]
+
+
+def test_annulled_uncertain_or_award_revoked_not_superseded():
+    rows = supersede_replayed(
+        _rows(
+            """
+Round 1
+Hearts   2-1 Kotoko   [annulled?]
+Hearts   1-0 Kotoko
+Round 2
+Enyimba  1-1 Pillars  [award of 3-0 annulled; original result stood]
+Enyimba  0-2 Pillars
+""",
+            2023,
+            2024,
+        )
+    )
+    assert [(r.home, r.result) for r in rows] == [
+        ("Hearts", "2-1"),
+        ("Hearts", "1-0"),
+        ("Enyimba", "1-1"),
+        ("Enyimba", "0-2"),
     ]

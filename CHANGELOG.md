@@ -2,6 +2,27 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Fix RSSSF date ranges, annulled replays, long-season wrapping, multi-year titles, and no-competition index rows
+
+**What happened:** Applied four targeted RSSSF parser fixes in `src/african_football/sources/rsssf/` (`patterns.py`, `parser.py`, `index.py`), with unit tests in `tests/unit/test_rsssf_parser.py` and `tests/unit/test_rsssf_index.py`.
+
+**Why it was necessary:**
+- South Africa 1998/99 (`zaf99.html`) left Round 1 matches undated because `_DATE` did not accept hyphen or en-dash date ranges such as `[Jul 31-Aug 2]`.
+- Swaziland 2007/08 (`swaz08.html`) and Réunion 2001 (`reunion01.html`) counted an `[annulled]` match in addition to its later replay because `supersede_replayed()` only checked `replay ordered` and replay markers.
+- Seasons longer than 12 months such as Morocco 2019/20 (`maro2020.html`) wrapped late rounds back into `first_year`, and Somalia 2025/26 (`soma2026.html`) picked `(8, 2025)` instead of `(12, 2025)` because `_date_window()` only checked consecutive backward jumps. Multi-year page titles such as `Togo 2009-2011` (`togo09.html`) returned `(2011, 2011)` from `title_years()`.
+- Mauritius (`maurichamp.html`) emitted `2000` (`no competition`) pointing to `mauri01.html` alongside `2001` (`Olympique de Moka`).
+
+**How the project did it:**
+- Added `–` and `-` to the trailing range character class of `_DATE` in `patterns.py`.
+- Added `_ANNULLED_NOTE` in `patterns.py` (`\bannulled\b(?!\?)`) and updated `supersede_replayed()` in `parser.py` to cancel an earlier row with an annulled note (excluding `_AWARD_REVOKED`) when a later row of the same `(stage, home, away)` exists.
+- Updated `_date_window()` in `parser.py` to count dates more than 250 days before the highest earlier date, and updated `to_date()` in `parse_lines()` to shift dates back in `first_year` forward by one year after the sequence passes through `first_year` and `first_year + 1`, while keeping single forward spikes (>200 days) from moving the anchor date.
+- Updated `_TITLE_SEASON` in `patterns.py` to include `-` and `–` so `parse_season_years()` rejects multi-year ranges such as `2009-2011` and `title_years()` returns `None`.
+- Added `_NO_COMPETITION` in `index.py` to skip index lines marked `no competition`, `not held`, or `not played` while keeping `abandoned`, `not finished`, and other entries.
+
+**Verification:** Verified on `zaf99.html` (306/306 dated, 0 undated), `swaz08.html` (133 -> 132 played/awarded), `reunion01.html` (183 -> 182 played/awarded), `maro2020.html` (Round 1 Sep 2019, Round 18 Feb 2020, Round 19 Jul/Aug 2020, Round 30 Oct 10-11 2020), `soma2026.html` (Round 1 Dec 31 2025, Round 22 Aug 11-14 2026), `togo09.html` (all 240 dates in 2009), and `maurichamp.html` (`2000` excluded, `2001` kept). Ran `ruff check .` and the full unit test suite.
+
+**Trade-offs:** In `maro2020.html`, the delayed Round 9 match (`2020-07-27`) followed by Round 10 (`2019-12-21`) still emits one `year_jumps` warning because of the legitimate 219-day backward step in page order, while all dates keep their true year.
+
 ## December 2026: Add audited expected_matches and incomplete_seasons entries to leagues.yaml
 
 **What happened:** Added `expected_matches` overrides for `ly_pl` (`1972/1973`), `sd_pl` (`2009`), and `sc_pl` (`2000`, `2002`, `2008`) in `config/leagues.yaml`. Added `incomplete_seasons` exclusions for `mu_sl` (`2000`, `2014/2015` to `2017/2018`), `sc_pl` (`1999`, `2001`), `dz_l1` (`1964/1965`, `1966/1967`, `1974/1975`, `1975/1976`, `1981/1982`, `1983/1984`, `1994/1995`), `bw_pl` (`2001/2002`), and `sn_l1` (`1999`).

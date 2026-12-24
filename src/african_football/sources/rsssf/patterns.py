@@ -22,9 +22,11 @@ _PRE = re.compile(r"<pre[^>]*>(?P<text>.*?)</pre>", re.IGNORECASE | re.DOTALL)
 _TITLE = re.compile(r"<h2[^>]*>(?P<title>.*?)</h2>", re.IGNORECASE | re.DOTALL)
 
 # The <title> of a season page, and a season text in it: 'Angola 2018/19',
-# 'Botswana 1999/2000', 'Nigeria 2015'.
+# 'Botswana 1999/2000', 'Nigeria 2015', 'Lesotho 2021-22'. A range of more
+# than one year ('Togo 2009-2011') matches as one token so parse_season_years()
+# rejects it instead of taking the last year.
 _PAGE_TITLE = re.compile(r"<title>(?P<title>.*?)</title>", re.IGNORECASE | re.DOTALL)
-_TITLE_SEASON = re.compile(r"\b\d{4}(?:/(?:\d{4}|\d{2}))?\b")
+_TITLE_SEASON = re.compile(r"\b\d{4}(?:[/\-–](?:\d{4}|\d{2}))?\b")
 
 # A stage or group heading in structure A: <b>Group Stage</b>, <u>Group A</u>.
 _STAGE_TAG = re.compile(r"^\s*<(b|u)>(?P<text>.*?)</\1>\s*$", re.IGNORECASE)
@@ -164,10 +166,10 @@ def _month(word: str) -> int | None:
 
 
 # The first day of a date in [ ]: [Sep 15], [Sep 15, 2023], [Mar 24,25],
-# [Feb 28/Mar 1?], [Jun 16; hosted by group winners].
+# [Feb 28/Mar 1?], [Jun 16; hosted by group winners], [Jul 31-Aug 2].
 _DATE = (
     r"\[(?P<mon>[^\W\d_]{3,9})\.? (?P<day>\d{1,2})"
-    r"(?:, ?(?P<year>\d{4}))?(?:[,/;][^\]]*)?\??\]"
+    r"(?:, ?(?P<year>\d{4}))?(?:[,/;–-][^\[\]\n]*)?\??\]"
 )
 _DATE_LINE = re.compile(rf"^\s*{_DATE}")
 
@@ -283,10 +285,12 @@ _HEADING_ANCHOR = r'<h[1-4][^>]*>\s*<a name="?{anchor}"?>(?P<name>.*?)</a>'
 _YEAR_HEADING = re.compile(r"\d{4}(?:[/-]\d{2,4})?")
 
 # A replay: the row is in a round 'Replay Round 20', or its note starts with
-# 'replay'. A note 'replay ordered' is on the match that the replay replaces.
+# 'replay'. A note 'replay ordered' or 'annulled' (not uncertain 'annulled?')
+# is on the match that a later row of the same teams replaces.
 _REPLAY_ROUND = re.compile(r"^Replay (?P<round>.+)$", re.IGNORECASE)
 _REPLAY_NOTE = re.compile(r"\W*replay", re.IGNORECASE)
 _REPLAY_ORDERED = re.compile(r"\breplay ordered", re.IGNORECASE)
+_ANNULLED_NOTE = re.compile(r"\bannulled\b(?!\?)", re.IGNORECASE)
 # Two or more scores on one line: a row of a results grid or a crosstable.
 _SCORES = re.compile(r"(?<![\d-])\d{1,2}-\d{1,2}(?![\d-])")
 _SCORE_RESULT = re.compile(r"\d{1,2}-\d{1,2}\*?")
