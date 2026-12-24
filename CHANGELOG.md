@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Add audited expected_matches and incomplete_seasons entries to leagues.yaml
+
+**What happened:** Added `expected_matches` overrides for `ly_pl` (`1972/1973`), `sd_pl` (`2009`), and `sc_pl` (`2000`, `2002`, `2008`) in `config/leagues.yaml`. Added `incomplete_seasons` exclusions for `mu_sl` (`2000`, `2014/2015` to `2017/2018`), `sc_pl` (`1999`, `2001`), `dz_l1` (`1964/1965`, `1966/1967`, `1974/1975`, `1975/1976`, `1981/1982`, `1983/1984`, `1994/1995`), `bw_pl` (`2001/2002`), and `sn_l1` (`1999`).
+
+**Why it was necessary:** The submission audit found three types of non-standard or defective seasons. Complete seasons with playoffs or 3x/4x round-robin schedules (`ly_pl`, `sd_pl`, `sc_pl`) lacked explicit `expected_matches` counts. Partial 3x/4x round-robin seasons (`mu_sl` `2014/2015` to `2017/2018`, `sc_pl` `1999` and `2001`) had enough matches to pass the default `n * (n - 1)` rule. Several RSSSF pages (`mu_sl` `2000`, `dz_l1`, `bw_pl` `2001/2002`, `sn_l1` `1999`) had duplicate index links, repeated rounds, or wrong team pairs.
+
+**How the project did it:** Added the verified `expected_matches` counts and `incomplete_seasons` reasons to `config/leagues.yaml`. Set `sc_pl` `2002` to `143` because `choose_sources()` counts only played and awarded matches, and 1 match of the 144-match 4x round-robin was cancelled. Added a unit test in `tests/unit/test_config_loader.py` to validate all season labels in `expected_matches`, `incomplete_seasons`, and `swapped_matches` of `config/leagues.yaml`.
+
+**Verification:** Checked every season label against the file headers in `origin/submission-files`, verified `load_leagues(Path("config/leagues.yaml"))` for all modified leagues, and ran `ruff` and the unit test suite.
+
+**Trade-offs:** The 16 seasons in `incomplete_seasons` are held back from OpenFootball export until complete or corrected source data is available.
+
 ## December 2026: Season-scope St Louis aliases in Seychelles canonical teams
 
 **What happened:** Scoped the `St Louis` and `Saint Louis` aliases in `config/canonical_teams/seychelles_sc_pl.yaml` so seasons up to `2006` resolve to `St Louis FC` (`st-louis-victoria`) and seasons from `2007` onward resolve to `Saint Louis Suns United FC` (`saint-louis-suns-united`).

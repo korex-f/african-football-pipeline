@@ -302,6 +302,16 @@ class TestLoadLeagues:
                 league.code
             )
 
+    def test_real_config_has_valid_season_override_labels(self):
+        for league in load_leagues("config/leagues.yaml"):
+            for label in (
+                *league.expected_matches,
+                *league.incomplete_seasons,
+                *league.swapped_matches,
+            ):
+                start, end = parse_season_label(label)
+                assert start <= end, (league.code, label)
+
     def test_empty_leagues_list(self, tmp_path):
         config_file = write_yaml(tmp_path, {"leagues": []})
         result = load_leagues(config_file)
