@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Add Global Sports Archive (GSA) third-source adapter and ADRs 63–64
+
+**What happened:** Added the Global Sports Archive source adapter package (`src/african_football/sources/gsa/`: `http.py`, `parser.py`, `adapter.py`, `__init__.py`), optional `gsa_url` support on `LeagueConfig`, offline unit tests (`tests/unit/test_gsa_*.py`), and ADRs 63 (undated matchdays format rule) and 64 (Global Sports Archive third-source adapter).
+
+**Why it was necessary:** Six leagues in `config/leagues.yaml` have no Soccerway page and several modern seasons (such as Mauritius 2014/15 to 2017/18) miss early rounds on Soccerway. Global Sports Archive (powered by Data Sports Group, independent of Livesport/Soccerway) serves clean HTML and gameweek POST endpoints over plain HTTP without Playwright or Cloudflare.
+
+**How the project did it:** Implemented `GsaHttp` (polite intervals, AJAX POST, retry on transient 429/5xx/network errors, no retry on permanent 4xx), BeautifulSoup parsers for competition metadata, gameweek matches (including safe handling of in-progress `.gsa-match-playing` rows), BEM standings tables, and halftime scores, and `GsaAdapter` implementing `SourceAdapter` with `RawStore` caching. Left `SOURCE_PRIORITY` and `config/leagues.yaml` unchanged so league URLs can be mapped and verified separately.
+
+**Verification:** Verified parsers against live Global Sports Archive HTML responses (Morocco Botola Pro, Egypt Ora League, gameweek POST, and match detail page), and ran `pytest tests/unit/ -q`, `ruff check .`, `ruff format --check .`, and `basedpyright`.
+
+**Trade-offs:** GSA covers modern seasons (~2010s–2026) and requires mapping `gsa_url` values and team aliases per league before wiring into `SOURCE_PRIORITY`.
+
 ## December 2026: Mint short-lived GitHub App tokens and split migrator DB secret in CI
 
 **What happened:** Updated `.github/workflows/openfootball-pr.yml` to mint a 1-hour GitHub App installation token scoped to `world` via `actions/create-github-app-token` (`v3.5.0`, pinned by commit SHA) using `vars.OPENFOOTBALL_APP_ID` and `secrets.OPENFOOTBALL_APP_PRIVATE_KEY`, keeping `secrets.OPENFOOTBALL_TOKEN` as an optional fallback. Updated `.github/workflows/weekly-pipeline.yml` to forward `OPENFOOTBALL_APP_PRIVATE_KEY` and use `secrets.MIGRATOR_DATABASE_URL || secrets.DATABASE_URL` in the `prepare` migration job.
