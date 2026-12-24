@@ -125,6 +125,15 @@ leagues:
       # RSSSF page alg2020: table at abandonment has 172 matches (CAS overturned
       # round 4 forfeit), RSSSF lists 173; 172 lets Soccerway win if complete.
       "2019/2020": 172
+    incomplete_seasons:
+      # RSSSF source errors: wrong team pairs or repeated rounds.
+      "1964/1965": "RSSSF page alg65 has wrong team pairs (one pair meets 3 times and one pair meets 1 time)"
+      "1966/1967": "RSSSF page alg67 has wrong team pairs (one pair meets 3 times and one pair meets 1 time)"
+      "1974/1975": "RSSSF page alg75 repeats Round 3 in Round 4"
+      "1975/1976": "RSSSF page alg76 repeats Round 17 in Round 18"
+      "1981/1982": "RSSSF page alg82 has wrong team pairs (one pair meets 3 times and one pair meets 1 time)"
+      "1983/1984": "RSSSF page alg84 has wrong team pairs (one pair meets 3 times and one pair meets 1 time)"
+      "1994/1995": "RSSSF page alg95 has wrong team pairs (one pair meets 3 times and one pair meets 1 time)"
 
   - code: ao_girabola
     name: Girabola
@@ -156,6 +165,10 @@ leagues:
       # Stopped due to Covid-19 after 20 rounds; Jwaneng Galaxy declared
       # champions (decision 44). RSSSF page bots2020: final table agrees (160).
       "2019/2020": 160
+    incomplete_seasons:
+      # RSSSF page bots02 swaps TAFIC and TASC on 2002-03-17: 2 team pairs
+      # meet 3 times and 2 team pairs meet 1 time.
+      "2001/2002": "RSSSF page bots02 swaps TAFIC and TASC on 2002-03-17 (wrong team pairs)"
 
   - code: bf_pl
     name: Burkina Faso Premier League
@@ -397,6 +410,10 @@ leagues:
     timezone: Africa/Tripoli
     submission_code: ly1
     rsssf_index: tablesl/libchamp.html
+    expected_matches:
+      # 11 teams: 110 league matches and a championship playoff of 1 match
+      # (Al-Ahli Tripoli 1-0 Al-Ahli SC Benghazi). RSSSF page lib73.
+      "1972/1973": 111
 
   - code: mw_sl
     name: Super League of Malawi
@@ -437,6 +454,16 @@ leagues:
     timezone: Indian/Mauritius
     submission_code: mu1
     rsssf_index: tablesm/maurichamp.html
+    incomplete_seasons:
+      # No league competition in 2000; the RSSSF list of champions links 2000
+      # to mauri01.html and repeats 2000/2001.
+      "2000": "no competition; RSSSF index links 2000 to mauri01.html (same data as 2000/2001)"
+      # 10 teams in a 4x (180 matches) or 3x (135 matches) round-robin.
+      # Soccerway does not have the early rounds, and RSSSF has no match list.
+      "2014/2015": "Soccerway has 131 of 180 matches (Matchdays 1 to 10 are not complete)"
+      "2015/2016": "Soccerway has 126 of 180 matches (Matchdays 1 to 10 are not present)"
+      "2016/2017": "Soccerway has 126 of 180 matches (Matchdays 1 to 9 and 12 are not present)"
+      "2017/2018": "Soccerway has 125 of 135 matches (Matchdays 1 and 2 are not present)"
 
   - code: ma_botola
     name: Botola Pro
@@ -495,6 +522,11 @@ leagues:
     timezone: Africa/Dakar
     submission_code: sn1
     rsssf_index: tabless/senechamp.html
+    incomplete_seasons:
+      # RSSSF page sene99 has wrong team pairs: ASAC Ndiambour and Union
+      # Sportive de Gorée meet 3 times, and AS Pikine and Union Sportive de
+      # Gorée meet 1 time.
+      "1999": "RSSSF page sene99 has wrong team pairs (ASAC Ndiambour vs US Gorée 3 times, AS Pikine vs US Gorée 1 time)"
 
   - code: sc_pl
     name: Seychelles Premier League
@@ -505,10 +537,23 @@ leagues:
     submission_code: sc1
     rsssf_index: tabless/seychamp.html
     expected_matches:
+      # 8 teams in a 4x round-robin (112 matches). RSSSF page sey00.
+      "2000": 112
+      # 9 teams in a 4x round-robin (144 matches), but Anse Réunion vs Saint
+      # Michel was cancelled and not played (found counts played and awarded
+      # matches: 143). RSSSF page sey02.
+      "2002": 143
+      # 8 teams in a 3x round-robin (84 matches). RSSSF page sey08.
+      "2008": 84
       # Four clubs declined restart after Covid-19 suspension and lost their
       # remaining matches 0-2; Foresters champions (decision 44). RSSSF page
       # sey2020: 132 league matches (final table agrees) and 1 playoff match.
       "2019/2020": 133
+    incomplete_seasons:
+      # 8 teams in a 4x round-robin (112 matches); RSSSF does not have all
+      # results, but 77 and 76 are at least n * (n - 1) = 56.
+      "1999": "RSSSF page sey99 has 77 of 112 matches (incomplete 4x round-robin)"
+      "2001": "RSSSF page sey01 has 76 of 112 matches (incomplete 4x round-robin)"
 
   - code: sl_pl
     name: Sierra Leone Premier League
@@ -562,6 +607,10 @@ leagues:
     timezone: Africa/Khartoum
     submission_code: sd1
     rsssf_index: tabless/soedchamp.html
+    expected_matches:
+      # 13 teams: 156 league matches and a relegation playoff of 2 matches.
+      # RSSSF page soed09.
+      "2009": 158
 
   - code: tz_pl
     name: Tanzanian Premier League
