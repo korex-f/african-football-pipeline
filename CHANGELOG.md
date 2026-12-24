@@ -2,6 +2,22 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Emit undated matchdays before the first date line in Football.TXT
+
+**What happened:** Updated `render_season()` in `src/african_football/exports/football_txt.py` to write undated matches inside named rounds before the first date line as real match lines. Added two sample files (`1980_mz1.txt` and `1996-97_tn1.txt`) in `scripts/write_football_txt_samples.py`, unit tests in `tests/unit/test_football_txt.py`, and a parser test in `tests/unit/test_football_txt_to_json.py`.
+
+**Why it was necessary:** OpenFootball's `fbtok 0.9.1` parser does not clear the last date on a new round heading, but it parses undated match lines with `date = nil` before the first date line appears. Previously, `render_season()` moved all undated matches into `# No date` header comments, which dropped 100%-undated seasons and leading undated matchdays from the body match count.
+
+**How the project did it:**
+- Walked `_stages(matches)` and `_rounds(stage_matches)` in output order while tracking `date_seen`.
+- Emitted undated matches without a date line (indented by `TIME_COLUMN` spaces) when `not date_seen` and `round_name is not None`, before any dated matches in that round.
+- Kept undated matches in `# No date` header comments when `date_seen` is `True` or `round_name is None`, preserving input order.
+- Computed `# Matches`, `# Stages`, `home_width`, and `away_width` from all emitted matches, and omitted `# Date` when no emitted match has a date.
+
+**Verification:** Generated samples with `scripts/write_football_txt_samples.py` and verified all 4 files pass `scripts/check_football_txt.sh` with `fbquick` (`fbtok 0.9.1`, 0 failed). Verified `tests/unit/` (including `test_football_txt_to_json.py`), `ruff check .`, `ruff format --check .`, and `basedpyright`.
+
+**Trade-offs:** Undated matches that appear after the first date line, or without a round name, remain in `# No date` header comments so `fbtok` does not attach an earlier date to them.
+
 ## December 2026: Fix RSSSF date ranges, annulled replays, long-season wrapping, multi-year titles, and no-competition index rows
 
 **What happened:** Applied four targeted RSSSF parser fixes in `src/african_football/sources/rsssf/` (`patterns.py`, `parser.py`, `index.py`), with unit tests in `tests/unit/test_rsssf_parser.py` and `tests/unit/test_rsssf_index.py`.
