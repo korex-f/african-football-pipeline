@@ -162,16 +162,16 @@ teams:
       - Saint Francis (Baie Lazare)
 
   # St Louis FC and Sunshine SC merged in 2007 (Wikipedia). Saint Louis Suns United is a new team.
-  # The name St Louis is used for both clubs. It is here, because this club has more matches under it.
+  # St Louis / Saint Louis are season-scoped so pre-2007 matches resolve to St Louis FC.
   - canonical: Saint Louis Suns United FC
     slug: saint-louis-suns-united
     aliases:
-      - St Louis
+      - {name: St Louis, from: "2007"}
       - St Louis Suns
       - St Louis Suns U.
       - St Louis Suns United (Victoria)
       - Saint Louis Suns United (Victoria)
-      - Saint Louis
+      - {name: Saint Louis, from: "2007"}
 
   # St Michel (to 2009), St Michel United (2010 to 2016), St Michel (from 2017)
   - canonical: Saint Michel United FC
@@ -208,6 +208,8 @@ teams:
   - canonical: St Louis FC
     slug: st-louis-victoria
     aliases:
+      - {name: St Louis, to: "2006"}
+      - {name: Saint Louis, to: "2006"}
       - St. Louis
       - St.Louis
       - St Louis FC (Victoria)
