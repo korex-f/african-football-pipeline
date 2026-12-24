@@ -140,6 +140,109 @@ def stages_season() -> str:
     )
 
 
+def undated_season() -> str:
+    """A season with no dates, grouped by matchdays."""
+    matches = [
+        _match(
+            1,
+            None,
+            "Costa do Sol",
+            "Ferroviario Maputo",
+            (2, 1),
+            league_code="mz_mocambola",
+            season="1980",
+            timezone="Africa/Maputo",
+            round_name="Round 1",
+            round_number=1,
+        ),
+        _match(
+            2,
+            None,
+            "Maxaquene",
+            "Matchedje",
+            (1, 1),
+            league_code="mz_mocambola",
+            season="1980",
+            timezone="Africa/Maputo",
+            round_name="Round 1",
+            round_number=1,
+        ),
+        _match(
+            3,
+            None,
+            "Ferroviario Maputo",
+            "Maxaquene",
+            (0, 0),
+            league_code="mz_mocambola",
+            season="1980",
+            timezone="Africa/Maputo",
+            round_name="Round 2",
+            round_number=2,
+        ),
+        _match(
+            4,
+            None,
+            "Matchedje",
+            "Costa do Sol",
+            (1, 2),
+            league_code="mz_mocambola",
+            season="1980",
+            timezone="Africa/Maputo",
+            round_name="Round 2",
+            round_number=2,
+        ),
+    ]
+    return render_season(
+        heading_title("Mozambique Mocambola", "mozambique", "1980"), matches
+    )
+
+
+def leading_undated_season() -> str:
+    """A season with an undated Matchday 1 before a dated Matchday 2 and a
+    trailing undated Matchday 3."""
+    matches = [
+        _match(
+            1,
+            None,
+            "Esperance de Tunis",
+            "Club Africain",
+            (2, 0),
+            league_code="tn_l1",
+            season="1996/1997",
+            timezone="Africa/Tunis",
+            round_name="Round 1",
+            round_number=1,
+        ),
+        _match(
+            2,
+            date(1997, 2, 16),
+            "Etoile du Sahel",
+            "CS Sfaxien",
+            (1, 0),
+            league_code="tn_l1",
+            season="1996/1997",
+            timezone="Africa/Tunis",
+            round_name="Round 2",
+            round_number=2,
+        ),
+        _match(
+            3,
+            None,
+            "Club Africain",
+            "Etoile du Sahel",
+            (0, 1),
+            league_code="tn_l1",
+            season="1996/1997",
+            timezone="Africa/Tunis",
+            round_name="Round 3",
+            round_number=3,
+        ),
+    ]
+    return render_season(
+        heading_title("Tunisia Ligue 1", "tunisia", "1996/1997"), matches
+    )
+
+
 def main(argv: list[str]) -> int:
     """Write the samples to the folder of the first argument."""
     if len(argv) != 2:
@@ -149,7 +252,9 @@ def main(argv: list[str]) -> int:
     folder.mkdir(parents=True, exist_ok=True)
     (folder / "2024-25_eg1.txt").write_text(league_season(), encoding="utf-8")
     (folder / "2019_gh1.txt").write_text(stages_season(), encoding="utf-8")
-    print(f"Wrote 2 sample files to {folder}")
+    (folder / "1980_mz1.txt").write_text(undated_season(), encoding="utf-8")
+    (folder / "1996-97_tn1.txt").write_text(leading_undated_season(), encoding="utf-8")
+    print(f"Wrote 4 sample files to {folder}")
     return 0
 
 
