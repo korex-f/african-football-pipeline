@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Mint short-lived GitHub App tokens and split migrator DB secret in CI
+
+**What happened:** Updated `.github/workflows/openfootball-pr.yml` to mint a 1-hour GitHub App installation token scoped to `world` via `actions/create-github-app-token` (`v3.5.0`, pinned by commit SHA) using `vars.OPENFOOTBALL_APP_ID` and `secrets.OPENFOOTBALL_APP_PRIVATE_KEY`, keeping `secrets.OPENFOOTBALL_TOKEN` as an optional fallback. Updated `.github/workflows/weekly-pipeline.yml` to forward `OPENFOOTBALL_APP_PRIVATE_KEY` and use `secrets.MIGRATOR_DATABASE_URL || secrets.DATABASE_URL` in the `prepare` migration job.
+
+**Why it was necessary:** A static PAT (`OPENFOOTBALL_TOKEN`) is a long-lived credential, and running all 49 parallel scraper jobs with the database owner role grants unnecessary DDL privileges. Short-lived GitHub App tokens and a separate migrator connection string reduce blast radius without interrupting scheduled runs.
+
+**How the project did it:** Added a pinned `actions/create-github-app-token` step scoped strictly to `repositories: world`, fell back cleanly to `secrets.OPENFOOTBALL_TOKEN` if App credentials are absent, and wired `secrets.MIGRATOR_DATABASE_URL || secrets.DATABASE_URL` in `prepare` so `league` and `report` jobs can use a least-privilege `DATABASE_URL` role.
+
+**Verification:** Validated both workflow files with YAML parsing and `actionlint`.
+
+**Trade-offs:** Keeping `OPENFOOTBALL_TOKEN` as an optional fallback lets forks continue working until they migrate, and allows removing the old PAT after verifying one workflow run with the GitHub App.
+
 ## December 2026: Emit undated matchdays before the first date line in Football.TXT
 
 **What happened:** Updated `render_season()` in `src/african_football/exports/football_txt.py` to write undated matches inside named rounds before the first date line as real match lines. Added two sample files (`1980_mz1.txt` and `1996-97_tn1.txt`) in `scripts/write_football_txt_samples.py`, unit tests in `tests/unit/test_football_txt.py`, and a parser test in `tests/unit/test_football_txt_to_json.py`.
