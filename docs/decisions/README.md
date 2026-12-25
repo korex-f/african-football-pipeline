@@ -70,3 +70,4 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 62 | [Short-lived GitHub App tokens and least-privilege PostgreSQL roles in CI](0062-ci-github-app-token-and-least-privilege-db-roles.md) |
 | 63 | [Emit undated matchdays before the first date line in Football.TXT](0063-undated-matchdays-before-first-date.md) |
 | 64 | [Add Global Sports Archive (GSA) as an independent third source adapter](0064-global-sports-archive-source-adapter.md) |
+| 65 | [On-demand Wikipedia MediaWiki cross-check helper (`tools/wiki_crosscheck.py`)](0065-wikipedia-crosscheck-helper-tool.md) |
