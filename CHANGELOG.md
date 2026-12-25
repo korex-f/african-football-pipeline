@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Add Wikipedia MediaWiki cross-check helper (`tools/wiki_crosscheck.py`) and ADR 65
+
+**What happened:** Added `tools/wiki_crosscheck.py` for on-demand cross-checking of historical African seasons via the `en`/`fr`/`ar` Wikipedia MediaWiki API, added 26 offline unit tests in `tests/unit/test_wiki_crosscheck.py`, and recorded the decision in `docs/decisions/0065-wikipedia-crosscheck-helper-tool.md`.
+
+**Why it was necessary:** Pre-2010 historical seasons on RSSSF occasionally have repeated rounds, wrong team pairings, or swapped home/away legs that require an independent cross-check ([decision 52](docs/decisions/0052-swapped-and-repeated-matches.md)). Wikipedia has strong North and Francophone African season archives via an official anti-bot-free API, but inconsistent templates make it better suited as an on-demand audit tool than a weekly automated adapter.
+
+**How the project did it:** Implemented `--search` and `--page` CLI modes with English, French, and Arabic standings extraction, `N x N` home/away cross-table extraction, explicit circular-sourcing warnings when an article cites `rsssf.org` / `rsssf.com`, and `--json` or human-readable output.
+
+**Verification:** Ran `pytest tests/unit/test_wiki_crosscheck.py -v` (26 passed), `ruff check .`, `ruff format --check .`, and `basedpyright`.
+
+**Trade-offs:** Keeps Wikipedia out of the automated weekly pipeline to avoid brittle wikitext maintenance while speeding up manual historical audits.
+
 ## December 2026: Add Global Sports Archive (GSA) third-source adapter and ADRs 63–64
 
 **What happened:** Added the Global Sports Archive source adapter package (`src/african_football/sources/gsa/`: `http.py`, `parser.py`, `adapter.py`, `__init__.py`), optional `gsa_url` support on `LeagueConfig`, offline unit tests (`tests/unit/test_gsa_*.py`), and ADRs 63 (undated matchdays format rule) and 64 (Global Sports Archive third-source adapter).
