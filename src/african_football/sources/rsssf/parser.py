@@ -150,6 +150,64 @@ class ParseResult:
 # ---------------------------------------------------------------------------
 
 
+class _DateResolver:
+    """Resolve RSSSF dates step by step inside a 12-month window.
+
+    A date with its year keeps that year. A date without a year is in
+    first_year when its month is on or after first_month, else in
+    first_year + 1. After the sequence has seen both first_year and
+    first_year + 1, a date without a year in first_year moves forward by one
+    year when it is more than 183 days (half a leap year) before last_date,
+    or more than 120 days before last_date and before season_start. One
+    forward jump of more than 200 days does not move last_date and does not
+    mark first_year + 1 as seen.
+    """
+
+    def __init__(self, first_month: int, first_year: int) -> None:
+        self.first_month = first_month
+        self.first_year = first_year
+        self.last_date: date | None = None
+        self.season_start: date | None = None
+        self.seen_first_year = False
+        self.seen_next_year = False
+
+    def resolve(self, month: int, day: int, explicit_year: int | None) -> date | None:
+        if explicit_year is not None:
+            try:
+                return date(explicit_year, month, day)
+            except ValueError:
+                return None
+        year = self.first_year if month >= self.first_month else self.first_year + 1
+        try:
+            parsed = date(year, month, day)
+        except ValueError:
+            return None
+        if self.season_start is None:
+            self.season_start = parsed
+        if (
+            self.seen_first_year
+            and self.seen_next_year
+            and parsed.year == self.first_year
+            and self.last_date is not None
+        ):
+            back = (self.last_date - parsed).days
+            if back > 183 or (back > 120 and parsed < self.season_start):
+                try:
+                    parsed = date(parsed.year + 1, parsed.month, parsed.day)
+                except ValueError:
+                    return None
+        # One forward jump (>200 days, for example a postponed match) must
+        # not move last_date ahead or mark the next year as seen too early.
+        is_spike = self.last_date is not None and (parsed - self.last_date).days > 200
+        if not is_spike:
+            if parsed.year == self.first_year:
+                self.seen_first_year = True
+            elif parsed.year == self.first_year + 1:
+                self.seen_next_year = True
+            self.last_date = parsed
+        return parsed
+
+
 def parse_lines(
     competition: Competition, start_year: int, end_year: int
 ) -> ParseResult:
@@ -178,56 +236,14 @@ def parse_lines(
             open_note = False
             note_row = None
 
-    last_date: date | None = None
-    season_start: date | None = None
-    seen_first_year = False
-    seen_next_year = False
+    resolver = _DateResolver(first_month, first_year)
 
     def to_date(match: re.Match[str]) -> date | None:
-        nonlocal last_date, season_start, seen_first_year, seen_next_year
         month = _month(match["mon"])
         if month is None:
             return None
-        # A window of 12 months from the first month: a month before the
-        # first month is in the next year.
-        explicit = match["year"] is not None
-        year = int(match["year"]) if explicit else None
-        if year is None:
-            year = first_year if month >= first_month else first_year + 1
-        try:
-            parsed = date(year, month, int(match["day"]))
-        except ValueError:
-            return None
-        if not explicit:
-            if season_start is None:
-                season_start = parsed
-            # In a season longer than 12 months (for example, COVID-19 pauses),
-            # late rounds wrap past the 12-month window back into first_year
-            # after the sequence has passed through first_year and first_year + 1.
-            # Shift forward by one year when such a date falls more than 200 days
-            # before the anchor date, or more than 120 days before it and
-            # earlier than season_start.
-            if (
-                seen_first_year
-                and seen_next_year
-                and parsed.year == first_year
-                and last_date is not None
-            ):
-                back = (last_date - parsed).days
-                if back > 200 or (back > 120 and parsed < season_start):
-                    try:
-                        parsed = date(parsed.year + 1, parsed.month, parsed.day)
-                    except ValueError:
-                        return None
-            if parsed.year == first_year:
-                seen_first_year = True
-            elif parsed.year == first_year + 1:
-                seen_next_year = True
-            # Do not let one forward spike (>200 days, such as a postponed
-            # match) move the anchor date ahead of the next round.
-            if last_date is None or (parsed - last_date).days <= 200:
-                last_date = parsed
-        return parsed
+        explicit_year = int(match["year"]) if match["year"] is not None else None
+        return resolver.resolve(month, int(match["day"]), explicit_year)
 
     for raw_line in competition.text.splitlines():
         stage_tag = _STAGE_TAG.match(raw_line)
@@ -356,55 +372,66 @@ def parse_lines(
 
 def _date_window(text: str, start_year: int, end_year: int) -> tuple[int, int]:
     """Give the first month of the date window of a season, and its year
-    (decision 29).
+    (decision 29, decision 68).
 
     A date without a year is in the first year if its month is on or after
     the first month, else in the next year. The function tests each first
     month (1 to 12) and each first year (the year before the season, the
-    start year, the end year). It keeps the window with:
+    start year, the end year). Each candidate uses _DateResolver so that
+    this search and parse_lines() apply the same forward-wrap rule. A date
+    with its year keeps that year and counts in the jump check; one explicit
+    forward jump of more than 200 days does not move the anchor. The
+    function keeps the window with:
 
-    1. the fewest dates more than 250 days before the highest earlier date
-       in page sequence. A wrong year makes such a jump (even when a
-       rescheduled round breaks it into smaller steps); a postponed match
-       listed in its round makes a smaller one. A long gap forward is not
-       a jump: a page can have rounds without dates. A date with its year
-       on the page ('[Dec 28, 2008]') does not count: the window does not
-       change it, and as a date without a year it can pull the window;
+    1. the fewest dates more than 250 days before the anchor date in page
+       sequence. A long gap forward is not a jump: a page can have rounds
+       without dates;
     2. then the fewest dates outside the years of the season;
     3. then, for a season over two years, the fewest dates in the wrong
        half: July to December in the start year, January to June in the
        end year (a page with only the dates of February to June of a
        season 2023/24 gives 2024);
-    4. then the first month nearest to the first date on the page (the rule
-       before decision 29).
+    4. then the first month nearest to the first date without a year on the
+       page (the rule before decision 29).
 
     Examples from the survey: Burkina Faso 2001 starts on [Dec 23] in 2000;
-    Namibia 1992 ends in January 1993; Chad 2008 lists August before July.
+    Namibia 1992 ends in January 1993; Chad 2008 lists August before July;
+    Lesotho 2020-22 anchors yearless 2021 dates between explicit 2020 and
+    2022 rounds; Togo 2006/07 wraps Round 23-30 September dates into 2007.
     """
-    dates = [
-        (month, min(int(match["day"]), 28))
-        for match in re.finditer(_DATE, text)
-        if (month := _month(match["mon"])) is not None and not match["year"]
+    tokens: list[tuple[int, int, int | None]] = []
+    for match in re.finditer(_DATE, text):
+        month = _month(match["mon"])
+        if month is None:
+            continue
+        explicit_year = int(match["year"]) if match["year"] is not None else None
+        tokens.append((month, min(int(match["day"]), 28), explicit_year))
+    yearless_months = [
+        month for month, _, explicit_year in tokens if explicit_year is None
     ]
-    if not dates:
+    if not yearless_months:
         return 1, start_year
-    page_first = dates[0][0]
+    page_first = yearless_months[0]
     best: tuple[tuple[int, int, int, int], tuple[int, int]] | None = None
     for first_year in sorted({start_year - 1, start_year, end_year}):
         for first_month in range(1, 13):
+            resolver = _DateResolver(first_month, first_year)
             days: list[date] = []
-            for month, day in dates:
-                if month >= first_month:
-                    days.append(date(first_year, month, day))
-                else:
-                    days.append(date(first_year + 1, month, day))
             jumps = 0
-            running_max = days[0]
-            for d in days[1:]:
-                if d > running_max:
-                    running_max = d
-                elif (running_max - d).days > 250:
+            anchor: date | None = None
+            for month, day, explicit_year in tokens:
+                parsed = resolver.resolve(month, day, explicit_year)
+                if parsed is None:
+                    continue
+                days.append(parsed)
+                if anchor is None:
+                    anchor = parsed
+                    continue
+                if (anchor - parsed).days > 250:
                     jumps += 1
+                is_explicit = explicit_year is not None
+                if not (is_explicit and (parsed - anchor).days > 200):
+                    anchor = parsed
             outside = sum(not start_year <= d.year <= end_year for d in days)
             wrong_half = (
                 sum(d.year != (start_year if d.month >= 7 else end_year) for d in days)
