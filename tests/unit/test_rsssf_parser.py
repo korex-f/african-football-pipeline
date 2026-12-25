@@ -1304,6 +1304,8 @@ def test_six_month_covid_pause_wraps_at_183_days():
     text = (
         "Round 1\n[Aug 30]\nA   1-0 B\n[Feb 10]\nC   2-1 D\n"
         "Round 2 [Sep 11]\nE   0-0 F\n"
+        "Round 8 [Nov 2]\nM   1-0 N\n"
+        "Round 14 [Jan 18]\nO   2-2 P\n"
         "Round 19 [Mar 11]\nG   1-1 H\n"
         "Round 20 [Sep 4]\nI   2-0 J\n"
         "Round 26 [Oct 28]\nK   0-1 L\n"
@@ -1314,6 +1316,8 @@ def test_six_month_covid_pause_wraps_at_183_days():
         date(2019, 8, 30),
         date(2020, 2, 10),
         date(2019, 9, 11),
+        date(2019, 11, 2),
+        date(2020, 1, 18),
         date(2020, 3, 11),
         date(2020, 9, 4),
         date(2020, 10, 28),
@@ -1368,6 +1372,163 @@ def test_early_forward_spike_does_not_mark_next_year_seen():
     assert resolver.seen_next_year is False
     assert resolver.last_date == date(2023, 9, 22)
     assert resolver.resolve(8, 20, None) == date(2023, 8, 20)
+
+
+def test_two_step_postponed_ladder_in_round_does_not_wrap_next_round():
+    # South Africa 2016/17 (zaf2017.html): Round 4 has [Sep 23..25] followed by
+    # postponed [Feb 14] (+142d) and [May 4] (+79d). Round 5 [Sep 27] must stay
+    # in 2016 instead of wrapping into 2017.
+    text = """
+Round 1
+[Aug 23]
+Team A        1-0 Team B
+Round 4
+[Sep 23]
+Team C        1-0 Team D
+[Sep 25]
+Team E        0-0 Team F
+[Feb 14]
+Chippa        1-1 Sundowns
+[May 4]
+Wits          1-0 Pirates
+Round 5
+[Sep 27]
+Highlands     1-1 Cape Town
+Round 16
+[Feb 7]
+Wits          5-0 Ajax
+Round 30
+[May 27]
+Team G        2-1 Team H
+"""
+    rows = _rows(text, 2016, 2017)
+    assert [(r.round_name, r.match_date) for r in rows] == [
+        ("Round 1", date(2016, 8, 23)),
+        ("Round 4", date(2016, 9, 23)),
+        ("Round 4", date(2016, 9, 25)),
+        ("Round 4", date(2017, 2, 14)),
+        ("Round 4", date(2017, 5, 4)),
+        ("Round 5", date(2016, 9, 27)),
+        ("Round 16", date(2017, 2, 7)),
+        ("Round 30", date(2017, 5, 27)),
+    ]
+
+
+def test_zaf01_postponed_ladder_keeps_window_and_round_13_dates():
+    # South Africa 2000/01 (zaf01.html): Round 5 ladders [Aug 25] -> [Nov 22]
+    # -> [May 16]. _date_window() must keep (8, 2000) and Round 6 [Sep 1] and
+    # Round 14 [Oct 28] must stay in 2000 while Round 13 postponed matches stay
+    # in early 2001.
+    text = """
+Round 1
+[Aug 8]
+Rangers       2-2 Supersport
+Round 5
+[Aug 25]
+Wits          2-2 Hellenic
+[Nov 22]
+Chiefs        1-0 Ria Stars
+[May 16]
+Sundowns      0-0 Pirates
+Round 6
+[Sep 1]
+Hellenic      1-2 Golden Arrows
+Round 13
+[Oct 25]
+Celtic        0-0 Wanderers
+[Jan 17]
+Sundowns      1-2 Chiefs
+[Feb 14]
+Hellenic      3-0 Ajax
+Round 14
+[Oct 28]
+Free State    2-2 Celtic
+Round 34
+[May 20]
+Ajax          0-1 Cosmos
+"""
+    rows = _rows(text, 2000, 2001)
+    assert [(r.round_name, r.match_date) for r in rows] == [
+        ("Round 1", date(2000, 8, 8)),
+        ("Round 5", date(2000, 8, 25)),
+        ("Round 5", date(2000, 11, 22)),
+        ("Round 5", date(2001, 5, 16)),
+        ("Round 6", date(2000, 9, 1)),
+        ("Round 13", date(2000, 10, 25)),
+        ("Round 13", date(2001, 1, 17)),
+        ("Round 13", date(2001, 2, 14)),
+        ("Round 14", date(2000, 10, 28)),
+        ("Round 34", date(2001, 5, 20)),
+    ]
+
+
+def test_round_in_second_year_still_advances_across_long_pause():
+    # Egypt 2019/20 (egy2020.html.gz): Round 18 starts in March 2020 (second
+    # year) and resumes in August–October 2020 after the COVID-19 pause.
+    text = """
+Round 1
+[Sep 21]
+Team A        1-0 Team B
+Round 4
+[Oct 18]
+Team E        2-0 Team F
+Round 8
+[Nov 25]
+Team G        1-1 Team H
+Round 12
+[Jan 12]
+Team I        0-2 Team J
+Round 17
+[Feb 8]
+Team C        0-0 Team D
+Round 18
+[Mar 9]
+Ismaily       1-1 Gouna
+[Aug 9]
+Misr Maqasah  2-1 Aswan
+[Sep 14]
+Haras Hodoud  1-2 Masry
+[Oct 12]
+Masr          0-3 Intag Harby
+"""
+    rows = _rows(text, 2019, 2020)
+    assert [r.match_date for r in rows] == [
+        date(2019, 9, 21),
+        date(2019, 10, 18),
+        date(2019, 11, 25),
+        date(2020, 1, 12),
+        date(2020, 2, 8),
+        date(2020, 3, 9),
+        date(2020, 8, 9),
+        date(2020, 9, 14),
+        date(2020, 10, 12),
+    ]
+
+
+def test_headerless_stage_without_rounds_still_wraps_next_year():
+    # DR Congo 2021/22 (zaire2022.html.gz): a stage with no Round N headers
+    # must not freeze round_anchor on its first autumn date.
+    text = """
+<b>Regular Season</b>
+[Sep 18]
+Team A        1-0 Team B
+[Nov 20]
+Team C        2-0 Team D
+[Feb 12]
+Team E        1-1 Team F
+[Jun 29]
+Team G        3-0 Team H
+[Jul 2]
+Team I        3-0 Team J
+"""
+    rows = _rows(text, 2021, 2022)
+    assert [r.match_date for r in rows] == [
+        date(2021, 9, 18),
+        date(2021, 11, 20),
+        date(2022, 2, 12),
+        date(2022, 6, 29),
+        date(2022, 7, 2),
+    ]
 
 
 # ---------------------------------------------------------------------------

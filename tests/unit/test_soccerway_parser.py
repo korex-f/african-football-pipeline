@@ -20,6 +20,7 @@ from african_football.sources.soccerway.adapter import SoccerwayAdapter
 from african_football.sources.soccerway.parser import (
     MatchPage,
     ResultRow,
+    fix_stage_explicit_year_typos,
     parse_kickoff,
     parse_match_page,
     parse_results_page,
@@ -474,4 +475,177 @@ def test_adapter_parse_infers_stage_window_from_newest_first_results(tmp_path):
         "r9": date(2026, 1, 2),
         "r8": date(2025, 12, 28),
         "r1": date(2025, 11, 8),
+    }
+
+
+def test_fix_stage_explicit_year_typos_repairs_za_psl_2000_2001():
+    def _sm(match_id: str, round_number: int, match_date: date) -> SourceMatch:
+        return SourceMatch(
+            source="soccerway",
+            source_match_id=match_id,
+            league_code="za_psl",
+            season="2000/2001",
+            stage="PSL",
+            round_name=f"Round {round_number}",
+            round_number=round_number,
+            match_date=match_date,
+            timezone="Africa/Johannesburg",
+            home_team_raw="Home",
+            away_team_raw="Away",
+            home_goals=1,
+            away_goals=0,
+            status=MatchStatus.PLAYED,
+        )
+
+    matches = [
+        _sm("r1_a", 1, date(2000, 8, 8)),
+        _sm("r1_b", 1, date(2000, 8, 9)),
+        _sm("r3_norm", 3, date(2000, 8, 18)),
+        _sm("r3_sundowns", 3, date(2000, 1, 17)),
+        _sm("r3_hellenic", 3, date(2000, 2, 14)),
+        _sm("r34_end", 34, date(2001, 6, 9)),
+    ]
+    fixed = fix_stage_explicit_year_typos(matches, "2000/2001")
+    by_id = {m.source_match_id: m.match_date for m in fixed}
+    assert by_id == {
+        "r1_a": date(2000, 8, 8),
+        "r1_b": date(2000, 8, 9),
+        "r3_norm": date(2000, 8, 18),
+        "r3_sundowns": date(2001, 1, 17),
+        "r3_hellenic": date(2001, 2, 14),
+        "r34_end": date(2001, 6, 9),
+    }
+
+
+def test_fix_stage_explicit_year_typos_keeps_legitimate_july_and_single_year():
+    def _sm(match_id: str, season: str, rn: int, match_date: date) -> SourceMatch:
+        return SourceMatch(
+            source="soccerway",
+            source_match_id=match_id,
+            league_code="za_psl",
+            season=season,
+            stage="PSL",
+            round_name=f"Round {rn}",
+            round_number=rn,
+            match_date=match_date,
+            timezone="Africa/Johannesburg",
+            home_team_raw="Home",
+            away_team_raw="Away",
+            home_goals=1,
+            away_goals=0,
+            status=MatchStatus.PLAYED,
+        )
+
+    multi = [
+        _sm("early_jul", "2000/2001", 1, date(2000, 7, 15)),
+        _sm("r1_a", "2000/2001", 1, date(2000, 8, 8)),
+        _sm("r1_b", "2000/2001", 1, date(2000, 8, 9)),
+        _sm("r34_end", "2000/2001", 34, date(2001, 6, 9)),
+    ]
+    assert fix_stage_explicit_year_typos(multi, "2000/2001") == multi
+
+    single = [
+        _sm("r1_a", "2024", 1, date(2024, 8, 8)),
+        _sm("r1_b", "2024", 1, date(2024, 8, 9)),
+        _sm("r3_jan", "2024", 3, date(2024, 1, 17)),
+    ]
+    assert fix_stage_explicit_year_typos(single, "2024") == single
+
+
+def test_fix_stage_explicit_year_typos_skips_shift_past_season_end_window():
+    def _sm(match_id: str, rn: int, match_date: date) -> SourceMatch:
+        return SourceMatch(
+            source="soccerway",
+            source_match_id=match_id,
+            league_code="za_psl",
+            season="2000/2001",
+            stage="PSL",
+            round_name=f"Round {rn}",
+            round_number=rn,
+            match_date=match_date,
+            timezone="Africa/Johannesburg",
+            home_team_raw="Home",
+            away_team_raw="Away",
+            home_goals=1,
+            away_goals=0,
+            status=MatchStatus.PLAYED,
+        )
+
+    matches = [
+        _sm("r1_a", 1, date(2000, 8, 8)),
+        _sm("r1_b", 1, date(2000, 8, 9)),
+        _sm("too_late", 3, date(2000, 3, 20)),
+        _sm("end", 20, date(2001, 1, 5)),
+    ]
+    assert fix_stage_explicit_year_typos(matches, "2000/2001") == matches
+
+
+def test_adapter_parse_repairs_explicit_year_typos_in_za_psl_2000_2001(tmp_path):
+    def _html_row(match_id: str, date_text: str) -> str:
+        return (
+            f'<div class="event__match" id="g_1_{match_id}">'
+            f'<a class="eventRowLink" href="/match/a/b/?mid={match_id}"></a>'
+            f'<div data-testid="wcl-stageTime">'
+            f'<span class="wcl-dateContent_abc">{date_text}</span>'
+            f"</div>"
+            f'<div class="event__homeParticipant"><span class="wcl-name_abc">Team A</span></div>'
+            f'<div class="event__awayParticipant"><span class="wcl-name_abc">Team B</span></div>'
+            f'<span class="event__score--home">2</span>'
+            f'<span class="event__score--away">1</span>'
+            f"</div>"
+        )
+
+    results_html = (
+        '<div class="headerLeague__wrapper">'
+        '<div class="headerLeague__title-text">PSL</div></div>'
+        '<div class="event__round">Round 34</div>'
+        + _html_row("r34", "09.06.2001")
+        + '<div class="event__round">Round 3</div>'
+        + _html_row("r3norm", "18.08.2000")
+        + _html_row("r3sundowns", "17.01.2000")
+        + _html_row("r3hellenic", "14.02.2000")
+        + '<div class="event__round">Round 1</div>'
+        + _html_row("r1a", "08.08.2000")
+        + _html_row("r1b", "09.08.2000")
+    )
+    results_url = "https://ng.soccerway.com/south-africa/psl-2000-2001/results/"
+    doc = RawDocument(
+        source="soccerway",
+        url=results_url,
+        path="results.html",
+        sha256="def456",
+        fetched_at=datetime(2001, 6, 10, 12, 0),
+        timezone="Africa/Johannesburg",
+    )
+
+    class _StubStore:
+        def load(self, document: RawDocument) -> str:
+            assert document.url == results_url
+            return results_html
+
+    league = LeagueConfig(
+        country="south_africa",
+        code="za_psl",
+        name="PSL",
+        slug="psl",
+        timezone="Africa/Johannesburg",
+        fetch_halftime=False,
+    )
+    season = SeasonRecord(
+        season="2000/2001",
+        start_year=2000,
+        end_year=2001,
+        status=SeasonStatus.COMPLETED,
+        url=results_url,
+    )
+    adapter = SoccerwayAdapter(PipelineLogger(tmp_path / "logs"))
+    matches = adapter.parse(league, season, [doc], _StubStore())  # type: ignore[arg-type]
+    by_id = {m.source_match_id: m.match_date for m in matches}
+    assert by_id == {
+        "r34": date(2001, 6, 9),
+        "r3norm": date(2000, 8, 18),
+        "r3sundowns": date(2001, 1, 17),
+        "r3hellenic": date(2001, 2, 14),
+        "r1a": date(2000, 8, 8),
+        "r1b": date(2000, 8, 9),
     }
