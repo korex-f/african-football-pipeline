@@ -2,9 +2,10 @@
 source_manager.py: get each season from the best source, with fallback (decision 39).
 
 The sources are tried in the order of SOURCE_PRIORITY: Soccerway first
-(dates, kick-off times, halftime scores), then RSSSF (the full history and
-the final tables). The next source runs only if the result of a source is
-not complete:
+(dates, kick-off times, halftime scores), then Global Sports Archive
+(modern and non-Soccerway leagues, early-round gaps), then RSSSF (the full
+history and the final tables). The next source runs only if the result of a
+source is not complete:
 
 - the source has no page for the season,
 - the run failed (all the attempts),
@@ -37,6 +38,7 @@ from african_football.db.queries import connect_db
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord
 from african_football.sources.base import SourceAdapter
+from african_football.sources.gsa.adapter import GsaAdapter
 from african_football.sources.raw_store import RawStore
 from african_football.sources.rsssf.adapter import RsssfAdapter
 from african_football.sources.soccerway.adapter import SoccerwayAdapter
@@ -48,10 +50,10 @@ PIPELINE_VERSION = __version__
 DEFAULT_RAW_ROOT = Path("data/sources")
 
 # The sources that the pipeline supports. The first is the default.
-SOURCES: tuple[str, ...] = ("soccerway", "rsssf")
+SOURCES: tuple[str, ...] = ("soccerway", "gsa", "rsssf")
 
-# The order of the sources (decision 39).
-SOURCE_PRIORITY: tuple[str, ...] = ("soccerway", "rsssf")
+# The order of the sources (decisions 39 and 66).
+SOURCE_PRIORITY: tuple[str, ...] = ("soccerway", "gsa", "rsssf")
 
 # The pause (seconds) before each attempt of a run. Three attempts.
 RETRY_DELAYS: tuple[int, ...] = (0, 10, 30)
@@ -342,10 +344,14 @@ async def collect_season(
             active_adapter = adapter
         elif source == "rsssf":
             active_adapter = RsssfAdapter(logger)
-        else:
+        elif source == "gsa":
+            active_adapter = GsaAdapter(logger)
+        elif source == "soccerway":
             active_adapter = await stack.enter_async_context(
                 SoccerwayAdapter(logger, headless, browser=browser)
             )
+        else:
+            raise ValueError(f"Unknown source {source!r}; use one of {SOURCES}")
 
         # BaseException, not Exception: mark the run 'failed' on Ctrl+C or
         # Airflow task cancellation too.

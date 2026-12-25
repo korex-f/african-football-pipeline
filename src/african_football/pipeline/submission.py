@@ -125,14 +125,17 @@ LAST_RUN_COUNTS = """
 """
 
 # The pages of a season that are not match pages: the '# Source' lines.
-# The standings page of Soccerway is not a source of the matches.
+# Soccerway standings and GSA gameweek AJAX fragments are excluded so only
+# top-level competition/results pages appear in '# Source'.
 SOURCE_PAGES = """
     SELECT DISTINCT d.url
     FROM raw_documents AS d
     INNER JOIN seasons AS s ON d.season_id = s.season_id
     WHERE
         s.league_code = %s AND s.label = %s AND d.source = %s
-        AND d.path NOT LIKE 'matches/%%' AND d.path NOT LIKE 'standings%%'
+        AND d.path NOT LIKE 'matches/%%'
+        AND d.path NOT LIKE 'standings%%'
+        AND d.path NOT LIKE 'gameweeks/%%'
     ORDER BY d.url
 """
 
