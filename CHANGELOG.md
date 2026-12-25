@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## December 2026: Wire Global Sports Archive (GSA) into `SOURCE_PRIORITY` and ADR 66
+
+**What happened:** Wired `GsaAdapter` into `src/african_football/pipeline/source_manager.py` and `src/african_football/pipeline/run.py` with `SOURCES = SOURCE_PRIORITY = ("soccerway", "gsa", "rsssf")`, added unit tests across `tests/unit/`, and recorded the change in `docs/decisions/0066-wire-gsa-into-source-priority.md`. Left `config/leagues.yaml` unchanged.
+
+**Why it was necessary:** The GSA adapter landed in [decision 64](docs/decisions/0064-global-sports-archive-source-adapter.md), but the pipeline did not yet include `"gsa"` in source discovery, fallback, or submission selection. Leagues with a configured `gsa_url` now use GSA as an independent third source, while leagues with `gsa_url = None` skip GSA with zero extra HTTP calls.
+
+**How the project did it:** Added `"gsa"` between `"soccerway"` and `"rsssf"` in `SOURCES` and `SOURCE_PRIORITY`, constructed `GsaAdapter` in `collect_season()`, gated `GsaAdapter.discover_seasons()` on `if league.gsa_url:` inside `discover_all()`, and confirmed that `submission.py`, `season_links.py`, `match_pairs.py`, and `verification.py` already handle all three sources dynamically. Added unit tests covering priority order, opt-in discovery and error isolation, `soccerway -> gsa -> rsssf` fallback, adapter construction, and `gsa` over `rsssf` submission selection.
+
+**Verification:** Ran `.venv/bin/pytest tests/unit/ -q`, `.venv/bin/ruff check .`, `.venv/bin/ruff format --check .`, and `basedpyright`.
+
+**Trade-offs:** No league scrapes GSA until verified `gsa_url` values and canonical team aliases are added to `config/leagues.yaml` in a separate configuration change.
+
 ## December 2026: Add Wikipedia MediaWiki cross-check helper (`tools/wiki_crosscheck.py`) and ADR 65
 
 **What happened:** Added `tools/wiki_crosscheck.py` for on-demand cross-checking of historical African seasons via the `en`/`fr`/`ar` Wikipedia MediaWiki API, added 26 offline unit tests in `tests/unit/test_wiki_crosscheck.py`, and recorded the decision in `docs/decisions/0065-wikipedia-crosscheck-helper-tool.md`.
