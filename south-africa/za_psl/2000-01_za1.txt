@@ -1,6 +1,6 @@
 = South Africa | South African Premiership 2000/2001
 
-# Date       Mon Jan 17 2000 - Sat Jun 09 2001 (509d)
+# Date       Tue Aug 08 2000 - Sat Jun 09 2001 (305d)
 # Teams      18
 # Matches    306
 # Source     https://ng.soccerway.com/south-africa/betway-premiership-2000-2001/results/
@@ -33,10 +33,6 @@
            Manning Rangers           v Orlando Pirates            3-5
 
 ▪ Matchday 3
-  Mon Jan 17
-           Mamelodi Sundowns         v Kaizer Chiefs              1-2
-  Mon Feb 14
-           Hellenic FC               v Cape Town Spurs            3-0
   Sat Aug 12
            Siwelele FC               v Durban City                1-1
   Sun Aug 13
@@ -47,9 +43,13 @@
            Royal AM                  v Santos                     0-2
   Fri Aug 25
            Marumo Gallants           v Hellenic FC                2-2
+  Wed Jan 17 2001
+           Mamelodi Sundowns         v Kaizer Chiefs              1-2
+  Wed Feb 14
+           Hellenic FC               v Cape Town Spurs            3-0
 
 ▪ Matchday 4
-  Wed Aug 23
+  Wed Aug 23 2000
            African Wanderers         v Jomo Cosmos                1-6
            Hellenic FC               v Santos                     1-1
            Moroka Swallows           v Casric Stars               2-2

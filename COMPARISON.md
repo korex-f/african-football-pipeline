@@ -13,7 +13,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 
 | Status | Seasons |
 |---|---|
-| NEW | 106 |
+| NEW | 119 |
 | SAME | 597 |
 | DIFFERENT | 28 |
 | ONLY OPENFOOTBALL | 20 |
@@ -645,6 +645,19 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | south-africa | 2008-09_za1.txt | 240 | 0 | NEW |  |
 | south-africa | 2009-10_za1.txt | 240 | 0 | NEW |  |
 | south-africa | 2010-11_za1.txt | 240 | 0 | NEW |  |
+| south-africa | 2011-12_za1.txt | 246 | 0 | NEW |  |
+| south-africa | 2012-13_za1.txt | 246 | 0 | NEW |  |
+| south-africa | 2013-14_za1.txt | 246 | 0 | NEW |  |
+| south-africa | 2014-15_za1.txt | 246 | 0 | NEW |  |
+| south-africa | 2015-16_za1.txt | 246 | 0 | NEW |  |
+| south-africa | 2016-17_za1.txt | 246 | 0 | NEW |  |
+| south-africa | 2017-18_za1.txt | 246 | 0 | NEW |  |
+| south-africa | 2018-19_za1.txt | 246 | 0 | NEW |  |
+| south-africa | 2019-20_za1.txt | 246 | 0 | NEW |  |
+| south-africa | 2020-21_za1.txt | 242 | 0 | NEW |  |
+| south-africa | 2021-22_za1.txt | 246 | 0 | NEW |  |
+| south-africa | 2022-23_za1.txt | 246 | 0 | NEW |  |
+| south-africa | 2023-24_za1.txt | 246 | 0 | NEW |  |
 | south-africa | 2024-25_za1.txt | 0 | 189 | ONLY OPENFOOTBALL |  |
 | sudan | 2004_sd1.txt | 132 | 132 | SAME |  |
 | sudan | 2005_sd1.txt | 132 | 132 | SAME |  |
