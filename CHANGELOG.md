@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## Unreleased: Anchor RSSSF date windows with explicit years and shared forward-wrap resolution (ADR 68)
+
+**What happened:** Added `_DateResolver` in `src/african_football/sources/rsssf/parser.py` to share progressive date resolution between `_date_window()` and `parse_lines()`, included explicit-year dates in window jump checks, lowered the backward-wrap limit from `200` to `183` days, and prevented single forward spikes over `200` days from setting `seen_next_year`. Added offline unit tests in `tests/unit/test_rsssf_parser.py` and recorded [decision 68](docs/decisions/0068-rsssf-explicit-year-and-long-season-dates.md).
+
+**Why it was necessary:** Three RSSSF pages inferred wrong years: Lesotho 2020-22 (`leso2021.html`) shifted yearless 2021 dates into 2022 because `_date_window()` ignored explicit 2020 and 2022 anchors; Togo 2006/07 (`togo07.html`, 372 days) picked `(12, 2005)` because `_date_window()` did not simulate forward wrap; and Mauritania 2019/20 (`maur2020.html.gz`) kept post-COVID Rounds 20–26 in 2019 because Round 20 fell 189 days behind `last_date` (below the old 200-day limit).
+
+**How the project did it:** Extracted `_DateResolver` in `parser.py` so both `_date_window()` and `parse_lines()` apply identical wrap and forward-spike guards. Used `back > 183` (half of a leap year) so 182-day backward steps in `egy2019.html.gz` and `zaire2026.html.gz` stay in the first year. Evaluated consecutive backward jumps (>250 days) against an anchor that skips single explicit forward jumps (>200 days) so `soed2020.html.gz` stays on `(8, 2019)`.
+
+**Verification:** Verified `maur2020.html.gz` (`2019-08-30` to `2020-10-28`, `year_jumps = 0`), `leso2021.html` (`2020-12-12` to `2022-05-08`, Round 5–18 yearless dates in 2021, 3 true jumps from explicit 2022 postponed matches), and `togo07.html` (`2006-09-23` to `2007-09-30`, `year_jumps = 0`). Swept all 288 cached `.html.gz` files via `parse_page()` (285 unchanged; 49 matches fixed in `maur2020`, 55 matches fixed in `zaf2020`, and 1 postponed July fixture in `egy04` shifted). Ran `pytest -q tests/unit/`, `ruff check .`, `ruff format --check .`, and `basedpyright`.
+
+**Trade-offs:** In `egy04.html.gz`, simulating forward wrap lets `(7, 2003)` wrap the final two July dates into 2004 and win `wrong_half` (`2` vs. `3`), moving one Round 6 postponed fixture (`[Jul 9]`) from `2004-07-09` to `2003-07-09`.
+
 ## Unreleased: Fix Soccerway stage date windows, submission `# Source` fallback, and backward date typos (ADR 67)
 
 **What happened:** Added `stage_date_window()` and an optional `date_window` parameter on `row_datetime()` / `to_source_match()` in `src/african_football/sources/soccerway/parser.py`, wired per-stage window inference into `SoccerwayAdapter.parse()`, added a `source_url` fallback for `# Source` and cross-source repair for severe backward-jumping dates in `src/african_football/pipeline/submission.py`, added four Gambia Soccerway team aliases in `config/canonical_teams/gambia_gm_gfa.yaml`, and recorded [decision 67](docs/decisions/0067-soccerway-stage-window-and-submission-source-date-repair.md).

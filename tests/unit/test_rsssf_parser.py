@@ -27,6 +27,7 @@ from african_football.sources.rsssf.http import decode_page
 from african_football.sources.rsssf.parser import (
     Competition,
     ResultRow,
+    _DateResolver,
     _month,
     drop_repeated,
     match_ids,
@@ -1210,6 +1211,163 @@ def test_parse_page_uses_season_years_for_multi_year_title():
     )
     assert problems == []
     assert [m.match_date for m in matches] == [date(2009, 2, 22), date(2009, 8, 23)]
+
+
+def test_explicit_years_anchor_multi_year_covid_season():
+    # Lesotho 2020-22 (ls_pl, 2021/2022): explicit 2020 opening rounds and
+    # explicit 2022 closing rounds anchor yearless 2021 rounds in 2021.
+    page = (
+        "<TITLE>Lesotho 2020-22</TITLE>\n"
+        "<h4>Lesotho Premier League</h4>\n"
+        "<pre>\n"
+        "Round 1\n[Dec 12, 2020]\nA   1-0 B\n"
+        "Round 3\n[Dec 20, 2020]\nC   0-0 D\n[May 12]\nE   2-1 F\n"
+        "Round 4 [Dec 23, 2020]\nG   1-1 H\n"
+        "Round 5\n[May 15]\nI   1-0 J\n"
+        "Round 8\n[Jun 2]\nK   0-1 L\n[Dec 11]\nM   2-0 N\n[Jan 15, 2022]\nO   1-1 P\n"
+        "Round 9\n[Jun 5]\nQ   1-0 R\n[Jan 23, 2022]\nS   0-0 T\n"
+        "Round 14\n[Jun 23]\nU   3-0 V\n[Nov 27]\nW   1-0 X\n"
+        "Round 16\n[Jul 10]\nY   2-1 Z\n[Apr 9, 2022]\nAA  0-2 BB\n"
+        "Round 17\n[Jul 14]\nCC  1-1 DD\n"
+        "Round 18\n[Jul 18]\nEE  2-0 FF\n[Dec 12]\nGG  1-0 HH\n[Dec 22]\nII  0-0 JJ\n"
+        "Round 19\n[Jan 29, 2022]\nKK  1-0 LL\n"
+        "Round 30\n[May 8, 2022]\nMM  2-1 NN\n"
+        "</pre>"
+    )
+    matches, problems = parse_page(
+        page,
+        league_code="ls_pl",
+        season="2021/2022",
+        start_year=2021,
+        end_year=2022,
+        timezone="Africa/Maseru",
+        source_url="https://www.rsssf.org/tablesl/leso2021.html",
+        raw_documents=("a" * 64,),
+    )
+    by_home = {m.home_team_raw: m.match_date for m in matches}
+    assert by_home["A"] == date(2020, 12, 12)
+    assert by_home["E"] == date(2021, 5, 12)
+    assert by_home["G"] == date(2020, 12, 23)
+    assert by_home["I"] == date(2021, 5, 15)
+    assert by_home["M"] == date(2021, 12, 11)
+    assert by_home["O"] == date(2022, 1, 15)
+    assert by_home["Q"] == date(2021, 6, 5)
+    assert by_home["W"] == date(2021, 11, 27)
+    assert by_home["AA"] == date(2022, 4, 9)
+    assert by_home["CC"] == date(2021, 7, 14)
+    assert by_home["GG"] == date(2021, 12, 12)
+    assert by_home["II"] == date(2021, 12, 22)
+    assert by_home["KK"] == date(2022, 1, 29)
+    assert by_home["MM"] == date(2022, 5, 8)
+    # Three explicit 2022 postponed fixtures step back >200 days to 2021 rounds.
+    assert problems == [
+        "3 dates more than 200 days before the date before them: the season can be"
+        " longer than 12 months, and some dates can have a wrong year"
+    ]
+
+
+def test_date_window_simulates_forward_wrap_for_season_over_365_days():
+    # Togo 2006/07 (tg_cn): September 2006 to September 2007 (372 days).
+    # _date_window() simulates forward wrap so (9, 2006) beats (12, 2005).
+    text = (
+        "Round 1\n[Sep 23]\nA   1-0 B\n[Sep 24]\nC   0-0 D\n"
+        "[Feb 18, replay]\nE   2-1 F\n"
+        "Round 2 [Oct 1]\nG   1-0 H\n"
+        "Round 10 [Nov 26]\nI   0-1 J\n"
+        "Round 11 [Feb 25]\nK   2-0 L\n"
+        "Round 22 [Aug 19]\nM   1-1 N\n"
+        "Round 23\n[Aug 29]\nO   0-0 P\n[sep 23]\nQ   1-2 R\n"
+        "Round 24 [Sep 2]\nS   2-0 T\n"
+        "Round 30 [Sep 30]\nU   1-0 V\n"
+    )
+    parsed = parse_lines(Competition("League", text), 2006, 2007)
+    assert parsed.year_jumps == 0
+    assert [r.match_date for r in parsed.rows] == [
+        date(2006, 9, 23),
+        date(2006, 9, 24),
+        date(2007, 2, 18),
+        date(2006, 10, 1),
+        date(2006, 11, 26),
+        date(2007, 2, 25),
+        date(2007, 8, 19),
+        date(2007, 8, 29),
+        date(2007, 9, 23),
+        date(2007, 9, 2),
+        date(2007, 9, 30),
+    ]
+
+
+def test_six_month_covid_pause_wraps_at_183_days():
+    # Mauritania 2019/20 (mr_l1): Round 19 ends Mar 11, 2020 and Round 20
+    # resumes Sep 4, 2020 (189 days behind 2019-09-04 -> wraps to 2020).
+    # Round 1 postponed Feb 10, 2020 is 152 days before Sep 11, 2019 (stays 2019).
+    text = (
+        "Round 1\n[Aug 30]\nA   1-0 B\n[Feb 10]\nC   2-1 D\n"
+        "Round 2 [Sep 11]\nE   0-0 F\n"
+        "Round 19 [Mar 11]\nG   1-1 H\n"
+        "Round 20 [Sep 4]\nI   2-0 J\n"
+        "Round 26 [Oct 28]\nK   0-1 L\n"
+    )
+    parsed = parse_lines(Competition("League", text), 2019, 2020)
+    assert parsed.year_jumps == 0
+    assert [r.match_date for r in parsed.rows] == [
+        date(2019, 8, 30),
+        date(2020, 2, 10),
+        date(2019, 9, 11),
+        date(2020, 3, 11),
+        date(2020, 9, 4),
+        date(2020, 10, 28),
+    ]
+
+
+def test_forward_wrap_keeps_182_day_step_in_first_year():
+    # 182 days back is closer without wrapping (+1 year is 183 days forward).
+    # Egypt 2018/19 Round 10 postponed Apr 18, 2019 -> Round 11 Oct 18, 2018.
+    text = (
+        "Round 1 [Jul 31]\nA   1-0 B\n"
+        "Round 10\n[Oct 7]\nC   0-0 D\n[Jan 25]\nE   1-1 F\n[Apr 18]\nG   2-0 H\n"
+        "Round 11 [Oct 18]\nI   0-1 J\n"
+    )
+    parsed = parse_lines(Competition("League", text), 2018, 2019)
+    assert parsed.year_jumps == 0
+    assert [r.match_date for r in parsed.rows] == [
+        date(2018, 7, 31),
+        date(2018, 10, 7),
+        date(2019, 1, 25),
+        date(2019, 4, 18),
+        date(2018, 10, 18),
+    ]
+
+
+def test_explicit_forward_spike_does_not_shift_window():
+    # Sudan 2019/20: one explicit [Oct 18, 2020] postponed match in Round 9
+    # must not push the window from (8, 2019) to (8, 2020).
+    text = (
+        "Round 1 [Aug 16]\nA   1-0 B\n"
+        "Round 9\n[Dec 25]\nC   2-0 D\n[Oct 18, 2020]\nE   0-0 F\n"
+        "Round 10 [Nov 6]\nG   1-0 H\n"
+        "Round 18 [Feb 4]\nI   1-1 J\n"
+    )
+    rows = _rows(text, 2019, 2020)
+    assert [r.match_date for r in rows] == [
+        date(2019, 8, 16),
+        date(2019, 12, 25),
+        date(2020, 10, 18),
+        date(2019, 11, 6),
+        date(2020, 2, 4),
+    ]
+
+
+def test_early_forward_spike_does_not_mark_next_year_seen():
+    # One forward postponed match (>200 days) must not mark first_year + 1 as
+    # seen or advance last_date ahead of the following round.
+    resolver = _DateResolver(first_month=8, first_year=2023)
+    assert resolver.resolve(9, 15, None) == date(2023, 9, 15)
+    assert resolver.resolve(9, 22, None) == date(2023, 9, 22)
+    assert resolver.resolve(5, 10, None) == date(2024, 5, 10)
+    assert resolver.seen_next_year is False
+    assert resolver.last_date == date(2023, 9, 22)
+    assert resolver.resolve(8, 20, None) == date(2023, 8, 20)
 
 
 # ---------------------------------------------------------------------------
