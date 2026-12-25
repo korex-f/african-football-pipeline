@@ -37,6 +37,23 @@ def test_a_short_first_source_gives_the_next_source() -> None:
     assert season.source == "rsssf"
 
 
+def test_gsa_beats_rsssf_when_soccerway_is_missing_or_short() -> None:
+    missing_sw = [
+        ("2017", 2017, 2017, "rsssf", (16, 240)),
+        ("2017", 2017, 2017, "gsa", (16, 240)),
+    ]
+    (season_missing,) = choose_sources(missing_sw, {})
+    assert season_missing.source == "gsa"
+
+    short_sw = [
+        ("2017", 2017, 2017, "soccerway", (16, 200)),
+        ("2017", 2017, 2017, "rsssf", (16, 240)),
+        ("2017", 2017, 2017, "gsa", (16, 240)),
+    ]
+    (season_short,) = choose_sources(short_sw, {})
+    assert season_short.source == "gsa"
+
+
 def test_a_season_without_a_complete_source_gets_no_file() -> None:
     runs = [
         ("2018", 2018, 2018, "soccerway", (16, 116)),

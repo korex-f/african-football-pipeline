@@ -13,6 +13,8 @@ from african_football.db.loader import LoadSummary
 from african_football.models.league_model import LeagueConfig
 from african_football.models.season_model import SeasonRecord, SeasonStatus
 from african_football.pipeline.source_manager import (
+    SOURCE_PRIORITY,
+    SOURCES,
     Attempt,
     AttemptStatus,
     SeasonPlan,
@@ -34,6 +36,7 @@ def _season(label: str, start: int, end: int, url: str | None = "u") -> SeasonRe
 
 
 SW_2023 = _season("2023/2024", 2023, 2024, "https://sw/2023-2024/results/")
+GSA_2023 = _season("2023/2024", 2023, 2024, "https://gsa/2023-2024/")
 RS_2023 = _season("2023/2024", 2023, 2024, "https://rsssf/gha2024.html")
 
 
@@ -73,6 +76,15 @@ def _run(league: LeagueConfig, runner: _FakeRunner, plan: SeasonPlan):
 
 
 BOTH = SeasonPlan("2023/2024", {"soccerway": SW_2023, "rsssf": RS_2023})
+ALL_THREE = SeasonPlan(
+    "2023/2024",
+    {"soccerway": SW_2023, "gsa": GSA_2023, "rsssf": RS_2023},
+)
+
+
+def test_source_priority_includes_gsa_between_soccerway_and_rsssf() -> None:
+    assert SOURCES == ("soccerway", "gsa", "rsssf")
+    assert SOURCE_PRIORITY == ("soccerway", "gsa", "rsssf")
 
 
 # plan_seasons ---------------------------------------------------------------
@@ -212,6 +224,7 @@ def test_a_failed_first_source_falls_back(league) -> None:
     outcome = _run(league, runner, BOTH)
     assert [a.status for a in outcome.attempts] == [
         AttemptStatus.FAILED,
+        AttemptStatus.NO_SEASON,
         AttemptStatus.COMPLETE,
     ]
     assert outcome.complete
@@ -234,4 +247,32 @@ def test_no_complete_source_keeps_the_best_and_is_not_complete(league) -> None:
     )
     outcome = _run(league, runner, BOTH)
     assert not outcome.complete
+    assert outcome.chosen is not None and outcome.chosen.source == "rsssf"
+
+
+def test_run_season_falls_back_to_gsa_and_stops_when_complete(league) -> None:
+    runner = _FakeRunner(
+        {
+            "soccerway": (AttemptStatus.SHORT, 250),
+            "gsa": (AttemptStatus.COMPLETE, 306),
+            "rsssf": (AttemptStatus.COMPLETE, 306),
+        }
+    )
+    outcome = _run(league, runner, ALL_THREE)
+    assert runner.calls == ["soccerway", "gsa"]
+    assert outcome.complete
+    assert outcome.chosen is not None and outcome.chosen.source == "gsa"
+
+
+def test_run_season_falls_back_across_all_three_sources(league) -> None:
+    runner = _FakeRunner(
+        {
+            "soccerway": (AttemptStatus.SHORT, 200),
+            "gsa": (AttemptStatus.SHORT, 280),
+            "rsssf": (AttemptStatus.COMPLETE, 306),
+        }
+    )
+    outcome = _run(league, runner, ALL_THREE)
+    assert runner.calls == ["soccerway", "gsa", "rsssf"]
+    assert outcome.complete
     assert outcome.chosen is not None and outcome.chosen.source == "rsssf"

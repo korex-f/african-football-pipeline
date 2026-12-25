@@ -6,6 +6,7 @@ tests/integration/test_pipeline_run.py: they need the database.
 """
 
 import asyncio
+from dataclasses import replace
 from datetime import date
 from pathlib import Path
 
@@ -18,6 +19,7 @@ from african_football.pipeline import run as run_module
 from african_football.pipeline.run import (
     LeagueReport,
     _has_failures,
+    discover_all,
     done_labels,
     format_report,
     is_done,
@@ -382,3 +384,65 @@ def test_run_league_threads_project_paths(
         "submission_dir": paths.submission_dir,
         "submission_canonical_dir": paths.canonical_teams_dir,
     }
+
+
+def test_discover_all_skips_gsa_when_gsa_url_is_none(
+    monkeypatch, ghana_pl, logger
+) -> None:
+    league = replace(ghana_pl, slug=None, rsssf_index=None, gsa_url=None)
+
+    class _FailGsaAdapter:
+        def __init__(self, _logger) -> None:
+            raise AssertionError("GsaAdapter must not run when gsa_url is None")
+
+    monkeypatch.setattr(run_module, "GsaAdapter", _FailGsaAdapter)
+    seasons, errors = asyncio.run(discover_all(league, logger))
+    assert seasons == {}
+    assert errors == {}
+
+
+def test_discover_all_calls_gsa_when_gsa_url_is_set(
+    monkeypatch, ghana_pl, logger
+) -> None:
+    gsa_url = "https://globalsportsarchive.com/en/soccer/league/example/123"
+    league = replace(ghana_pl, slug=None, rsssf_index=None, gsa_url=gsa_url)
+    called_with: list[str] = []
+    completed = _season("2023/2024", 2023, 2024)
+    ongoing = SeasonRecord(
+        season="2026/2027",
+        start_year=2026,
+        end_year=2027,
+        status=SeasonStatus.ONGOING,
+        url=gsa_url,
+    )
+
+    class _FakeGsaAdapter:
+        def __init__(self, _logger) -> None:
+            pass
+
+        async def discover_seasons(self, cfg: LeagueConfig) -> list[SeasonRecord]:
+            called_with.append(cfg.gsa_url or "")
+            return [completed, ongoing]
+
+    monkeypatch.setattr(run_module, "GsaAdapter", _FakeGsaAdapter)
+    seasons, errors = asyncio.run(discover_all(league, logger))
+    assert called_with == [gsa_url]
+    assert seasons == {"gsa": [completed]}
+    assert errors == {}
+
+
+def test_discover_all_records_gsa_error(monkeypatch, ghana_pl, logger) -> None:
+    gsa_url = "https://globalsportsarchive.com/en/soccer/league/example/123"
+    league = replace(ghana_pl, slug=None, rsssf_index=None, gsa_url=gsa_url)
+
+    class _FailingGsaAdapter:
+        def __init__(self, _logger) -> None:
+            pass
+
+        async def discover_seasons(self, cfg: LeagueConfig) -> list[SeasonRecord]:
+            raise RuntimeError("gsa timeout")
+
+    monkeypatch.setattr(run_module, "GsaAdapter", _FailingGsaAdapter)
+    seasons, errors = asyncio.run(discover_all(league, logger))
+    assert seasons == {}
+    assert errors == {"gsa": "gsa timeout"}
