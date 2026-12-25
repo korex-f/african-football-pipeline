@@ -74,3 +74,4 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 66 | [Wire Global Sports Archive into SOURCE_PRIORITY with opt-in discovery](0066-wire-gsa-into-source-priority.md) |
 | 67 | [Soccerway stage date window and submission source and date repair](0067-soccerway-stage-window-and-submission-source-date-repair.md) |
 | 68 | [Anchor RSSSF date windows with explicit years and shared forward-wrap resolution](0068-rsssf-explicit-year-and-long-season-dates.md) |
+| 70 | [Add South Africa playoff match overrides and Global Sports Archive Wave 1 URLs](0070-za-playoff-overrides-and-gsa-wave-1-rollout.md) |
