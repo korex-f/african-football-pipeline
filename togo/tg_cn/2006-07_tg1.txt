@@ -1,19 +1,19 @@
 = Togo | Championnat National 2006/2007
 
-# Date       Sun Oct 01 2006 - Sun Sep 30 2007 (364d)
+# Date       Sat Feb 18 2006 - Sun Nov 26 2006 (281d)
 # Teams      16
 # Matches    240
 # Source     https://www.rsssf.org/tablest/togo07.html
-# Left out   Association Sportive Douanes de Lomé v Tchaoudjo  2007-09-23 (abandoned)
-# Left out   Abou Ossé FC v Kotoko  2007-08-29 (abandoned)
+# Left out   Association Sportive Douanes de Lomé v Tchaoudjo  2006-09-23 (abandoned)
+# Left out   Abou Ossé FC v Kotoko  2006-08-29 (abandoned)
 
 
 ▪ Matchday 1
-  Sun Feb 18 2007
+  Sat Feb 18 2006
            Association Sportive Douanes de Lomé v Tchaoudjo                             2-0
-  Sun Sep 23
+  Sat Sep 23
            Maranatha FC de Fiokpo               v US Masséda                            3-0 [awarded]
-  Mon Sep 24
+  Sun Sep 24
            AC Merlan                            v Kotoko                                2-0
            Dynamic Togolais FC                  v Togo Télécom FC                       0-0
            AC Barracuda                         v Abou Ossé FC                          0-0
@@ -22,7 +22,7 @@
            AC Sèmassi FC                        v OC Agaza de Lomé                      3-0 [awarded]
 
 ▪ Matchday 2
-  Sun Oct 1 2006
+  Sun Oct 1
            US Masséda                           v Association Sportive Douanes de Lomé  1-0
            OC Agaza de Lomé                     v Doumbé                                1-1
            Dynamic Togolais FC                  v US Koroki Métété de Tchamba           1-1
@@ -122,7 +122,7 @@
            Kotoko                               v Doumbé                                1-0
 
 ▪ Matchday 11
-  Sun Feb 25 2007
+  Sat Feb 25
            OC Agaza de Lomé                     v Dynamic Togolais FC                   1-0
            US Masséda                           v Tchaoudjo                             2-0
            Kotoko                               v Etoile Filante de Lomé                3-0 [awarded]
@@ -133,33 +133,33 @@
            Togo Télécom FC                      v Maranatha FC de Fiokpo                3-0 [awarded]
 
 ▪ Matchday 12
-  Wed Feb 28
+  Tue Feb 28
            Association Sportive Douanes de Lomé v Kotoko                                2-0
            Dynamic Togolais FC                  v Abou Ossé FC                          1-0
            AC Sèmassi FC                        v AC Merlan                             1-0
            US Koroki Métété de Tchamba          v AC Barracuda                          1-0
            Association Sportive de la Kozah     v OC Agaza de Lomé                      3-1
-  Thu Mar 1
+  Wed Mar 1
            Etoile Filante de Lomé               v US Masséda                            0-0
            Tchaoudjo                            v Togo Télécom FC                       3-0
-  Wed May 9
+  Tue May 9
            Maranatha FC de Fiokpo               v Doumbé                                2-1
 
 ▪ Matchday 13
-  Sun Mar 4
+  Sat Mar 4
            OC Agaza de Lomé                     v Association Sportive Douanes de Lomé  1-1
            AC Barracuda                         v AC Sèmassi FC                         0-1
            Doumbé                               v US Koroki Métété de Tchamba           0-1
            Abou Ossé FC                         v Etoile Filante de Lomé                2-1
            Tchaoudjo                            v Kotoko                                0-0
            US Masséda                           v Association Sportive de la Kozah      2-0
-  Sun Apr 15
+  Sat Apr 15
            AC Merlan                            v Togo Télécom FC                       1-2
-  Sun May 27
+  Sat May 27
            Dynamic Togolais FC                  v Maranatha FC de Fiokpo                0-0
 
 ▪ Matchday 14
-  Wed Apr 4
+  Tue Apr 4
            Association Sportive de la Kozah     v Dynamic Togolais FC                   1-2
            AC Merlan                            v OC Agaza de Lomé                      2-0
            Etoile Filante de Lomé               v Tchaoudjo                             1-0
@@ -167,37 +167,37 @@
            Togo Télécom FC                      v US Koroki Métété de Tchamba           2-1
            Doumbé                               v AC Barracuda                          0-0
            AC Sèmassi FC                        v Abou Ossé FC                          1-0
-  Wed Jun 20
+  Tue Jun 20
            Maranatha FC de Fiokpo               v Association Sportive Douanes de Lomé  2-1
 
 ▪ Matchday 15
-  Sat May 12
+  Fri May 12
            AC Barracuda                         v Association Sportive de la Kozah      1-2
-  Sun May 13
+  Sat May 13
            Association Sportive Douanes de Lomé v Etoile Filante de Lomé                0-2
            Kotoko                               v OC Agaza de Lomé                      2-0
            Abou Ossé FC                         v Tchaoudjo                             2-0
            AC Merlan                            v Dynamic Togolais FC                   0-0
            AC Sèmassi FC                        v Doumbé                                3-0
            Togo Télécom FC                      v US Masséda                            1-1
-  Sun Jun 24
+  Sat Jun 24
            US Koroki Métété de Tchamba          v Maranatha FC de Fiokpo                0-0
 
 ▪ Matchday 16
-  Sat Jul 14
+  Fri Jul 14
            Togo Télécom FC                      v Dynamic Togolais FC                   1-1
-  Sun Jul 15
+  Sat Jul 15
            US Masséda                           v Maranatha FC de Fiokpo                3-0 [awarded]
            Tchaoudjo                            v Association Sportive Douanes de Lomé  0-1
            Kotoko                               v AC Merlan                             0-0
            Etoile Filante de Lomé               v US Koroki Métété de Tchamba           3-0 [awarded]
            Association Sportive de la Kozah     v Doumbé                                1-0
            OC Agaza de Lomé                     v AC Sèmassi FC                         0-0
-  Mon Jul 16
+  Sun Jul 16
            Abou Ossé FC                         v AC Barracuda                          0-0
 
 ▪ Matchday 17
-  Wed Jul 18
+  Tue Jul 18
            Association Sportive Douanes de Lomé v US Masséda                            1-0
            Doumbé                               v OC Agaza de Lomé                      1-1
            US Koroki Métété de Tchamba          v Dynamic Togolais FC                   3-0
@@ -208,7 +208,7 @@
            AC Sèmassi FC                        v Etoile Filante de Lomé                0-1
 
 ▪ Matchday 18
-  Sat Aug 4
+  Fri Aug 4
            Association Sportive Douanes de Lomé v AC Sèmassi FC                         1-1
            Dynamic Togolais FC                  v Doumbé                                0-3 [awarded]
            Abou Ossé FC                         v US Koroki Métété de Tchamba           0-0
@@ -219,7 +219,7 @@
            Etoile Filante de Lomé               v Maranatha FC de Fiokpo                3-0 [awarded]
 
 ▪ Matchday 19
-  Wed Aug 8
+  Tue Aug 8
            Maranatha FC de Fiokpo               v Kotoko                                1-1
            AC Barracuda                         v Etoile Filante de Lomé                0-0
            AC Sèmassi FC                        v Dynamic Togolais FC                   1-1
@@ -230,7 +230,7 @@
            US Koroki Métété de Tchamba          v Association Sportive de la Kozah      0-0
 
 ▪ Matchday 20
-  Sun Aug 12
+  Sat Aug 12
            Dynamic Togolais FC                  v AC Barracuda                          2-0
            Abou Ossé FC                         v Togo Télécom FC                       1-1
            Etoile Filante de Lomé               v AC Merlan                             0-2
@@ -241,7 +241,7 @@
            Tchaoudjo                            v Doumbé                                1-0
 
 ▪ Matchday 21
-  Wed Aug 15
+  Tue Aug 15
            Doumbé                               v Association Sportive Douanes de Lomé  1-0
            Togo Télécom FC                      v Etoile Filante de Lomé                0-1
            US Koroki Métété de Tchamba          v OC Agaza de Lomé                      1-1
@@ -249,11 +249,11 @@
            Abou Ossé FC                         v Maranatha FC de Fiokpo                1-1
            Dynamic Togolais FC                  v Kotoko                                1-2
            AC Sèmassi FC                        v Association Sportive de la Kozah      1-1
-  Thu Aug 16
+  Wed Aug 16
            AC Barracuda                         v Tchaoudjo                             1-0
 
 ▪ Matchday 22
-  Sun Aug 19
+  Sat Aug 19
            AC Barracuda                         v OC Agaza de Lomé                      2-0
            Etoile Filante de Lomé               v Dynamic Togolais FC                   1-0
            Maranatha FC de Fiokpo               v AC Merlan                             3-2
@@ -264,7 +264,7 @@
            Togo Télécom FC                      v Doumbé                                3-1
 
 ▪ Matchday 23
-  Wed Aug 29
+  Tue Aug 29
            Association Sportive de la Kozah     v Maranatha FC de Fiokpo                1-0
            Association Sportive Douanes de Lomé v Dynamic Togolais FC                   2-2
            AC Barracuda                         v AC Merlan                             1-0
@@ -272,11 +272,11 @@
            Doumbé                               v Etoile Filante de Lomé                1-0
            US Koroki Métété de Tchamba          v Tchaoudjo                             3-1
            OC Agaza de Lomé                     v Togo Télécom FC                       1-0
-  Sun Sep 23
+  Sat Sep 23
            Abou Ossé FC                         v Kotoko                                2-0
 
 ▪ Matchday 24
-  Sun Sep 2
+  Sat Sep 2
            AC Merlan                            v Association Sportive Douanes de Lomé  0-1
            Maranatha FC de Fiokpo               v AC Barracuda                          1-1
            US Masséda                           v OC Agaza de Lomé                      2-0
@@ -287,7 +287,7 @@
            Abou Ossé FC                         v Doumbé                                3-0
 
 ▪ Matchday 25
-  Wed Sep 5
+  Tue Sep 5
            OC Agaza de Lomé                     v Etoile Filante de Lomé                0-0
            Dynamic Togolais FC                  v US Masséda                            0-0
            Association Sportive de la Kozah     v Tchaoudjo                             2-0
@@ -298,9 +298,9 @@
            Doumbé                               v Kotoko                                3-0 [awarded]
 
 ▪ Matchday 26
-  Sat Sep 8
+  Fri Sep 8
            AC Sèmassi FC                        v US Koroki Métété de Tchamba           3-0
-  Sun Sep 9
+  Sat Sep 9
            Dynamic Togolais FC                  v OC Agaza de Lomé                      0-0
            Tchaoudjo                            v US Masséda                            1-1
            Etoile Filante de Lomé               v Kotoko                                1-0
@@ -310,7 +310,7 @@
            Maranatha FC de Fiokpo               v Togo Télécom FC                       3-0
 
 ▪ Matchday 27
-  Wed Sep 12
+  Tue Sep 12
            Kotoko                               v Association Sportive Douanes de Lomé  0-1
            Abou Ossé FC                         v Dynamic Togolais FC                   3-0 [awarded]
            AC Merlan                            v AC Sèmassi FC                         0-0
@@ -321,7 +321,7 @@
            Doumbé                               v Maranatha FC de Fiokpo                1-1
 
 ▪ Matchday 28
-  Sun Sep 16
+  Sat Sep 16
            Association Sportive Douanes de Lomé v OC Agaza de Lomé                      0-1
            AC Sèmassi FC                        v AC Barracuda                          1-0
            US Koroki Métété de Tchamba          v Doumbé                                2-0
@@ -332,7 +332,7 @@
            Maranatha FC de Fiokpo               v Dynamic Togolais FC                   0-2
 
 ▪ Matchday 29
-  Wed Sep 19
+  Tue Sep 19
            Dynamic Togolais FC                  v Association Sportive de la Kozah      0-1
            OC Agaza de Lomé                     v AC Merlan                             0-1
            Tchaoudjo                            v Etoile Filante de Lomé                4-0
@@ -343,7 +343,7 @@
            Association Sportive Douanes de Lomé v Maranatha FC de Fiokpo                1-2
 
 ▪ Matchday 30
-  Sun Sep 30
+  Sat Sep 30
            Association Sportive de la Kozah     v AC Barracuda                          2-1
            Etoile Filante de Lomé               v Association Sportive Douanes de Lomé  2-1
            OC Agaza de Lomé                     v Kotoko                                0-1

@@ -1,6 +1,6 @@
 = Djibouti | Premier League 2019/2020
 
-# Date       Mon Jul 29 2019 - Sat Mar 14 2020 (229d)
+# Date       Fri Dec 27 2019 - Sat Sep 05 2020 (253d)
 # Teams      10
 # Matches    90
 # Source     https://www.rsssf.org/tablesd/dji2020.html
@@ -115,61 +115,61 @@
            AES Djibouti                   v AS Arta/Solar7                  0-1
 
 ▪ Matchday 13
-  Mon Jul 29 2019
+  Wed Jul 29
            FC Dikhil                      v ACS Hayableh                    1-1
-  Thu Aug 1
+  Sat Aug 1
            AS Arta/Solar7                 v EAD                             2-0
            CF Garde Républicaine/SIAF     v AS Ali Sabieh/Djibouti Télécom  2-1
-  Fri Aug 2
+  Sun Aug 2
            AS Port                        v AES Djibouti                    3-0
            Gendarmerie Nationale          v ETP                             3-0
 
 ▪ Matchday 14
-  Tue Aug 6
+  Thu Aug 6
            AS Ali Sabieh/Djibouti Télécom v FC Dikhil                       0-2
-  Wed Aug 7
+  Fri Aug 7
            AS Arta/Solar7                 v ETP                             14-0
            ACS Hayableh                   v CF Garde Républicaine/SIAF      2-0
-  Thu Aug 8
+  Sat Aug 8
            AES Djibouti                   v Gendarmerie Nationale           2-1
            AS Port                        v EAD                             2-0
 
 ▪ Matchday 15
-  Tue Aug 13
+  Thu Aug 13
            CF Garde Républicaine/SIAF     v AES Djibouti                    1-0
-  Wed Aug 14
+  Fri Aug 14
            FC Dikhil                      v AS Arta/Solar7                  2-1
            Gendarmerie Nationale          v AS Port                         1-1
-  Thu Aug 15
+  Sat Aug 15
            EAD                            v ETP                             2-2
            ACS Hayableh                   v AS Ali Sabieh/Djibouti Télécom  2-2
 
 ▪ Matchday 16
-  Tue Aug 20
+  Thu Aug 20
            AS Ali Sabieh/Djibouti Télécom v Gendarmerie Nationale           4-2
-  Wed Aug 21
+  Fri Aug 21
            EAD                            v AES Djibouti                    0-4
            CF Garde Républicaine/SIAF     v AS Arta/Solar7                  0-0
-  Thu Aug 22
+  Sat Aug 22
            AS Port                        v ACS Hayableh                    4-1
            ETP                            v FC Dikhil                       1-15
 
 ▪ Matchday 17
-  Tue Aug 27
+  Thu Aug 27
            AS Arta/Solar7                 v Gendarmerie Nationale           3-2
-  Wed Aug 28
+  Fri Aug 28
            EAD                            v ACS Hayableh                    1-2
            FC Dikhil                      v AS Port                         0-0
-  Thu Aug 29
+  Sat Aug 29
            AES Djibouti                   v AS Ali Sabieh/Djibouti Télécom  1-2
            ETP                            v CF Garde Républicaine/SIAF      0-5
 
 ▪ Matchday 18
-  Tue Sep 3
+  Thu Sep 3
            AS Ali Sabieh/Djibouti Télécom v ETP                             4-0
-  Wed Sep 4
+  Fri Sep 4
            AES Djibouti                   v FC Dikhil                       0-3
            AS Port                        v AS Arta/Solar7                  3-0
-  Thu Sep 5
+  Sat Sep 5
            ACS Hayableh                   v Gendarmerie Nationale           1-3
            CF Garde Républicaine/SIAF     v EAD                             6-1

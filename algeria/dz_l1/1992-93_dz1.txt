@@ -1,6 +1,6 @@
 = Algeria | Algerian Ligue Professionnelle 1 1992/1993
 
-# Date       Wed Sep 02 1992 - Thu Aug 26 1993 (358d)
+# Date       Mon Oct 26 1992 - Thu Oct 21 1993 (360d)
 # Teams      16
 # Matches    240
 # Source     https://www.rsssf.org/tablesa/alg93.html
@@ -274,7 +274,7 @@
            WA Mostaganem    v ES Sétif          2-0
 
 ▪ Matchday 25
-  Wed Sep 2 1992
+  Thu Sep 2
            USM Blida        v MO Constantine    1-0
            USM El Harrach   v WA Tlemcen        3-1
            ES Sétif         v JS Bordj Menaïel  1-0
@@ -285,7 +285,7 @@
            JS Kabylie       v USM Annaba        5-0
 
 ▪ Matchday 26
-  Wed Sep 9
+  Thu Sep 9
            JS Bordj Menaïel v USM El Harrach    2-1
            CR Belouizdad    v USM Blida         1-1
            AS Aïn M'lila    v JS Kabylie        1-1
@@ -296,7 +296,7 @@
            WA Tlemcen       v ES Sétif          4-1
 
 ▪ Matchday 27
-  Sun Sep 13
+  Mon Sep 13
            ASM Oran         v MO Constantine    2-0
            JS Kabylie       v WA Tlemcen        4-1
            USM Blida        v JS Bordj Menaïel  2-1
@@ -307,7 +307,7 @@
            WA Mostaganem    v USM Annaba        0-0
 
 ▪ Matchday 28
-  Sun Oct 11
+  Mon Oct 11
            US Chaouia       v USM El Harrach    1-0
            MC Oran          v USM Blida         2-1
            JS Bordj Menaïel v JS Kabylie        0-0
@@ -318,7 +318,7 @@
            NA Hussein Dey   v ES Sétif          1-0
 
 ▪ Matchday 29
-  Wed Oct 14
+  Thu Oct 14
            CR Belouizdad    v MO Constantine    4-0
            WA Mostaganem    v WA Tlemcen        0-0
            ASM Oran         v JS Bordj Menaïel  1-0
@@ -329,7 +329,7 @@
            AS Aïn M'lila    v USM Annaba        3-0 [awarded]
 
 ▪ Matchday 30
-  Wed Oct 21
+  Thu Oct 21
            MC Alger         v USM El Harrach    0-0
            NA Hussein Dey   v USM Blida         2-1
            US Chaouia       v JS Kabylie        1-0

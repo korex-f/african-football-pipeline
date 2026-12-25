@@ -2,9 +2,10 @@
 
 # Date       Sat Sep 29 2007 - Tue May 20 2008 (234d)
 # Teams      12
-# Matches    133
+# Matches    132
 # Source     https://www.rsssf.org/tabless/swaz08.html
 # Left out   Mbabane Swallows v Mbabane Midas City  2007-11-24 (abandoned)
+# Left out   Mbabane Swallows v Young Buffaloes  2008-01-16 (cancelled)
 # Left out   Mbabane Highlanders v Illovo FC  2008-02-15 (abandoned)
 # Left out   Mhlambanyatsi Rovers v Manzini Wanderers  2008-03-22 (abandoned)
 
@@ -92,9 +93,7 @@
   Sun Dec 9
            Mhlambanyatsi Rovers   v Mbabane Midas City      0-0
            Umbelebele/Jomo Cosmos v Mbabane Highlanders     0-0
-  Wed Jan 16 2008
-           Mbabane Swallows       v Young Buffaloes         2-1
-  Tue May 20
+  Tue May 20 2008
            Mbabane Swallows       v Young Buffaloes         1-3
 
 ▪ Matchday 9

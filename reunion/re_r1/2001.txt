@@ -2,14 +2,14 @@
 
 # Date       Sat Mar 17 2001 - Sat Nov 17 2001 (245d)
 # Teams      14
-# Matches    183
+# Matches    182
 # Source     https://www.rsssf.org/tablesr/reunion01.html
+# Left out   AS Excelsior v SS Capricorne  2001-03-17 (cancelled)
 
 
 ▪ Matchday 1
   Sat Mar 17 2001
            JS Saint-Pierroise  v SS Dynamo            4-3
-           AS Excelsior        v SS Capricorne        2-0
            FC Les Avirons      v AS Possession        0-2
            AS Marsouins        v OCSA Léopards        3-1
            AS Jeanne d'Arc     v AS Saint-Louisienne  0-1
@@ -132,6 +132,9 @@
            OCSA Léopards       v SS Dynamo            1-1
   Wed Jun 27
            AS Marsouins        v SC Chaudron          3-0
+
+▪ Matchday 13
+  Fri Jun 22
            AS Saint-Louisienne v JS Saint-Pierroise   1-0
            OCSA Léopards       v AS Possession        0-3
            SS Capricorne       v RS Sainte-Suzanne    0-4
@@ -149,6 +152,9 @@
            AS Marsouins        v AS Possession        1-0
            JS Saint-Pierroise  v OCSA Léopards        1-0
            AS Jeanne d'Arc     v La Tamponnaise       0-0
+
+▪ Matchday 15
+  Fri Jul 13
            AS Marsouins        v FC Les Avirons       1-0
            OCSA Léopards       v RS Sainte-Suzanne    2-0
            SS Capricorne       v JS Sainte-Rosienne   3-1

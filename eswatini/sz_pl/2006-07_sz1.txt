@@ -4,7 +4,6 @@
 # Teams      12
 # Matches    132
 # Source     https://www.rsssf.org/tabless/swaz07.html
-# Source     https://ng.soccerway.com/match/malanti-chiefs-AsEjEjeR/young-buffaloes-Q7uAjorb/?mid=Wrl8hB9M
 # Left out   Mbabane Highlanders v Mbabane Midas City  2006-10-21 (abandoned)
 # Left out   Eleven Men In Flight v Manzini Wanderers  2007-04-21 (abandoned)
 # Left out   Mbabane Swallows v Mbabane Highlanders  2007-05-12 (cancelled)

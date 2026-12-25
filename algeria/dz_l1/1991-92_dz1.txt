@@ -1,6 +1,6 @@
 = Algeria | Algerian Ligue Professionnelle 1 1991/1992
 
-# Date       Tue Sep 03 1991 - Thu Jun 18 1992 (289d)
+# Date       Thu Oct 24 1991 - Mon Oct 12 1992 (354d)
 # Teams      16
 # Matches    240
 # Source     https://www.rsssf.org/tablesa/alg92.html
@@ -271,9 +271,7 @@
            USM Annaba       v JS Bordj Menaïel  3-3
 
 ▪ Matchday 25
-  Thu Sep 5 1991
-           MC Alger         v ASM Oran          1-1
-  Thu Jun 18 1992
+  Thu Jun 18
            MC Oran          v USM El Harrach    3-0
            JS Bordj Menaïel v USM Bel Abbès     2-0
            ES Sétif         v JSM Tiaret        3-0 [awarded]
@@ -281,9 +279,11 @@
            USM Annaba       v AS Aïn M'lila     1-2
            ES Guelma        v NA Hussein Dey    0-2
            MO Constantine   v JS Kabylie        3-0
+  Sat Sep 5
+           MC Alger         v ASM Oran          1-1
 
 ▪ Matchday 26
-  Tue Sep 3 1991
+  Thu Sep 3
            USM Bel Abbès    v MC Alger          1-0
            AS Aïn M'lila    v MC Oran           2-0
            NA Hussein Dey   v MO Constantine    2-0
@@ -294,7 +294,7 @@
            ASM Oran         v JS Bordj Menaïel  1-0
 
 ▪ Matchday 27
-  Sat Sep 14
+  Mon Sep 14
            ES Guelma        v USM El Harrach    1-0
            MO Constantine   v ASM Oran          1-3
            MC Oran          v USM Bel Abbès     4-3
@@ -305,7 +305,7 @@
            USM Annaba       v JS Kabylie        1-0
 
 ▪ Matchday 28
-  Tue Sep 17
+  Thu Sep 17
            WA Tlemcen       v MC Alger          0-0
            JSM Tiaret       v MC Oran           0-4
            USM Bel Abbès    v MO Constantine    2-2
@@ -316,9 +316,9 @@
            ES Sétif         v JS Bordj Menaïel  2-0
 
 ▪ Matchday 29
-  Sat Sep 21
+  Mon Sep 21
            USM Annaba       v ASM Oran          1-1
-  Thu Sep 26
+  Sat Sep 26
            AS Aïn M'lila    v USM El Harrach    1-1
            ES Guelma        v USM Bel Abbès     2-1
            MO Constantine   v JSM Tiaret        1-0
@@ -328,7 +328,7 @@
            NA Hussein Dey   v JS Kabylie        1-0
 
 ▪ Matchday 30
-  Sat Oct 12
+  Mon Oct 12
            CR Belouizdad    v MC Alger          1-1
            ES Sétif         v MC Oran           2-1
            WA Tlemcen       v MO Constantine    2-0

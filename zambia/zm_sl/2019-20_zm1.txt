@@ -1,11 +1,11 @@
 = Zambia | Super League 2019/2020
 
-# Date       Fri Jul 19 2019 - Sun Mar 08 2020 (233d)
+# Date       Sat Aug 31 2019 - Sun Aug 09 2020 (344d)
 # Teams      18
 # Matches    243
 # Source     https://www.rsssf.org/tablesz/zamb2020.html
 # Left out   Kansanshi Dynamos v Nakambala Leopards  2020-01-04 (abandoned)
-# Left out   Forest Rangers v Zanaco  2019-07-18 (cancelled)
+# Left out   Forest Rangers v Zanaco  2020-07-18 (cancelled)
 
 
 ▪ Matchday 1
@@ -264,9 +264,7 @@
            Zanaco                     v ZESCO United                3-0
 
 ▪ Matchday 19
-  Mon Jul 29 2019
-           Choma Eagles               v Zanaco                      0-1
-  Sat Jan 25 2020
+  Sat Jan 25
            Kansanshi Dynamos          v NAPSA Stars                 2-0
            Kabwe Youth Soccer Academy v Forest Rangers              0-1
            Nkwazi                     v Kabwe Warriors              1-1
@@ -277,11 +275,11 @@
   Wed Feb 5
            ZESCO United               v Nakambala Leopards          0-0
            Mufulira Wanderers         v Green Buffaloes             0-0
+  Wed Jul 29
+           Choma Eagles               v Zanaco                      0-1
 
 ▪ Matchday 20
-  Fri Jul 26 2019
-           Zanaco                     v Nkwazi                      0-0
-  Sat Feb 1 2020
+  Sat Feb 1
            Mufulira Wanderers         v Nkana                       0-0
            Forest Rangers             v Buildcon                    4-3
            Green Buffaloes            v Kansanshi Dynamos           1-0
@@ -292,6 +290,8 @@
            Power Dynamos              v Red Arrows                  0-1
   Wed Mar 4
            Lumwana Radiants           v ZESCO United                0-0
+  Sun Jul 26
+           Zanaco                     v Nkwazi                      0-0
 
 ▪ Matchday 21
   Sat Feb 15
@@ -321,11 +321,7 @@
            NAPSA Stars                v ZESCO United                2-1
 
 ▪ Matchday 23
-  Mon Jul 22 2019
-           Buildcon                   v Nakambala Leopards          3-0 [awarded]
-  Fri Aug 9
-           Forest Rangers             v Zanaco                      0-0
-  Sat Mar 7 2020
+  Sat Mar 7
            Nkana                      v Kabwe Warriors              1-0
            Lusaka Dynamos             v Kansanshi Dynamos           2-1
            Red Arrows                 v Mufulira Wanderers          0-3
@@ -334,6 +330,10 @@
   Sun Mar 8
            Kabwe Youth Soccer Academy v Lumwana Radiants            0-1
            ZESCO United               v Green Buffaloes             1-1
+  Wed Jul 22
+           Buildcon                   v Nakambala Leopards          3-0 [awarded]
+  Sun Aug 9
+           Forest Rangers             v Zanaco                      0-0
 
 ▪ Matchday 24
   Sat Feb 8
@@ -349,12 +349,7 @@
            Mufulira Wanderers         v ZESCO United                0-2
 
 ▪ Matchday 25
-  Fri Jul 19 2019
-           Buildcon                   v Power Dynamos               1-1
-           ZESCO United               v Kansanshi Dynamos           1-1
-  Mon Jul 22
-           Nkana                      v Zanaco                      3-0
-  Sat Feb 29 2020
+  Sat Feb 29
            Red Arrows                 v Lusaka Dynamos              0-2
            Choma Eagles               v Mufulira Wanderers          2-1
            Nkwazi                     v Green Buffaloes             0-2
@@ -362,24 +357,29 @@
   Sun Mar 1
            Kabwe Youth Soccer Academy v NAPSA Stars                 2-3
            Forest Rangers             v Lumwana Radiants            2-1
+  Sun Jul 19
+           Buildcon                   v Power Dynamos               1-1
+           ZESCO United               v Kansanshi Dynamos           1-1
+  Wed Jul 22
+           Nkana                      v Zanaco                      3-0
 
 ▪ Matchday 26
-  Wed Jul 31 2019
+  Fri Jul 31
            NAPSA Stars                v Buildcon                    2-0
-  Thu Aug 1
+  Sat Aug 1
            Lusaka Dynamos             v ZESCO United                0-1
            Lumwana Radiants           v Kabwe Warriors              0-1
            Red Arrows                 v Nkana                       2-2
-  Fri Aug 2
+  Sun Aug 2
            Green Buffaloes            v Kabwe Youth Soccer Academy  3-0 [awarded]
            Mufulira Wanderers         v Nkwazi                      0-1
            Nakambala Leopards         v Zanaco                      0-3 [awarded]
-  Sat Aug 3
+  Mon Aug 3
            Kansanshi Dynamos          v Choma Eagles                0-0
            Power Dynamos              v Forest Rangers              2-1
 
 ▪ Matchday 27
-  Tue Aug 6
+  Thu Aug 6
            Buildcon                   v Green Buffaloes             3-1
            Forest Rangers             v NAPSA Stars                 1-0
            Nkana                      v Nakambala Leopards          3-0 [awarded]
