@@ -23,6 +23,7 @@ without the hash ([class*=...]).
 """
 
 import re
+from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
 from datetime import date, datetime, time
 from typing import Any
@@ -365,20 +366,122 @@ def _season_years(season: str) -> list[int]:
     return sorted({int(y) for y in re.findall(r"\d{4}", season)})
 
 
+def stage_date_window(
+    rows: Sequence[ResultRow],
+    season: str,
+    *,
+    kickoffs: Mapping[str, date] | None = None,
+) -> tuple[int, int] | None:
+    """Return ``(first_month, first_year)`` for yearless rows of one stage.
+
+    For a single-year season or a stage with no yearless ``DD.MM.`` rows,
+    return ``None``. For a multi-year season, evaluate the rows of the stage
+    in chronological order (reversed from Soccerway's newest-first page
+    order, and sorted by ``round_number`` ascending when every row has a
+    round number). Explicit 4-digit row dates and known match-page kick-off
+    dates act as fixed anchors.
+
+    The chosen window gives:
+      1. the fewest backward jumps of more than 200 days below the highest
+         earlier date in chronological sequence;
+      2. then the fewest inferred dates outside ``[start_year, end_year]``;
+      3. then the fewest inferred dates in the wrong half (July to December
+         in ``start_year``, January to June in ``end_year``);
+      4. then the smallest distance from the first yearless month in
+         chronological sequence.
+    """
+    years = _season_years(season)
+    if len(years) < 2:
+        return None
+    start_year, end_year = years[0], years[-1]
+
+    chronological = list(reversed(rows))
+    if chronological and all(r.round_number is not None for r in chronological):
+        chronological.sort(key=lambda r: r.round_number or 0)
+
+    entries: list[tuple[date | None, tuple[int, int] | None]] = []
+    for row in chronological:
+        fixed = kickoffs.get(row.match_id) if kickoffs else None
+        if fixed is not None:
+            entries.append((fixed, None))
+            continue
+        found = ROW_DATE_PATTERN.match((row.date or "").strip())
+        if found is None:
+            continue
+        day_s, month_s, year_s, _, _ = found.groups()
+        day, month = int(day_s), int(month_s)
+        if year_s is not None:
+            try:
+                entries.append((date(int(year_s), month, day), None))
+            except ValueError:
+                continue
+        elif 1 <= month <= 12 and 1 <= day <= 31:
+            entries.append((None, (month, min(day, 28))))
+
+    yearless = [md for fixed, md in entries if fixed is None and md is not None]
+    if not yearless:
+        return None
+
+    first_month_seen = yearless[0][0]
+    best: tuple[tuple[int, int, int, int], tuple[int, int]] | None = None
+    for first_year in sorted({start_year - 1, start_year, end_year}):
+        for first_month in range(1, 13):
+            days: list[date] = []
+            inferred: list[date] = []
+            for fixed, md in entries:
+                if fixed is not None:
+                    days.append(fixed)
+                elif md is not None:
+                    month, day = md
+                    target_year = first_year if month >= first_month else first_year + 1
+                    candidate = date(target_year, month, day)
+                    days.append(candidate)
+                    inferred.append(candidate)
+            jumps = 0
+            running_max = days[0]
+            for current in days[1:]:
+                if current > running_max:
+                    running_max = current
+                elif (running_max - current).days > 200:
+                    jumps += 1
+            outside = sum(not start_year <= d.year <= end_year for d in inferred)
+            wrong_half = sum(
+                d.year != (start_year if d.month >= 7 else end_year) for d in inferred
+            )
+            distance = min(
+                (first_month - first_month_seen) % 12,
+                (first_month_seen - first_month) % 12,
+            )
+            score = (jumps, outside, wrong_half, distance)
+            if best is None or score < best[0]:
+                best = (score, (first_month, first_year))
+    return best[1] if best is not None else None
+
+
 def row_datetime(
-    text: str | None, season: str, near: date | None = None
+    text: str | None,
+    season: str,
+    near: date | None = None,
+    *,
+    date_window: tuple[int, int] | None = None,
 ) -> tuple[date | None, time | None]:
     """Give the date and the time of a results row.
 
     A row without the year ('03.04. 15:00') gets a year of the season label.
-    In a season over two years, the year is the one that puts the date
+    When ``date_window=(first_month, first_year)`` is given, a month on or
+    after ``first_month`` gets ``first_year``, and an earlier month gets
+    ``first_year + 1`` (falling back to the candidate list on an invalid
+    date such as 29 February in a non-leap year). Without ``date_window``,
+    in a season over two years, the year is the one that puts the date
     nearest to 'near' (the date of the row above it on the page). Without
     'near', a month from July is in the first year.
 
     Args:
-        text:   The date text of the row, for example '23.05. 15:00'.
-        season: The season label, for example '2025/2026'.
-        near:   The date of a nearby row, or None.
+        text:        The date text of the row, for example '23.05. 15:00'.
+        season:      The season label, for example '2025/2026'.
+        near:        The date of a nearby row, or None.
+        date_window: Optional ``(first_month, first_year)`` from
+                     ``stage_date_window()``.
 
     Returns:
         The date and the time; None for a part that the text does not give.
@@ -393,6 +496,14 @@ def row_datetime(
             kickoff = time(int(hour), int(minute))
         except ValueError:
             kickoff = None
+
+    if year is None and date_window is not None:
+        first_month, first_year = date_window
+        target_year = first_year if int(month) >= first_month else first_year + 1
+        try:
+            return date(target_year, int(month), int(day)), kickoff
+        except ValueError:
+            pass
 
     if year is not None:
         years = [int(year)]
@@ -422,6 +533,7 @@ def to_source_match(
     timezone: str,
     raw_documents: tuple[str, ...] = (),
     near: date | None = None,
+    date_window: tuple[int, int] | None = None,
 ) -> SourceMatch | None:
     """
     Make a SourceMatch from a results row and its match page.
@@ -445,6 +557,8 @@ def to_source_match(
         raw_documents: The sha256 values of the pages that gave the data.
         near:          The date of the row above on the page, for a row
                        date without the year (row_datetime()).
+        date_window:   Optional ``(first_month, first_year)`` from
+                       ``stage_date_window()``.
 
     Returns:
         A SourceMatch, or None if the row has no usable match.
@@ -475,7 +589,9 @@ def to_source_match(
     if page and page.kickoff:
         match_date, kickoff_local = page.kickoff.date(), page.kickoff.time()
     else:
-        match_date, kickoff_local = row_datetime(row.date, season, near)
+        match_date, kickoff_local = row_datetime(
+            row.date, season, near, date_window=date_window
+        )
 
     ht_home = ht_away = None
     if page and page.halftime and has_goals:

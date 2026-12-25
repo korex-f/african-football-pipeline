@@ -12,7 +12,11 @@ from typing import Any
 import pytest
 from pydantic import ValidationError
 
+from african_football.models.league_model import LeagueConfig
+from african_football.models.season_model import SeasonRecord, SeasonStatus
 from african_football.models.source_match import MatchStatus, SourceMatch
+from african_football.sources.base import RawDocument
+from african_football.sources.soccerway.adapter import SoccerwayAdapter
 from african_football.sources.soccerway.parser import (
     MatchPage,
     ResultRow,
@@ -21,8 +25,10 @@ from african_football.sources.soccerway.parser import (
     parse_results_page,
     parse_round,
     row_datetime,
+    stage_date_window,
     to_source_match,
 )
+from african_football.utils.logger import PipelineLogger
 
 FIXTURES = Path(__file__).parent.parent / "fixtures" / "soccerway"
 
@@ -297,3 +303,175 @@ def test_parse_match_page_ignores_invalid_kickoff(bad_kickoff):
 
 def test_row_datetime_ignores_invalid_clock_time():
     assert row_datetime("15.09.2023 25:00", "2023/2024") == (date(2023, 9, 15), None)
+
+
+def test_row_datetime_with_date_window_and_leap_day_fallback():
+    assert row_datetime("18.07.", "2025/2026", date_window=(11, 2025)) == (
+        date(2026, 7, 18),
+        None,
+    )
+    assert row_datetime("08.11.", "2025/2026", date_window=(11, 2025)) == (
+        date(2025, 11, 8),
+        None,
+    )
+    # 29 February in 2023/2024 falls back to the valid leap-year candidate.
+    assert row_datetime("29.02.", "2023/2024", date_window=(7, 2022)) == (
+        date(2024, 2, 29),
+        None,
+    )
+
+
+def test_stage_date_window_returns_none_for_single_year_or_explicit_years():
+    rows = [_row(match_id="m1", date="20.03.")]
+    assert stage_date_window(rows, "2024") is None
+    explicit = [_row(match_id="m2", date="20.03.2024")]
+    assert stage_date_window(explicit, "2023/2024") is None
+
+
+def test_stage_date_window_sl_pl_2025_2026_newest_first():
+    # Bug A (sl_pl 2025/2026): newest-first rows from Round 34 (18.07.) down to
+    # Round 1 (08.11.). Every Jan-Jul row must get 2026 and Nov-Dec must get 2025.
+    rows = [
+        _row(match_id="r34", round_name="Round 34", round_number=34, date="18.07."),
+        _row(match_id="r33", round_name="Round 33", round_number=33, date="11.07."),
+        _row(match_id="r30", round_name="Round 30", round_number=30, date="20.06."),
+        _row(match_id="r20", round_name="Round 20", round_number=20, date="15.03."),
+        _row(match_id="r9", round_name="Round 9", round_number=9, date="02.01."),
+        _row(match_id="r8", round_name="Round 8", round_number=8, date="28.12."),
+        _row(match_id="r1", round_name="Round 1", round_number=1, date="08.11."),
+    ]
+    window = stage_date_window(rows, "2025/2026")
+    assert window is not None
+    dates = {
+        r.match_id: row_datetime(r.date, "2025/2026", date_window=window)[0]
+        for r in rows
+    }
+    assert dates == {
+        "r34": date(2026, 7, 18),
+        "r33": date(2026, 7, 11),
+        "r30": date(2026, 6, 20),
+        "r20": date(2026, 3, 15),
+        "r9": date(2026, 1, 2),
+        "r8": date(2025, 12, 28),
+        "r1": date(2025, 11, 8),
+    }
+
+
+def test_stage_date_window_za_psl_2000_2001_postponed_matches():
+    # Bug B (za_psl 2000/2001): Round 3 (Aug 2000) contains postponed matches
+    # played on 14.02. and 17.01. (both must be 2001, not 2000).
+    rows = [
+        _row(match_id="r34", round_name="Round 34", round_number=34, date="09.06."),
+        _row(match_id="r20", round_name="Round 20", round_number=20, date="10.02."),
+        _row(match_id="r10", round_name="Round 10", round_number=10, date="18.11."),
+        _row(match_id="r4", round_name="Round 4", round_number=4, date="19.08."),
+        _row(match_id="r3p2", round_name="Round 3", round_number=3, date="14.02."),
+        _row(match_id="r3p1", round_name="Round 3", round_number=3, date="17.01."),
+        _row(match_id="r3", round_name="Round 3", round_number=3, date="12.08."),
+        _row(match_id="r1", round_name="Round 1", round_number=1, date="08.08."),
+    ]
+    window = stage_date_window(rows, "2000/2001")
+    assert window is not None
+    dates = {
+        r.match_id: row_datetime(r.date, "2000/2001", date_window=window)[0]
+        for r in rows
+    }
+    assert dates["r3p2"] == date(2001, 2, 14)
+    assert dates["r3p1"] == date(2001, 1, 17)
+    assert dates["r3"] == date(2000, 8, 12)
+    assert dates["r1"] == date(2000, 8, 8)
+    assert dates["r34"] == date(2001, 6, 9)
+
+
+def test_stage_date_window_uses_kickoff_anchors():
+    rows = [
+        _row(
+            match_id="r34_awrd", round_name="Round 34", round_number=34, date="18.07."
+        ),
+        _row(
+            match_id="r34_played", round_name="Round 34", round_number=34, date="18.07."
+        ),
+        _row(match_id="r1", round_name="Round 1", round_number=1, date="08.11."),
+    ]
+    window = stage_date_window(
+        rows,
+        "2025/2026",
+        kickoffs={"r34_played": date(2026, 7, 18)},
+    )
+    assert window is not None
+    assert row_datetime("18.07.", "2025/2026", date_window=window)[0] == date(
+        2026, 7, 18
+    )
+
+
+def test_adapter_parse_infers_stage_window_from_newest_first_results(tmp_path):
+    def _html_row(match_id: str, date_text: str) -> str:
+        return (
+            f'<div class="event__match" id="g_1_{match_id}">'
+            f'<a class="eventRowLink" href="/match/a/b/?mid={match_id}"></a>'
+            f'<div data-testid="wcl-stageTime">'
+            f'<span class="wcl-dateContent_abc">{date_text}</span>'
+            f"</div>"
+            f'<div class="event__homeParticipant"><span class="wcl-name_abc">Team A</span></div>'
+            f'<div class="event__awayParticipant"><span class="wcl-name_abc">Team B</span></div>'
+            f'<span class="event__score--home">2</span>'
+            f'<span class="event__score--away">1</span>'
+            f"</div>"
+        )
+
+    results_html = (
+        '<div class="headerLeague__wrapper">'
+        '<div class="headerLeague__title-text">Premier League</div></div>'
+        '<div class="event__round">Round 34</div>'
+        + _html_row("r34", "18.07.")
+        + '<div class="event__round">Round 30</div>'
+        + _html_row("r30", "20.06.")
+        + '<div class="event__round">Round 9</div>'
+        + _html_row("r9", "02.01.")
+        + '<div class="event__round">Round 8</div>'
+        + _html_row("r8", "28.12.")
+        + '<div class="event__round">Round 1</div>'
+        + _html_row("r1", "08.11.")
+    )
+    results_url = (
+        "https://ng.soccerway.com/sierra-leone/premier-league-2025-2026/results/"
+    )
+    doc = RawDocument(
+        source="soccerway",
+        url=results_url,
+        path="results.html",
+        sha256="abc123",
+        fetched_at=datetime(2026, 7, 20, 12, 0),
+        timezone="Africa/Freetown",
+    )
+
+    class _StubStore:
+        def load(self, document: RawDocument) -> str:
+            assert document.url == results_url
+            return results_html
+
+    league = LeagueConfig(
+        country="sierra_leone",
+        code="sl_pl",
+        name="Premier League",
+        slug="premier-league",
+        timezone="Africa/Freetown",
+        fetch_halftime=False,
+    )
+    season = SeasonRecord(
+        season="2025/2026",
+        start_year=2025,
+        end_year=2026,
+        status=SeasonStatus.COMPLETED,
+        url=results_url,
+    )
+    adapter = SoccerwayAdapter(PipelineLogger(tmp_path / "logs"))
+    matches = adapter.parse(league, season, [doc], _StubStore())  # type: ignore[arg-type]
+    by_id = {m.source_match_id: m.match_date for m in matches}
+    assert by_id == {
+        "r34": date(2026, 7, 18),
+        "r30": date(2026, 6, 20),
+        "r9": date(2026, 1, 2),
+        "r8": date(2025, 12, 28),
+        "r1": date(2025, 11, 8),
+    }

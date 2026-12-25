@@ -139,8 +139,13 @@ SOURCE_PAGES = """
     ORDER BY d.url
 """
 
-# Missing or invalid dates on the chosen source filled from a paired match in
-# another source that agrees on both status and score (decision 36).
+# Maximum backward jump (days) before the highest earlier numbered round's
+# median date that marks a date as an anomalous typo candidate for repair
+# from a higher-priority paired source.
+ANOMALOUS_BACKWARD_DAYS = 60
+
+# Missing or differing dates on the chosen source filled from a paired match
+# in another source that agrees on both status and score (decision 36).
 PAIRED_DATES = """
     WITH latest AS (
         SELECT max(r.run_id) AS run_id
@@ -173,9 +178,9 @@ PAIRED_DATES = """
     INNER JOIN pairs AS p ON p.target_pk = target.source_match_pk
     INNER JOIN source_matches AS other ON other.source_match_pk = p.other_pk
     WHERE
-        target.match_date IS NULL
-        AND other.match_date IS NOT NULL
+        other.match_date IS NOT NULL
         AND other.source <> target.source
+        AND (target.match_date IS NULL OR other.match_date <> target.match_date)
 """
 
 
@@ -365,25 +370,75 @@ def submission_path(
     return out_dir / league.country / league.code / name
 
 
+def _earlier_round_medians(matches: Sequence[SourceMatch]) -> dict[str, date]:
+    """Return the highest earlier numbered round median date per match ID.
+
+    Groups dated matches by ``(stage, round_number)``, walks each stage's
+    rounds in ascending ``round_number`` order, and records the running
+    maximum median date seen in earlier rounds.
+    """
+    by_stage_round: dict[str, dict[int, list[SourceMatch]]] = {}
+    for m in matches:
+        if m.round_number is None or m.match_date is None:
+            continue
+        by_stage_round.setdefault(m.stage or "", {}).setdefault(
+            m.round_number, []
+        ).append(m)
+
+    refs: dict[str, date] = {}
+    for rounds in by_stage_round.values():
+        running_max_median: date | None = None
+        for round_num in sorted(rounds):
+            round_matches = rounds[round_num]
+            if running_max_median is not None:
+                for m in round_matches:
+                    refs[m.source_match_id] = running_max_median
+            median_ordinal = int(
+                statistics.median_low(
+                    m.match_date.toordinal()
+                    for m in round_matches
+                    if m.match_date is not None
+                )
+            )
+            round_median = date.fromordinal(median_ordinal)
+            if running_max_median is None or round_median > running_max_median:
+                running_max_median = round_median
+    return refs
+
+
 def backfill_missing_dates(
     conn: psycopg.Connection,
     league: LeagueConfig,
     season: SubmissionSeason,
     matches: Sequence[SourceMatch],
 ) -> tuple[list[SourceMatch], list[str]]:
-    """Fill missing match_date values from paired matches in another source.
+    """Fill missing dates and repair severe backward typos from match_pairs.
 
     Only uses pairs in match_pairs where same_status and same_score are both
-    true. Prefers sources in SOURCE_PRIORITY order when multiple pairs exist.
+    true. For missing dates, prefers sources in SOURCE_PRIORITY order. For
+    dated matches that jump more than ANOMALOUS_BACKWARD_DAYS before the
+    highest earlier numbered round median in the same stage, replaces the
+    date only when a strictly higher-priority source supplies a date that
+    differs by more than ANOMALOUS_BACKWARD_DAYS and does not jump more than
+    ANOMALOUS_BACKWARD_DAYS before that earlier round median.
 
     Returns:
         The updated matches and any extra source URLs that supplied dates.
     """
-    if all(m.match_date is not None for m in matches):
+    earlier_refs = _earlier_round_medians(matches)
+    anomalous_ids = {
+        m.source_match_id
+        for m in matches
+        if m.match_date is not None
+        and (ref := earlier_refs.get(m.source_match_id)) is not None
+        and (ref - m.match_date).days > ANOMALOUS_BACKWARD_DAYS
+    }
+    if not anomalous_ids and all(m.match_date is not None for m in matches):
         return list(matches), []
 
     candidates: dict[str, list[tuple[int, date, str | None]]] = {}
     priority = {src: idx for idx, src in enumerate(SOURCE_PRIORITY)}
+    season_rank = priority.get(season.source, len(SOURCE_PRIORITY))
     for match_id, other_date, other_source, other_url in conn.execute(
         PAIRED_DATES, (league.code, season.label, season.source)
     ).fetchall():
@@ -396,7 +451,26 @@ def backfill_missing_dates(
     updated: list[SourceMatch] = []
     extra_sources: list[str] = []
     for m in matches:
-        options = candidates.get(m.source_match_id) if m.match_date is None else None
+        raw_options = candidates.get(m.source_match_id)
+        if not raw_options:
+            updated.append(m)
+            continue
+
+        if m.match_date is None:
+            options = raw_options
+        elif m.source_match_id in anomalous_ids:
+            ref = earlier_refs[m.source_match_id]
+            match_date = m.match_date
+            options = [
+                opt
+                for opt in raw_options
+                if opt[0] < season_rank
+                and abs((opt[1] - match_date).days) > ANOMALOUS_BACKWARD_DAYS
+                and (ref - opt[1]).days <= ANOMALOUS_BACKWARD_DAYS
+            ]
+        else:
+            options = []
+
         if not options:
             updated.append(m)
             continue
@@ -415,10 +489,12 @@ def season_text(
 ) -> str:
     """Give the Football.TXT text of one season (decision 47).
 
-    The team names are the canonical names. Missing dates on the chosen
-    source are filled from verified match_pairs in another source when
-    available. The '# Source' lines list the pages of the chosen source plus
-    any source URL that supplied a backfilled date.
+    The team names are the canonical names. Missing dates and severe
+    backward-jumping date typos on the chosen source are repaired from
+    verified match_pairs in another source when available. The '# Source'
+    lines list the pages of the chosen source (falling back to distinct
+    match ``source_url`` values when no raw_documents rows exist) plus any
+    source URL that supplied a repaired date.
     """
     matches = read_season_matches(conn, league.code, season.label, season.source)
     matches, extra_sources = backfill_missing_dates(conn, league, season, matches)
@@ -430,6 +506,8 @@ def season_text(
             SOURCE_PAGES, (league.code, season.label, season.source)
         ).fetchall()
     ]
+    if not sources:
+        sources = sorted({m.source_url for m in matches if m.source_url})
     for url in extra_sources:
         if url not in sources:
             sources.append(url)

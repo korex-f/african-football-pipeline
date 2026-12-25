@@ -11,12 +11,14 @@ teams:
   - canonical: "Bakau United FC"
     slug: "bakau-united"
     aliases:
+      - "Bakau"
       - "Bakau U."
       - "Bakau United"
 
   - canonical: "Banjul United"
     slug: "banjul-united"
-    aliases: []
+    aliases:
+      - "Banjul Utd"
 
   - canonical: "BK Milan"
     slug: "bk-milan"
@@ -29,7 +31,8 @@ teams:
 
   - canonical: "Brikama United"
     slug: "brikama-united"
-    aliases: []
+    aliases:
+      - "Brikama U."
 
   - canonical: "BST Galaxy"
     slug: "bst-galaxy"
@@ -74,6 +77,7 @@ teams:
   - canonical: "Gambia Ports Authority FC"
     slug: "ports-authority-banjul"
     aliases:
+      - "Gambia Ports"
       - "Gambia Ports Authority"
       - "GPA"
       - "Port"

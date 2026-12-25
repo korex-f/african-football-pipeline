@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## Unreleased: Fix Soccerway stage date windows, submission `# Source` fallback, and backward date typos (ADR 67)
+
+**What happened:** Added `stage_date_window()` and an optional `date_window` parameter on `row_datetime()` / `to_source_match()` in `src/african_football/sources/soccerway/parser.py`, wired per-stage window inference into `SoccerwayAdapter.parse()`, added a `source_url` fallback for `# Source` and cross-source repair for severe backward-jumping dates in `src/african_football/pipeline/submission.py`, added four Gambia Soccerway team aliases in `config/canonical_teams/gambia_gm_gfa.yaml`, and recorded [decision 67](docs/decisions/0067-soccerway-stage-window-and-submission-source-date-repair.md).
+
+**Why it was necessary:** Soccerway's newest-first results pages poisoned `near` for `sl_pl 2025/2026` (July 2026 assigned to 2025) and pushed two postponed `za_psl 2000/2001` Round 3 matches into early 2000. In submission exports, 13 seasons without non-match `raw_documents` rows omitted `# Source`, and `gm_gfa 2014` Rounds 21–22 carried RSSSF `Jan` typos for `Jun` with four unpaired Soccerway team names.
+
+**How the project did it:** Reversed each stage into chronological order to choose `(first_month, first_year)` with explicit 4-digit dates and match-page kick-offs as anchors, keeping `row_datetime()` backwards-compatible. Added `sorted({m.source_url for m in matches if m.source_url})` as fallback when `SOURCE_PAGES` is empty. Generalized `PAIRED_DATES` and `backfill_missing_dates()` to repair dates jumping more than 60 days before the highest earlier numbered round median only from a strictly higher-priority source agreeing on `same_status AND same_score`. Added `"Bakau"`, `"Banjul Utd"`, `"Brikama U."`, and `"Gambia Ports"` to `gambia_gm_gfa.yaml`.
+
+**Verification:** Added unit tests in `tests/unit/test_soccerway_parser.py` and `tests/unit/test_submission.py`. Verified with `.venv/bin/pytest -q`, `.venv/bin/ruff check .`, `.venv/bin/ruff format --check .`, and `.venv/bin/basedpyright`.
+
+**Trade-offs:** Small typos under 60 days and backward jumps inside unnumbered rounds are left unchanged to avoid altering legitimate rescheduled fixtures.
+
 ## December 2026: Wire Global Sports Archive (GSA) into `SOURCE_PRIORITY` and ADR 66
 
 **What happened:** Wired `GsaAdapter` into `src/african_football/pipeline/source_manager.py` and `src/african_football/pipeline/run.py` with `SOURCES = SOURCE_PRIORITY = ("soccerway", "gsa", "rsssf")`, added unit tests across `tests/unit/`, and recorded the change in `docs/decisions/0066-wire-gsa-into-source-priority.md`. Left `config/leagues.yaml` unchanged.
