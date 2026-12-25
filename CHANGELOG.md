@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## Unreleased: Add South Africa playoff match overrides and Global Sports Archive Wave 1 URLs (ADR 70)
+
+**What happened:** Added 13 audited `expected_matches` overrides (`2011/2012` to `2023/2024`) for `za_psl` and 10 verified Wave 1 `gsa_url` entries (`ma_botola`, `eg_pl`, `za_psl`, `mu_sl`, `cg_l1`, `dj_pl`, `gw_cn`, `na_pl`, `re_r1`, `znz_pl`) in `config/leagues.yaml`. Added real-config validation tests in `tests/unit/test_config_loader.py` and recorded [decision 70](docs/decisions/0070-za-playoff-overrides-and-gsa-wave-1-rollout.md).
+
+**Why it was necessary:** On RSSSF pages `zaf2012` to `zaf2024`, South Africa's 16-team Premiership (`240` matches) includes a Promotion/Relegation Playoff (`6` matches, or `2` in `2020/2021`) with 2 second-tier clubs, raising the distinct team count to `18` (`18 * 17 = 306` default expected matches) and preventing export of 13 complete seasons. In parallel, `GsaAdapter` was wired into `SOURCE_PRIORITY` in [decision 66](docs/decisions/0066-wire-gsa-into-source-priority.md) with opt-in `gsa_url` discovery, and the 6 non-Soccerway leagues plus 4 priority leagues needed verified live GSA URLs to begin Wave 1 collection.
+
+**How the project did it:** Set `za_psl` `expected_matches` to `246` for `2011/2012`–`2019/2020` and `2021/2022`–`2023/2024` and `242` for `2020/2021` based on the Neon database audit. Added canonical `/en/soccer/competition/<slug>/<id>` `gsa_url` values for the 10 Wave 1 leagues. Added unit tests in `tests/unit/test_config_loader.py` asserting canonical format and uniqueness of all `gsa_url` entries and verifying all 13 `za_psl` overrides.
+
+**Verification:** Verified all 10 GSA URLs return `HTTP 200` and parse cleanly with `parse_competition_meta()`, confirmed all 13 `za_psl` seasons in Neon have exact match counts with 0 unmatched canonical teams, and ran `pytest -q tests/unit/`, `ruff check .`, `ruff format --check .`, and `basedpyright`.
+
+**Trade-offs:** Wave 1 enables GSA on 10 of 49 leagues first so canonical team aliases for new GSA club spellings can be reviewed incrementally before rolling out later waves.
+
 ## Unreleased: Anchor RSSSF date windows with explicit years and shared forward-wrap resolution (ADR 68)
 
 **What happened:** Added `_DateResolver` in `src/african_football/sources/rsssf/parser.py` to share progressive date resolution between `_date_window()` and `parse_lines()`, included explicit-year dates in window jump checks, lowered the backward-wrap limit from `200` to `183` days, and prevented single forward spikes over `200` days from setting `seen_next_year`. Added offline unit tests in `tests/unit/test_rsssf_parser.py` and recorded [decision 68](docs/decisions/0068-rsssf-explicit-year-and-long-season-dates.md).

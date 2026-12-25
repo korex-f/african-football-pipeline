@@ -6,6 +6,7 @@ Tests cover valid configs, missing files, malformed YAML structures,
 and incomplete league entries.
 """
 
+import re
 from datetime import date
 
 import psycopg
@@ -311,6 +312,56 @@ class TestLoadLeagues:
             ):
                 start, end = parse_season_label(label)
                 assert start <= end, (league.code, label)
+
+    def test_real_config_has_valid_and_unique_gsa_urls(self):
+        gsa_url_re = re.compile(
+            r"https://globalsportsarchive\.com/en/soccer/competition/[a-z0-9-]+/\d+"
+        )
+        gsa_entries = [
+            (league.code, league.gsa_url)
+            for league in load_leagues("config/leagues.yaml")
+            if league.gsa_url is not None
+        ]
+        wave_1_codes = {
+            "ma_botola",
+            "eg_pl",
+            "za_psl",
+            "mu_sl",
+            "cg_l1",
+            "dj_pl",
+            "gw_cn",
+            "na_pl",
+            "re_r1",
+            "znz_pl",
+        }
+        assert wave_1_codes <= {code for code, _ in gsa_entries}
+        for code, url in gsa_entries:
+            assert url.startswith(
+                "https://globalsportsarchive.com/en/soccer/competition/"
+            ), (code, url)
+            assert gsa_url_re.fullmatch(url), (code, url)
+        assert len({url for _, url in gsa_entries}) == len(gsa_entries)
+
+    def test_real_config_za_psl_has_playoff_expected_matches(self):
+        leagues = {
+            league.code: league for league in load_leagues("config/leagues.yaml")
+        }
+        expected = {
+            "2011/2012": 246,
+            "2012/2013": 246,
+            "2013/2014": 246,
+            "2014/2015": 246,
+            "2015/2016": 246,
+            "2016/2017": 246,
+            "2017/2018": 246,
+            "2018/2019": 246,
+            "2019/2020": 246,
+            "2020/2021": 242,
+            "2021/2022": 246,
+            "2022/2023": 246,
+            "2023/2024": 246,
+        }
+        assert leagues["za_psl"].expected_matches == expected
 
     def test_empty_leagues_list(self, tmp_path):
         config_file = write_yaml(tmp_path, {"leagues": []})

@@ -21,6 +21,8 @@
 #   Such a season gets no submission file (decision 44). The pipeline also
 #   holds back a season with fewer than 4 teams, or fewer than half the
 #   median of the league, if it has no expected_matches value.
+# gsa_url: optional; the Global Sports Archive competition URL of the league
+#   (decision 64).
 
 leagues:
   - code: npfl
@@ -91,6 +93,7 @@ leagues:
     submission_code: eg1
     rsssf_index: tablese/egychamp.html
     rsssf_section: National League
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/ora-league-2026-2027/81241"
     expected_matches:
       # 16 teams: 240 league matches and a relegation playoff of 1 match.
       # RSSSF page egy98.
@@ -218,6 +221,7 @@ leagues:
     timezone: Africa/Brazzaville
     submission_code: cg1
     rsssf_index: tablesk/kongchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/championnat-national-ligue-1-2026-2027/82566"
     expected_matches:
       # Last four rounds not played due to Covid-19; AS Otohô declared champions
       # (decision 44). RSSSF page kong2020: 154 league matches (final table
@@ -232,6 +236,7 @@ leagues:
     timezone: Africa/Djibouti
     submission_code: dj1
     rsssf_index: tablesd/djichamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/premiere-division-2025-2026/77927"
     incomplete_seasons:
       # The list of champions links the Super Ligue: a second stage of the
       # top 5 teams (20 matches), not the league season (decision 53).
@@ -351,6 +356,7 @@ leagues:
     timezone: Africa/Bissau
     submission_code: gw1
     rsssf_index: tablesg/gbischamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/campeonato-nacional-da-1a-divisao-2023-2024/71046"
 
   - code: ci_l1
     name: Ivory Coast Ligue 1
@@ -454,6 +460,7 @@ leagues:
     timezone: Indian/Mauritius
     submission_code: mu1
     rsssf_index: tablesm/maurichamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/national-super-league-2025-2026/78677"
     incomplete_seasons:
       # No league competition in 2000; the RSSSF list of champions links 2000
       # to mauri01.html and repeats 2000/2001.
@@ -473,6 +480,7 @@ leagues:
     timezone: Africa/Casablanca
     submission_code: ma1
     rsssf_index: tablesm/marochamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/botola-pro-inwi-1-2026-2027/81599"
 
   - code: mz_mocambola
     name: Moçambola
@@ -495,6 +503,7 @@ leagues:
     rsssf_section:
       - "Namibia National Soccer League"
       - "Since independence"
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/namibia-premier-football-league-2025-2026/77632"
 
   - code: ne_sl
     name: Niger Super Ligue
@@ -598,6 +607,25 @@ leagues:
       - "La Mercy Beach League"
       - "Coca Cola Challenge"
       - "PSL"
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/betway-premiership-2026-2027/80296"
+    expected_matches:
+      # 16 Premiership teams (240 league matches) and a promotion/relegation
+      # playoff with 2 second-tier teams (18 teams total; 6 playoff matches,
+      # or 2 in 2020/2021). RSSSF pages zaf2012 to zaf2024 (decision 70).
+      "2011/2012": 246
+      "2012/2013": 246
+      "2013/2014": 246
+      "2014/2015": 246
+      "2015/2016": 246
+      "2016/2017": 246
+      "2017/2018": 246
+      "2018/2019": 246
+      "2019/2020": 246
+      # 240 league matches and 2 promotion/relegation playoff matches.
+      "2020/2021": 242
+      "2021/2022": 246
+      "2022/2023": 246
+      "2023/2024": 246
 
   - code: sd_pl
     name: Sudan Premier League
@@ -685,6 +713,7 @@ leagues:
     fetch_halftime: false
     timezone: Africa/Dar_es_Salaam
     rsssf_index: tablesz/zanzchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/pbz-premier-league-2025-2026/77805"
 
   - code: re_r1
     name: Réunion Régionale 1
@@ -693,3 +722,4 @@ leagues:
     fetch_halftime: false
     timezone: Indian/Reunion
     rsssf_index: tablesr/reunionchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/regionale-1-2026/78674"
