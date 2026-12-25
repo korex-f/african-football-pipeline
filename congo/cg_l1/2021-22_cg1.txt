@@ -1,0 +1,318 @@
+= Congo | Ligue 1 2021/2022
+
+# Date       Sat Dec 11 2021 - Sun Jun 12 2022 (183d)
+# Teams      14
+# Matches    182
+# Source     https://globalsportsarchive.com/en/soccer/competition/championnat-national-direct-ligue-1-2021-2022/63443
+
+
+▪ Matchday 1
+  Sat Dec 11 2021
+           FC Kondzo              v AS Otohô d'Oyo          0-1
+           Patronage Sainte-Anne  v AS BNG                  0-4
+  Sun Dec 12
+           AS Nico-Nicoyé         v AS V.Club Mokanda       0-1
+           JS Talangaï            v CSMD Diables Noirs      1-1
+           AC Léopards de Dolisie v AS Inter Club           1-0
+           AS Cheminots           v FC Nathaly's            0-0
+           CARA de Brazzaville    v AS Étoile du Congo      0-0
+
+▪ Matchday 2
+  Sat Dec 18
+           JS Talangaï            v Patronage Sainte-Anne   3-0
+           FC Nathaly's           v CARA de Brazzaville     1-0
+  Sun Dec 19
+           AS Cheminots           v AS BNG                  1-1
+           FC Kondzo              v CSMD Diables Noirs      0-0
+           AC Léopards de Dolisie v AS V.Club Mokanda       3-0
+           AS Nico-Nicoyé         v AS Otohô d'Oyo          1-1
+           AS Inter Club          v AS Étoile du Congo      0-0
+
+▪ Matchday 3
+  Wed Dec 22
+           FC Kondzo              v AC Léopards de Dolisie  0-1
+           CARA de Brazzaville    v AS Otohô d'Oyo          0-3 [awarded]
+  Thu Dec 23
+           AS BNG                 v AS Nico-Nicoyé          2-1
+           AS V.Club Mokanda      v AS Inter Club           0-1
+           Patronage Sainte-Anne  v FC Nathaly's            0-1
+           AS Cheminots           v CSMD Diables Noirs      1-1
+  Fri Dec 24
+           AS Étoile du Congo     v JS Talangaï             0-0
+
+▪ Matchday 4
+  Tue Dec 28
+           AS Étoile du Congo     v FC Kondzo               1-1
+           AS BNG                 v AS V.Club Mokanda       0-2
+  Wed Dec 29
+           FC Nathaly's           v JS Talangaï             0-2
+           AS Otohô d'Oyo         v AS Inter Club           1-0
+           AC Léopards de Dolisie v AS Nico-Nicoyé          2-1
+           AS Cheminots           v Patronage Sainte-Anne   1-2
+           CSMD Diables Noirs     v CARA de Brazzaville     0-1
+
+▪ Matchday 5
+  Fri Jan 7 2022
+           AS Otohô d'Oyo         v JS Talangaï             2-0
+  Sat Jan 8
+           FC Kondzo              v AS V.Club Mokanda       0-0
+           AS Étoile du Congo     v AS Cheminots            2-0
+  Sun Jan 9
+           AS Nico-Nicoyé         v AS Inter Club           1-1
+           Patronage Sainte-Anne  v CSMD Diables Noirs      1-1
+           FC Nathaly's           v AS BNG                  0-0
+           CARA de Brazzaville    v AC Léopards de Dolisie  1-1
+
+▪ Matchday 6
+  Sat Jan 15
+           FC Nathaly's           v CSMD Diables Noirs      0-0
+           AS Cheminots           v AS Otohô d'Oyo          1-1
+  Sun Jan 16
+           AS Nico-Nicoyé         v FC Kondzo               0-0
+           AS BNG                 v AS Inter Club           2-3
+           AC Léopards de Dolisie v JS Talangaï             5-0
+           AS V.Club Mokanda      v CARA de Brazzaville     0-0
+           AS Étoile du Congo     v Patronage Sainte-Anne   2-0
+
+▪ Matchday 7
+  Wed Jan 19
+           AS Étoile du Congo     v FC Nathaly's            1-1
+           CSMD Diables Noirs     v AS BNG                  1-0
+           CARA de Brazzaville    v AS Nico-Nicoyé          2-0
+           AS Otohô d'Oyo         v Patronage Sainte-Anne   3-1
+  Thu Jan 20
+           FC Kondzo              v AS Inter Club           0-1
+           AS Cheminots           v AC Léopards de Dolisie  0-0
+           JS Talangaï            v AS V.Club Mokanda       1-0
+
+▪ Matchday 8
+  Sun Jan 23
+           AS Otohô d'Oyo         v FC Nathaly's            1-0
+           AC Léopards de Dolisie v Patronage Sainte-Anne   2-1
+           JS Talangaï            v AS Nico-Nicoyé          0-1
+  Mon Jan 24
+           AS BNG                 v FC Kondzo               2-2
+           AS Cheminots           v AS V.Club Mokanda       0-0
+           AS Inter Club          v CARA de Brazzaville     0-2
+  Tue Jan 25
+           AS Étoile du Congo     v CSMD Diables Noirs      0-1
+
+▪ Matchday 9
+  Thu Jan 27
+           CARA de Brazzaville    v FC Kondzo               0-1
+           FC Nathaly's           v AC Léopards de Dolisie  1-4
+           JS Talangaï            v AS Inter Club           1-0
+           AS Cheminots           v AS Nico-Nicoyé          1-0
+  Fri Jan 28
+           Patronage Sainte-Anne  v AS V.Club Mokanda       1-2
+           AS Étoile du Congo     v AS BNG                  1-0
+  Sat Jan 29
+           AS Otohô d'Oyo         v CSMD Diables Noirs      2-2
+
+▪ Matchday 10
+  Sun Jan 30
+           FC Nathaly's           v AS Nico-Nicoyé          2-1
+  Mon Jan 31
+           Patronage Sainte-Anne  v AS Inter Club           1-1
+           JS Talangaï            v CARA de Brazzaville     1-1
+  Tue Feb 1
+           AS BNG                 v AS Otohô d'Oyo          0-1
+           AC Léopards de Dolisie v AS Étoile du Congo      0-0
+  Wed Feb 2
+           AS Cheminots           v FC Kondzo               0-1
+           AS V.Club Mokanda      v CSMD Diables Noirs      1-2
+
+▪ Matchday 11
+  Sat Feb 5
+           AS Nico-Nicoyé         v Patronage Sainte-Anne   0-1
+           AS BNG                 v CARA de Brazzaville     0-1
+           AS V.Club Mokanda      v FC Nathaly's            1-0
+  Sun Feb 6
+           CSMD Diables Noirs     v AC Léopards de Dolisie  0-2
+           AS Étoile du Congo     v AS Otohô d'Oyo          0-1
+  Mon Feb 7
+           AS Inter Club          v AS Cheminots            1-0
+           FC Kondzo              v JS Talangaï             1-2
+
+▪ Matchday 12
+  Fri Feb 11
+           CARA de Brazzaville    v AS Cheminots            1-0
+  Sat Feb 12
+           AS BNG                 v JS Talangaï             1-0
+           FC Kondzo              v Patronage Sainte-Anne   3-0
+  Sun Feb 13
+           AS Inter Club          v FC Nathaly's            0-0
+           AS Nico-Nicoyé         v CSMD Diables Noirs      0-2
+           AS V.Club Mokanda      v AS Étoile du Congo      2-0
+  Fri Mar 4
+           AS Otohô d'Oyo         v AC Léopards de Dolisie  1-1
+
+▪ Matchday 13
+  Thu Feb 17
+           AS BNG                 v AC Léopards de Dolisie  1-4
+           AS Étoile du Congo     v AS Nico-Nicoyé          1-0
+  Fri Feb 18
+           Patronage Sainte-Anne  v CARA de Brazzaville     0-1
+           FC Nathaly's           v FC Kondzo               0-0
+           AS Otohô d'Oyo         v AS V.Club Mokanda       1-1
+           AS Cheminots           v JS Talangaï             1-0
+  Sat Feb 19
+           CSMD Diables Noirs     v AS Inter Club           1-0
+
+▪ Matchday 14
+  Sat Mar 12
+           JS Talangaï            v AS Cheminots            2-1
+           FC Kondzo              v FC Nathaly's            6-0
+  Sun Mar 13
+           AS Inter Club          v CSMD Diables Noirs      0-2
+           AC Léopards de Dolisie v AS BNG                  3-1
+           AS Nico-Nicoyé         v AS Étoile du Congo      2-0
+           CARA de Brazzaville    v Patronage Sainte-Anne   1-0
+  Thu Apr 14
+           AS V.Club Mokanda      v AS Otohô d'Oyo          2-3
+
+▪ Matchday 15
+  Sat Mar 19
+           Patronage Sainte-Anne  v FC Kondzo               1-3
+           JS Talangaï            v AS BNG                  1-0
+  Sun Mar 20
+           AS Cheminots           v CARA de Brazzaville     0-0
+           AS Étoile du Congo     v AS V.Club Mokanda       1-3
+           FC Nathaly's           v AS Inter Club           0-1
+           CSMD Diables Noirs     v AS Nico-Nicoyé          2-1
+  Wed Apr 27
+           AC Léopards de Dolisie v AS Otohô d'Oyo          1-3
+
+▪ Matchday 16
+  Wed Mar 23
+           CARA de Brazzaville    v AS BNG                  0-1
+           AS Otohô d'Oyo         v AS Étoile du Congo      0-1
+  Thu Mar 24
+           JS Talangaï            v FC Kondzo               2-1
+           FC Nathaly's           v AS V.Club Mokanda       1-0
+           AC Léopards de Dolisie v CSMD Diables Noirs      0-0
+           Patronage Sainte-Anne  v AS Nico-Nicoyé          1-0
+           AS Cheminots           v AS Inter Club           0-0
+
+▪ Matchday 17
+  Sat Mar 26
+           AS Otohô d'Oyo         v AS BNG                  3-0
+  Sun Mar 27
+           CARA de Brazzaville    v JS Talangaï             1-0
+  Mon Mar 28
+           CSMD Diables Noirs     v AS V.Club Mokanda       3-1
+           AS Nico-Nicoyé         v FC Nathaly's            0-0
+           FC Kondzo              v AS Cheminots            1-1
+  Tue Mar 29
+           AS Inter Club          v Patronage Sainte-Anne   0-0
+           AS Étoile du Congo     v AC Léopards de Dolisie  1-1
+
+▪ Matchday 18
+  Sat Apr 2
+           AS Inter Club          v JS Talangaï             2-1
+  Sun Apr 3
+           AS V.Club Mokanda      v Patronage Sainte-Anne   1-0
+           AS BNG                 v AS Étoile du Congo      0-1
+           AC Léopards de Dolisie v FC Nathaly's            2-1
+           AS Nico-Nicoyé         v AS Cheminots            1-1
+           FC Kondzo              v CARA de Brazzaville     1-1
+  Wed Apr 20
+           CSMD Diables Noirs     v AS Otohô d'Oyo          1-2
+
+▪ Matchday 19
+  Sat Apr 9
+           CSMD Diables Noirs     v AS Étoile du Congo      2-0
+           AS V.Club Mokanda      v AS Cheminots            0-1
+           CARA de Brazzaville    v AS Inter Club           0-3
+           AS Nico-Nicoyé         v JS Talangaï             0-1
+  Sun Apr 10
+           Patronage Sainte-Anne  v AC Léopards de Dolisie  0-0
+           FC Nathaly's           v AS Otohô d'Oyo          0-1
+           FC Kondzo              v AS BNG                  3-1
+
+▪ Matchday 20
+  Sat Apr 16
+           AS Inter Club          v FC Kondzo               1-1
+           AC Léopards de Dolisie v AS Cheminots            3-1
+           AS BNG                 v CSMD Diables Noirs      1-3
+  Sun Apr 17
+           CARA de Brazzaville    v AS Nico-Nicoyé          0-0
+           AS V.Club Mokanda      v JS Talangaï             0-0
+           Patronage Sainte-Anne  v AS Otohô d'Oyo          0-2
+  Mon Apr 18
+           AS Étoile du Congo     v FC Nathaly's            4-0
+
+▪ Matchday 21
+  Fri Apr 22
+           JS Talangaï            v AC Léopards de Dolisie  2-0
+           Patronage Sainte-Anne  v AS Étoile du Congo      2-3
+  Sat Apr 23
+           AS Otohô d'Oyo         v AS Cheminots            3-0
+           FC Kondzo              v AS Nico-Nicoyé          4-0
+  Sun Apr 24
+           CSMD Diables Noirs     v FC Nathaly's            1-0
+           CARA de Brazzaville    v AS V.Club Mokanda       1-2
+  Mon Apr 25
+           AS Inter Club          v AS BNG                  3-0
+
+▪ Matchday 22
+  Sat Apr 30
+           AS V.Club Mokanda      v FC Kondzo               2-2
+           AS Cheminots           v AS Étoile du Congo      4-0
+  Sun May 1
+           JS Talangaï            v AS Otohô d'Oyo          0-2
+           CSMD Diables Noirs     v Patronage Sainte-Anne   2-0
+  Mon May 2
+           AS BNG                 v FC Nathaly's            2-0
+           AS Inter Club          v AS Nico-Nicoyé          3-0
+  Tue May 3
+           AC Léopards de Dolisie v CARA de Brazzaville     3-0 [awarded]
+
+▪ Matchday 23
+  Sat May 7
+           Patronage Sainte-Anne  v AS Cheminots            2-2
+           AS Nico-Nicoyé         v AC Léopards de Dolisie  0-0
+           JS Talangaï            v FC Nathaly's            2-1
+  Sun May 8
+           CARA de Brazzaville    v CSMD Diables Noirs      1-1
+           AS V.Club Mokanda      v AS BNG                  2-0
+           FC Kondzo              v AS Étoile du Congo      2-2
+  Mon May 9
+           AS Inter Club          v AS Otohô d'Oyo          0-2
+
+▪ Matchday 24
+  Thu May 12
+           AC Léopards de Dolisie v FC Kondzo               1-0
+           CSMD Diables Noirs     v AS Cheminots            2-1
+  Fri May 13
+           FC Nathaly's           v Patronage Sainte-Anne   1-0
+           AS Inter Club          v AS V.Club Mokanda       2-1
+           AS Otohô d'Oyo         v CARA de Brazzaville     0-0
+  Sat May 14
+           AS Nico-Nicoyé         v AS BNG                  2-0
+           JS Talangaï            v AS Étoile du Congo      0-2
+
+▪ Matchday 25
+  Wed May 18
+           Patronage Sainte-Anne  v JS Talangaï             1-0
+           CARA de Brazzaville    v FC Nathaly's            3-1
+  Sat May 21
+           AS BNG                 v AS Cheminots            3-1
+           CSMD Diables Noirs     v FC Kondzo               5-4
+  Sun May 22
+           AS Otohô d'Oyo         v AS Nico-Nicoyé          1-1
+           AS V.Club Mokanda      v AC Léopards de Dolisie  3-2
+           AS Étoile du Congo     v AS Inter Club           0-3
+
+▪ Matchday 26
+  Fri May 27
+           FC Nathaly's           v AS Cheminots            0-0
+           AS Étoile du Congo     v CARA de Brazzaville     1-4
+  Sat May 28
+           AS BNG                 v Patronage Sainte-Anne   2-3
+           AS V.Club Mokanda      v AS Nico-Nicoyé          0-1
+  Sun May 29
+           AS Inter Club          v AC Léopards de Dolisie  2-1
+           CSMD Diables Noirs     v JS Talangaï             3-0
+  Sun Jun 12
+           AS Otohô d'Oyo         v FC Kondzo               0-0

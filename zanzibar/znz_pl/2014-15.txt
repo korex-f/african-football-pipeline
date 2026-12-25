@@ -1,0 +1,300 @@
+= Zanzibar | Premier League 2014/2015
+
+# Date       Mon Sep 15 2014 - Fri May 29 2015 (256d)
+# Teams      12
+# Matches    132
+# Source     https://globalsportsarchive.com/en/soccer/competition/ligi-kuu-ya-zanzibar-grand-malt-2014-2015/5322
+
+
+▪ Matchday 1
+  Mon Sep 15 2014
+           Chuoni          v Zimamoto         1-2
+  Tue Sep 16
+           Kipanga         v Miembeni         1-1
+  Wed Sep 17
+           Hard Rock       v Polisi Zanzibar  0-2
+           Malindi         v KMKM             1-2
+  Thu Sep 18
+           Shaba SC        v JKU              1-1
+           Mtende Rangers  v Mafunzo          0-1
+
+▪ Matchday 2
+  Sun Sep 21
+           Shaba SC        v Polisi Zanzibar  2-2
+           Miembeni        v Chuoni           2-2
+  Mon Sep 22
+           Hard Rock       v JKU              0-2
+           Zimamoto        v Kipanga          2-1
+  Tue Sep 23
+           Mafunzo         v Malindi          4-1
+  Wed Sep 24
+           KMKM            v Mtende Rangers   2-1
+
+▪ Matchday 3
+  Sat Sep 27
+           Miembeni        v Zimamoto         1-4
+  Sun Sep 28
+           Chuoni          v Kipanga          0-2
+  Mon Sep 29
+           Hard Rock       v Mtende Rangers   1-1
+           Polisi Zanzibar v Malindi          0-1
+  Tue Sep 30
+           Shaba SC        v Mafunzo          0-1
+           JKU             v KMKM             2-0
+
+▪ Matchday 4
+  Fri Oct 3
+           Shaba SC        v Mtende Rangers   1-1
+           KMKM            v Miembeni         1-1
+  Sat Oct 4
+           Hard Rock       v Mafunzo          2-1
+           Zimamoto        v Malindi          1-0
+  Sun Oct 5
+           Kipanga         v JKU              0-0
+  Mon Oct 6
+           Polisi Zanzibar v Chuoni           0-0
+
+▪ Matchday 5
+  Thu Oct 9
+           Hard Rock       v Shaba SC         2-1
+           Zimamoto        v Polisi Zanzibar  1-1
+  Fri Oct 10
+           Chuoni          v Mafunzo          1-0
+  Sat Oct 11
+           Kipanga         v KMKM             1-0
+  Sun Oct 12
+           Miembeni        v JKU              1-0
+  Mon Oct 13
+           Malindi         v Mtende Rangers   1-2
+
+▪ Matchday 6
+  Tue Oct 14
+           Kipanga         v Polisi Zanzibar  0-0
+  Wed Oct 15
+           KMKM            v Mafunzo          0-1
+  Thu Oct 16
+           Miembeni        v Malindi          2-3
+  Fri Oct 17
+           JKU             v Mtende Rangers   0-0
+  Sat Oct 18
+           Chuoni          v Hard Rock        3-1
+  Sun Oct 19
+           Zimamoto        v Shaba SC         3-2
+
+▪ Matchday 7
+  Wed Oct 22
+           Zimamoto        v Hard Rock        0-1
+  Thu Oct 23
+           Chuoni          v Shaba SC         1-1
+  Fri Oct 24
+           Malindi         v Kipanga          2-2
+  Sat Oct 25
+           Mtende Rangers  v Miembeni         1-1
+  Sun Oct 26
+           Polisi Zanzibar v KMKM             1-1
+  Mon Oct 27
+           Mafunzo         v JKU              1-1
+
+▪ Matchday 8
+  Tue Oct 28
+           Kipanga         v Hard Rock        0-1
+  Wed Oct 29
+           Miembeni        v Shaba SC         1-1
+  Thu Oct 30
+           KMKM            v Chuoni           1-1
+  Fri Oct 31
+           Mtende Rangers  v Polisi Zanzibar  2-0
+  Sat Nov 1
+           JKU             v Malindi          5-0
+  Sun Nov 2
+           Mafunzo         v Zimamoto         1-1
+
+▪ Matchday 9
+  Tue Nov 4
+           Mtende Rangers  v Chuoni           3-1
+           Shaba SC        v KMKM             0-0
+  Wed Nov 5
+           Mafunzo         v Kipanga          5-3
+           Hard Rock       v Malindi          1-2
+  Thu Nov 6
+           Zimamoto        v JKU              2-2
+  Fri Nov 7
+           Miembeni        v Polisi Zanzibar  0-1
+
+▪ Matchday 10
+  Sat Nov 8
+           Kipanga         v Mtende Rangers   0-2
+  Sun Nov 9
+           Shaba SC        v Malindi          1-1
+           Chuoni          v JKU              1-2
+  Mon Nov 10
+           Mafunzo         v Polisi Zanzibar  0-0
+  Tue Nov 11
+           Hard Rock       v Miembeni         0-1
+  Fri Nov 14
+           Zimamoto        v KMKM             0-1
+
+▪ Matchday 11
+  Sat Nov 8
+           Hard Rock       v KMKM             0-2
+  Tue Nov 11
+           Zimamoto        v Mtende Rangers   1-3
+  Wed Nov 12
+           Malindi         v Chuoni           2-2
+  Thu Nov 13
+           Polisi Zanzibar v JKU              1-2
+           Shaba SC        v Kipanga          1-2
+  Sat Nov 15
+           Mafunzo         v Miembeni         0-0
+
+▪ Matchday 12
+  Tue Mar 24 2015
+           JKU             v Shaba SC         2-0
+  Wed Mar 25
+           Zimamoto        v Chuoni           0-1
+  Thu Mar 26
+           Polisi Zanzibar v Hard Rock        0-0
+  Fri Mar 27
+           Mafunzo         v Mtende Rangers   1-0
+  Sat Mar 28
+           Miembeni        v Kipanga          1-1
+  Sun Mar 29
+           KMKM            v Malindi          1-1
+
+▪ Matchday 13
+  Mon Mar 30
+           Polisi Zanzibar v Shaba SC         3-2
+  Tue Mar 31
+           JKU             v Hard Rock        2-2
+  Wed Apr 1
+           Mtende Rangers  v KMKM             1-2
+  Thu Apr 2
+           Malindi         v Mafunzo          0-1
+  Sun Apr 5
+           Kipanga         v Zimamoto         0-3
+           Chuoni          v Miembeni         0-0
+
+▪ Matchday 14
+  Mon Apr 6
+           Mafunzo         v Shaba SC         2-1
+  Tue Apr 7
+           Mtende Rangers  v Hard Rock        1-2
+  Wed Apr 8
+           Zimamoto        v Miembeni         1-4
+  Thu Apr 9
+           Kipanga         v Chuoni           3-1
+  Fri Apr 10
+           Malindi         v Polisi Zanzibar  2-1
+  Sat Apr 11
+           KMKM            v JKU              1-2
+
+▪ Matchday 15
+  Sun Apr 12
+           Mafunzo         v Hard Rock        0-1
+  Mon Apr 13
+           Mtende Rangers  v Shaba SC         1-2
+  Tue Apr 14
+           Malindi         v Zimamoto         0-0
+  Wed Apr 15
+           JKU             v Kipanga          0-0
+  Thu Apr 16
+           Chuoni          v Polisi Zanzibar  1-0
+  Fri Apr 17
+           Miembeni        v KMKM             0-0
+
+▪ Matchday 16
+  Sat Apr 18
+           Shaba SC        v Hard Rock        0-0
+  Sun Apr 19
+           Mafunzo         v Chuoni           2-0
+  Mon Apr 20
+           JKU             v Miembeni         2-0
+  Tue Apr 21
+           Mtende Rangers  v Malindi          0-0
+  Wed Apr 22
+           KMKM            v Kipanga          2-0
+  Thu Apr 23
+           Polisi Zanzibar v Zimamoto         0-2
+
+▪ Matchday 17
+  Fri Apr 24
+           Malindi         v Miembeni         2-0
+  Sat Apr 25
+           Mtende Rangers  v JKU              0-0
+  Sun Apr 26
+           Hard Rock       v Chuoni           2-1
+  Mon Apr 27
+           Shaba SC        v Zimamoto         1-0
+  Tue Apr 28
+           Polisi Zanzibar v Kipanga          1-0
+  Wed Apr 29
+           Mafunzo         v KMKM             1-1
+
+▪ Matchday 18
+  Thu Apr 30
+           Shaba SC        v Chuoni           1-0
+  Fri May 1
+           Hard Rock       v Zimamoto         1-2
+  Sat May 2
+           Kipanga         v Malindi          2-2
+  Sun May 3
+           Miembeni        v Mtende Rangers   1-0
+  Mon May 4
+           KMKM            v Polisi Zanzibar  1-2
+  Tue May 5
+           JKU             v Mafunzo          1-2
+
+▪ Matchday 19
+  Wed May 6
+           Hard Rock       v Kipanga          1-0
+  Thu May 7
+           Shaba SC        v Miembeni         1-1
+  Fri May 8
+           Chuoni          v KMKM             0-0
+  Sat May 9
+           Polisi Zanzibar v Mtende Rangers   1-0
+  Sun May 10
+           Malindi         v JKU              1-3
+  Mon May 11
+           Zimamoto        v Mafunzo          0-1
+
+▪ Matchday 20
+  Tue May 12
+           Chuoni          v Mtende Rangers   0-1
+  Wed May 13
+           Kipanga         v Mafunzo          1-1
+  Thu May 14
+           JKU             v Zimamoto         4-0
+  Fri May 15
+           Polisi Zanzibar v Miembeni         0-0
+  Sat May 16
+           KMKM            v Shaba SC         2-2
+  Sun May 17
+           Malindi         v Hard Rock        0-0
+
+▪ Matchday 21
+  Thu May 21
+           Mtende Rangers  v Kipanga          2-1
+  Fri May 22
+           Malindi         v Shaba SC         0-3
+  Sat May 23
+           JKU             v Chuoni           3-2
+  Sun May 24
+           Polisi Zanzibar v Mafunzo          0-2
+  Mon May 25
+           Miembeni        v Hard Rock        3-3
+  Fri May 29
+           KMKM            v Zimamoto         1-1
+
+▪ Matchday 22
+  Wed May 20
+           KMKM            v Hard Rock        0-3
+  Tue May 26
+           Mtende Rangers  v Zimamoto         0-1
+  Wed May 27
+           Chuoni          v Malindi          1-2
+  Thu May 28
+           JKU             v Polisi Zanzibar  0-1
+           Miembeni        v Mafunzo          1-2
+  Fri May 29
+           Kipanga         v Shaba SC         1-0

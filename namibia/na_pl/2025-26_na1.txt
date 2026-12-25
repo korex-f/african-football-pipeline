@@ -3,358 +3,354 @@
 # Date       Fri Oct 24 2025 - Sun Apr 19 2026 (177d)
 # Teams      16
 # Matches    240
-# Source     https://www.rsssf.org/tablesn/nami2026.html
-# Left out   Okahandja United v Young African FC  2025-11-23 (abandoned)
+# Source     https://globalsportsarchive.com/en/soccer/competition/namibia-premier-football-league-2025-2026/77632
 
 
 ▪ Matchday 1
   Fri Oct 24 2025
-           FC Ongos               v Unam FC                 1-1
+           Ongos SC            v Unam FC              1-1
   Sat Oct 25
-           Chula Chula FC         v King Kauluma Palace FC  1-2
-           Tigers FC              v Young African FC        0-3
-           Eleven Arrows          v Blue Waters             2-1
+           Tigers SC           v Young African FC     0-3
+           Eleven Arrows FC    v Blue Waters SC       2-1
+           Chula Chula FC      v KK Palace SC         1-2
   Sun Oct 26
-           African Stars          v Khomas NAMPOL FC        1-0
-           Okahandja United       v Bucks Buccaneers        1-1
-           Mighty Gunners         v Life Fighters           2-0
+           African Stars FC    v Khomas NAMPOL FC     1-0
+           Mighty Gunners FC   v Life Fighters FC     2-0
+           Okahandja United FC v Bucks Buccaneers FC  1-1
   Sun Dec 21
-           Julinho Athletic FC    v Rundu Chiefs FC         0-0
+           Julinho Athletic FC v Rundu Chiefs FC      0-0
 
 ▪ Matchday 2
   Fri Oct 31
-           Bucks Buccaneers       v Mighty Gunners          0-0
+           Bucks Buccaneers FC v Mighty Gunners FC    0-0
   Sat Nov 1
-           Eleven Arrows          v Unam FC                 1-1
-           Chula Chula FC         v Tigers FC               2-0
-           Khomas NAMPOL FC       v Rundu Chiefs FC         3-3
-           Okahandja United       v Life Fighters           3-0
-           Blue Waters            v FC Ongos                0-0
-           King Kauluma Palace FC v Young African FC        0-0
-           African Stars          v Julinho Athletic FC     2-0
+           Eleven Arrows FC    v Unam FC              1-1
+           Chula Chula FC      v Tigers SC            2-0
+           Okahandja United FC v Life Fighters FC     3-0
+           Blue Waters SC      v Ongos SC             0-0
+           KK Palace SC        v Young African FC     0-0
+           African Stars FC    v Julinho Athletic FC  2-0
+           Khomas NAMPOL FC    v Rundu Chiefs FC      3-3
 
 ▪ Matchday 3
   Sun Nov 2
-           Khomas NAMPOL FC       v Julinho Athletic FC     1-0
-           Blue Waters            v Unam FC                 0-0
-           King Kauluma Palace FC v Tigers FC               1-0
-           Bucks Buccaneers       v Life Fighters           2-1
-           Okahandja United       v Mighty Gunners          0-2
-           Eleven Arrows          v FC Ongos                0-2
-           Chula Chula FC         v Young African FC        0-0
-           African Stars          v Rundu Chiefs FC         2-1
+           Khomas NAMPOL FC    v Julinho Athletic FC  1-0
+           Blue Waters SC      v Unam FC              0-0
+           KK Palace SC        v Tigers SC            1-0
+           Bucks Buccaneers FC v Life Fighters FC     2-1
+           Okahandja United FC v Mighty Gunners FC    0-2
+           Eleven Arrows FC    v Ongos SC             0-2
+           Chula Chula FC      v Young African FC     0-0
+           African Stars FC    v Rundu Chiefs FC      2-1
 
 ▪ Matchday 4
   Thu Nov 6
-           Young African FC       v FC Ongos                1-1
+           Young African FC    v Ongos SC             1-1
   Fri Nov 7
-           Tigers FC              v Unam FC                 0-0
+           Tigers SC           v Unam FC              0-0
   Sat Nov 8
-           King Kauluma Palace FC v Blue Waters             1-0
-           Life Fighters          v Khomas NAMPOL FC        0-2
-           Rundu Chiefs FC        v Bucks Buccaneers        0-0
-           Chula Chula FC         v Eleven Arrows           2-0
-           Mighty Gunners         v African Stars           2-1
-           Julinho Athletic FC    v Okahandja United        0-1
+           KK Palace SC        v Blue Waters SC       1-0
+           Rundu Chiefs FC     v Bucks Buccaneers FC  0-0
+           Life Fighters FC    v Khomas NAMPOL FC     0-2
+           Chula Chula FC      v Eleven Arrows FC     2-0
+           Julinho Athletic FC v Okahandja United FC  0-1
+           Mighty Gunners FC   v African Stars FC     2-1
 
 ▪ Matchday 5
   Sun Nov 9
-           Chula Chula FC         v Blue Waters             0-1
-           Mighty Gunners         v Khomas NAMPOL FC        4-0
-           Julinho Athletic FC    v Bucks Buccaneers        1-1
-           King Kauluma Palace FC v Eleven Arrows           0-2
-           Life Fighters          v African Stars           0-0
-           Rundu Chiefs FC        v Okahandja United        1-1
-           Young African FC       v Unam FC                 0-3
+           Chula Chula FC      v Blue Waters SC       0-1
+           Julinho Athletic FC v Bucks Buccaneers FC  1-1
+           Mighty Gunners FC   v Khomas NAMPOL FC     4-0
+           KK Palace SC        v Eleven Arrows FC     0-2
+           Rundu Chiefs FC     v Okahandja United FC  1-1
+           Life Fighters FC    v African Stars FC     0-0
+           Young African FC    v Unam FC              0-3
   Fri Dec 19
-           Tigers FC              v FC Ongos                0-0
+           Tigers SC           v Ongos SC             0-0
 
 ▪ Matchday 6
   Fri Jan 30 2026
-           Khomas NAMPOL FC       v Tigers FC               2-0
+           Khomas NAMPOL FC    v Tigers SC            2-0
   Sat Jan 31
-           FC Ongos               v Life Fighters           3-0
-           Eleven Arrows          v Okahandja United        2-0
-           Unam FC                v Mighty Gunners          1-2
-           Blue Waters            v Bucks Buccaneers        0-0
-           Julinho Athletic FC    v Chula Chula FC          3-0 [awarded]
-           Rundu Chiefs FC        v King Kauluma Palace FC  1-1
-           African Stars          v Young African FC        3-1
+           Ongos SC            v Life Fighters FC     3-0
+           Eleven Arrows FC    v Okahandja United FC  2-0
+           Julinho Athletic FC v Chula Chula FC       3-0 [awarded]
+           Unam FC             v Mighty Gunners FC    1-2
+           Blue Waters SC      v Bucks Buccaneers FC  0-0
+           Rundu Chiefs FC     v KK Palace SC         1-1
+           African Stars FC    v Young African FC     3-1
 
 ▪ Matchday 7
   Sun Feb 1
-           Unam FC                v Life Fighters           1-1
-           Blue Waters            v Okahandja United        2-1
-           Rundu Chiefs FC        v Chula Chula FC          0-1
-           Khomas NAMPOL FC       v Young African FC        4-1
-           FC Ongos               v Mighty Gunners          1-0
-           Eleven Arrows          v Bucks Buccaneers        1-2
-           Julinho Athletic FC    v King Kauluma Palace FC  4-1
-           African Stars          v Tigers FC               1-0
+           Rundu Chiefs FC     v Chula Chula FC       0-1
+           Unam FC             v Life Fighters FC     1-1
+           Blue Waters SC      v Okahandja United FC  2-1
+           Khomas NAMPOL FC    v Young African FC     4-1
+           Julinho Athletic FC v KK Palace SC         4-1
+           Ongos SC            v Mighty Gunners FC    1-0
+           Eleven Arrows FC    v Bucks Buccaneers FC  1-2
+           African Stars FC    v Tigers SC            1-0
 
 ▪ Matchday 8
   Fri Nov 21 2025
-           Bucks Buccaneers       v Young African FC        0-2
+           Bucks Buccaneers FC v Young African FC     0-2
   Sat Nov 22
-           Life Fighters          v King Kauluma Palace FC  0-3
-           FC Ongos               v Rundu Chiefs FC         2-2
-           Blue Waters            v Khomas NAMPOL FC        1-1
-           Mighty Gunners         v Chula Chula FC          0-3
-           Okahandja United       v Tigers FC               0-1
-           Unam FC                v Julinho Athletic FC     1-0
-           Eleven Arrows          v African Stars           0-1
+           Life Fighters FC    v KK Palace SC         0-3
+           Ongos SC            v Rundu Chiefs FC      2-2
+           Blue Waters SC      v Khomas NAMPOL FC     1-1
+           Mighty Gunners FC   v Chula Chula FC       0-3
+           Okahandja United FC v Tigers SC            0-1
+           Unam FC             v Julinho Athletic FC  1-0
+           Eleven Arrows FC    v African Stars FC     0-1
 
 ▪ Matchday 9
   Sun Nov 23
-           Mighty Gunners         v King Kauluma Palace FC  0-1
-           FC Ongos               v Julinho Athletic FC     0-0
-           Eleven Arrows          v Khomas NAMPOL FC        2-1
-           Life Fighters          v Chula Chula FC          3-1
-           Unam FC                v Rundu Chiefs FC         2-1
-           Blue Waters            v African Stars           1-1
-           Bucks Buccaneers       v Tigers FC               2-1
+           Mighty Gunners FC   v KK Palace SC         0-1
+           Ongos SC            v Julinho Athletic FC  0-0
+           Eleven Arrows FC    v Khomas NAMPOL FC     2-1
+           Life Fighters FC    v Chula Chula FC       3-1
+           Unam FC             v Rundu Chiefs FC      2-1
+           Blue Waters SC      v African Stars FC     1-1
+           Bucks Buccaneers FC v Tigers SC            2-1
   Wed Apr 15 2026
-           Okahandja United       v Young African FC        4-3
+           Okahandja United FC v Young African FC     4-3
 
 ▪ Matchday 10
   Thu Nov 27 2025
-           Khomas NAMPOL FC       v Okahandja United        0-2
+           Khomas NAMPOL FC    v Okahandja United FC  0-2
   Fri Nov 28
-           African Stars          v Bucks Buccaneers        0-1
+           African Stars FC    v Bucks Buccaneers FC  0-1
   Sat Nov 29
-           Life Fighters          v Blue Waters             2-2
-           King Kauluma Palace FC v Unam FC                 0-0
-           Tigers FC              v Rundu Chiefs FC         1-0
-           Mighty Gunners         v Eleven Arrows           0-0
-           Chula Chula FC         v FC Ongos                2-1
-           Young African FC       v Julinho Athletic FC     0-2
+           Life Fighters FC    v Blue Waters SC       2-2
+           KK Palace SC        v Unam FC              0-0
+           Tigers SC           v Rundu Chiefs FC      1-0
+           Mighty Gunners FC   v Eleven Arrows FC     0-0
+           Chula Chula FC      v Ongos SC             2-1
+           Young African FC    v Julinho Athletic FC  0-2
 
 ▪ Matchday 11
   Sun Nov 30
-           Mighty Gunners         v Blue Waters             1-1
-           Young African FC       v Rundu Chiefs FC         3-0 [awarded]
-           Chula Chula FC         v Unam FC                 0-0
-           Life Fighters          v Eleven Arrows           1-1
-           King Kauluma Palace FC v FC Ongos                0-1
-           Tigers FC              v Julinho Athletic FC     1-1
-           African Stars          v Okahandja United        3-0
-           Khomas NAMPOL FC       v Bucks Buccaneers        3-1
+           Mighty Gunners FC   v Blue Waters SC       1-1
+           Young African FC    v Rundu Chiefs FC      3-0 [awarded]
+           Chula Chula FC      v Unam FC              0-0
+           Life Fighters FC    v Eleven Arrows FC     1-1
+           KK Palace SC        v Ongos SC             0-1
+           Tigers SC           v Julinho Athletic FC  1-1
+           African Stars FC    v Okahandja United FC  3-0
+           Khomas NAMPOL FC    v Bucks Buccaneers FC  3-1
 
 ▪ Matchday 12
   Sat Dec 6
-           Bucks Buccaneers       v FC Ongos                0-3
-           Tigers FC              v Blue Waters             0-4
-           Young African FC       v Eleven Arrows           0-0
-           Julinho Athletic FC    v Mighty Gunners          1-2
-           Khomas NAMPOL FC       v King Kauluma Palace FC  0-0
-           Okahandja United       v Unam FC                 0-1
-           Rundu Chiefs FC        v Life Fighters           1-0
-           African Stars          v Chula Chula FC          0-0
+           Bucks Buccaneers FC v Ongos SC             0-3
+           Tigers SC           v Blue Waters SC       0-4
+           Young African FC    v Eleven Arrows FC     0-0
+           Julinho Athletic FC v Mighty Gunners FC    1-2
+           African Stars FC    v Chula Chula FC       0-0
+           Khomas NAMPOL FC    v KK Palace SC         0-0
+           Okahandja United FC v Unam FC              0-1
+           Rundu Chiefs FC     v Life Fighters FC     1-0
 
 ▪ Matchday 13
   Sun Dec 7
-           Young African FC       v Blue Waters             1-0
-           Tigers FC              v Eleven Arrows           2-1
-           Rundu Chiefs FC        v Mighty Gunners          1-5
-           Khomas NAMPOL FC       v Chula Chula FC          1-2
-           African Stars          v King Kauluma Palace FC  1-0
-           Julinho Athletic FC    v Life Fighters           2-2
-           Bucks Buccaneers       v Unam FC                 0-0
-           Okahandja United       v FC Ongos                0-0
+           Young African FC    v Blue Waters SC       1-0
+           Tigers SC           v Eleven Arrows FC     2-1
+           Rundu Chiefs FC     v Mighty Gunners FC    1-5
+           Bucks Buccaneers FC v Unam FC              0-0
+           Khomas NAMPOL FC    v Chula Chula FC       1-2
+           African Stars FC    v KK Palace SC         1-0
+           Julinho Athletic FC v Life Fighters FC     2-2
+           Okahandja United FC v Ongos SC             0-0
 
 ▪ Matchday 14
   Fri Dec 12
-           FC Ongos               v Khomas NAMPOL FC        2-2
+           Ongos SC            v Khomas NAMPOL FC     2-2
   Sat Dec 13
-           Mighty Gunners         v Young African FC        0-2
-           Eleven Arrows          v Julinho Athletic FC     1-0
-           Unam FC                v African Stars           1-1
-           Bucks Buccaneers       v King Kauluma Palace FC  1-1
-           Okahandja United       v Chula Chula FC          0-1
-           Life Fighters          v Tigers FC               3-2
-           Blue Waters            v Rundu Chiefs FC         2-2
+           Mighty Gunners FC   v Young African FC     0-2
+           Eleven Arrows FC    v Julinho Athletic FC  1-0
+           Life Fighters FC    v Tigers SC            3-2
+           Unam FC             v African Stars FC     1-1
+           Bucks Buccaneers FC v KK Palace SC         1-1
+           Okahandja United FC v Chula Chula FC       0-1
+           Blue Waters SC      v Rundu Chiefs FC      2-2
 
 ▪ Matchday 15
   Sun Dec 14
-           Blue Waters            v Julinho Athletic FC     3-1
-           Life Fighters          v Young African FC        1-0
-           Okahandja United       v King Kauluma Palace FC  1-1
-           Bucks Buccaneers       v Chula Chula FC          0-2
-           Eleven Arrows          v Rundu Chiefs FC         0-0
-           Mighty Gunners         v Tigers FC               1-0
-           Unam FC                v Khomas NAMPOL FC        1-0
-           FC Ongos               v African Stars           0-0
+           Blue Waters SC      v Julinho Athletic FC  3-1
+           Life Fighters FC    v Young African FC     1-0
+           Ongos SC            v African Stars FC     0-0
+           Okahandja United FC v KK Palace SC         1-1
+           Bucks Buccaneers FC v Chula Chula FC       0-2
+           Eleven Arrows FC    v Rundu Chiefs FC      0-0
+           Mighty Gunners FC   v Tigers SC            1-0
+           Unam FC             v Khomas NAMPOL FC     1-0
 
 ▪ Matchday 16
-  Sat Feb 7 2026
-           Blue Waters            v Eleven Arrows           2-3
-           Rundu Chiefs FC        v Julinho Athletic FC     0-2
-           Life Fighters          v Mighty Gunners          0-1
-           Bucks Buccaneers       v Okahandja United        1-3
-           Unam FC                v FC Ongos                0-0
-           Khomas NAMPOL FC       v African Stars           0-2
-  Sun Feb 8
-           Young African FC       v Tigers FC               0-0
-           King Kauluma Palace FC v Chula Chula FC          0-0
+  Sun Feb 8 2026
+           Chula Chula FC      v KK Palace SC         0-0
+           Khomas NAMPOL FC    v African Stars FC     0-2
+           Blue Waters SC      v Eleven Arrows FC     2-3
+           Rundu Chiefs FC     v Julinho Athletic FC  0-2
+           Life Fighters FC    v Mighty Gunners FC    0-1
+           Unam FC             v Ongos SC             0-0
+           Bucks Buccaneers FC v Okahandja United FC  1-3
+           Young African FC    v Tigers SC            0-0
 
 ▪ Matchday 17
   Sat Feb 14
-           Mighty Gunners         v Bucks Buccaneers        0-0
-           Julinho Athletic FC    v African Stars           2-4
-           FC Ongos               v Blue Waters             1-0
-           Unam FC                v Eleven Arrows           1-1
-           Young African FC       v King Kauluma Palace FC  1-1
-           Life Fighters          v Okahandja United        0-2
-           Rundu Chiefs FC        v Khomas NAMPOL FC        1-3
-           Tigers FC              v Chula Chula FC          2-4
+           Mighty Gunners FC   v Bucks Buccaneers FC  0-0
+           Ongos SC            v Blue Waters SC       1-0
+           Julinho Athletic FC v African Stars FC     2-4
+           Unam FC             v Eleven Arrows FC     1-1
+           Young African FC    v KK Palace SC         1-1
+           Life Fighters FC    v Okahandja United FC  0-2
+           Tigers SC           v Chula Chula FC       2-4
+           Rundu Chiefs FC     v Khomas NAMPOL FC     1-3
 
 ▪ Matchday 18
   Sun Feb 15
-           Life Fighters          v Bucks Buccaneers        2-3
-           Rundu Chiefs FC        v African Stars           1-0
-           Tigers FC              v King Kauluma Palace FC  1-1
-           Unam FC                v Blue Waters             0-0
-           Young African FC       v Chula Chula FC          0-1
-           Mighty Gunners         v Okahandja United        5-0
-           FC Ongos               v Eleven Arrows           4-2
-           Julinho Athletic FC    v Khomas NAMPOL FC        1-2
+           Life Fighters FC    v Bucks Buccaneers FC  2-3
+           Young African FC    v Chula Chula FC       0-1
+           Tigers SC           v KK Palace SC         1-1
+           Rundu Chiefs FC     v African Stars FC     1-0
+           Unam FC             v Blue Waters SC       0-0
+           Mighty Gunners FC   v Okahandja United FC  5-0
+           Ongos SC            v Eleven Arrows FC     4-2
+           Julinho Athletic FC v Khomas NAMPOL FC     1-2
 
 ▪ Matchday 19
   Thu Feb 19
-           FC Ongos               v Young African FC        1-1
+           Ongos SC            v Young African FC     1-1
   Fri Feb 20
-           African Stars          v Mighty Gunners          1-0
+           African Stars FC    v Mighty Gunners FC    1-0
   Sat Feb 21
-           Blue Waters            v King Kauluma Palace FC  2-3
-           Khomas NAMPOL FC       v Life Fighters           2-1
-           Okahandja United       v Julinho Athletic FC     1-2
-           Unam FC                v Tigers FC               1-1
-           Eleven Arrows          v Chula Chula FC          1-1
-           Bucks Buccaneers       v Rundu Chiefs FC         1-0
+           Blue Waters SC      v KK Palace SC         2-3
+           Khomas NAMPOL FC    v Life Fighters FC     2-1
+           Okahandja United FC v Julinho Athletic FC  1-2
+           Eleven Arrows FC    v Chula Chula FC       1-1
+           Unam FC             v Tigers SC            1-1
+           Bucks Buccaneers FC v Rundu Chiefs FC      1-0
 
 ▪ Matchday 20
   Sun Feb 22
-           Eleven Arrows          v King Kauluma Palace FC  3-3
-           Bucks Buccaneers       v Julinho Athletic FC     1-2
-           Okahandja United       v Rundu Chiefs FC         0-2
-           Blue Waters            v Chula Chula FC          0-2
-           FC Ongos               v Tigers FC               0-0
-           African Stars          v Life Fighters           3-0
-  Mon Feb 23
-           Unam FC                v Young African FC        1-2
+           Eleven Arrows FC    v KK Palace SC         3-3
+           Bucks Buccaneers FC v Julinho Athletic FC  1-2
+           Okahandja United FC v Rundu Chiefs FC      0-2
+           Blue Waters SC      v Chula Chula FC       0-2
+           Ongos SC            v Tigers SC            0-0
+           African Stars FC    v Life Fighters FC     3-0
+           Unam FC             v Young African FC     1-2
   Wed Mar 18
-           Khomas NAMPOL FC       v Mighty Gunners          0-0
+           Khomas NAMPOL FC    v Mighty Gunners FC    0-0
 
 ▪ Matchday 21
   Fri Feb 27
-           Tigers FC              v Khomas NAMPOL FC        1-0
+           Tigers SC           v Khomas NAMPOL FC     1-0
   Sat Feb 28
-           Life Fighters          v FC Ongos                0-2
-           Chula Chula FC         v Julinho Athletic FC     0-1
-           Young African FC       v African Stars           1-1
-           Bucks Buccaneers       v Blue Waters             1-1
-           Okahandja United       v Eleven Arrows           2-1
-           Mighty Gunners         v Unam FC                 1-2
-           King Kauluma Palace FC v Rundu Chiefs FC         3-0
+           Life Fighters FC    v Ongos SC             0-2
+           Chula Chula FC      v Julinho Athletic FC  0-1
+           Young African FC    v African Stars FC     1-1
+           Bucks Buccaneers FC v Blue Waters SC       1-1
+           Okahandja United FC v Eleven Arrows FC     2-1
+           Mighty Gunners FC   v Unam FC              1-2
+           KK Palace SC        v Rundu Chiefs FC      3-0
 
 ▪ Matchday 22
   Sun Mar 1
-           Mighty Gunners         v FC Ongos                0-0
-           King Kauluma Palace FC v Julinho Athletic FC     0-0
-           Bucks Buccaneers       v Eleven Arrows           0-1
-           Okahandja United       v Blue Waters             0-2
-           Young African FC       v Khomas NAMPOL FC        1-0
-           Life Fighters          v Unam FC                 2-1
-           Chula Chula FC         v Rundu Chiefs FC         1-0
-           Tigers FC              v African Stars           2-6
+           Mighty Gunners FC   v Ongos SC             0-0
+           KK Palace SC        v Julinho Athletic FC  0-0
+           Bucks Buccaneers FC v Eleven Arrows FC     0-1
+           Okahandja United FC v Blue Waters SC       0-2
+           Young African FC    v Khomas NAMPOL FC     1-0
+           Life Fighters FC    v Unam FC              2-1
+           Chula Chula FC      v Rundu Chiefs FC      1-0
+           Tigers SC           v African Stars FC     2-6
 
 ▪ Matchday 23
   Sat Mar 7
-           Chula Chula FC         v Mighty Gunners          3-2
-           Khomas NAMPOL FC       v Blue Waters             0-3
-           Julinho Athletic FC    v Unam FC                 1-0
-           Young African FC       v Bucks Buccaneers        1-5
-           King Kauluma Palace FC v Life Fighters           3-1
-           Tigers FC              v Okahandja United        0-0
-           Rundu Chiefs FC        v FC Ongos                0-1
-           African Stars          v Eleven Arrows           0-1
+           Chula Chula FC      v Mighty Gunners FC    3-2
+           Khomas NAMPOL FC    v Blue Waters SC       0-3
+           Julinho Athletic FC v Unam FC              1-0
+           Young African FC    v Bucks Buccaneers FC  1-5
+           KK Palace SC        v Life Fighters FC     3-1
+           Tigers SC           v Okahandja United FC  0-0
+           Rundu Chiefs FC     v Ongos SC             0-1
+           African Stars FC    v Eleven Arrows FC     0-1
 
 ▪ Matchday 24
   Thu Mar 5
-           Tigers FC              v Bucks Buccaneers        0-1
+           Tigers SC           v Bucks Buccaneers FC  0-1
   Sun Mar 8
-           King Kauluma Palace FC v Mighty Gunners          4-1
-           Rundu Chiefs FC        v Unam FC                 1-0
-           African Stars          v Blue Waters             1-1
-           Young African FC       v Okahandja United        1-2
-           Chula Chula FC         v Life Fighters           1-0
-           Julinho Athletic FC    v FC Ongos                0-1
-           Khomas NAMPOL FC       v Eleven Arrows           1-2
+           KK Palace SC        v Mighty Gunners FC    4-1
+           African Stars FC    v Blue Waters SC       1-1
+           Khomas NAMPOL FC    v Eleven Arrows FC     1-2
+           Chula Chula FC      v Life Fighters FC     1-0
+           Young African FC    v Okahandja United FC  1-2
+           Julinho Athletic FC v Ongos SC             0-1
+           Rundu Chiefs FC     v Unam FC              1-0
 
 ▪ Matchday 25
   Fri Mar 13
-           Bucks Buccaneers       v African Stars           1-1
+           Bucks Buccaneers FC v African Stars FC     1-1
   Sat Mar 14
-           Eleven Arrows          v Mighty Gunners          0-0
-           Julinho Athletic FC    v Young African FC        2-1
-           FC Ongos               v Chula Chula FC          0-0
-           Okahandja United       v Khomas NAMPOL FC        3-0
-           Blue Waters            v Life Fighters           5-0
-           Unam FC                v King Kauluma Palace FC  2-1
-           Rundu Chiefs FC        v Tigers FC               1-1
+           Eleven Arrows FC    v Mighty Gunners FC    0-0
+           Ongos SC            v Chula Chula FC       0-0
+           Julinho Athletic FC v Young African FC     2-1
+           Okahandja United FC v Khomas NAMPOL FC     3-0
+           Blue Waters SC      v Life Fighters FC     5-0
+           Unam FC             v KK Palace SC         2-1
+           Rundu Chiefs FC     v Tigers SC            1-1
 
 ▪ Matchday 26
   Sun Mar 15
-           Blue Waters            v Mighty Gunners          2-1
-           Unam FC                v Chula Chula FC          1-1
-           FC Ongos               v King Kauluma Palace FC  0-2
-           Rundu Chiefs FC        v Young African FC        1-1
-           Okahandja United       v African Stars           1-3
-           Eleven Arrows          v Life Fighters           1-1
-           Bucks Buccaneers       v Khomas NAMPOL FC        1-0
-           Julinho Athletic FC    v Tigers FC               1-0
+           Blue Waters SC      v Mighty Gunners FC    2-1
+           Unam FC             v Chula Chula FC       1-1
+           Ongos SC            v KK Palace SC         0-2
+           Rundu Chiefs FC     v Young African FC     1-1
+           Okahandja United FC v African Stars FC     1-3
+           Eleven Arrows FC    v Life Fighters FC     1-1
+           Bucks Buccaneers FC v Khomas NAMPOL FC     1-0
+           Julinho Athletic FC v Tigers SC            1-0
 
 ▪ Matchday 27
-  Fri Apr 10
-           FC Ongos               v Bucks Buccaneers        1-1
   Sat Apr 11
-           Eleven Arrows          v Young African FC        0-2
-           Mighty Gunners         v Julinho Athletic FC     2-0
-           King Kauluma Palace FC v Khomas NAMPOL FC        1-2
-           Unam FC                v Okahandja United        1-0
-           Blue Waters            v Tigers FC               0-2
-           Life Fighters          v Rundu Chiefs FC         1-0
-           Chula Chula FC         v African Stars           0-0
+           KK Palace SC        v Khomas NAMPOL FC     1-2
+           Eleven Arrows FC    v Young African FC     0-2
+           Mighty Gunners FC   v Julinho Athletic FC  2-0
+           Unam FC             v Okahandja United FC  1-0
+           Chula Chula FC      v African Stars FC     0-0
+           Blue Waters SC      v Tigers SC            0-2
+           Life Fighters FC    v Rundu Chiefs FC      1-0
+           Ongos SC            v Bucks Buccaneers FC  1-1
 
 ▪ Matchday 28
   Sun Apr 12
-           Chula Chula FC         v Khomas NAMPOL FC        2-1
-           Blue Waters            v Young African FC        1-0
-           Life Fighters          v Julinho Athletic FC     2-2
-           FC Ongos               v Okahandja United        0-1
-           Eleven Arrows          v Tigers FC               3-2
-           Mighty Gunners         v Rundu Chiefs FC         2-1
-           King Kauluma Palace FC v African Stars           1-4
-           Unam FC                v Bucks Buccaneers        3-2
+           Chula Chula FC      v Khomas NAMPOL FC     2-1
+           Blue Waters SC      v Young African FC     1-0
+           Life Fighters FC    v Julinho Athletic FC  2-2
+           KK Palace SC        v African Stars FC     1-4
+           Eleven Arrows FC    v Tigers SC            3-2
+           Ongos SC            v Okahandja United FC  0-1
+           Mighty Gunners FC   v Rundu Chiefs FC      2-1
+           Unam FC             v Bucks Buccaneers FC  3-2
 
 ▪ Matchday 29
   Sat Apr 18
-           Tigers FC              v Life Fighters           7-1
-           King Kauluma Palace FC v Bucks Buccaneers        2-2
-           Julinho Athletic FC    v Eleven Arrows           3-1
-           Young African FC       v Mighty Gunners          0-2
-           African Stars          v Unam FC                 0-0
-           Chula Chula FC         v Okahandja United        1-1
-           Khomas NAMPOL FC       v FC Ongos                0-2
-           Rundu Chiefs FC        v Blue Waters             2-4
+           Tigers SC           v Life Fighters FC     7-1
+           Chula Chula FC      v Okahandja United FC  1-1
+           Julinho Athletic FC v Eleven Arrows FC     3-1
+           Young African FC    v Mighty Gunners FC    0-2
+           Khomas NAMPOL FC    v Ongos SC             0-2
+           African Stars FC    v Unam FC              0-0
+           KK Palace SC        v Bucks Buccaneers FC  2-2
+           Rundu Chiefs FC     v Blue Waters SC       2-4
 
 ▪ Matchday 30
   Sun Apr 19
-           King Kauluma Palace FC v Okahandja United        2-0
-           Rundu Chiefs FC        v Eleven Arrows           1-1
-           Tigers FC              v Mighty Gunners          1-5
-           Young African FC       v Life Fighters           1-3
-           Julinho Athletic FC    v Blue Waters             0-1
-           Khomas NAMPOL FC       v Unam FC                 1-1
-           African Stars          v FC Ongos                2-0
-           Chula Chula FC         v Bucks Buccaneers        1-0
+           Tigers SC           v Mighty Gunners FC    1-5
+           KK Palace SC        v Okahandja United FC  2-0
+           Rundu Chiefs FC     v Eleven Arrows FC     1-1
+           Young African FC    v Life Fighters FC     1-3
+           Khomas NAMPOL FC    v Unam FC              1-1
+           African Stars FC    v Ongos SC             2-0
+           Chula Chula FC      v Bucks Buccaneers FC  1-0
+           Julinho Athletic FC v Blue Waters SC       0-1
