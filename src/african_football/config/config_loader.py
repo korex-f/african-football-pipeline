@@ -135,6 +135,12 @@ def _parse_league_entry(entry: dict) -> LeagueConfig:
                 f"{rsssf_league!r}: {e}"
             ) from e
 
+    gsa_url = entry.get("gsa_url")
+    if gsa_url is not None and (not isinstance(gsa_url, str) or not gsa_url.strip()):
+        raise ValueError(
+            f"League '{entry['code']}' has an invalid gsa_url: {gsa_url!r}"
+        )
+
     return LeagueConfig(
         code=entry["code"],
         name=entry["name"],
@@ -151,6 +157,7 @@ def _parse_league_entry(entry: dict) -> LeagueConfig:
         expected_matches=_expected_matches(entry.get("expected_matches")),
         incomplete_seasons=_incomplete_seasons(entry.get("incomplete_seasons")),
         swapped_matches=_swapped_matches(entry.get("swapped_matches")),
+        gsa_url=gsa_url.strip() if isinstance(gsa_url, str) else None,
     )
 
 

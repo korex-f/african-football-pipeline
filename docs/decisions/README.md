@@ -68,3 +68,5 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 60 | [Split the RSSSF parser, expand Ruff rules, and add coverage and CLI entrypoints](0060-rsssf-parser-split-and-quality-gates.md) |
 | 61 | [Retire the legacy JSON/TXT pipeline, main.py, and federation scrapers (v2.0.0)](0061-retire-legacy-pipeline-v2.md) |
 | 62 | [Short-lived GitHub App tokens and least-privilege PostgreSQL roles in CI](0062-ci-github-app-token-and-least-privilege-db-roles.md) |
+| 63 | [Emit undated matchdays before the first date line in Football.TXT](0063-undated-matchdays-before-first-date.md) |
+| 64 | [Add Global Sports Archive (GSA) as an independent third source adapter](0064-global-sports-archive-source-adapter.md) |
