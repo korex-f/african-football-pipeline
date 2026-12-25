@@ -14,6 +14,18 @@ Each entry records what changed, why, how, the verification and the trade-offs. 
 
 **Trade-offs:** Wave 1 enables GSA on 10 of 49 leagues first so canonical team aliases for new GSA club spellings can be reviewed incrementally before rolling out later waves.
 
+## Unreleased: Anchor RSSSF dates to round starts and guard Soccerway explicit-year typos (ADR 69)
+
+**What happened:** Added round-anchor tracking (`start_round()`, `end_round()`, `in_round`, `round_anchor`, `last_skipped_as_late`) to `_DateResolver` in `src/african_football/sources/rsssf/parser.py`, wired it into `parse_lines()` and `_date_window()`, added `fix_stage_explicit_year_typos()` in `src/african_football/sources/soccerway/parser.py`, called it from `SoccerwayAdapter.parse()`, added offline unit tests in `tests/unit/test_rsssf_parser.py` and `tests/unit/test_soccerway_parser.py`, and recorded [decision 69](docs/decisions/0069-rsssf-round-anchor-and-soccerway-explicit-year-guard.md).
+
+**Why it was necessary:** In RSSSF `zaf2017.html` (Round 4: `[Feb 14]`, `[May 4]`) and `zaf01.html` (Round 5: `[Nov 22]`, `[May 16]`), two postponed fixtures appended to one round stepped forward in increments under `200` days, laddering `last_date` into the next year and wrapping subsequent autumn rounds forward (`589` and `499` days). In Soccerway `za_psl 2000/2001`, Round 3 printed explicit `17.01.2000` and `14.02.2000` dates while the rest of the season ran `08.08.2000` to `09.06.2001`.
+
+**How the project did it:** Blocked dates more than `60` days after `round_anchor` from advancing `last_date`, `seen_next_year`, or `_date_window()`'s jump-check `anchor` only inside named rounds or playoff stages opened in `first_year`, leaving headerless stages (`zaire2022.html.gz`) and second-year rounds (`egy2020.html.gz` Round 18) untouched. For Soccerway multi-year seasons (`start_year < end_year`), shifted `start_year` dates more than `120` days before the earliest numbered round median (`>= 2` matches, `month >= 7`) forward one year when the shifted date lands within `[season_start, season_end + 60 days]`.
+
+**Verification:** Verified `zaf2017.html` (`2016-08-23` to `2017-06-17`, Rounds 5–13 Sep–Dec in `2016`), `zaf01.html` (`2000-08-08` to `2001-05-30`, Round 13 `Sundowns` `2001-01-17` and `Hellenic` `2001-02-14`), `maur2020.html.gz`, `leso2021.html`, `togo07.html`, and `zaf2020.html.gz`. Swept all `288` cached `.html.gz` files (`0/288` changed vs. `23bb66d`). Ran `pytest -q tests/unit/`, `ruff check .`, `ruff format --check .`, and `basedpyright`.
+
+**Trade-offs:** A sticky round header spanning multiple months in `first_year` would freeze `last_date` after `60` days, though no cached RSSSF page hits that case. Soccerway's `season_end` bound uses the maximum `end_year` date in the stage.
+
 ## Unreleased: Anchor RSSSF date windows with explicit years and shared forward-wrap resolution (ADR 68)
 
 **What happened:** Added `_DateResolver` in `src/african_football/sources/rsssf/parser.py` to share progressive date resolution between `_date_window()` and `parse_lines()`, included explicit-year dates in window jump checks, lowered the backward-wrap limit from `200` to `183` days, and prevented single forward spikes over `200` days from setting `seen_next_year`. Added offline unit tests in `tests/unit/test_rsssf_parser.py` and recorded [decision 68](docs/decisions/0068-rsssf-explicit-year-and-long-season-dates.md).

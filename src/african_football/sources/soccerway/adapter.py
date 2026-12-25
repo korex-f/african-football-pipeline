@@ -53,6 +53,7 @@ from african_football.sources.soccerway.parser import (
     SOURCE_NAME,
     MatchPage,
     ResultRow,
+    fix_stage_explicit_year_typos,
     parse_match_page,
     parse_results_page,
     stage_date_window,
@@ -622,7 +623,7 @@ class SoccerwayAdapter:
                     )
                     continue
                 matches.append(match)
-            return matches
+            return fix_stage_explicit_year_typos(matches, season.season)
         finally:
             self._match_pages.clear()
 

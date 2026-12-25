@@ -160,7 +160,11 @@ class _DateResolver:
     year when it is more than 183 days (half a leap year) before last_date,
     or more than 120 days before last_date and before season_start. One
     forward jump of more than 200 days does not move last_date and does not
-    mark first_year + 1 as seen.
+    mark first_year + 1 as seen. Inside a named round or playoff stage that
+    opens in first_year, later dates more than 60 days after the round's
+    opening date also do not advance last_date or seen_next_year, so two
+    postponed matches appended to one round cannot ladder the resolver into
+    the next year.
     """
 
     def __init__(self, first_month: int, first_year: int) -> None:
@@ -170,8 +174,22 @@ class _DateResolver:
         self.season_start: date | None = None
         self.seen_first_year = False
         self.seen_next_year = False
+        self.in_round = False
+        self.round_anchor: date | None = None
+        self.last_skipped_as_late = False
+
+    def start_round(self) -> None:
+        """Start tracking the opening date of a named round or playoff stage."""
+        self.in_round = True
+        self.round_anchor = None
+
+    def end_round(self) -> None:
+        """Clear round-anchor tracking at a stage boundary without a round."""
+        self.in_round = False
+        self.round_anchor = None
 
     def resolve(self, month: int, day: int, explicit_year: int | None) -> date | None:
+        self.last_skipped_as_late = False
         if explicit_year is not None:
             try:
                 return date(explicit_year, month, day)
@@ -199,7 +217,20 @@ class _DateResolver:
         # One forward jump (>200 days, for example a postponed match) must
         # not move last_date ahead or mark the next year as seen too early.
         is_spike = self.last_date is not None and (parsed - self.last_date).days > 200
-        if not is_spike:
+        # Inside a round opened in first_year, a two-step postponed-match
+        # ladder (>60 days after round_anchor) must not advance last_date or
+        # mark first_year + 1 as seen. Rounds already in first_year + 1 keep
+        # advancing (for example COVID pauses inside a single spring round).
+        is_late_in_round = (
+            self.in_round
+            and self.round_anchor is not None
+            and self.round_anchor.year == self.first_year
+            and (parsed - self.round_anchor).days > 60
+        )
+        self.last_skipped_as_late = is_late_in_round
+        if not is_spike and not is_late_in_round:
+            if self.in_round and self.round_anchor is None:
+                self.round_anchor = parsed
             if parsed.year == self.first_year:
                 self.seen_first_year = True
             elif parsed.year == self.first_year + 1:
@@ -253,6 +284,7 @@ def parse_lines(
             current_date = None
             open_note = False
             note_row = None
+            resolver.end_round()
             continue
 
         line = _clean_line(raw_line)
@@ -296,6 +328,7 @@ def parse_lines(
             round_number = int(round_match["number"]) if round_match["number"] else None
             # A round without a date has no date: the date of the round
             # before it is not correct for it.
+            resolver.start_round()
             current_date = to_date(round_match) if round_match["mon"] else None
             continue
 
@@ -303,6 +336,7 @@ def parse_lines(
         if playoff is not None:
             stage = _SPACES.sub(" ", playoff["name"]).strip()
             round_name = round_number = None
+            resolver.start_round()
             current_date = to_date(playoff) if playoff["mon"] else None
             continue
 
@@ -399,15 +433,22 @@ def _date_window(text: str, start_year: int, end_year: int) -> tuple[int, int]:
     Lesotho 2020-22 anchors yearless 2021 dates between explicit 2020 and
     2022 rounds; Togo 2006/07 wraps Round 23-30 September dates into 2007.
     """
-    tokens: list[tuple[int, int, int | None]] = []
-    for match in re.finditer(_DATE, text):
-        month = _month(match["mon"])
-        if month is None:
+    tokens: list[tuple[int, int, int | None] | str] = []
+    for raw_line in text.splitlines():
+        if _STAGE_TAG.match(raw_line):
+            tokens.append("stage")
             continue
-        explicit_year = int(match["year"]) if match["year"] is not None else None
-        tokens.append((month, min(int(match["day"]), 28), explicit_year))
+        line = _clean_line(raw_line)
+        if _ROUND.match(line) or _PLAYOFF_STAGE.match(line):
+            tokens.append("round")
+        for match in re.finditer(_DATE, raw_line):
+            month = _month(match["mon"])
+            if month is None:
+                continue
+            explicit_year = int(match["year"]) if match["year"] is not None else None
+            tokens.append((month, min(int(match["day"]), 28), explicit_year))
     yearless_months = [
-        month for month, _, explicit_year in tokens if explicit_year is None
+        tok[0] for tok in tokens if not isinstance(tok, str) and tok[2] is None
     ]
     if not yearless_months:
         return 1, start_year
@@ -419,7 +460,14 @@ def _date_window(text: str, start_year: int, end_year: int) -> tuple[int, int]:
             days: list[date] = []
             jumps = 0
             anchor: date | None = None
-            for month, day, explicit_year in tokens:
+            for tok in tokens:
+                if isinstance(tok, str):
+                    if tok == "stage":
+                        resolver.end_round()
+                    else:
+                        resolver.start_round()
+                    continue
+                month, day, explicit_year = tok
                 parsed = resolver.resolve(month, day, explicit_year)
                 if parsed is None:
                     continue
@@ -430,7 +478,9 @@ def _date_window(text: str, start_year: int, end_year: int) -> tuple[int, int]:
                 if (anchor - parsed).days > 250:
                     jumps += 1
                 is_explicit = explicit_year is not None
-                if not (is_explicit and (parsed - anchor).days > 200):
+                if not resolver.last_skipped_as_late and not (
+                    is_explicit and (parsed - anchor).days > 200
+                ):
                     anchor = parsed
             outside = sum(not start_year <= d.year <= end_year for d in days)
             wrong_half = (

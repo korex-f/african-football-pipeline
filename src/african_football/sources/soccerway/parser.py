@@ -25,7 +25,7 @@ without the hash ([class*=...]).
 import re
 from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
-from datetime import date, datetime, time
+from datetime import date, datetime, time, timedelta
 from typing import Any
 
 from bs4 import BeautifulSoup
@@ -456,6 +456,81 @@ def stage_date_window(
             if best is None or score < best[0]:
                 best = (score, (first_month, first_year))
     return best[1] if best is not None else None
+
+
+def fix_stage_explicit_year_typos(
+    matches: Sequence[SourceMatch],
+    season: str,
+) -> list[SourceMatch]:
+    """Shift explicit off-by-one ``start_year`` postponed dates forward one year.
+
+    Some archived multi-year Soccerway pages print explicit 4-digit dates with
+    ``start_year`` on early-year postponed matches inside an early round (for
+    example ``17.01.2000`` and ``14.02.2000`` inside Round 3 of ``za_psl``
+    ``2000/2001`` while the season runs ``08.08.2000`` to ``09.06.2001``).
+
+    For each stage in a multi-year season (``start_year < end_year``):
+      - Find ``season_start`` as the median date of the earliest numbered round
+        that has at least 2 dated matches. Skip the stage unless
+        ``season_start`` is in ``start_year`` with month ``>= 7``.
+      - Find ``season_end`` as the latest match date in ``end_year``. Skip the
+        stage when no match falls in ``end_year``.
+      - Shift a match's ``match_date`` forward by one year only when it is in
+        ``start_year``, more than 120 days before ``season_start``, and the
+        shifted date falls within ``[season_start, season_end + 60 days]``.
+
+    Single-year seasons and legitimate early-season matches (within 120 days
+    before ``season_start``) are never modified.
+    """
+    years = _season_years(season)
+    if len(years) < 2:
+        return list(matches)
+    start_year, end_year = years[0], years[-1]
+    if start_year >= end_year:
+        return list(matches)
+
+    by_stage: dict[str | None, list[int]] = {}
+    for idx, match in enumerate(matches):
+        by_stage.setdefault(match.stage, []).append(idx)
+
+    result = list(matches)
+    for indices in by_stage.values():
+        by_round: dict[int, list[date]] = {}
+        end_year_dates: list[date] = []
+        for idx in indices:
+            m = matches[idx]
+            d = m.match_date
+            if d is None:
+                continue
+            if m.round_number is not None:
+                by_round.setdefault(m.round_number, []).append(d)
+            if d.year == end_year:
+                end_year_dates.append(d)
+
+        candidate_rounds = [rn for rn, ds in by_round.items() if len(ds) >= 2]
+        if not candidate_rounds or not end_year_dates:
+            continue
+        first_dates = sorted(by_round[min(candidate_rounds)])
+        season_start = first_dates[len(first_dates) // 2]
+        if season_start.year != start_year or season_start.month < 7:
+            continue
+        season_end = max(end_year_dates)
+        latest_allowed = season_end + timedelta(days=60)
+
+        for idx in indices:
+            m = matches[idx]
+            d = m.match_date
+            if d is None or d.year != start_year:
+                continue
+            if (season_start - d).days <= 120:
+                continue
+            try:
+                shifted = date(start_year + 1, d.month, d.day)
+            except ValueError:
+                continue
+            if season_start <= shifted <= latest_allowed:
+                result[idx] = m.model_copy(update={"match_date": shifted})
+    return result
 
 
 def row_datetime(
