@@ -55,6 +55,7 @@ from african_football.sources.soccerway.parser import (
     ResultRow,
     parse_match_page,
     parse_results_page,
+    stage_date_window,
     to_source_match,
 )
 from african_football.sources.soccerway.standings import (
@@ -574,23 +575,46 @@ class SoccerwayAdapter:
             if results is None:
                 raise ValueError(f"No stored results page for {season.season}.")
 
-            matches = []
-            # The date of the row above: a row date without the year (an awarded
-            # match has no match page) gets the year nearest to it.
-            near: date | None = None
-            for row in parse_results_page(store.load(results)):
+            rows = parse_results_page(store.load(results))
+            rows_by_stage: dict[str, list[ResultRow]] = {}
+            for row in rows:
+                rows_by_stage.setdefault(row.stage, []).append(row)
+
+            pages: list[MatchPage | None] = []
+            row_raw_docs: list[tuple[str, ...]] = []
+            kickoffs: dict[str, date] = {}
+            for row in rows:
                 page = None
                 raw_documents: tuple[str, ...] = (results.sha256,)
                 match_document = by_url.get(row.url or "")
                 if league.fetch_halftime and match_document is not None:
                     page = self._match_page(store, match_document)
                     raw_documents += (match_document.sha256,)
+                    if page.kickoff is not None:
+                        kickoffs[row.match_id] = page.kickoff.date()
+                pages.append(page)
+                row_raw_docs.append(raw_documents)
 
+            windows = {
+                stage: stage_date_window(stage_rows, season.season, kickoffs=kickoffs)
+                for stage, stage_rows in rows_by_stage.items()
+            }
+
+            matches = []
+            # Keep the last seen date per stage as fallback when no stage window applies.
+            near_by_stage: dict[str, date | None] = {}
+            for row, page, raw_documents in zip(rows, pages, row_raw_docs, strict=True):
                 match = self._to_source_match(
-                    league, season, row, page, raw_documents, near
+                    league,
+                    season,
+                    row,
+                    page,
+                    raw_documents,
+                    near_by_stage.get(row.stage),
+                    date_window=windows[row.stage],
                 )
                 if match is not None and match.match_date is not None:
-                    near = match.match_date
+                    near_by_stage[row.stage] = match.match_date
                 if match is None:
                     self.logger.log(
                         f"Skipping unparseable match row {row.match_id}",
@@ -610,6 +634,8 @@ class SoccerwayAdapter:
         page: MatchPage | None,
         raw_documents: tuple[str, ...],
         near: date | None = None,
+        *,
+        date_window: tuple[int, int] | None = None,
     ) -> SourceMatch | None:
         """Call to_source_match. Return None if the data breaks a rule."""
         try:
@@ -621,6 +647,7 @@ class SoccerwayAdapter:
                 timezone=league.timezone,
                 raw_documents=raw_documents,
                 near=near,
+                date_window=date_window,
             )
         except ValidationError as e:
             self.logger.log(

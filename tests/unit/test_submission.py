@@ -4,16 +4,20 @@ decision 42). The database test is in tests/integration/test_submission.py.
 """
 
 from datetime import date
+from typing import Any
 
 import pytest
 import yaml
 
+from african_football.models.league_model import LeagueConfig
 from african_football.models.source_match import MatchStatus, SourceMatch
 from african_football.pipeline.submission import (
     SubmissionSeason,
+    backfill_missing_dates,
     canonical_matches,
     choose_sources,
     hold_back,
+    season_text,
     split_matches,
 )
 
@@ -230,3 +234,201 @@ def test_canonical_matches_raises_when_home_and_away_resolve_to_same_team(
             canonical_dir=canonical_dir,
             review_dir=review_dir,
         )
+
+
+class _FakeResult:
+    def __init__(self, rows: list[tuple[Any, ...]]) -> None:
+        self._rows = rows
+
+    def fetchall(self) -> list[tuple[Any, ...]]:
+        return self._rows
+
+
+class _FakeConn:
+    def __init__(self, responses: list[list[tuple[Any, ...]]]) -> None:
+        self._responses = list(responses)
+        self.queries: list[tuple[str, tuple[Any, ...]]] = []
+
+    def execute(self, sql: str, params: tuple[Any, ...] = ()) -> _FakeResult:
+        self.queries.append((sql, params))
+        return _FakeResult(self._responses.pop(0) if self._responses else [])
+
+
+def _gm_league() -> LeagueConfig:
+    return LeagueConfig(
+        country="gambia",
+        code="gm_gfa",
+        name="GFA League First Division",
+        slug="gfa-league",
+        fetch_halftime=False,
+        timezone="Africa/Banjul",
+    )
+
+
+def _gm_match(
+    match_id: str,
+    round_number: int,
+    match_date: date | None,
+    *,
+    source: str = "rsssf",
+    source_url: str | None = "https://www.rsssf.org/tablesg/gamb2014.html",
+    home: str = "Bakau United",
+    away: str = "Banjul United",
+) -> SourceMatch:
+    return SourceMatch(
+        source=source,
+        source_match_id=match_id,
+        source_url=source_url,
+        league_code="gm_gfa",
+        season="2014",
+        stage="GFA League First Division",
+        round_name=f"Round {round_number}",
+        round_number=round_number,
+        timezone="Africa/Banjul",
+        match_date=match_date,
+        home_team_raw=home,
+        away_team_raw=away,
+        home_goals=1,
+        away_goals=0,
+        status=MatchStatus.PLAYED,
+    )
+
+
+def test_backfill_missing_dates_fast_path_skips_query() -> None:
+    conn = _FakeConn([])
+    season = SubmissionSeason("2014", 2014, 2014, "rsssf", 2, 2, 2)
+    matches = [
+        _gm_match("r1", 1, date(2014, 1, 10)),
+        _gm_match("r2", 2, date(2014, 1, 17)),
+    ]
+    updated, extra = backfill_missing_dates(conn, _gm_league(), season, matches)  # type: ignore[arg-type]
+    assert updated == matches
+    assert extra == []
+    assert conn.queries == []
+
+
+def test_backfill_missing_dates_fills_missing_by_source_priority() -> None:
+    sw_url = "https://ng.soccerway.com/gambia/gfa-league-2014/results/"
+    gsa_url = "https://globalsportsarchive.com/competition/gambia/2014/"
+    conn = _FakeConn(
+        [
+            [
+                ("r2", date(2014, 1, 18), "gsa", gsa_url),
+                ("r2", date(2014, 1, 17), "soccerway", sw_url),
+            ]
+        ]
+    )
+    season = SubmissionSeason("2014", 2014, 2014, "rsssf", 2, 2, 2)
+    matches = [
+        _gm_match("r1", 1, date(2014, 1, 10)),
+        _gm_match("r2", 2, None),
+    ]
+    updated, extra = backfill_missing_dates(conn, _gm_league(), season, matches)  # type: ignore[arg-type]
+    assert updated[1].match_date == date(2014, 1, 17)
+    assert extra == [sw_url]
+
+
+def test_backfill_missing_dates_repairs_anomalous_backward_typo_from_higher_priority() -> (
+    None
+):
+    # Bug D (gm_gfa 2014): RSSSF wrote Jan 25/28 instead of Jun 25/28 on Rounds 21-22
+    # right after Round 20 (Jun 21). Soccerway (higher priority) repairs both.
+    sw_url = "https://ng.soccerway.com/gambia/gfa-league-2014/results/"
+    conn = _FakeConn(
+        [
+            [
+                ("r21", date(2014, 6, 25), "soccerway", sw_url),
+                ("r22", date(2014, 6, 28), "soccerway", sw_url),
+            ]
+        ]
+    )
+    season = SubmissionSeason("2014", 2014, 2014, "rsssf", 3, 3, 2)
+    matches = [
+        _gm_match("r20", 20, date(2014, 6, 21)),
+        _gm_match("r21", 21, date(2014, 1, 25)),
+        _gm_match("r22", 22, date(2014, 1, 28)),
+    ]
+    updated, extra = backfill_missing_dates(conn, _gm_league(), season, matches)  # type: ignore[arg-type]
+    assert [m.match_date for m in updated] == [
+        date(2014, 6, 21),
+        date(2014, 6, 25),
+        date(2014, 6, 28),
+    ]
+    assert extra == [sw_url]
+
+
+def test_backfill_missing_dates_does_not_overwrite_with_lower_priority_source() -> None:
+    rsssf_url = "https://www.rsssf.org/tablesg/gamb2014.html"
+    conn = _FakeConn([[("r21", date(2014, 6, 25), "rsssf", rsssf_url)]])
+    season = SubmissionSeason("2014", 2014, 2014, "soccerway", 2, 2, 2)
+    matches = [
+        _gm_match("r20", 20, date(2014, 6, 21), source="soccerway"),
+        _gm_match("r21", 21, date(2014, 1, 25), source="soccerway"),
+    ]
+    updated, extra = backfill_missing_dates(conn, _gm_league(), season, matches)  # type: ignore[arg-type]
+    assert updated[1].match_date == date(2014, 1, 25)
+    assert extra == []
+
+
+def test_backfill_missing_dates_does_not_touch_postponed_or_non_backward_matches() -> (
+    None
+):
+    conn = _FakeConn(
+        [
+            [
+                ("r21", date(2014, 1, 20), "soccerway", "https://sw.example/1"),
+                ("r3_postp", date(2014, 9, 10), "soccerway", "https://sw.example/2"),
+            ]
+        ]
+    )
+    season = SubmissionSeason("2014", 2014, 2014, "rsssf", 3, 3, 2)
+    matches = [
+        _gm_match("r20", 20, date(2014, 6, 21)),
+        # Paired source is also backward > 60d before Round 20 median -> do not replace.
+        _gm_match("r21", 21, date(2014, 1, 25)),
+        # Postponed match jumps forward, never backward -> do not replace.
+        _gm_match("r3_postp", 3, date(2014, 12, 1)),
+    ]
+    updated, extra = backfill_missing_dates(conn, _gm_league(), season, matches)  # type: ignore[arg-type]
+    assert [m.match_date for m in updated] == [
+        date(2014, 6, 21),
+        date(2014, 1, 25),
+        date(2014, 12, 1),
+    ]
+    assert extra == []
+
+
+def test_season_text_falls_back_to_match_source_urls_when_source_pages_empty(
+    tmp_path, monkeypatch
+) -> None:
+    # Bug C (mu_sl 2000/2001): raw_documents has no non-match rows, so SOURCE_PAGES is empty.
+    rsssf_url = "https://www.rsssf.org/tablesm/mauri01.html"
+    matches = [
+        _gm_match("m1", 1, date(2014, 2, 1), source_url=rsssf_url),
+        _gm_match("m2", 2, date(2014, 2, 8), source_url=rsssf_url),
+    ]
+    monkeypatch.setattr(
+        "african_football.pipeline.submission.read_season_matches",
+        lambda conn, league_code, label, source: matches,
+    )
+    conn = _FakeConn([[]])  # SOURCE_PAGES returns []
+    season = SubmissionSeason("2014", 2014, 2014, "rsssf", 2, 2, 2)
+    text = season_text(conn, _gm_league(), season, canonical_dir=tmp_path / "none")  # type: ignore[arg-type]
+    assert f"# Source     {rsssf_url}" in text
+
+
+def test_season_text_keeps_source_pages_when_present(tmp_path, monkeypatch) -> None:
+    page_url = "https://www.rsssf.org/tablesg/gamb2014.html"
+    match_url = "https://www.rsssf.org/tablesg/gamb2014-other.html"
+    matches = [
+        _gm_match("m1", 1, date(2014, 2, 1), source_url=match_url),
+    ]
+    monkeypatch.setattr(
+        "african_football.pipeline.submission.read_season_matches",
+        lambda conn, league_code, label, source: matches,
+    )
+    conn = _FakeConn([[(page_url,)]])  # SOURCE_PAGES returns one page
+    season = SubmissionSeason("2014", 2014, 2014, "rsssf", 1, 1, 2)
+    text = season_text(conn, _gm_league(), season, canonical_dir=tmp_path / "none")  # type: ignore[arg-type]
+    assert f"# Source     {page_url}" in text
+    assert match_url not in text
