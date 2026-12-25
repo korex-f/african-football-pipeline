@@ -3,6 +3,7 @@
 # Date       Sat Nov 18 2000 - Sun Sep 16 2001 (302d)
 # Teams      11
 # Matches    110
+# Source     https://www.rsssf.org/tablesm/mauri01.html
 # Left out   Olympique de Moka v AS Rivière du Rempart  2001-01-21 (abandoned)
 
 

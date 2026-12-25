@@ -4,6 +4,7 @@
 # Teams      14
 # Matches    182
 # Source     https://www.rsssf.org/tablesg/guinea2017.html
+# Source     https://ng.soccerway.com/match/asfag-xpM6rU9K/soumba-f9PKkDDg/?mid=nykwsPFD
 # Left out   Satellite FC v Wakriya AC  2017-05-21 (abandoned)
 # Left out   Gangan FC v CI Kamsar  2017-05-27 (abandoned)
 # Left out   Horoya AC v Fello Star  2017-08-01 (abandoned)
@@ -335,10 +336,11 @@
 ▪ Matchday 26
   Thu Jun 8
            Hafia FC            v AS Kaloum Star       1-1
-           Soumba FC           v ASFAG                0-0
            Gangan FC           v Atlético Coléah      3-2
   Fri Sep 1
            Wakriya AC          v Fello Star           2-0
            Horoya AC           v CO Coyah             6-0
            CI Kamsar           v Ashanti Golden Boys  0-0
            FC Renaissance      v Satellite FC         2-2
+  Fri Sep 8
+           Soumba FC           v ASFAG                0-0

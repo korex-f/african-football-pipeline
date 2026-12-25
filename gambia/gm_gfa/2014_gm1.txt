@@ -1,9 +1,21 @@
 = Gambia | GFA League First Division 2014
 
-# Date       Sat Jan 18 2014 - Sun Jun 22 2014 (155d)
+# Date       Sat Jan 18 2014 - Sat Jun 28 2014 (161d)
 # Teams      12
 # Matches    132
 # Source     https://www.rsssf.org/tablesg/gamb2014.html
+# Source     https://ng.soccerway.com/match/bakau-xrVx7mvQ/brikama-united-A91mzOvH/?mid=dMrVtoG1
+# Source     https://ng.soccerway.com/match/hawks-CMfpwOyI/steve-biko-4bh0n8Xm/?mid=lduNr7ok
+# Source     https://ng.soccerway.com/match/armed-forces-EqniDGKm/samger-baQS4GmF/?mid=2aqRsR0e
+# Source     https://ng.soccerway.com/match/real-banjul-zyM5xjVC/wallidan-biWY7TOJ/?mid=zDsZu5V7
+# Source     https://ng.soccerway.com/match/banjul-utd-AygdmlIs/gamtel-6DRVon20/?mid=MF294l88
+# Source     https://ng.soccerway.com/match/gambia-ports-vRPwpQWC/interior-l6Hlc4F2/?mid=061D38NE
+# Source     https://ng.soccerway.com/match/banjul-utd-AygdmlIs/hawks-CMfpwOyI/?mid=EDslc60r
+# Source     https://ng.soccerway.com/match/interior-l6Hlc4F2/samger-baQS4GmF/?mid=8W4L1nhR
+# Source     https://ng.soccerway.com/match/armed-forces-EqniDGKm/steve-biko-4bh0n8Xm/?mid=0Uq0f4p1
+# Source     https://ng.soccerway.com/match/gambia-ports-vRPwpQWC/real-banjul-zyM5xjVC/?mid=h4thdQFl
+# Source     https://ng.soccerway.com/match/bakau-xrVx7mvQ/wallidan-biWY7TOJ/?mid=fT0H2SxL
+# Source     https://ng.soccerway.com/match/brikama-united-A91mzOvH/gamtel-6DRVon20/?mid=MwodepVf
 
 
 ▪ Matchday 1
@@ -215,21 +227,20 @@
            Gambia Ports Authority FC v Bakau United FC            0-2
 
 ▪ Matchday 21
-  Sat Jan 25
+  Wed Jun 25
            Bakau United FC           v Brikama United             0-0
            Hawks FC                  v Steve Biko FC              2-1
            Samger FC                 v Gambia Armed Forces FC     0-1
-  Sun Jan 26
+  Thu Jun 26
            Real de Banjul FC         v Wallidan FC                1-1
            Banjul United             v GAMTEL FC                  1-2
            Gambia Ports Authority FC v Interior                   3-0
 
 ▪ Matchday 22
-  Tue Jan 28
+  Sat Jun 28
            Hawks FC                  v Banjul United              2-0
            Samger FC                 v Interior                   5-3
            Steve Biko FC             v Gambia Armed Forces FC     2-1
-  Wed Jan 29
            Real de Banjul FC         v Gambia Ports Authority FC  2-2
            Wallidan FC               v Bakau United FC            3-3
            GAMTEL FC                 v Brikama United             1-1
