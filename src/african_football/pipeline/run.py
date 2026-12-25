@@ -3,8 +3,9 @@ run.py: run the pipeline without a person (roadmap step 6.2, decision 40).
 
 One command runs all the steps for each league:
 
-    1. discover:  the seasons of each source (the Soccerway archive, and the
-                  RSSSF list of champions).
+    1. discover:  the seasons of each source (the Soccerway archive, Global
+                  Sports Archive when gsa_url is set, and the RSSSF list of
+                  champions).
     2. collect:   each season from the best source, with fallback
                   (source_manager.py, decision 39).
     3. check:     the season links, the match pairs and the verification
@@ -68,6 +69,7 @@ from african_football.pipeline.submission import (
     write_submission,
 )
 from african_football.scraping.season_discoverer import SeasonDiscoverer
+from african_football.sources.gsa.adapter import GsaAdapter
 from african_football.sources.rsssf.adapter import RsssfAdapter
 from african_football.utils.logger import PipelineLogger
 
@@ -158,10 +160,10 @@ async def discover_all(
     RSSSF keeps in the raw store (raw_root) the pages that it reads for
     their titles (decision 54).
 
-    A source without a page for the league (no slug, no rsssf_index) is not
-    used. A source whose discovery fails is not used, and its error is in
-    the second result. Only the seasons that can be scraped (completed, with
-    a URL) are in the result.
+    A source without a page for the league (no slug, no gsa_url, no
+    rsssf_index) is not used. A source whose discovery fails is not used,
+    and its error is in the second result. Only the seasons that can be
+    scraped (completed, with a URL) are in the result.
 
     Returns:
         The seasons of each source, and the error of each failed source.
@@ -176,6 +178,12 @@ async def discover_all(
                 seasons["soccerway"] = await discoverer.discover()
         except Exception as e:
             errors["soccerway"] = str(e)
+    if league.gsa_url:
+        try:
+            gsa = GsaAdapter(logger)
+            seasons["gsa"] = await gsa.discover_seasons(league)
+        except Exception as e:
+            errors["gsa"] = str(e)
     if league.rsssf_index:
         try:
             rsssf = RsssfAdapter(logger, raw_root=raw_root)

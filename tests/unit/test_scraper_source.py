@@ -210,3 +210,44 @@ def test_collect_marks_failure_on_fresh_connection(ghana_pl, tmp_path, monkeypat
         "close:2",
     ]
     assert recorders[0].fail_conn is not None
+
+
+def test_collect_season_constructs_gsa_adapter(ghana_pl, tmp_path, monkeypatch):
+    _make_fake_db(monkeypatch)
+    events: list[str] = []
+
+    class _FakeGsaAdapter:
+        name = "gsa"
+
+        def __init__(self, logger) -> None:
+            events.append("init")
+
+        async def discover_seasons(self, league):
+            return []
+
+        async def fetch(self, league, season, store):
+            events.append("fetch")
+            return []
+
+        def parse(self, league, season, documents, store):
+            events.append("parse")
+            return []
+
+        def parse_tables(self, league, season, documents, store):
+            events.append("parse_tables")
+            return []
+
+    monkeypatch.setattr(source_manager, "GsaAdapter", _FakeGsaAdapter)
+    logger = PipelineLogger(log_dir=str(tmp_path / "logs"))
+    asyncio.run(
+        collect_season(
+            ghana_pl,
+            SEASON,
+            "gsa",
+            logger,
+            raw_root=tmp_path,
+            database_url="postgresql://unused",
+        )
+    )
+
+    assert events == ["init", "fetch", "parse", "parse_tables"]
