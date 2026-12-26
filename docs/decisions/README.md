@@ -78,3 +78,4 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 70 | [Add South Africa playoff match overrides and Global Sports Archive Wave 1 URLs](0070-za-playoff-overrides-and-gsa-wave-1-rollout.md) |
 | 71 | [Disambiguate multi-table Global Sports Archive standings stages](0071-gsa-multi-table-standings-stage-disambiguation.md) |
 | 72 | [Expand Global Sports Archive URLs to all 48 top-flight African leagues](0072-gsa-full-top-flight-rollout.md) |
+| 73 | [Guard GSA single-match year typos and hold partial or duplicate GSA seasons](0073-gsa-round-year-typo-guard-and-partial-season-holds.md) |

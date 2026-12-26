@@ -12,6 +12,8 @@ This module does not use the network. It reads stored HTML from:
 
 import json
 import re
+from collections import defaultdict
+from collections.abc import Sequence
 from dataclasses import dataclass
 from datetime import date, time
 from urllib.parse import urljoin
@@ -20,6 +22,7 @@ from bs4 import BeautifulSoup
 from bs4.element import Tag
 from pydantic import ValidationError
 
+from african_football.config.config_loader import parse_season_label
 from african_football.models.season_model import season_label
 from african_football.models.source_match import MatchStatus, SourceMatch
 from african_football.models.source_table import SourceTableRow
@@ -535,3 +538,69 @@ def parse_halftime(html: str) -> tuple[int, int] | None:
         if match:
             return int(match.group(1)), int(match.group(2))
     return None
+
+
+def fix_round_year_typos(
+    matches: Sequence[SourceMatch],
+    season: str,
+) -> list[SourceMatch]:
+    """Repair off-by-one year typos on single matches inside a numbered GSA round.
+
+    Archived GSA gameweek pages occasionally print one match with the wrong
+    explicit year (for example ``06.05.2007`` inside Matchday 20 of ``bf_pl``
+    ``2005/2006`` where the other six matches are on ``06.05.2006`` and
+    ``07.05.2006``). When a numbered round has at least 3 dated matches, any
+    match more than 240 days away from the round median whose +/-1 year
+    shifted date falls within ``[start_year, end_year]`` and within 30 days of
+    the round median is shifted by one year.
+    """
+    try:
+        start_year, end_year = parse_season_label(season)
+    except ValueError:
+        return list(matches)
+
+    round_dates: dict[tuple[str | None, int], list[date]] = defaultdict(list)
+    for match in matches:
+        if match.round_number is not None and match.match_date is not None:
+            round_dates[(match.stage, match.round_number)].append(match.match_date)
+
+    medians: dict[tuple[str | None, int], date] = {}
+    for key, days in round_dates.items():
+        if len(days) >= 3:
+            ordered = sorted(days)
+            medians[key] = ordered[len(ordered) // 2]
+
+    if not medians:
+        return list(matches)
+
+    fixed: list[SourceMatch] = []
+    for match in matches:
+        if match.round_number is None or match.match_date is None:
+            fixed.append(match)
+            continue
+        median = medians.get((match.stage, match.round_number))
+        if median is None:
+            fixed.append(match)
+            continue
+        diff_days = (match.match_date - median).days
+        if abs(diff_days) <= 240:
+            fixed.append(match)
+            continue
+        delta = -1 if diff_days > 0 else 1
+        try:
+            shifted = date(
+                match.match_date.year + delta,
+                match.match_date.month,
+                match.match_date.day,
+            )
+        except ValueError:
+            fixed.append(match)
+            continue
+        if (
+            start_year <= shifted.year <= end_year
+            and abs((shifted - median).days) <= 30
+        ):
+            fixed.append(match.model_copy(update={"match_date": shifted}))
+        else:
+            fixed.append(match)
+    return fixed

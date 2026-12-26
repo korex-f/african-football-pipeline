@@ -30,6 +30,7 @@ from african_football.sources.base import RawDocument
 from african_football.sources.gsa.http import BASE_URL, GsaHttp, GsaPageNotFound
 from african_football.sources.gsa.parser import (
     SOURCE_NAME,
+    fix_round_year_typos,
     parse_competition_meta,
     parse_halftime,
     parse_matches,
@@ -252,7 +253,7 @@ class GsaAdapter:
                     match = SourceMatch(**data)
                 matches_by_id[match.source_match_id] = match
 
-        return list(matches_by_id.values())
+        return fix_round_year_typos(list(matches_by_id.values()), season.season)
 
     def parse_tables(
         self,
