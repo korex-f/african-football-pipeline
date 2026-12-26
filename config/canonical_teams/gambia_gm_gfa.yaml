@@ -33,6 +33,7 @@ teams:
     slug: "brikama-united"
     aliases:
       - "Brikama U."
+      - "Brikama United FC"
 
   - canonical: "BST Galaxy"
     slug: "bst-galaxy"
@@ -93,6 +94,7 @@ teams:
     slug: "gamtel"
     aliases:
       - "GAMTEL"
+      - "Serekunda FC"
 
   - canonical: "Greater Tomorrow"
     slug: "greater-tomorrow"
@@ -127,7 +129,8 @@ teams:
 
   - canonical: "Marimoo"
     slug: "marimoo"
-    aliases: []
+    aliases:
+      - "Marimoo FC"
 
   - canonical: "Mass Sosseh"
     slug: "mass-sosseh"
@@ -183,7 +186,8 @@ teams:
 
   - canonical: "Serekunda United"
     slug: "serekunda-united"
-    aliases: []
+    aliases:
+      - "Serrekunda United FC"
 
   # SL Gunners (2000-2002) and Starlight (1997-2004) are one club, Starlight Gunners FC of Banjul (founded 1967). Source: owner research, 2026-12-03.
   - canonical: "Starlight Gunners FC"

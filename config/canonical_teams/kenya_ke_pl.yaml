@@ -48,6 +48,7 @@ teams:
     slug: aps-bomet-fc
     aliases:
       - APS Bomet
+      - "AP's Bomet FC"
   - canonical: Bandari FC (Mombasa)
     slug: bandari-fc-mombasa
     aliases:
@@ -67,6 +68,7 @@ teams:
     slug: bidco-united-thika
     aliases:
       - Bidco United
+      - "Bidco United FC"
   - canonical: Blackstars
     slug: blackstars
   - canonical: Blue Triangle Athi R.
@@ -92,6 +94,7 @@ teams:
     aliases:
       - Chemelil
       - Chemelil Sugar
+      - "Chemelil Sugar FC"
   - canonical: Coast Stars (Mombasa)
     slug: coast-stars-mombasa
     aliases:
@@ -124,6 +127,7 @@ teams:
     slug: fc-talanta-nairobi
     aliases:
       - Talanta
+      - "FC Talanta"
   - canonical: Feisal
     slug: feisal
   - canonical: GEMA Nakuru
@@ -137,6 +141,7 @@ teams:
       - Gor Mahia
       - Gor Mahia (?)
       - GOR Mahia Nairobi
+      - "Gor Mahia FC"
   - canonical: Green Berets
     slug: green-berets
   - canonical: Hakati Sport
@@ -176,6 +181,7 @@ teams:
       - Kakamega Homeboyz
       - Homeboyz (Kakamega)
       - Homeboyz
+      - "Kakamega Homeboyz FC"
   - canonical: Kangemi United
     slug: kangemi-united
     aliases:
@@ -185,6 +191,7 @@ teams:
     slug: kariobangi-sharks-nairobi
     aliases:
       - Kariobangi Sharks
+      - "Kariobangi Sharks FC"
   - canonical: Karuturi Sports (Naivasha)
     slug: karuturi-sports-naivasha
     aliases:
@@ -203,6 +210,7 @@ teams:
       - KCB
       - KCB (Nairobi)
       - Kenya Commercial Bank
+      - "Kenya Commercial Bank FC"
   - canonical: Kenya Farmers Association
     slug: kenya-farmers-association
     aliases:
@@ -219,6 +227,7 @@ teams:
     slug: kenya-police-fc-nairobi
     aliases:
       - Kenya Police
+      - "Kenya Police FC"
   - canonical: Kenya Prisons
     slug: kenya-prisons
     aliases:
@@ -305,6 +314,7 @@ teams:
     slug: mara-sugar-fc-narok
     aliases:
       - Mara Sugar
+      - "Mara Sugar FC"
   - canonical: Maragoli United FC
     slug: maragoli-united-fc
     aliases:
@@ -316,6 +326,7 @@ teams:
       - Mathare
       - Mathare U.
       - Mathare United
+      - "Mathare United FC"
   - canonical: Mathare Youth (Nairobi)
     slug: mathare-youth-nairobi
     aliases:
@@ -348,6 +359,7 @@ teams:
     slug: mount-kenya-united-nairobi
     aliases:
       - Mount Kenya United
+      - "Mt Kenya United FC"
   - canonical: MoW
     slug: mow
     aliases:
@@ -356,6 +368,7 @@ teams:
     slug: muhoroni-youth-muhoroni
     aliases:
       - Muhoroni Youth
+      - {name: "Wazito FC", from: "2023/2024"}
   - canonical: Mumias Sugar
     slug: mumias-sugar
     aliases:
@@ -363,6 +376,8 @@ teams:
       - Mumias  S.
   - canonical: Muranga SEA
     slug: muranga-sea
+    aliases:
+      - "Murang'a SEAL FC"
   - canonical: Mwenge
     slug: mwenge
     aliases:
@@ -371,10 +386,13 @@ teams:
     slug: nairobi-city-stars-nairobi
     aliases:
       - Nairobi City Stars
+      - "Nairobi City Stars FC"
   - canonical: Nairobi Stima
     slug: nairobi-stima
   - canonical: Nairobi United
     slug: nairobi-united
+    aliases:
+      - "Nairobi United FC"
   - canonical: Naivas
     slug: naivas
   - canonical: Nakumatt (Nairobi)
@@ -409,6 +427,7 @@ teams:
       - Nzoia
       - Nzoia Sugar
       - Nzoia Sugar Bungoma
+      - "Nzoia Sugar FC"
   - canonical: Oserian Fastac (Naivasha)
     slug: oserian-naivasha
     aliases:
@@ -426,6 +445,7 @@ teams:
     slug: posta-rangers-nairobi
     aliases:
       - Posta Rangers
+      - "Posta Rangers FC"
   - canonical: Ramogi FC
     slug: ramogi-fc
     aliases:
@@ -464,6 +484,7 @@ teams:
       - Shabana
       - Shabana (Kisii)
       - Shabana Kisii
+      - "Shabana FC"
   - canonical: Shamako Babes
     slug: shamako-babes
   - canonical: Sher Agencies (Naivasha)
@@ -480,6 +501,7 @@ teams:
     slug: sofapaka-nairobi
     aliases:
       - Sofapaka
+      - "Sofapaka FC"
   - canonical: Sony Sugar
     slug: sony-sugar
     aliases:
@@ -488,6 +510,7 @@ teams:
       - Sony S.
       - SoNy Sugar (Awendo)
       - SonySugar
+      - "SoNy Sugar FC"
   # Medisca Thika United (2002), Thika United (2003)
   - canonical: Thika United
     slug: thika-united
@@ -499,6 +522,7 @@ teams:
       - Thika
       - Thika Utd
       - Medisca Thika United
+      - "Thika United FC"
   - canonical: Top Fry AllStars (Nakuru)
     slug: top-fry-allstars-nakuru
     aliases:
@@ -526,6 +550,7 @@ teams:
       - Ulinzi
       - Ulinzi Stars
       - Ulinzi Stars (Nakuru)
+      - "Ulinzi Stars FC"
   - canonical: Umeme SC Nairobi
     slug: umeme-sc-nairobi
   - canonical: Ushuru FC (Nairobi)
@@ -542,16 +567,19 @@ teams:
     slug: vihiga-bullets-mbale
     aliases:
       - Vihiga Bullets
+      - "Vihiga Bullets FC"
   - canonical: Vihiga United (Mbale)
     slug: vihiga-united-mbale
     aliases:
       - Vihiga United
+      - "Vihiga United FC"
   - canonical: Volcano
     slug: volcano
   - canonical: Wazito FC (Nairobi)
     slug: wazito-fc-nairobi
     aliases:
       - Wazito
+      - {name: "Wazito FC", to: "2022/2023"}
   - canonical: Western Stars
     slug: western-stars
     aliases:
@@ -560,6 +588,7 @@ teams:
     slug: western-stima-kakamega
     aliases:
       - Western Stima
+      - "Western Stima FC"
   - canonical: World Hope FC (Nairobi)
     slug: world-hope-fc-nairobi
     aliases:
@@ -570,3 +599,4 @@ teams:
       - Zoo
       - Zoo Kericho
       - Zoo Kericho (Kericho)
+      - "Zoo FC"

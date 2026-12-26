@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## Unreleased: Add Wave 2 Global Sports Archive canonical team aliases (Batches A and B)
+
+**What happened:** Added `437` verified Global Sports Archive (GSA) club-name aliases (`175` in Batch A across `15` North, West, and Central African leagues; `262` in Batch B across `18` Central, East, and Southern African leagues) and `2` new Mozambique canonical club entries (`Estrela Vermelha da Beira` and `Liga Desportiva de Sofala`) across `33` files in `config/canonical_teams/`. Used season-scoped aliases (decision 34) for retroactive GSA club renames in `bj_l1` (`Loto-Popo FC`), `bi_pl` (`Unité New Oil FC`), `bw_pl` (`Gilport Lions SC`), `ke_pl` (`Wazito FC`), `sc_pl` (`Saint Louis FC`), and `sz_pl` (`Denver Sundowns FC`). Extended `test_real_canonical_team_files_are_valid` in `tests/unit/test_teams_files.py`.
+
+**Why it was necessary:** Wave 2 GSA backfill runs (`51960923039` and `51969271050`) loaded `23,439` matches across all `38` remaining top-flight African leagues (`0` failed runs) with `437` unmatched GSA club spellings across `33` leagues (`dz_l1`, `npfl`, and `zm_sl` already had `0` unmatched names). Adding exact aliases lets PostgreSQL resolve `100%` of GSA matches across all `48` top-flight leagues and lets `openfootball/world` submission exports emit canonical club names on all `17` newly generated league branches.
+
+**How the project did it:** Queried every unmatched GSA raw name and season in PostgreSQL, cross-checked clubs against dated Soccerway and RSSSF match rows plus side-by-side season rosters, mapped `435` spellings to existing canonical entries plus `2` distinct Mozambique clubs, and verified zero intra-season collisions across all `128` `(league, season)` GSA rosters.
+
+**Verification:** Verified `read_team_files()` passes across all `49` leagues (`0` conflicts), confirmed `0 / 437` Wave 2 GSA names remain unresolved and `0` intra-season collisions occur across all `128` rosters (`62` Batch A + `66` Batch B), and passed `pytest -q tests/unit/`, `ruff check .`, `ruff format --check .`, and `basedpyright`.
+
+**Trade-offs:** Keeping historical clubs and renamed successors as separate canonical entries with season-scoped GSA aliases (`bj_l1`, `bi_pl`, `bw_pl`, `ke_pl`, `sc_pl`, `sz_pl`) preserves historical club names in earlier seasons and avoids removing existing slugs in PostgreSQL.
+
 ## Unreleased: Expand Global Sports Archive URLs to all 48 top-flight leagues (ADR 72)
 
 **What happened:** Added `38` live-verified Global Sports Archive (GSA) `gsa_url` entries to `config/leagues.yaml`, expanding GSA coverage from `10` Wave 1 leagues to all `48` top-flight African leagues (only second-tier `nnl` is excluded). Updated `tests/unit/test_config_loader.py` and recorded [decision 72](docs/decisions/0072-gsa-full-top-flight-rollout.md).

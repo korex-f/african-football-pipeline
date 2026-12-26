@@ -11,6 +11,7 @@ teams:
       - Ahli At
       - Ahli (Atbara)
       - Al-Ahli
+      - "Al Ahli Club Atbarah"
 
   - canonical: Al-Ahli (Khartoum)
     slug: al-ahli-khartoum
@@ -21,18 +22,21 @@ teams:
       - Ahli K
       - Ahli (Khartoum)
       - Al-Ahli Khartoum
+      - "Al Ahli SC Khartoum"
 
   - canonical: Al-Ahli (Merowe)
     slug: al-ahli-merowe
     aliases:
       - Ahli Mw
       - Ahli M
+      - "Al Ahli SC Merowe"
 
   - canonical: Al-Ahli (Shandi)
     slug: al-ahli-shandi
     aliases:
       - Ahli S
       - Ahli Sh
+      - "El Ahly FC Shendy"
 
   - canonical: Al-Ahli (Wad Medani)
     slug: al-ahli-wad-medani
@@ -43,12 +47,14 @@ teams:
       - Ahli WM
       - Ahli (Wad Medani)
       - Al-Ahli Wad Medani
+      - "Al Ahli SC Wad Madani"
 
   - canonical: Al-Amal (Atbara)
     slug: al-amal-atbara
     aliases:
       - Amal
       - Amal (Atbara)
+      - "Al Amal SC Atbarah"
 
   - canonical: Al-Amir (Atbara)
     slug: al-amir-atbara
@@ -58,6 +64,7 @@ teams:
     slug: al-amir-khartoum
     aliases:
       - Amir
+      - "Al Amir Al Bahrawi Club"
 
   - canonical: Al-Fajr (Obayed)
     slug: al-fajr-obayed
@@ -68,6 +75,8 @@ teams:
     slug: al-falah-atbara
     aliases:
       - Falah
+      - "Al Falah SC Atbarah"
+      - "Al Falah SSCC Atbarah"
 
   - canonical: Al-Hilal (Al-Fasher)
     slug: al-hilal-al-fasher
@@ -76,6 +85,7 @@ teams:
       - Hilal Fa
       - Hilal Al-Fasher
       - Hilal Fasher
+      - "Al Hilal ESC El Fasher"
 
   - canonical: Al-Hilal (Al-Manaqil)
     slug: al-hilal-al-manaqil
@@ -94,6 +104,7 @@ teams:
     aliases:
       - Hilal Kaduqli
       - Hilal Kd
+      - "Al Hilal SC Kaduqli"
 
   - canonical: Al-Hilal (Karima)
     slug: al-hilal-karima
@@ -105,6 +116,7 @@ teams:
     slug: al-hilal-obayed
     aliases:
       - Hilal Ob
+      - "El Hilal SC El Obied"
 
   - canonical: Al-Hilal (Omdurman)
     slug: al-hilal-omdurman
@@ -114,6 +126,7 @@ teams:
       - Al-Hilal Omdurman
       - Hilal (Omdurman)
       - Al-Hilal (O)
+      - "Al Hilal SC Omdurman"
 
   # Al-Hilal (Port Sudan), Al-Hilal Al-Sahel (2025)
   - canonical: Al-Hilal (Port Sudan)
@@ -126,6 +139,7 @@ teams:
       - Hilal (Port Sudan)
       - Al-Hilal (P)
       - Al-Hilal Al-Sahel (Port Sudan)
+      - "Al Hilal Al Sahil SC Port Sudan"
 
   # Al-Hilal II is a reserve squad. It played at home while the first team played in Rwanda. It is a separate team.
   - canonical: Al-Hilal II (Omdurman)
@@ -140,6 +154,7 @@ teams:
       - Ittihad
       - Al-Ittihad
       - Ittihad (Wad Medani)
+      - "Al Ittihad SC Wad Madani"
 
   # Khartoum-3 (1950), Al-Khartoum SC
   - canonical: Al-Khartoum SC
@@ -153,6 +168,7 @@ teams:
       - Khartoum (Khartoum)
       - Khartoum
       - Khartoum-3 (Khartoum)
+      - "Khartoum National Club"
 
   - canonical: Al-Mawrada (Omdurman)
     slug: al-mawrada-omdurman
@@ -160,12 +176,14 @@ teams:
       - Mawrada
       - Mawrada (Omdurman)
       - Mawrada Omdurman
+      - "Al Mourada SC Omdurman"
 
   - canonical: Al-Merreikh (Al-Fasher)
     slug: al-merreikh-al-fasher
     aliases:
       - Merreikh F
       - Merreikh Fa
+      - "El Merreikh SC El Fasher"
 
   - canonical: Al-Merreikh (Hasahisa)
     slug: al-merreikh-hasahisa
@@ -179,12 +197,14 @@ teams:
     aliases:
       - Merreikh Ko
       - Merreikh K
+      - "El Merreikh SC Kosti"
 
   - canonical: Al-Merreikh (Nyala)
     slug: al-merreikh-nyala
     aliases:
       - Merreikh Ny
       - Merreikh N
+      - "El Merreikh Club Nyala"
 
   - canonical: Al-Merreikh (Obayed)
     slug: al-merreikh-obayed
@@ -192,6 +212,7 @@ teams:
       - Merreikh Ob
       - Merreikh A
       - Al-Merreikh Abyadh
+      - "El Merreikh SC El Obied"
 
   # Al-Masalma SC (1908), Al-Merreikh SC (1927)
   - canonical: Al-Merreikh (Omdurman)
@@ -206,6 +227,7 @@ teams:
       - Al-Mirreekh (O)
       - Al-Merrikh
       - Al-Merreikh SC (Omdurman)
+      - "El Merreikh SC Omdurman"
 
   # Al-Thagher is the official Arabic title of Al-Merreikh (Port Sudan).
   - canonical: Al-Merreikh (Port Sudan)
@@ -233,27 +255,32 @@ teams:
       - Mirghani
       - Al-Merghani (Kassala)
       - Merghani (Kassala)
+      - "Al Mirghani Club Kassala"
 
   # Al-Nil (Hasahisa) is a separate club from Al-Nil (Wad Medani).
   - canonical: Al-Nil (Hasahisa)
     slug: al-nil-hasahisa
     aliases:
       - Nil
+      - "Al Neel SC Al Hasahisa"
 
   - canonical: Al-Nil (Shandi)
     slug: al-nil-shandi
     aliases:
       - Nil Shandi
+      - "Al Neel SC Shendi"
 
   - canonical: Al-Nsor (Khartoum)
     slug: al-nsor-khartoum
     aliases:
       - Nsor
+      - "Al Nsoor SC"
 
   - canonical: Al-Rabta (Kosti)
     slug: al-rabta-kosti
     aliases:
       - Rabta
+      - "Al Rabita SC"
 
   - canonical: Al-Saham (Ad-Damir)
     slug: al-saham-ad-damir
@@ -270,6 +297,7 @@ teams:
     aliases:
       - Al-Shorta Al-Qadarif (Kassala)
       - Shorta Qadarif
+      - "Al Shorta Club Al Qadarif"
 
   - canonical: Al-Taqadom (Port Sudan)
     slug: al-taqadom-port-sudan
@@ -280,6 +308,7 @@ teams:
     slug: al-zamala-umm-rawaba
     aliases:
       - Zamala
+      - "Al Zamala SC Umm Ruwaba"
 
   - canonical: Burri
     slug: burri
@@ -290,6 +319,7 @@ teams:
     aliases:
       - Haidub
       - Haidob EnNahud
+      - "Haidoub FC"
 
   # Hay Al-Arab was founded in 1928 in Port Sudan. The label Omdurman was a venue or a typo.
   - canonical: Hay Al-Arab (Port Sudan)
@@ -303,11 +333,13 @@ teams:
       - Hai al-Arab Port Sudan
       - Hay al Arab (Port Sudan)
       - Hay al-Arab (Omdurman)
+      - "Hay El Arab SC Port Sudan"
 
   - canonical: Hay Al-Wadi (Nyala)
     slug: hay-al-wadi-nyala
     aliases:
       - Hay Al-Wadi
+      - "Hay Al Wadi SC"
 
   - canonical: Jazeerat Al-Feel
     slug: jazeerat-al-feel
@@ -319,6 +351,7 @@ teams:
     slug: kober-khartoum
     aliases:
       - Kober
+      - "Al Kober SC Khartoum Bahri"
 
   - canonical: Nahda Rabak
     slug: nahda-rabak
@@ -352,27 +385,33 @@ teams:
     slug: triea-al-biga
     aliases:
       - Triea
+      - "Traah Bedja Club"
 
   - canonical: Tuti (Khartoum)
     slug: tuti-khartoum
     aliases:
       - Tuti
+      - "Tuti SC"
 
   - canonical: Umm Mughad Al-Kamlin
     slug: umm-mughad-al-kamlin
     aliases:
       - Umm Mughad
+      - "Umm Maghd CSSC"
 
   - canonical: Wad Hashim (Sannar)
     slug: wad-hashim-sannar
     aliases:
       - Wad Hashim
+      - "Wd Hashim Sannar SC"
 
   - canonical: Wad Nobawi
     slug: wad-nobawi
     aliases:
       - Wad Nobawi (Nobawi)
+      - "Wad Nubawi SSCC"
 
   - canonical: Zuma
     slug: zuma
-    aliases: []
+    aliases:
+      - "Al Zoma Club"

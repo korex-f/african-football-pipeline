@@ -18,6 +18,7 @@ teams:
     slug: as-camberene-dakar
     aliases:
       - Cambérène
+      - "ASC Cambérène"
 
   - canonical: AS Douanes
     slug: as-douanes-dakar
@@ -67,12 +68,14 @@ teams:
     aliases:
       - HLM
       - ASC HLM (Dakar)
+      - "ASC HLM Nationale"
 
   - canonical: ASC Jaraaf
     slug: jaraaf-dakar
     aliases:
       - Jaraaf
       - Jaaraf
+      - "ASC Les Jaraaf"
 
   - canonical: ASC Jeanne d'Arc
     slug: jeanne-darc-dakar
@@ -100,6 +103,7 @@ teams:
       - ASC Linguère (Saint-Louis)
       - Linguère (Saint-Louis)
       - ASC La Linguère
+      - "ASC La Linguère de Saint-Louis"
 
   - canonical: ASC Mbosse de Kaolack
     slug: mbosse-kaolack
@@ -112,6 +116,7 @@ teams:
     aliases:
       - Niary Tally
       - ASC Niary Tally (Dakar)
+      - "NGB-ASC Niarry Tally"
 
   - canonical: ASC Police
     slug: police-dakar
@@ -150,6 +155,7 @@ teams:
       - Suneor
       - ASC SUNEOR
       - ASC Suneor (Diourbel)
+      - "Sonacos BAOL Foot Pro"
 
   - canonical: ASC Xam-Xam
     slug: xam-xam-dakar
@@ -198,6 +204,7 @@ teams:
     aliases:
       - CNEPS
       - CNEPS Excellence (Thiès)
+      - "CNEPS Excellence FC"
 
   - canonical: CO Thiès
     slug: co-thies
@@ -216,6 +223,7 @@ teams:
     aliases:
       - Sacré-Cœur
       - Dakar Sacré-Cœur
+      - "AS Dakar Sacré-Cœur"
 
   - canonical: Dakar Université Club
     slug: duc-dakar
@@ -294,7 +302,8 @@ teams:
 
   - canonical: Génération Foot
     slug: generation-foot
-    aliases: []
+    aliases:
+      - "Académie Génération Foot"
 
   - canonical: Jamono Fatick
     slug: jamono-fatick

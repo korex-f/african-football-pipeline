@@ -89,6 +89,7 @@ teams:
       - Light Stars FC (Grand Anse)
       - Light Stars FC (Grande Anse)
       - Lightstars FC (Grande Anse)
+      - "Light Stars FC"
 
   - canonical: LMS United FC
     slug: lms-united
@@ -120,6 +121,7 @@ teams:
     slug: ptl-bazar-brothers
     aliases:
       - PTL Bazar Brothers (Pointe La Rue)
+      - "Pointe Larue Bazar Brothers FC"
 
   - canonical: Quincy FC
     slug: quincy-seychelles
@@ -131,6 +133,7 @@ teams:
     aliases:
       - Real Maldives
       - Real Maldives (Anse Etoile)
+      - "Real Maldive FC"
 
   # Red Star FC and Foresters played each other. Red Star FC is a separate team from Red Star Defence Forces (merger).
   - canonical: Red Star FC
@@ -172,6 +175,7 @@ teams:
       - St Louis Suns United (Victoria)
       - Saint Louis Suns United (Victoria)
       - {name: Saint Louis, from: "2007"}
+      - {name: "Saint Louis FC", from: "2007"}
 
   # St Michel (to 2009), St Michel United (2010 to 2016), St Michel (from 2017)
   - canonical: Saint Michel United FC
@@ -213,6 +217,7 @@ teams:
       - St. Louis
       - St.Louis
       - St Louis FC (Victoria)
+      - {name: "Saint Louis FC", to: "2006"}
 
   # Sunshine SC merged with St Louis FC in 2007. Saint Louis Suns United is a separate team in this file.
   - canonical: Sunshine SC
@@ -239,6 +244,7 @@ teams:
     slug: the-lions-cascade
     aliases:
       - The Lions (Cascade)
+      - "The Lions FC"
 
   # Tigers and Western Tigers are two clubs.
   - canonical: Tigers

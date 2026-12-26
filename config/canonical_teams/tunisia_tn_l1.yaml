@@ -18,7 +18,8 @@ teams:
 
   - canonical: AS Gabès
     slug: as-gabes
-    aliases: []
+    aliases:
+      - "AS Gabés"
 
   - canonical: AS Rejiche
     slug: as-rejiche
@@ -26,7 +27,8 @@ teams:
 
   - canonical: AS Solimane
     slug: as-solimane
-    aliases: []
+    aliases:
+      - "AS Soliman"
 
   - canonical: Athlétic Club de Sousse
     slug: athletic-club-de-sousse
@@ -45,6 +47,7 @@ teams:
       - AS La Marsa
       - AS Marsa
       - Marsa
+      - "AS de La Marsa"
 
   - canonical: Club Africain
     slug: club-africain-tunis
@@ -122,6 +125,7 @@ teams:
     slug: es-hammam-sousse
     aliases:
       - ES Hamam-Sousse
+      - "ES Hammam Sousse"
 
   - canonical: ES Metlaoui
     slug: es-metlaoui
@@ -184,7 +188,8 @@ teams:
 
   - canonical: JS Omrane
     slug: js-omrane
-    aliases: []
+    aliases:
+      - "JS Omranienne"
 
   - canonical: JSAGUGR
     slug: jsagugr

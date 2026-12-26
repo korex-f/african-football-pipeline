@@ -10,6 +10,7 @@ teams:
       - Adama C.
       - Adama City (Oromiya)
       - Adama City (Adama)
+      - "Adama Ketema FC"
   - canonical: Addis Ababa City
     slug: addis-ababa-city
     aliases:
@@ -28,6 +29,7 @@ teams:
       - Arba Minch T.
       - Arba Minch Textile
       - Arba Minch Textile (S. People)
+      - "Arba Minch Ketema FC"
   - canonical: Army (Addis Abeba)
     slug: army-addis-ababa
   - canonical: Awassa City
@@ -37,10 +39,13 @@ teams:
       - Awassa C.
       - Awassa City (S. People)
       - Awassa City (Awassa)
+      - "Hawassa Ketema FC"
   - canonical: Baher Dar Univ.
     slug: bahir-dar-university
   - canonical: Bahir Dar City
     slug: bahir-dar-city
+    aliases:
+      - "Bahir Dar Ketema FC"
   - canonical: Berhanena Selam
     slug: berhanena-selam
   - canonical: BMME
@@ -58,20 +63,24 @@ teams:
       - CBE SA
       - CBE SA (Addis Abeba)
       - Commercial Banks of Ethiopia
+      - "Ethiopia Nigd Bank SA"
   - canonical: Dashen Beer
     slug: dashen-beer
   - canonical: Dedebit
     slug: dedebit
     aliases:
       - Dedebit (Addis Abeba)
+      - "Dedebit FC"
   - canonical: Defence
     slug: defence-addis-ababa
     aliases:
       - Defence (Addis Abeba)
+      - "Mechal SC"
   - canonical: Dire Dawa City
     slug: dire-dawa-city
     aliases:
       - Dire Dawa City (Dire Dawa)
+      - "Dire Dawa Ketema SC"
   - canonical: Dire Dawa Railway
     slug: dire-dawa-railway
     aliases:
@@ -89,11 +98,13 @@ teams:
     slug: eepco
     aliases:
       - EEPCO (Addis Abeba)
+      - "Ethio Electric SC"
   - canonical: Ethiopia Medhin
     slug: ethiopia-medhin
     aliases:
       - Ethiopia Medhin FC
       - Medhin (Addis Abeba)
+      - "Ethiopia Medin SC"
   # Bunna Gebeya (1988), Ethiopian Bunna (1997), Ethiopian Coffee
   - canonical: Ethiopian Coffee
     slug: ethiopian-coffee
@@ -106,12 +117,15 @@ teams:
       - Ethiopian Bunna (Addis Abeba)
       - Bunna Gebeya ("Coffee")
       - Ethiopian Coffee (Addis Abeba)
+      - "Ethiopia Bunna SC"
   - canonical: Ethiopian Water Works
     slug: ethiopian-water-works
     aliases:
       - Eth. Water Works
   - canonical: Fasil City
     slug: fasil-city
+    aliases:
+      - "Fasil Kenema FC"
   - canonical: Finchaa Sugar
     slug: finchaa-sugar
   - canonical: Fortitudo
@@ -132,6 +146,7 @@ teams:
     aliases:
       - Hosana
       - Hadiya Hosana (Hosana)
+      - "Hadiya Hossana FC"
   - canonical: Halaba City
     slug: halaba-city
   - canonical: Hamassien (Eritrea)
@@ -158,6 +173,8 @@ teams:
     slug: jimma-aba-coffee
   - canonical: Jimma Aba Jifar
     slug: jimma-aba-jifar
+    aliases:
+      - "Jimma Aba Jifar FC"
   - canonical: Kolfe Keranio
     slug: kolfe-keranio
   - canonical: Kombolcha Textiles
@@ -176,6 +193,7 @@ teams:
     slug: mekelle-70-enderta
     aliases:
       - Mekelle 70
+      - "Mekele 70 Enderta SC"
   - canonical: Meta Abo Brewery
     slug: meta-abo-brewery
     aliases:
@@ -190,6 +208,8 @@ teams:
     slug: mider-tor
   - canonical: Midre Genet Shire
     slug: midre-genet-shire
+    aliases:
+      - "Midre Genet Shire SC"
   - canonical: Muger Cement
     slug: muger-cement
     aliases:
@@ -203,6 +223,8 @@ teams:
       - Muger Cements (Oromiya)
   - canonical: Negele Arsii
     slug: negele-arsii
+    aliases:
+      - "Negele Arsi FC"
   - canonical: Nyala
     slug: nyala-addis-ababa
     aliases:
@@ -218,24 +240,32 @@ teams:
       - St. George FA (Addis Abeba)
       - St. George SA (Addis Abeba)
       - Saint George SA (Addis Abeba)
+      - "Kidus Giorgis SA"
   - canonical: Sebeta City
     slug: sebeta-city
     aliases:
       - Sebeta City (Sebeta)
+      - "Sebeta Ketema FC"
   - canonical: Shashemene City
     slug: shashemene-city
   - canonical: Sheger City
     slug: sheger-city
+    aliases:
+      - "Sheger Ketema SC"
   - canonical: Sidama Coffee
     slug: sidama-coffee
     aliases:
       - Sidama Coffee (Awassa)
+      - "Sidama Bunna SC"
   - canonical: Southern Police
     slug: southern-police-awassa
     aliases:
       - Southern Police (Awassa)
+      - "Debub Police SC"
   - canonical: Suhul Shire
     slug: suhul-shire
+    aliases:
+      - "Suhul Shire FC"
   - canonical: Tikur Abay
     slug: tikur-abay
   - canonical: Trans Ethiopia
@@ -250,10 +280,12 @@ teams:
     slug: welayta-dicha
     aliases:
       - Wolayta Dicha
+      - "Wolaita Dicha SC"
   - canonical: Welwalo Adigrat University
     slug: welwalo-adigrat-university
     aliases:
       - Welwalo A. Univ.
+      - "Wolwalo Adigrat University FC"
   - canonical: Wolayta Toussa
     slug: wolayta-toussa
   - canonical: Woldia SC
@@ -263,6 +295,8 @@ teams:
       - Woldya City
   - canonical: Wolkite City
     slug: wolkite-city
+    aliases:
+      - "Wolkite Ketema SC"
   - canonical: Wonji Sugar
     slug: wonji-sugar
     aliases:

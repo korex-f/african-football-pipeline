@@ -12,6 +12,7 @@ teams:
     slug: black-lions-gaborone
     aliases:
       - Black Lions (Gaborone)
+      - "Black Lions FC"
 
   - canonical: Black Peril
     slug: black-peril-tlokweng
@@ -30,12 +31,14 @@ teams:
       - BDF
       - BDF XI
       - Botswana Defence Force XI (Mogoditshane)
+      - "Botswana Defence Force XI SC"
 
   - canonical: Botswana Meat Commission
     slug: bmc-lobatse
     aliases:
       - BMC
       - Botswana Meat Commission (Lobatse)
+      - {name: "Gilport Lions SC", to: "2014/2015"}
 
   - canonical: BR Highlanders
     slug: br-highlanders
@@ -48,6 +51,7 @@ teams:
     slug: calendar-stars
     aliases:
       - Calendar Stars (Francistown)
+      - "Calendar Stars FC"
 
   - canonical: Centre Chiefs
     slug: centre-chiefs
@@ -57,6 +61,7 @@ teams:
       - Chiefs
       - Mochudi Centre Chiefs
       - Pitse Centre Chiefs
+      - "Mochudi Centre Chiefs SC"
 
   - canonical: Chadibe FC
     slug: chadibe
@@ -85,6 +90,7 @@ teams:
       - ECCO City Green (Francistown)
       - ECCO City (Francistown)
       - ECCO City Greens (Francistown)
+      - "ECCO City Greens SC"
 
   - canonical: Eleven Angels
     slug: eleven-angels
@@ -105,6 +111,7 @@ teams:
       - Lobatse Gunners
       - Lobtrans Gunners
       - Lobtrans Gunners (Lobatse)
+      - "Extension Gunners FC"
 
   - canonical: Gaborone United
     slug: gaborone-united
@@ -113,11 +120,13 @@ teams:
       - Gaborone U.
       - Gaborone Utd.
       - GU
+      - "Gaborone United SC"
 
   - canonical: Gilport Lions
     slug: gilport-lions
     aliases:
       - Gilport Lions (Lobatse)
+      - {name: "Gilport Lions SC", from: "2015/2016"}
 
   - canonical: Great North Tigers
     slug: great-north-tigers
@@ -140,6 +149,7 @@ teams:
     slug: jwaneng-galaxy
     aliases:
       - Jwaneng Galaxy (Jwaneng)
+      - "Jwaneng Galaxy FC"
 
   - canonical: Killer Giants
     slug: killer-giants
@@ -175,6 +185,7 @@ teams:
     slug: miscellaneous-serowe
     aliases:
       - Miscellaneous (Serowe)
+      - "Miscellaneous SC"
 
   - canonical: Mogoditshane Fighters
     slug: mogoditshane-fighters
@@ -193,6 +204,7 @@ teams:
     slug: morupule-wanderers
     aliases:
       - Morupule Wanderers (Palapye)
+      - "Morupule Wanderers FC"
 
   # Played Satmos in 2006; a separate club
   - canonical: Mosquito
@@ -206,6 +218,7 @@ teams:
       - Motlakase
       - Motlakase (Palapye)
       - Motlakase Power Dynamos (Palapye)
+      - "Motlakase Power Dynamos FC"
 
   - canonical: Naughty Boys
     slug: naughty-boys-tlokweng
@@ -218,6 +231,7 @@ teams:
       - Nico
       - Nico U.
       - Nico United (Selebi Phikwe)
+      - "Nico United SC"
 
   - canonical: Notwane FC
     slug: notwane
@@ -231,6 +245,7 @@ teams:
     slug: orapa-united
     aliases:
       - Orapa United (Orapa)
+      - "Orapa United FC"
 
   # Orapa Wanderers is separate from Orapa United.
   - canonical: Orapa Wanderers
@@ -246,6 +261,7 @@ teams:
       - Police
       - Police XI (Gaborone)
       - Police XI (Otse)
+      - "Police XI FC"
 
   - canonical: Prisons XI
     slug: prisons-xi-gaborone
@@ -289,6 +305,7 @@ teams:
     slug: sua-flamingoes
     aliases:
       - Sua Flamingoes (Sowa)
+      - "Sua Flamingoes FC"
 
   - canonical: TAFIC
     slug: tafic-francistown
@@ -296,6 +313,7 @@ teams:
       - Tafic GF (Francistown)
       - TAFIC (Francistown)
       - TAFIC FC (Francistown)
+      - "TAFIC SC"
 
   - canonical: TASC
     slug: tasc-francistown
@@ -312,6 +330,7 @@ teams:
     aliases:
       - Rollers
       - Township Rollers (Gaborone)
+      - "Township Rollers FC"
 
   # Uniao Flamengo Santos (2008), Union Flamengo Santos (2025)
   - canonical: Uniao Flamengo Santos
@@ -322,6 +341,7 @@ teams:
       - Uniao Flamingo Santos
       - Union Flamengo Santos
       - Union Flamengo Santos (Gabane)
+      - "Union Flamengo Santos FC"
 
   - canonical: VTM FC
     slug: vtm

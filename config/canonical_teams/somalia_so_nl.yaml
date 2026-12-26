@@ -58,6 +58,7 @@ teams:
       - Dekedda
       - Dekedaha
       - Dekadaha
+      - "Dekedda FC"
   - canonical: El Gab
     slug: el-gab-mogadiscio
     aliases:
@@ -79,6 +80,8 @@ teams:
       - Gaadiidka
   - canonical: Gantaalaha Afgooye
     slug: gantaalaha-afgooye
+    aliases:
+      - "FC Gantaalaha"
   - canonical: Gasko
     slug: gasko-mogadishu
     aliases:
@@ -148,6 +151,7 @@ teams:
       - Banaadir SC
       - Banaadir Telecom
       - Benaadir Telecom
+      - "Mogadisho City Club"
   # Badbaado, renamed Muqdisho FC (owner research, 2026-12-03)
   # Muqdisho FC is a separate club from Muqdisho City Club.
   - canonical: Muqdisho FC
@@ -156,6 +160,7 @@ teams:
       - Badbaado FC
       - Badbaado
       - FC Badbaado
+      - "FC Badbadoo"
   - canonical: Polizia
     slug: polizia-mogadiscio
     aliases:

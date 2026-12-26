@@ -10,6 +10,7 @@ teams:
       - AFAD Djékanou
       - Acad. F Amadou Diallo
       - Djékanou
+      - "AFAD-Plateau"
 
   - canonical: Africa Sports d'Abidjan
     slug: africa-sports-abidjan
@@ -145,6 +146,7 @@ teams:
       - San-Pédro
       - San-Pédro FC
       - San-Pédro FC (San Pédro)
+      - "FC San-Pedro"
 
   - canonical: FC Toumodi
     slug: fc-toumodi
@@ -158,6 +160,7 @@ teams:
     aliases:
       - ISCA
       - Inova SCA (Abidjan)
+      - "Inova SCA"
 
   - canonical: Issia Wazi FC
     slug: issia-wazi
@@ -210,6 +213,7 @@ teams:
     aliases:
       - Mouna
       - Mouna FC (Agbaou)
+      - "FC Mouna"
 
   - canonical: OCA
     slug: oca
@@ -223,6 +227,7 @@ teams:
     slug: olympique-sport-abobo
     aliases:
       - OSA
+      - "FC OSA"
 
   - canonical: Oumé
     slug: oume
@@ -285,6 +290,7 @@ teams:
       - SOA
       - SOA (Abidjan)
       - SO Armée (Yamoussoukro)
+      - "Societé Omnisports de l'Armée"
 
   - canonical: SOL FC
     slug: sol-fc-abobo

@@ -36,6 +36,7 @@ teams:
       - "Barack Young Controllers (BYC)"
       - "Barracks Young Controllers"
       - "BYC"
+      - "Barrack Young Controllers FC"
 
   - canonical: "Bassa Defenders"
     slug: "bassa-defenders"
@@ -43,15 +44,18 @@ teams:
 
   - canonical: "Bea Mountain"
     slug: "bea-mountain"
-    aliases: []
+    aliases:
+      - "BEA Mountain FC"
 
   - canonical: "Black Man Warrior"
     slug: "black-man-warrior"
-    aliases: []
+    aliases:
+      - "Black Man Warriors FC"
 
   - canonical: "Borough"
     slug: "borough"
-    aliases: []
+    aliases:
+      - "Borough FC"
 
   - canonical: "BUSA"
     slug: "busa"
@@ -78,11 +82,13 @@ teams:
 
   - canonical: "Discoveries"
     slug: "discoveries"
-    aliases: []
+    aliases:
+      - "Discoveries SA"
 
   - canonical: "Down Town"
     slug: "down-town"
-    aliases: []
+    aliases:
+      - "Down Town FC"
 
   - canonical: "ELWA United"
     slug: "elwa-united"
@@ -114,15 +120,18 @@ teams:
 
   - canonical: "Freeport"
     slug: "freeport"
-    aliases: []
+    aliases:
+      - "Freeport FC"
 
   - canonical: "Ganta Black Stars"
     slug: "ganta-black-stars"
-    aliases: []
+    aliases:
+      - "Ganta Black Stars FC"
 
   - canonical: "Gardnersville"
     slug: "gardnersville"
-    aliases: []
+    aliases:
+      - "Gardnersville FC"
 
   - canonical: "Gedi & Sons FC"
     slug: "gedi-son"
@@ -150,7 +159,8 @@ teams:
 
   - canonical: "Heaven Eleven"
     slug: "heaven-eleven"
-    aliases: []
+    aliases:
+      - "Heaven Eleven FC"
 
   - canonical: "Holder"
     slug: "holder"
@@ -166,6 +176,7 @@ teams:
       - "I Eleven"
       - "Inv. Eleven"
       - "Invincible XI"
+      - "Invincible Eleven FC"
 
   - canonical: "Jasmine Rangers"
     slug: "jasmie-ranger"
@@ -191,7 +202,8 @@ teams:
 
   - canonical: "Keitrace"
     slug: "keitrace"
-    aliases: []
+    aliases:
+      - "Keitrace FC"
 
   - canonical: "LISCR FC"
     slug: "liscr"
@@ -205,6 +217,7 @@ teams:
       - "LPRC-Oiler"
       - "LPRC-Oilers"
       - "Oilers"
+      - "LPRC Oilers SA"
 
   - canonical: "LTC Satellite"
     slug: "ltc-satellite"
@@ -229,6 +242,7 @@ teams:
       - "Monrovia Breweries"
       - "Monrovia Club Breweries"
       - "Monrovoia Breweries"
+      - "Monrovia Club Breweries FC"
 
   - canonical: "Mighty Barrolle"
     slug: "barrolle"
@@ -236,6 +250,7 @@ teams:
       - "Barrolle"
       - "Mighty Barolle"
       - "Mighty Barrole"
+      - "Mighty Barrolle SA"
 
   - canonical: "Mighty Blue Angels"
     slug: "m-blue-angels"
@@ -244,6 +259,7 @@ teams:
       - "M. Blue Angels"
       - "MB Angels"
       - "Mighty Blue Angel"
+      - "Margibi FC"
 
   - canonical: "Mighty Blue Diamonds FC"
     slug: "mighty-blue-diamond"
@@ -287,11 +303,13 @@ teams:
 
   - canonical: "Nimba Kwado"
     slug: "nimba-kwado"
-    aliases: []
+    aliases:
+      - "Nimba Kwado FC"
 
   - canonical: "Nimba United"
     slug: "nimba-united"
-    aliases: []
+    aliases:
+      - "Nimba United FC"
 
   - canonical: "NPA Anchors FC"
     slug: "national-port-authority-anchors"
@@ -322,7 +340,8 @@ teams:
 
   - canonical: "Red Lions"
     slug: "red-lions"
-    aliases: []
+    aliases:
+      - "Red Lions FC"
 
   - canonical: "Roza FC"
     slug: "roza-fc"
@@ -342,7 +361,8 @@ teams:
 
   - canonical: "Small Town"
     slug: "small-town"
-    aliases: []
+    aliases:
+      - "Small Town FC"
 
   - canonical: "St. Anthony FC"
     slug: "st-anthony-fc"
@@ -381,7 +401,8 @@ teams:
 
   - canonical: "Wologizi"
     slug: "wologizi"
-    aliases: []
+    aliases:
+      - "Wologizi FC"
 
   - canonical: "Young Pro"
     slug: "young-pro"

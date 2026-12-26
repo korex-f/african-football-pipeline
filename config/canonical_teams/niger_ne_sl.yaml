@@ -21,6 +21,7 @@ teams:
       - Akokana FC (Arlit)
       - Akokana FC d'Arlit [Agadez]
       - Akokana d'Arlit
+      - "Akokana FC d'Arlit"
 
   - canonical: Alkali Nassara Club
     slug: alkali-nassara-club-zinder
@@ -58,6 +59,7 @@ teams:
       - AS-FAN [Niamey]
       - ASFAN
       - ASFAN (Niamey)
+      - "AS/FAN"
 
   # AS FNIS (before 2010), AS GNN (2010).
   - canonical: AS GNN
@@ -71,6 +73,7 @@ teams:
       - AS-FNIS [Niamey]
       - AS-FINIS
       - ASFNIS
+      - "AS Garde Nationale du Niger"
 
   - canonical: AS Madaoua FC
     slug: as-madaoua-tahoua
@@ -100,11 +103,13 @@ teams:
       - AS Racing FC de Boukoki (Niamey)
       - Racing
       - Racing FC
+      - "Racing FC de Boukoki"
 
   - canonical: AS Renaissance
     slug: as-renaissance-niamey
     aliases:
       - AS Renaissance (Niamey)
+      - "Renaissance Club de Boukoki"
 
   - canonical: AS SONIDEP
     slug: as-sonidep-niamey
@@ -173,6 +178,7 @@ teams:
       - Espoir
       - Espoir FC (Zinder)
       - Espoir FC [Zinder]
+      - "Espoir FC de Zinder"
 
   - canonical: Gourama FC de Birni'n Konni
     slug: gourama-fc-birni-n-konni
@@ -214,6 +220,7 @@ teams:
     aliases:
       - Kandadji
       - Kandadji Sport (Niamey)
+      - "Kandadji Sport FC"
 
   - canonical: Liberté FC
     slug: liberte-fc-niamey
@@ -260,6 +267,7 @@ teams:
       - Tagour Club
       - Tagour PC (Dosso)
       - Tagour Provincial Club (Dosso)
+      - "Tagour Provincial Club"
 
   - canonical: Urana FC
     slug: urana-fc-arlit
@@ -268,6 +276,7 @@ teams:
       - Urana FC (Arlit)
       - Urana FC d'Arlit [Agadez]
       - Urana d'Arlit
+      - "Urana FC d'Arlit"
 
   - canonical: US Gendarmerie Nationale
     slug: us-gendarmerie-nationale-niamey

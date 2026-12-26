@@ -39,7 +39,8 @@ teams:
 
   - canonical: ASFAG
     slug: asfag-conakry
-    aliases: []
+    aliases:
+      - "AS Forces Armées de Guinée"
 
   - canonical: Ashanti Golden Boys
     slug: ashanti-golden-boys-siguiri
@@ -49,6 +50,7 @@ teams:
       - Ashanti
       - Ashanti Siguiri
       - Ashanti KB
+      - "Ashanti Golden Boys de Siguiri"
 
   - canonical: Association Sportive des Mineurs de Sangarédi
     slug: asm-sangaredi
@@ -59,6 +61,7 @@ teams:
       - Sangaredi
       - Sangarédi
       - Association Sportive des Mineurs (Sangareni)
+      - "AS Mineurs de Sangarédi"
 
   - canonical: Atlético Coléah
     slug: atletico-coleah-conakry
@@ -197,6 +200,7 @@ teams:
       - Milo
       - Milo Kankan
       - Milo Football Club (Kankan)
+      - "Milo FC de Kankan"
 
   - canonical: Niandan FC
     slug: niandan-fc
@@ -209,7 +213,8 @@ teams:
 
   - canonical: RCC Kamsar
     slug: rcc-kamsar
-    aliases: []
+    aliases:
+      - "Renaissance Caïman Club"
 
   - canonical: Sankaran
     slug: sankaran
@@ -258,7 +263,8 @@ teams:
 
   - canonical: Wakriya AC
     slug: wakriya-ac-boke
-    aliases: []
+    aliases:
+      - "Wakriya AC de Boké"
 
   - canonical: Étoile de Guinée
     slug: etoile-de-guinee-conakry
