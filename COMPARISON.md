@@ -826,17 +826,13 @@ Team names (pipeline → OpenFootball):
 ### djibouti/2025-26_dj1.txt
 
 Other score:
-- 2026-05-15 CF Garde Républicaine/SIAF v Garde-Côtes Djiboutiennes 0-0 (OpenFootball: 2026-01-03 CF Garde Républicaine/SIAF v Garde Côtes 0-1)
+- 2026-05-15 CF Garde Républicaine/SIAF v Garde Côtes 0-0 (OpenFootball: 2026-01-03 CF Garde Républicaine/SIAF v Garde Côtes 0-1)
 
 Only in the pipeline file:
-- 2026-01-03 Garde-Côtes Djiboutiennes v CF Garde Républicaine/SIAF 1-0
+- 2026-01-03 Garde Côtes v CF Garde Républicaine/SIAF 1-0
 
 Only in the OpenFootball file:
 - 2026-05-15 CF Garde Républicaine/SIAF v Garde Côtes 0-0
-
-Team names (pipeline → OpenFootball):
-- AS JJ/Sapeur Pompier → AS Jeunes Jago
-- Garde-Côtes Djiboutiennes → Garde Côtes
 
 ### egypt/2023-24_eg1.txt
 
@@ -965,29 +961,17 @@ Team names (pipeline → OpenFootball):
 ### namibia/2025-26_na1.txt
 
 Other date:
-- 2026-02-08 Blue Waters SC v Eleven Arrows FC 2-3 (OpenFootball: 2026-02-07)
-- 2026-02-08 Bucks Buccaneers FC v Okahandja United FC 1-3 (OpenFootball: 2026-02-07)
-- 2026-02-08 Khomas NAMPOL FC v African Stars FC 0-2 (OpenFootball: 2026-02-07)
-- 2026-02-08 Life Fighters FC v Mighty Gunners FC 0-1 (OpenFootball: 2026-02-07)
-- 2026-04-11 Ongos SC v Bucks Buccaneers FC 1-1 (OpenFootball: 2026-04-10)
+- 2026-02-08 Blue Waters v Eleven Arrows 2-3 (OpenFootball: 2026-02-07)
+- 2026-02-08 Bucks Buccaneers v Okahandja United 1-3 (OpenFootball: 2026-02-07)
+- 2026-02-08 Khomas NAMPOL FC v African Stars 0-2 (OpenFootball: 2026-02-07)
+- 2026-02-08 Life Fighters v Mighty Gunners 0-1 (OpenFootball: 2026-02-07)
+- 2026-04-11 FC Ongos v Bucks Buccaneers 1-1 (OpenFootball: 2026-04-10)
 
 Only in the pipeline file:
-- 2026-02-08 Chula Chula FC v KK Palace SC 0-0
+- 2026-02-08 Chula Chula FC v King Kauluma Palace FC 0-0
 
 Only in the OpenFootball file:
 - 2026-02-08 King Kauluma Palace FC v Chula Chula FC 0-0
-
-Team names (pipeline → OpenFootball):
-- African Stars FC → African Stars
-- Blue Waters SC → Blue Waters
-- Bucks Buccaneers FC → Bucks Buccaneers
-- Eleven Arrows FC → Eleven Arrows
-- KK Palace SC → King Kauluma Palace FC
-- Life Fighters FC → Life Fighters
-- Mighty Gunners FC → Mighty Gunners
-- Okahandja United FC → Okahandja United
-- Ongos SC → FC Ongos
-- Tigers SC → Tigers FC
 
 ### nigeria/2009-10_ng1.txt
 
