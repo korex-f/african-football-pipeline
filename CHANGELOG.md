@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## Unreleased: Disambiguate multi-table Global Sports Archive standings stages (ADR 71)
+
+**What happened:** Updated `_table_stage()` and `parse_standings()` in `src/african_football/sources/gsa/parser.py` to read per-table `.gsa-match-standing__title` headings first and disambiguate any duplicate stage names on the same page with numeric suffixes (`" (2)"`, ...). Added unit tests in `tests/unit/test_gsa_parser.py` and recorded [decision 71](docs/decisions/0071-gsa-multi-table-standings-stage-disambiguation.md).
+
+**Why it was necessary:** In Wave 1 GSA run `51839190108`, 18 GSA season runs (`eg_pl`: 9, `za_psl`: 6, `re_r1`: 3) crashed in `RunRecorder.load()` with `UniqueViolation` on `source_tables_season_id_source_stage_row_number_key` because multiple `.gsa-comp-table` elements on one page shared `"Regular Season"`.
+
+**How the project did it:** Checked `.gsa-match-standing__title` inside each table's `.gsa-match-standing` parent before `.gsa-widget-match-team-standing__swiper-title` and `default_stage`, and added `_unique_stage()` across non-empty tables on the page.
+
+**Verification:** Verified live Congo `cg_l1` GSA HTML parses into `Zone A` (12 rows) and `Zone B` (6 rows) with 0 duplicate keys, and passed `pytest -q tests/unit/test_gsa_parser.py`, `ruff check .`, `ruff format --check .`, and `basedpyright`.
+
+**Trade-offs:** Unnamed secondary tables on a single GSA page receive synthetic suffixes (`"Regular Season (2)"`) so database loading never crashes while keeping the primary table under `"Regular Season"`.
+
 ## Unreleased: Add South Africa playoff match overrides and Global Sports Archive Wave 1 URLs (ADR 70)
 
 **What happened:** Added 13 audited `expected_matches` overrides (`2011/2012` to `2023/2024`) for `za_psl` and 10 verified Wave 1 `gsa_url` entries (`ma_botola`, `eg_pl`, `za_psl`, `mu_sl`, `cg_l1`, `dj_pl`, `gw_cn`, `na_pl`, `re_r1`, `znz_pl`) in `config/leagues.yaml`. Added real-config validation tests in `tests/unit/test_config_loader.py` and recorded [decision 70](docs/decisions/0070-za-playoff-overrides-and-gsa-wave-1-rollout.md).

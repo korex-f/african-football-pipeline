@@ -349,6 +349,75 @@ def test_parse_standings_uses_non_generic_group_heading():
     assert rows[0].stage == "Group A"
 
 
+def test_parse_standings_reads_per_table_standing_titles_for_multi_zone_pages():
+    html = """
+    <div class="gsa-widget-match-team-standing">
+      <div class="gsa-widget-match-team-standing__swiper-title">Standings</div>
+      <div class="gsa-match-standing">
+        <div class="gsa-match-standing__title">Zone A</div>
+        <div class="gsa-comp-table">
+          <div class="gsa-comp-table__row">
+            <div class="gsa-comp-table__row-ranking">1</div>
+            <a class="gsa-comp-table__row-team"><div class="gsa-d-sm-md-none">Club A</div></a>
+            <div class="gsa-comp-table__stat-matches_total">2</div>
+            <div class="gsa-comp-table__stat-matches_won">2</div>
+            <div class="gsa-comp-table__stat-matches_draw">0</div>
+            <div class="gsa-comp-table__stat-matches_lost">0</div>
+            <div class="gsa-comp-table__stat-score_for">4</div>
+            <div class="gsa-comp-table__stat-score_against">1</div>
+            <div class="gsa-comp-table__stat-points">6</div>
+          </div>
+        </div>
+      </div>
+      <div class="gsa-match-standing">
+        <div class="gsa-match-standing__title">Zone B</div>
+        <div class="gsa-comp-table">
+          <div class="gsa-comp-table__row">
+            <div class="gsa-comp-table__row-ranking">1</div>
+            <a class="gsa-comp-table__row-team"><div class="gsa-d-sm-md-none">Club B</div></a>
+            <div class="gsa-comp-table__stat-matches_total">2</div>
+            <div class="gsa-comp-table__stat-matches_won">1</div>
+            <div class="gsa-comp-table__stat-matches_draw">1</div>
+            <div class="gsa-comp-table__stat-matches_lost">0</div>
+            <div class="gsa-comp-table__stat-score_for">3</div>
+            <div class="gsa-comp-table__stat-score_against">2</div>
+            <div class="gsa-comp-table__stat-points">4</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    """
+    rows = parse_standings(html, league_code="cg_l1", season="2026/2027")
+    assert [(r.stage, r.row_number, r.team_raw) for r in rows] == [
+        ("Zone A", 1, "Club A"),
+        ("Zone B", 1, "Club B"),
+    ]
+
+
+def test_parse_standings_disambiguates_duplicate_unnamed_tables():
+    row_html = """
+        <div class="gsa-comp-table">
+          <div class="gsa-comp-table__row">
+            <div class="gsa-comp-table__row-ranking">1</div>
+            <a class="gsa-comp-table__row-team"><div class="gsa-d-sm-md-none">Club X</div></a>
+            <div class="gsa-comp-table__stat-matches_total">1</div>
+            <div class="gsa-comp-table__stat-matches_won">1</div>
+            <div class="gsa-comp-table__stat-matches_draw">0</div>
+            <div class="gsa-comp-table__stat-matches_lost">0</div>
+            <div class="gsa-comp-table__stat-score_for">2</div>
+            <div class="gsa-comp-table__stat-score_against">0</div>
+            <div class="gsa-comp-table__stat-points">3</div>
+          </div>
+        </div>
+    """
+    html = f"<div>{row_html}{row_html}</div>"
+    rows = parse_standings(html, league_code="za_psl", season="2025/2026")
+    assert [(r.stage, r.row_number) for r in rows] == [
+        ("Regular Season", 1),
+        ("Regular Season (2)", 1),
+    ]
+
+
 def test_parse_standings_skips_inconsistent_rows():
     html = """
     <div class="gsa-comp-table">
