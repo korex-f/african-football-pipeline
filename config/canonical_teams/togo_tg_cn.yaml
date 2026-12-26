@@ -39,6 +39,7 @@ teams:
       - "Semassi"
       - "Sèmassi"
       - "Sémassi"
+      - "Semassi FC de Sokodé"
 
   - canonical: "Accra XI"
     slug: "accra-xi"
@@ -55,7 +56,8 @@ teams:
 
   - canonical: "ASC Kara"
     slug: "asc-kara"
-    aliases: []
+    aliases:
+      - "ASCK Kara"
 
   - canonical: "Association Sportive de Cotonou"
     slug: "association-sportive-de-cotonou"
@@ -80,7 +82,8 @@ teams:
 
   - canonical: "Binah"
     slug: "binah"
-    aliases: []
+    aliases:
+      - "AS Binah"
 
   - canonical: "CDF Haknour"
     slug: "cdf-haknour"
@@ -112,10 +115,12 @@ teams:
     slug: "entente-ii"
     aliases:
       - "Entente II (Lomé)"
+      - "Entente II de Lomé"
 
   - canonical: "Espoir"
     slug: "espoir"
-    aliases: []
+    aliases:
+      - "Espoir FC"
 
   - canonical: "Essor (Lomé)"
     slug: "essor-lome"
@@ -132,6 +137,7 @@ teams:
       - "Etoile Filante"
       - "Etoile Filante (Lomé)"
       - "Étoile Filante"
+      - "Etoile Filante du Togo"
 
   - canonical: "Excelsior de Kpalimé"
     slug: "excelsior-de-kpalime"
@@ -161,6 +167,7 @@ teams:
       - "Gbohloé-su"
       - "Gbohloé-su des Lacs (Aného)"
       - "Gbohloéssou"
+      - "AS Gbohloé-Su des Lacs"
 
   - canonical: "Gomido FC de Kpalimé"
     slug: "gomido-kpalime"
@@ -215,7 +222,8 @@ teams:
 
   - canonical: "OTR"
     slug: "otr"
-    aliases: []
+    aliases:
+      - "AS OTR"
 
   - canonical: "Sara Sport FC (Bafilo)"
     slug: "sara-sport-bafilo"
@@ -234,7 +242,8 @@ teams:
 
   - canonical: "Tambo"
     slug: "tambo"
-    aliases: []
+    aliases:
+      - "AS Tambo"
 
   - canonical: "Tchaoudjo"
     slug: "tchaoudjo"
@@ -252,7 +261,8 @@ teams:
 
   - canonical: "Unisport"
     slug: "unisport-sokode"
-    aliases: []
+    aliases:
+      - "Unisport FC"
 
   - canonical: "US Koroki Métété de Tchamba"
     slug: "koroki"

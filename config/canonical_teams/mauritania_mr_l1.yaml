@@ -74,6 +74,7 @@ teams:
     aliases:
       - AS Pompiers
       - As POM
+      - "AS Pompier"
 
   - canonical: ASAC Concorde
     slug: asac-concorde
@@ -338,7 +339,8 @@ teams:
 
   - canonical: JAHE El Mina
     slug: jahe-el-mina
-    aliases: []
+    aliases:
+      - "ASC Jeunesse à l'Heure d'El Mina"
 
   - canonical: Kaédi FC
     slug: kaedi-fc
@@ -355,12 +357,14 @@ teams:
 
   - canonical: Nouakchott Académie
     slug: nouakchott-academie
-    aliases: []
+    aliases:
+      - "Nouakchott AF"
 
   - canonical: 'Nouakchott King''s'
     slug: kings-nouakchott
     aliases:
       - 'King''s'
+      - "Nouakchott Kings"
 
   - canonical: Noujoum de Ryad
     slug: noujoum-de-ryad

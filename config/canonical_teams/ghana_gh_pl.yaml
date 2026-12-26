@@ -164,6 +164,7 @@ teams:
     aliases:
       - Great Olympics
       - Olympics
+      - "Accra Great Olympics FC"
 
   - canonical: Heart of Lions FC
     slug: heart-of-lions
@@ -379,6 +380,7 @@ teams:
     aliases:
       - Techiman Eleven Wonders
       - Eleven Wonders
+      - "Eleven Wonders FC"
 
   - canonical: Tema Youth FC
     slug: tema-youth
@@ -418,6 +420,7 @@ teams:
       - West Africa Football Academy
       - Feyenoord Academy
       - Feyenoord
+      - "West Africa Football Academy SC"
 
   - canonical: Yeji Stars FC
     slug: yeji-stars

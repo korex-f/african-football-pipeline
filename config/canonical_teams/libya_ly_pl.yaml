@@ -11,6 +11,7 @@ teams:
     slug: abu-salim-tripoli
     aliases:
       - Abu Salim
+      - "Abu Salim SCSC"
 
   - canonical: Ahli Sabha
     slug: ahli-sabha
@@ -37,6 +38,7 @@ teams:
       - Al Ahli
       - Ahly B
       - Ahly Benghazi
+      - "Al Ahly SC Benghazi"
 
   - canonical: Al-Ahli Tripoli
     slug: al-ahli-tripoli
@@ -49,6 +51,7 @@ teams:
       - Al-Ahly T.
       - Al-Ahly (Tripoli)
       - Al-Ahli
+      - "Al Ahly SSCC"
 
   # Al-Akhdar (Al-Bayda) is a separate club from Al-Akhdara (Benghazi).
   - canonical: Al-Akhdar SC (Al-Bayda)
@@ -59,6 +62,7 @@ teams:
       - Al-Akhdar (Al-Bayda)
       - Agdar
       - Akhdar
+      - "Al Akhdar SC"
 
   # Al-Akhdara (Benghazi) is a separate club from Al-Akhdar (Al-Bayda).
   - canonical: Al-Akhdara (Benghazi)
@@ -85,6 +89,7 @@ teams:
       - Al-Anwar
       - Anwar
       - Al-Anwar (Al-Abyar)
+      - "Al Anwar SC"
 
   - canonical: Al-Bashayer (Misrata)
     slug: al-bashayer-misrata
@@ -100,6 +105,7 @@ teams:
     slug: al-charara-sabha
     aliases:
       - Sharrara
+      - "Al Sharara SC"
 
   # Al-Dahra (Tripoli) is a separate club from Al-Thahra (Bani Walid).
   - canonical: Al-Dahra SC (Tripoli)
@@ -124,6 +130,7 @@ teams:
       - Al-Hilal
       - Hilal
       - Al Hillal
+      - "Al Hilal SCSC"
 
   - canonical: Al-Hyad
     slug: al-hyad-yafran
@@ -144,6 +151,7 @@ teams:
     aliases:
       - Al-Ittihad Misrata
       - Al-Ittihad (Misrata)
+      - "Al Ittihad SC Al Misratah"
 
   - canonical: Al-Ittihad SC (Tripoli)
     slug: al-ittihad-tripoli
@@ -154,6 +162,7 @@ teams:
       - Al-Ittihad Tripoli
       - Ittihad
       - Ittihad Tripoli
+      - "Al Ittihad SCSC"
 
   - canonical: Al-Jadida
     slug: al-jadida-benghazi
@@ -167,6 +176,7 @@ teams:
     slug: al-khums
     aliases:
       - Al-Khums
+      - "Al Khums SSCC"
 
   - canonical: Al-Korthabea
     slug: al-korthabea-benghazi
@@ -186,6 +196,7 @@ teams:
       - Al-Madina
       - Al-Madina (Tripoli)
       - Madina
+      - "Al Madina SCSC"
 
   - canonical: Al-Mahala SC (Tripoli)
     slug: al-mahala-tripoli
@@ -197,6 +208,7 @@ teams:
       - Al-Mahalla
       - Mahalla
       - Mahalia
+      - "Al Mahalla SC"
 
   - canonical: Al-Mahdia
     slug: al-mahdia-sabha
@@ -224,7 +236,8 @@ teams:
 
   - canonical: Al-Mustaqbal
     slug: al-mustaqbal-jmeil
-    aliases: []
+    aliases:
+      - "Al Mustaqbal Club"
 
   - canonical: Al-Nahda Sabha
     slug: al-nahda-sabha
@@ -235,6 +248,7 @@ teams:
     slug: al-najma-benghazi
     aliases:
       - Najma
+      - "Annajma SC"
 
   - canonical: Al-Nasr (Benghazi)
     slug: al-nasr-benghazi
@@ -245,6 +259,7 @@ teams:
       - Al-Nasr Benghazi
       - Al-Nasr Derna
       - Nasr
+      - "Al Nasr SCSC"
 
   # Al-Olympique (Azzaweya) is a separate club from Olympic (Tripoli).
   - canonical: Al-Olympique SC (Azzaweya)
@@ -254,12 +269,14 @@ teams:
       - Olympique
       - Al Olympique
       - Olomby
+      - "Olympic SC"
 
   - canonical: Al-Sadaqa SC (Shahat)
     slug: al-sadaqa-shahat
     aliases:
       - Al-Sadaqa
       - Saddaqa
+      - "Al Sadaqa SC"
 
   - canonical: Al-Sawaed
     slug: al-sawaed-bani-walid
@@ -281,6 +298,7 @@ teams:
       - Al-Shaat (Tripoli)
       - Al-Shaat
       - Shat
+      - "Al Shat SCSC"
 
   # Ittihad Al-Shurta (1970s), Al-Shorta (Tripoli)
   - canonical: Al-Shorta (Tripoli)
@@ -305,12 +323,14 @@ teams:
       - Socour
       - Al-Sokour
       - Suqoor
+      - "Al Suqur SC"
 
   - canonical: 'Al-Ta''awon SC (Ajdabiya)'
     slug: al-taawon-ajdabiya
     aliases:
       - 'Al-Ta''awon'
       - 'Ta''awon'
+      - "Al Ta'awon SC"
 
   - canonical: Al-Tahaddi SC (Benghazi)
     slug: al-tahaddi-benghazi
@@ -322,6 +342,7 @@ teams:
       - Al-Tahaddy
       - Tahaddy
       - Al-Tahadi
+      - "Al Tahaddy SC"
 
   - canonical: Al-Tayaran
     slug: al-tayaran-benina
@@ -336,6 +357,7 @@ teams:
       - Tersana
       - Al Tirsana
       - Tersanah
+      - "Al Tersana SSCC"
 
   # Al-Thahra (Bani Walid) is a separate club from Al-Dahra (Tripoli).
   - canonical: Al-Thahra
@@ -344,7 +366,8 @@ teams:
 
   - canonical: Al-Uruba
     slug: al-uruba-ajelat
-    aliases: []
+    aliases:
+      - "Al Oruba SCSC"
 
   - canonical: Al-Wahda SC (Tripoli)
     slug: al-wahda-tripoli
@@ -354,6 +377,7 @@ teams:
       - Al Wahda
       - Wehda
       - Wahda
+      - "Al Wahda SC"
 
   - canonical: Al-Watan
     slug: al-watan-zawiya
@@ -369,6 +393,7 @@ teams:
     aliases:
       - Wifak
       - Wifak Sabrata
+      - "Al Wefaq SC Sabratha"
 
   - canonical: Al-Wiffak (Benghazi)
     slug: al-wiffak-benghazi
@@ -398,6 +423,7 @@ teams:
       - Al Swihli
       - Swehly
       - Sweahly
+      - "Asswehly SC"
 
   - canonical: Branes
     slug: branes
@@ -408,6 +434,7 @@ teams:
     aliases:
       - Darnes
       - Darnes (Derna)
+      - "Darnes SSC"
 
   - canonical: Hilal Sabha
     slug: hilal-sabha
@@ -422,11 +449,13 @@ teams:
     aliases:
       - Khaleej Surt
       - Khaleej Sart
+      - "Khaleej Sirte SC"
 
   - canonical: Ngom Ajdabiya SC
     slug: ngom-ajdabiya
     aliases:
       - Ngom Ajdabiya
+      - "Al Nojoom Club Ajdabiya"
 
   # Olympic (Tripoli) is a separate club from Al-Olympique (Azzaweya).
   - canonical: Olympic (Tripoli)
@@ -447,11 +476,13 @@ teams:
       - Rafik ( Sorman)
       - VPG Rafik (Sorman)
       - Rafiq Sorman
+      - "Rafik Sorman Club"
 
   - canonical: Shabab Al-Jabal FC
     slug: shabab-al-jabal
     aliases:
       - Shabab Al-Jabal
+      - "Shabaab Al Jabal SC"
 
   - canonical: That Al-Remal
     slug: that-al-remal

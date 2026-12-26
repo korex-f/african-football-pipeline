@@ -131,6 +131,7 @@ teams:
       - Cotonsport FC de Garoua
       - Cotonsport de Garoua
       - Cotonsport Garoua
+      - "Coton Sport FC de Garoua"
 
   - canonical: CPSB
     slug: cpsb
@@ -171,6 +172,7 @@ teams:
     aliases:
       - Dynamo
       - Dynamo Douala
+      - "Dynamo Club de Douala"
 
   - canonical: Eding Sport FC de la Lékié (Mfou)
     slug: eding-sport-lekie
@@ -234,6 +236,7 @@ teams:
     slug: gazelle-fa
     aliases:
       - Gazelle
+      - "Gazelle FA de Garoua"
 
   - canonical: Girondins Ngaoundéré
     slug: girondins-ngaoundere
@@ -306,6 +309,7 @@ teams:
     aliases:
       - New Star
       - New Star FC
+      - "New Stars FC de Douala"
 
   - canonical: Njalla Quan Sports Academy (Limbé)
     slug: njalla-quan-sports-academy
@@ -350,6 +354,7 @@ teams:
       - PWD de Bamenda
       - PWD
       - PWD Bamenda
+      - "PWD Bamenda FC"
 
   - canonical: Racing Football Club de Bafoussam
     slug: racing-bafoussam
@@ -419,6 +424,7 @@ teams:
     slug: stade-renard-melong
     aliases:
       - Stade Renard
+      - "Stade Renard FC de Melong"
 
   - canonical: Tigre
     slug: tigre-cameroon
@@ -451,6 +457,7 @@ teams:
       - Union Douala
       - Union Sportive
       - Union Sportive (Douala)
+      - "US Douala"
 
   - canonical: Unisport FC du Haut Nkam (Bafang)
     slug: unisport-haut-nkam
@@ -461,6 +468,7 @@ teams:
       - Unisport Bafang
       - Unisport de Bafang
       - Unisport du Haut Nkam (Bafang)
+      - "Unisport FC du Haut-Nkam"
 
   - canonical: Université de Ngaoundéré FC
     slug: universite-ngaoundere
@@ -486,6 +494,7 @@ teams:
       - Victoria
       - Victoria U.
       - Victoria United FC (Limbe)
+      - "Victoria United FC"
 
   - canonical: Yaoundé II FC
     slug: yaounde-ii
@@ -496,3 +505,4 @@ teams:
     slug: yosa-bamenda
     aliases:
       - YOSA
+      - "Yong Sports Academy"

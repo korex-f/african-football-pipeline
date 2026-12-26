@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## Unreleased: Add Global Sports Archive Batch A canonical team aliases
+
+**What happened:** Added `175` verified Global Sports Archive (GSA) club-name aliases across `15` North, West, and Central African canonical team files in `config/canonical_teams/` (`bf_pl`, `bj_l1`, `ci_l1`, `cm_e1`, `gh_pl`, `gm_gfa`, `gn_l1`, `lr_fd`, `ly_pl`, `ml_pd`, `mr_l1`, `ne_sl`, `sn_l1`, `tg_cn`, `tn_l1`). Used season-scoped aliases (decision 34) in `benin_bj_l1.yaml` for `Loto-Popo FC` (`Adjobi de Sakété` through `2013/2014`, `ESAE` for `2014/2015`–`2019/2020`, `Loto-Popo FC (Lokossa)` from `2020/2021`). Extended `test_real_canonical_team_files_are_valid` in `tests/unit/test_teams_files.py`.
+
+**Why it was necessary:** Batch A GSA backfill (`51960923039`) loaded `10,087` matches across `19` leagues (`0` failed runs) with `175` unmatched GSA club spellings across `15` leagues. Adding exact aliases lets PostgreSQL resolve `100%` of Batch A GSA matches for cross-source verification and lets `openfootball/world` submission exports emit canonical club names on the `7` newly generated league branches.
+
+**How the project did it:** Queried every unmatched GSA raw name and season in PostgreSQL, cross-checked clubs against dated Soccerway and RSSSF match rows plus league rosters, mapped all `175` spellings to existing canonical entries (`0` new clubs needed), and verified zero intra-season collisions across all `62` `(league, season)` GSA rosters.
+
+**Verification:** Verified `read_team_files()` passes across all `49` leagues (`0` conflicts), confirmed `0 / 175` Batch A GSA names remain unresolved and `0` intra-season collisions occur across all `62` rosters, and passed `pytest -q tests/unit/`, `ruff check .`, `ruff format --check .`, and `basedpyright`.
+
+**Trade-offs:** Keeping `Adjobi de Sakété`, `ESAE`, and `Loto-Popo FC (Lokossa)` as separate canonical entries with season-scoped GSA aliases preserves historical club names in older Benin seasons and avoids removing existing slugs in PostgreSQL.
+
 ## Unreleased: Expand Global Sports Archive URLs to all 48 top-flight leagues (ADR 72)
 
 **What happened:** Added `38` live-verified Global Sports Archive (GSA) `gsa_url` entries to `config/leagues.yaml`, expanding GSA coverage from `10` Wave 1 leagues to all `48` top-flight African leagues (only second-tier `nnl` is excluded). Updated `tests/unit/test_config_loader.py` and recorded [decision 72](docs/decisions/0072-gsa-full-top-flight-rollout.md).

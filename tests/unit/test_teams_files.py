@@ -211,3 +211,23 @@ def test_real_canonical_team_files_are_valid(tmp_path):
         )
         is None
     )
+
+    bj_path = team_file(by_code["bj_l1"], canonical_dir)
+    assert (
+        TeamNormalizer(bj_path, review_log, season=2013).resolve("Loto-Popo FC")
+        == "Adjobi de Sakété"
+    )
+    assert (
+        TeamNormalizer(bj_path, review_log, season=2019).resolve("Loto-Popo FC")
+        == "ESAE"
+    )
+    assert (
+        TeamNormalizer(bj_path, review_log, season=2020).resolve("Loto-Popo FC")
+        == "Loto-Popo FC (Lokossa)"
+    )
+
+    gm_path = team_file(by_code["gm_gfa"], canonical_dir)
+    assert (
+        TeamNormalizer(gm_path, review_log, season=2016).resolve("Serekunda FC")
+        == "GAMTEL FC"
+    )

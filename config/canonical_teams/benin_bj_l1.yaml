@@ -7,6 +7,7 @@ teams:
     slug: "abeilles-parakou"
     aliases:
       - "Abeilles"
+      - "Abeilles FC"
 
   # FAD (1969), Adjidja FC (2019)
   - canonical: "Adjidja FC"
@@ -20,7 +21,8 @@ teams:
 
   - canonical: "Adjobi de Sakété"
     slug: "adjobi-de-sakete"
-    aliases: []
+    aliases:
+      - {name: "Loto-Popo FC", to: "2013/2014"}
 
   - canonical: "Akanké FC"
     slug: "akanke-fc"
@@ -56,6 +58,7 @@ teams:
       - "Dragons de l’Ouémé FC"
       - "Dragons FC"
       - "Dragons FC de l’Ouémé"
+      - "AS Dragons FC de l'Ouémé"
 
   - canonical: "AS Oussou Saka (Porto-Novo)"
     slug: "as-oussou-saka-porto-novo"
@@ -68,6 +71,7 @@ teams:
       - "Panthères"
       - "Panthères de Djougou"
       - "Panthères FC (Djougou)"
+      - "Panthères FC"
 
   - canonical: "AS Police FC"
     slug: "as-police-porto-novo"
@@ -76,6 +80,7 @@ teams:
       - "AS Police Républicaine"
       - "AS Police Républicaine FC"
       - "Police"
+      - "Police Républicaine FC"
 
   - canonical: "AS Sobemap"
     slug: "sobemap-porto-novo"
@@ -93,6 +98,7 @@ teams:
       - "Tonnerre"
       - "Tonnerre d’Abomey FC"
       - "Tonnerre FC"
+      - "AS Tonnerre FC de Bohicon"
 
   - canonical: "ASACO"
     slug: "asaco"
@@ -110,10 +116,12 @@ teams:
     slug: "asos"
     aliases:
       - "ASOS"
+      - "AS Ouémé Stars"
 
   - canonical: "ASPAC"
     slug: "aspac"
-    aliases: []
+    aliases:
+      - "AS Port Autonome de Cotonou"
 
   - canonical: "Association Amicale"
     slug: "association-amicale"
@@ -123,6 +131,7 @@ teams:
     slug: "asvo-adjohoun"
     aliases:
       - "ASVO"
+      - "AS Vallée Omnisports"
 
   - canonical: "Athlétic Club Cotonois"
     slug: "athletic-club-cotonois"
@@ -133,6 +142,7 @@ teams:
     aliases:
       - "Avrankou"
       - "Avrankou Omnisport"
+      - "Avrankou Omnisports"
 
   - canonical: "Ayema FC"
     slug: "ayema"
@@ -140,15 +150,18 @@ teams:
       - "Ayéma"
       - "Ayéma d'Adjarra FC"
       - "Ayéma FC"
+      - "AS Ayéma FC"
 
   - canonical: "Aziza FC (Cotonou)"
     slug: "aziza-cotonou"
     aliases:
       - "Aziza"
+      - "Aziza FC"
 
   - canonical: "Aïnonvi"
     slug: "ainonvi"
-    aliases: []
+    aliases:
+      - "Aïnonvi FC"
 
   - canonical: "Bani Gansè FC (Banikoara)"
     slug: "bani-ganse-banikoara"
@@ -167,12 +180,14 @@ teams:
       - "Buffles du Borgou"
       - "Buffles du Borgou FC (Parakou)"
       - "Buffles FC"
+      - "Buffles du Borgou FC"
 
   - canonical: "Béké FC (Bembèrèkè)"
     slug: "beke-bembereke"
     aliases:
       - "Béké"
       - "Béké FC (Bembereke)"
+      - "Béké FC"
 
   - canonical: "Cheminots"
     slug: "cheminots"
@@ -209,7 +224,8 @@ teams:
 
   - canonical: "Djèffa"
     slug: "djeffa"
-    aliases: []
+    aliases:
+      - "Djeffa FC"
 
   - canonical: "Don Bosco"
     slug: "don-bosco"
@@ -223,6 +239,7 @@ teams:
     slug: "dynamique-djougou"
     aliases:
       - "Dynamique"
+      - "Dynamique FC"
 
   - canonical: "Dynamo FC Abomey"
     slug: "dynamo-abomey"
@@ -240,6 +257,7 @@ teams:
       - "Dynamo de Parakou"
       - "Dynamo FC (Parakou)"
       - "Dynamo Parakou"
+      - "Dynamo Unacob FC"
 
   - canonical: "Energie FC"
     slug: "energie"
@@ -250,7 +268,8 @@ teams:
 
   - canonical: "ESAE"
     slug: "esae"
-    aliases: []
+    aliases:
+      - {name: "Loto-Popo FC", from: "2014/2015", to: "2019/2020"}
 
   - canonical: "Espoir FC (Savalou)"
     slug: "espoir-savalou"
@@ -280,11 +299,13 @@ teams:
     aliases:
       - "Etoiles Filantes"
       - "Etoiles Filantes Omnisports FC (Calavi)"
+      - "Etoiles Filantes Omnisports"
 
   - canonical: "Hodio FC (Comè)"
     slug: "hodio-come"
     aliases:
       - "Hodio"
+      - "Hodio FC"
 
   - canonical: "JA Cotonou"
     slug: "ja-cotonou"
@@ -320,6 +341,7 @@ teams:
     slug: "js-pobe"
     aliases:
       - "JS Pobè"
+      - "JS Pobè FC"
 
   - canonical: "JS Ouidah"
     slug: "js-ouidah"
@@ -327,7 +349,8 @@ teams:
 
   - canonical: "JSA"
     slug: "jsa"
-    aliases: []
+    aliases:
+      - "JS Agonlin"
 
   - canonical: "JSP"
     slug: "jsp-pobe"
@@ -341,11 +364,13 @@ teams:
     slug: "loto-popo-lokossa"
     aliases:
       - "Loto-Popo"
+      - {name: "Loto-Popo FC", from: "2020/2021"}
 
   - canonical: "Mambas Noirs"
     slug: "mambas-noirs"
     aliases:
       - "Mambas"
+      - "Mambas Noirs FC"
 
   - canonical: "Mogas 90 FC"
     slug: "mogas-90-cotonou"
@@ -365,7 +390,8 @@ teams:
 
   - canonical: "OFMAS-SAD"
     slug: "ofmas-sad"
-    aliases: []
+    aliases:
+      - "OFMAS-SAD FC"
 
   - canonical: "Postel FC"
     slug: "postel"
@@ -384,15 +410,18 @@ teams:
       - "Requins de l’Atlantique"
       - "Requins FC"
       - "Requins FC (Kouhounou)"
+      - "AO Les Requins de l'Atlantique"
 
   - canonical: "Réal Sport"
     slug: "real-sport-parakou"
-    aliases: []
+    aliases:
+      - "Réal Sports de Parakou"
 
   - canonical: "Sitatunga FC (Calavi)"
     slug: "sitatunga-calavi"
     aliases:
       - "Sitatunga"
+      - "Sitatunga FC"
 
   - canonical: "Soleil FC (Cotonou)"
     slug: "soleil-cotonou"
