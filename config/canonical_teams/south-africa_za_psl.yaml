@@ -21,12 +21,14 @@ teams:
   # Ajax Cape Town (1999) is a new club. It came from the merger of Cape Town Spurs and Seven Stars.
   # It became Cape Town Spurs in 2020. The name Cape Town Spurs is for this club from 2020/2021,
   # and for the older club (cape-town-spurs) until 1998/1999 (decision 34).
+  # GSA uses Cape Town Spurs FC retroactively on Ajax Cape Town seasons.
   # Source: Wikipedia franchise list.
   - canonical: Ajax Cape Town
     slug: ajax-cape-town
     aliases:
       - Ajax
       - {name: Cape Town Spurs, from: 2020/2021}
+      - {name: Cape Town Spurs FC, from: 1999/2000}
 
   # Albany Celtic and Albany City are one club (1993 RSSSF typo).
   - canonical: Albany City
@@ -111,6 +113,7 @@ teams:
   - canonical: Cape Town City
     slug: cape-town-city
     aliases:
+      - Cape Town City FC
 
   # The older club of the 1980s and 1990s. It merged with Seven Stars in 1999.
   - canonical: Cape Town Spurs
@@ -126,7 +129,9 @@ teams:
   - canonical: Casric Stars
     slug: casric-stars
     aliases:
+      - Casric Stars FC
       - Free State Stars
+      - Free State Stars FC
       - Qwa Qwa Stars
       - QwaQwa Stars
       - Free State
@@ -141,6 +146,7 @@ teams:
   - canonical: Chippa United
     slug: chippa-united
     aliases:
+      - Chippa United FC
 
   # A small club of 1994. It is not Tembisa Classic.
   - canonical: Classic FC
@@ -178,6 +184,7 @@ teams:
   - canonical: Durban City
     slug: durban-city
     aliases:
+      - Durban City FC
       - Tembisa Classic
       - Thembisa Classic
       - Classic
@@ -232,12 +239,14 @@ teams:
     slug: kaizer-chiefs
     aliases:
       - Chiefs
+      - Kaizer Chiefs FC
       - Kaizer Chiefs (Johannesburg)
 
   - canonical: Lamontville Golden Arrows
     slug: golden-arrows
     aliases:
       - Golden Arrows
+      - Lamontville Golden Arrows FC
 
   - canonical: Leeds United
     slug: leeds-united-south-africa
@@ -250,11 +259,13 @@ teams:
   - canonical: Magesi
     slug: magesi
     aliases:
+      - Magesi FC
 
   - canonical: Mamelodi Sundowns
     slug: mamelodi-sundowns
     aliases:
       - Sundowns
+      - Mamelodi Sundowns FC
       - Mamelodia Sundowns
       - Mamelodi Sundowns (Pretoria)
 
@@ -280,6 +291,7 @@ teams:
       - Wits Universirty
       - Wits University (Johannesburg)
       - Bidvest Wits
+      - Bidvest Wits FC
       - Tshakhuma Tsha Madzivhandila
       - TTM
       - Tshakhuma Tsha Madzivhandila FC
@@ -309,6 +321,11 @@ teams:
     slug: milano-united
     aliases:
       - Milano United AFC
+
+  - canonical: Milford FC
+    slug: milford-fc
+    aliases:
+      - Milford
 
   - canonical: Mob Lions
     slug: mob-lions
@@ -348,6 +365,7 @@ teams:
     slug: orlando-pirates
     aliases:
       - Pirates
+      - Orlando Pirates FC
       - Orlando Piarates
       - Orlando Pirates (Johannesburg)
 
@@ -360,6 +378,7 @@ teams:
   - canonical: Platinum Stars
     slug: platinum-stars
     aliases:
+      - Platinum Stars FC
       - Silver Stars
 
   # Bay United (until 2012), Polokwane City (2012).
@@ -368,6 +387,7 @@ teams:
   - canonical: Polokwane City
     slug: polokwane-city
     aliases:
+      - Polokwane City FC
       - Bay United
 
   - canonical: Port Elizabeth City
@@ -422,6 +442,7 @@ teams:
     slug: royal-am
     aliases:
       - Bloemfontein Celtic
+      - Bloemfontein Celtic FC
       - Celtic
       - Bloemfontein Celtic aet
       - "Bloemfontein Celtic (B'fontein)"
@@ -470,6 +491,7 @@ teams:
     slug: supersport-united
     aliases:
       - SuperSport United
+      - SuperSport United FC
       - Supersport
       - Super Sport United
       - SuperSport Utd
@@ -526,6 +548,7 @@ teams:
     aliases:
       - TS Galaxy
       - Highlands Park
+      - Highlands Park FC
 
   - canonical: University of Pretoria
     slug: university-of-pretoria

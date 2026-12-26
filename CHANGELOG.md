@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## Unreleased: Add Global Sports Archive Wave 1 canonical team aliases
+
+**What happened:** Added `104` Global Sports Archive (GSA) club-name aliases and `6` newly promoted or missing historical club entries (`Damietta SC` in `eg_pl`, `ES Dominicaine`, `FC Bagatelle`, `FC La Ville`, and `FC Rivière des Galets` in `re_r1`, and `Milford FC` in `za_psl`) across all `10` Wave 1 canonical team files in `config/canonical_teams/`. Added season-scoped aliases for clubs that GSA labels retroactively under newer names (`Ongos SC` → `Tura Magic` through `2022/2023` and `FC Ongos` from `2023/2024`; `Bucks Buccaneers FC` → `Civics FC` through `2023/2024` and `Bucks Buccaneers` from `2024/2025`; `Cape Town Spurs FC` → `Ajax Cape Town` from `1999/2000`).
+
+**Why it was necessary:** Wave 1 GSA collection loaded `7,059` matches across `10` leagues with `104` unmatched GSA club spellings. Without exact aliases in `config/canonical_teams/`, `openfootball/world` submission exports kept raw GSA club names on `10` brand-new seasons across `6` leagues and PostgreSQL left those `source_matches` rows with `NULL` team IDs, blocking cross-source `match_pairs` verification.
+
+**How the project did it:** Queried every unmatched GSA raw name and its seasons in PostgreSQL, verified ambiguous historical clubs and renames against league records, added exact aliases and `6` new canonical club entries across the `10` YAML files, and used decision 34's `from`/`to` season bounds for retroactive club renames.
+
+**Verification:** Verified `read_team_files()` passes across all `49` leagues with `0` alias or slug conflicts, confirmed `0/104` previously unmatched GSA names remain unresolved across all `10` Wave 1 leagues, verified all `10` pending GSA submission files resolve `100%` of clubs with `0` self-matches, and passed `pytest -q tests/unit/`, `ruff check .`, `ruff format --check .`, and `basedpyright`.
+
+**Trade-offs:** Keeping `Tura Magic` / `FC Ongos` and `Civics FC` / `Bucks Buccaneers` as separate canonical entries with season-scoped GSA aliases preserves historical club names on `2013/2014` exports and avoids deleting existing team slugs in PostgreSQL.
+
 ## Unreleased: Disambiguate multi-table Global Sports Archive standings stages (ADR 71)
 
 **What happened:** Updated `_table_stage()` and `parse_standings()` in `src/african_football/sources/gsa/parser.py` to read per-table `.gsa-match-standing__title` headings first and disambiguate any duplicate stage names on the same page with numeric suffixes (`" (2)"`, ...). Added unit tests in `tests/unit/test_gsa_parser.py` and recorded [decision 71](docs/decisions/0071-gsa-multi-table-standings-stage-disambiguation.md).

@@ -73,6 +73,7 @@ teams:
     slug: chebel-citizens
     aliases:
       - Chebel Citizens
+      - Chebel Citizen SC
 
   # Curepipe (2000), Curepipe Starlight (2002), CSSC (2007)
   - canonical: Curepipe Starlight SC
@@ -88,6 +89,7 @@ teams:
     slug: entente-boulet-rouge-riche-mare
     aliases:
       - EBRRMR
+      - EB Rouge/Riche-Mare Rovers
       - Ent. Boulet Rouge-Riche Mare
 
   # Faucon (1997), Faucon Flacq (2002), Flacq (2000)
@@ -194,6 +196,7 @@ teams:
     aliases:
       - Bolton City
       - Bolton City (Roche-Bois)
+      - Roche-Bois Bolton City YC
 
   - canonical: Savanne SC
     slug: savanne

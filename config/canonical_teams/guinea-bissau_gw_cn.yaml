@@ -37,6 +37,7 @@ teams:
       - "Balantas de Mansoa"
       - "Balantas Mansoa"
       - "Balantas Mansôa"
+      - "CF Os Balantas"
       - "CF Os Balantas de Mansôa"
       - "CF Os Balantas Mansôa"
       - "Os Balantas"
@@ -116,6 +117,7 @@ teams:
     aliases:
       - "Bijagòs"
       - "Bijagós"
+      - "Tubarões FC dos Bijagós"
 
   - canonical: "FC Biombo"
     slug: "fc-biombo"
@@ -177,6 +179,7 @@ teams:
     slug: "flamengo-pefine"
     aliases:
       - "Flamengo"
+      - "Flamengo FC"
       - "Flamengo de Pefine"
       - "Flamengo Futebol Clube (Pefine)"
       - "Flamengo Pefine"
@@ -184,7 +187,8 @@ teams:
 
   - canonical: "Háfia FC"
     slug: "hafia-fc"
-    aliases: []
+    aliases:
+      - "Hafia FC de Bafatá"
 
   - canonical: "Jagudis"
     slug: "jagudis"
@@ -194,6 +198,7 @@ teams:
     slug: "bambadinca"
     aliases:
       - "Bambadinca"
+      - "FC Lagartos de Bambadinca"
       - "Lagartos Bambadinca"
 
   - canonical: "Mansabá"
@@ -226,6 +231,7 @@ teams:
     slug: "os-arados"
     aliases:
       - "Arado de Nhacra"
+      - "Arados FC de Nhacra"
       - "Nhacra"
       - "Os Arados"
 
@@ -242,6 +248,7 @@ teams:
       - "Portos"
       - "Portos Bissau"
       - "SC Portos Bissau"
+      - "SC dos Portos de Bissau"
 
   - canonical: "Prabis"
     slug: "prabis"
@@ -261,6 +268,7 @@ teams:
       - "Bafatá"
       - "Sp. Bafatá"
       - "Sporting Bafatá"
+      - "Sporting CB"
       - "Sporting de Bafatá"
 
   - canonical: "Sporting da Guiné-Bissau"
@@ -268,6 +276,7 @@ teams:
     aliases:
       - "Sporting"
       - "Sporting Bissau"
+      - "Sporting CGB"
       - "Sporting Clube Bissau"
       - "Sporting Clube de Bissau"
       - "Sporting GB"

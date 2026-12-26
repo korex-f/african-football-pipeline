@@ -10,6 +10,7 @@ teams:
       - Ahli
       - Al-Ahly
       - Al Ahly
+      - El Ahly SC
       - Al Ahly (Cairo)
       - Al-Ahly (Cairo)
 
@@ -25,6 +26,7 @@ teams:
       - Ittihad (Alexandria)
       - Al Ittihad (Alexandria)
       - Al-Ittihad (Alexandria)
+      - El Ittihad SC El Iskandary
 
   - canonical: Al Masry SC
     slug: al-masry
@@ -32,6 +34,7 @@ teams:
       - Masry
       - Al Masry
       - Al Masri
+      - El Masry SC
       - Al Masry (Port Said)
       - Al-Masry (Port Said)
 
@@ -42,6 +45,7 @@ teams:
       - Mokawleen
       - Al Mokaoulun
       - Al-Mokaoulun
+      - El Mokawloon El Arab SC
       - Mokawloon al-Arab (Cairo)
 
   - canonical: Alaab Damanhour SC
@@ -54,6 +58,7 @@ teams:
     slug: aluminium-nag-hammadi
     aliases:
       - Aluminium
+      - Aluminum SC
       - Aluminium (Naja Hammadi)
       - Aluminium (Naq Hammadi)
 
@@ -79,6 +84,7 @@ teams:
       - Baladeyet Al-Mahalla
       - Baladiyyat Al-Mehalla
       - Baladiyyat Al Mehalla
+      - Baladiyyat El Mahalla Club
 
   - canonical: Beni Suef SC
     slug: beni-suef
@@ -90,7 +96,13 @@ teams:
     aliases:
       - Ceramica Cl
       - Ceramica Cleopatra
+      - Ceramica Cleopatra Club
       - Ceramica Cleopatra (Cairo)
+
+  - canonical: Damietta SC
+    slug: damietta
+    aliases:
+      - Damietta
 
   # Al Ittihad Othman, Dina Farms (1997/98), also Mazarea Dina
   - canonical: Dina Farms SC
@@ -134,6 +146,7 @@ teams:
     aliases:
       - Gouna
       - Al-Gouna
+      - El Gouna SC
 
   - canonical: El Koroum SC
     slug: el-koroum
@@ -175,6 +188,7 @@ teams:
       - Canal
       - Qanah
       - Qanat
+      - El Qanah Club
       - Qanat (Port Said)
 
   - canonical: El Raja SC (Marsa Matruh)
@@ -209,6 +223,7 @@ teams:
     slug: el-tersana
     aliases:
       - Tersana
+      - Tersana SC
       - Al Tersana
       - Al Tersana (Cairo)
       - Al-Tersana (Cairo)
@@ -253,12 +268,14 @@ teams:
     aliases:
       - Shebin
       - Gomhuriat Shebin
+      - Al Gomhouria SC Shebin
 
   - canonical: Haras El Hodoud SC
     slug: haras-el-hodoud
     aliases:
       - H Hodoud
       - Haras Hodoud
+      - Haras El Hodood SC
       - Haras al-Hodoud (Alexandria)
       - Haras Al-Hodoud (Alexandria)
 
@@ -275,6 +292,7 @@ teams:
     aliases:
       - Shorta
       - Ittihad Al-Shorta
+      - Ittihad El Shourta Club
       - Al-Shourta
 
   # Not FC Masr
@@ -284,6 +302,7 @@ teams:
       - Misr Maqasah
       - Misr Al-Maqasah
       - Misr al-Maqasah
+      - Misr Lel Maqasa SC
 
   # Coca-Cola FC (2011), Future FC (2021, after a purchase), Modern Future FC (2023), Modern Sport FC (2024)
   - canonical: Modern Sport FC
@@ -312,6 +331,7 @@ teams:
       - Olympic
       - Olympic (Alexandria)
       - Olimpic Alex.
+      - El Olympi Club
 
   - canonical: Petrojet SC
     slug: petrojet
@@ -371,6 +391,7 @@ teams:
       - Suez
       - Suez (Suez)
       - Al Suez
+      - Muntakhab Suez FC
 
   - canonical: "Tala'ea El Gaish SC"
     slug: talaea-el-gaish
@@ -395,6 +416,7 @@ teams:
     aliases:
       - Telefonad BS
       - Telefonad Beni Suef
+      - Telephonat Bani Suef SC
 
   - canonical: Wadi Degla SC
     slug: wadi-degla

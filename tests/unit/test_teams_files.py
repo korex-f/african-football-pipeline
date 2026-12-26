@@ -167,3 +167,47 @@ def test_same_name_and_seasons_twice_in_one_team_is_correct(nigeria_npfl, tmp_pa
 )
 def test_start_year_of_a_label(label, year):
     assert season_start_year(label) == year
+
+
+def test_real_canonical_team_files_are_valid(tmp_path):
+    """Every canonical team YAML file in config/canonical_teams/ parses with zero conflicts."""
+    from african_football.config.config_loader import load_leagues
+    from african_football.utils.team_normalizer import TeamNormalizer
+
+    repo_root = Path(__file__).resolve().parents[2]
+    leagues = load_leagues(repo_root / "config" / "leagues.yaml")
+    by_code = {league.code: league for league in leagues}
+    canonical_dir = repo_root / "config" / "canonical_teams"
+
+    loaded = read_team_files(leagues, canonical_dir)
+    assert len(loaded) >= 48
+
+    # Season-scoped GSA aliases for retroactive club renames.
+    na_path = team_file(by_code["na_pl"], canonical_dir)
+    review_log = tmp_path / "review.txt"
+    assert TeamNormalizer(na_path, review_log, season=2013).resolve("Ongos SC") == (
+        "Tura Magic"
+    )
+    assert TeamNormalizer(na_path, review_log, season=2024).resolve("Ongos SC") == (
+        "FC Ongos"
+    )
+    assert (
+        TeamNormalizer(na_path, review_log, season=2013).resolve("Bucks Buccaneers FC")
+        == "Civics FC"
+    )
+    assert (
+        TeamNormalizer(na_path, review_log, season=2024).resolve("Bucks Buccaneers FC")
+        == "Bucks Buccaneers"
+    )
+
+    za_path = team_file(by_code["za_psl"], canonical_dir)
+    assert (
+        TeamNormalizer(za_path, review_log, season=2016).resolve("Cape Town Spurs FC")
+        == "Ajax Cape Town"
+    )
+    assert (
+        TeamNormalizer(za_path, review_log, season=1998)._exact_match(
+            "Cape Town Spurs FC"
+        )
+        is None
+    )

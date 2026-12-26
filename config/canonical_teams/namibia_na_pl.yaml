@@ -12,6 +12,7 @@ teams:
     slug: african-stars
     aliases:
       - Stars
+      - African Stars FC
 
   - canonical: Aranos FC
     slug: aranos
@@ -32,6 +33,7 @@ teams:
     slug: black-africa-namibia
     aliases:
       - Black Africa
+      - Black Africa SC
 
   - canonical: Blue Birds
     slug: blue-birds-namibia
@@ -57,6 +59,7 @@ teams:
   - canonical: Blue Waters
     slug: blue-waters-walvis-bay
     aliases:
+      - Blue Waters SC
       - HS Blue Waters
       - Tunacor Blue Waters
 
@@ -65,10 +68,12 @@ teams:
     aliases:
       - BMC
 
+  # Civics FC renamed Bucks Buccaneers FC in January 2025; GSA uses Bucks Buccaneers FC retroactively.
   - canonical: Bucks Buccaneers
     slug: bucks-buccaneers
     aliases:
       - Bucks Buccaneers
+      - {name: Bucks Buccaneers FC, from: 2024/2025}
 
   - canonical: Buffaloes
     slug: buffaloes-namibia
@@ -100,6 +105,7 @@ teams:
     slug: civics-windhoek
     aliases:
       - Civics
+      - {name: Bucks Buccaneers FC, to: 2023/2024}
 
   - canonical: Cuca Tops FC
     slug: cuca-tops
@@ -135,16 +141,19 @@ teams:
     slug: eleven-arrows-walvis-bay
     aliases:
       - Eleven Arrows
+      - Eleven Arrows FC
 
   - canonical: Explorer XI
     slug: explorer-xi
     aliases:
       - Explorer XI
 
+  # Tura Magic renamed FC Ongos (Ongos SC) ahead of 2023/2024; GSA uses Ongos SC retroactively.
   - canonical: FC Ongos
     slug: ongos
     aliases:
       - FC Ongos
+      - {name: Ongos SC, from: 2023/2024}
 
   - canonical: Fedics United
     slug: fedics-united
@@ -197,6 +206,7 @@ teams:
     slug: julinho-sporting
     aliases:
       - Julinho Sporting
+      - Julinho Sporting FC
 
   - canonical: Kaltes Wasser
     slug: kaltes-wasser
@@ -223,6 +233,7 @@ teams:
     aliases:
       - King Kauluma Palace
       - KK Palace
+      - KK Palace SC
 
   - canonical: King Pele Santos
     slug: king-pele-santos
@@ -238,6 +249,7 @@ teams:
     slug: life-fighters
     aliases:
       - Fighters
+      - Life Fighters FC
       - Life Lighters
 
   # Liverpool is separate from SK Windhoek and the new Liverpool/SKW team.
@@ -269,6 +281,7 @@ teams:
     slug: mighty-gunners
     aliases:
       - Gunners
+      - Mighty Gunners FC
 
   - canonical: Morning Stars
     slug: morning-stars-namibia
@@ -321,6 +334,7 @@ teams:
     slug: okahandja-united
     aliases:
       - Okahandja United
+      - Okahandja United FC
 
   - canonical: Okakarara Young Warriors
     slug: okakarara-young-warriors
@@ -331,6 +345,7 @@ teams:
     slug: orlando-pirates-windhoek
     aliases:
       - Pirates
+      - Orlando Pirates SC
       - Namsea Orlando Pirates
 
   - canonical: Oshakati City FC
@@ -371,6 +386,7 @@ teams:
     slug: ramblers-windhoek
     aliases:
       - Ramblers
+      - Ramblers FC
 
   - canonical: Rangers
     slug: rangers-namibia
@@ -428,6 +444,7 @@ teams:
     slug: tigers-windhoek
     aliases:
       - Tigers
+      - Tigers SC
       - Africa Tigers
       - UA Tigers
       - United Africa Tigers
@@ -458,6 +475,7 @@ teams:
     slug: tura-magic
     aliases:
       - Tura Magic
+      - {name: Ongos SC, to: 2022/2023}
 
   # SFC United Stars and United Stars are one club, United Stars FC of Rundu (founded 1984).
   - canonical: United Stars FC
@@ -480,6 +498,7 @@ teams:
     slug: young-brazilians
     aliases:
       - Young Brazilians
+      - Young Brazilians FC
 
   - canonical: Young Chiefs FC
     slug: young-chiefs-namibia
