@@ -10,6 +10,7 @@ teams:
       - Académie Tchité
       - Academie Tchité
       - Académic Tchité
+      - "Académie Tchité FC"
 
   - canonical: Africa Sport
     slug: africa-sport-burundi
@@ -21,6 +22,7 @@ teams:
     aliases:
       - Aigle Noir
       - Aigle Noir (Makamba)
+      - "Aigle Noir CS"
 
   - canonical: Alsafa Onze Africain
     slug: alsafa-onze-africain
@@ -41,17 +43,20 @@ teams:
       - Athletico
       - Atlético
       - Atletico
+      - {name: "Unité New Oil FC", to: "2014/2015"}
 
   # Owner decision: Athlético New Oil is the 2021 merger of Athlético Academy and New Oil FC: a new club.
   - canonical: Athlético New Oil FC (Bujumbura)
     slug: athletico-new-oil
     aliases:
       - Athlético New Oil
+      - {name: "Unité New Oil FC", from: "2021/2022"}
 
   - canonical: BG Green Maze FC
     slug: bg-green-maze
     aliases:
       - BG Green Maze
+      - "BG Green Farmers FC"
 
   - canonical: Brother's Men
     slug: brothers-men-burundi
@@ -61,16 +66,19 @@ teams:
     slug: bs-dynamik
     aliases:
       - BS Dynamik
+      - "Burundi Sport Dynamik"
 
   - canonical: Bujumbura City (Bujumbura)
     slug: bujumbura-city
     aliases:
       - Bujumbura City
+      - "Bujumbura City FC"
 
   - canonical: Bumamuru Standard FC (Cibitoke)
     slug: bumamuru-standard
     aliases:
       - Bumamuru Standard
+      - "Bumamuru FC"
 
   - canonical: Burundi Direct
     slug: burundi-direct
@@ -103,6 +111,7 @@ teams:
     aliases:
       - Espoir
       - Espoir (Mutimbuzi)
+      - "Espoir de Gatumba"
 
   - canonical: Etoile de l’Est (Burundi)
     slug: etoile-est-burundi
@@ -124,11 +133,13 @@ teams:
       - Flambeau de l'Est
       - Flambeau de l’Est
       - Flambeau de l’Est (Ruyigi)
+      - "Académie Ubumwe"
 
   - canonical: Flambeau du Centre (Gitega)
     slug: flambeau-centre
     aliases:
       - Flambeau du Centre
+      - "Flambeau du Centre FC"
 
   - canonical: Flamengo de Ngagara (Bujumbura)
     slug: flamengo-ngagara
@@ -136,11 +147,13 @@ teams:
       - Flamengo
       - Flamingo
       - Flamingo de Ngagara
+      - "Flamengo de Ngagara"
 
   - canonical: Garage Express FC (Gitega)
     slug: garage-express
     aliases:
       - Garage Express
+      - "Garage Express FC"
 
   # Owner decision: Inter FC (founded 1929) and Inter Star (founded 1977) are two separate clubs.
   - canonical: Inter FC
@@ -154,6 +167,7 @@ teams:
       - Inter Star
       - InterStar
       - Inter Stars
+      - "AS Inter Star"
 
   - canonical: Kamenge FC (Bujumbura)
     slug: kamenge
@@ -164,17 +178,20 @@ teams:
     slug: kayanza-united
     aliases:
       - Kayanza United
+      - "Kayanza United FC"
 
   - canonical: Le Messager (Bujumbura)
     slug: messager
     aliases:
       - Le Messager B'bura
       - Messager Bujumbura
+      - "Le Messager FC de Bujumbura"
 
   - canonical: Le Messager (Ngozi)
     slug: messager-ngozi
     aliases:
       - Le Messager Ngozi
+      - "Le Messager FC de Ngozi"
 
   - canonical: Les Crocos FC (Rumonge)
     slug: crocos
@@ -213,6 +230,7 @@ teams:
     slug: llb-amasipiri
     aliases:
       - Amasipiri
+      - "LLB Amasipiri FC"
 
   - canonical: LLB S4A FC (Bujumbura)
     slug: llb-s4a
@@ -227,6 +245,7 @@ teams:
     slug: magara-star
     aliases:
       - Magara Star
+      - "Magara Star FC"
 
   - canonical: Magara Young Boys
     slug: magara-young-boys
@@ -248,6 +267,7 @@ teams:
     slug: musongati
     aliases:
       - Musongati
+      - "Musongati FC de Gitega"
 
   - canonical: Muyinga FC
     slug: muyinga-fc-burundi
@@ -269,6 +289,7 @@ teams:
     aliases:
       - Ngozi City
       - Ngozi City FC (Ngozi)
+      - "Ngozi City FC"
 
   - canonical: Nile Olympic
     slug: nile-olympic-burundi
@@ -286,6 +307,7 @@ teams:
     slug: olympic-star
     aliases:
       - Olympic Star
+      - "Olympic Star de Muyinga"
 
   - canonical: Panthère Noir
     slug: panthere-noir-burundi
@@ -296,6 +318,7 @@ teams:
     aliases:
       - Prince Louis
       - Prince-Louis Bwagasore
+      - "Prince Louis FC"
 
   - canonical: Renaissance
     slug: renaissance-burundi
@@ -309,12 +332,14 @@ teams:
 
   - canonical: Royal Vision 2026
     slug: royal-vision-2026
-    aliases: []
+    aliases:
+      - "Vision FC"
 
   - canonical: Rukinzo FC (Bujumbura)
     slug: rukinzo
     aliases:
       - Rukinzo
+      - "Rukinzo FC"
 
   - canonical: Rumonge
     slug: rumonge-burundi
@@ -329,6 +354,7 @@ teams:
     slug: rusizi
     aliases:
       - Rusizi
+      - "Rusizi FC"
 
   - canonical: Santos (Burundi)
     slug: santos-burundi

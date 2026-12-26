@@ -6,6 +6,7 @@ teams:
   - canonical: Agama
     slug: agama-zimbabwe
     aliases:
+      - "Agama FC"
 
   - canonical: AmaZulu
     slug: amazulu-bulawayo
@@ -72,6 +73,7 @@ teams:
   - canonical: Bulawayo Chiefs
     slug: bulawayo-chiefs
     aliases:
+      - "Bulawayo Chiefs FC"
 
   - canonical: Bulawayo City
     slug: bulawayo-city
@@ -106,6 +108,7 @@ teams:
       - Caps United
       - CAPS Utd
       - CAPS United (Harare)
+      - "CAPS United FC"
 
   # Chapungu (1990s), Chapungu United (2002), Chapungu (later).
   - canonical: Chapungu United
@@ -122,6 +125,7 @@ teams:
   - canonical: Chicken Inn
     slug: chicken-inn
     aliases:
+      - "Chicken Inn FC"
 
   - canonical: Chiredzi FC
     slug: chiredzi
@@ -159,6 +163,7 @@ teams:
     slug: dynamos-harare
     aliases:
       - Dynamos (Harare)
+      - "Dynamos FC"
 
   - canonical: Eagles
     slug: eagles-zimbabwe
@@ -235,17 +240,20 @@ teams:
   - canonical: Hardrock
     slug: hardrock
     aliases:
+      - "Hard Rock FC"
 
   - canonical: Herentals College
     slug: herentals
     aliases:
       - Herentals
+      - "Herentals College FC"
 
   - canonical: Highlanders
     slug: highlanders-bulawayo
     aliases:
       - Highlanders (Bulawayo)
       - Zimbabwe Highlanders (Bulawayo)
+      - "Highlanders FC"
 
   - canonical: Highway
     slug: highway-zimbabwe
@@ -309,6 +317,7 @@ teams:
   - canonical: Manica Diamonds
     slug: manica-diamonds
     aliases:
+      - "Manica Diamonds FC"
 
   - canonical: Masvingo United
     slug: masvingo-united
@@ -356,6 +365,7 @@ teams:
   - canonical: Ngezi Platinum
     slug: ngezi-platinum
     aliases:
+      - "Ngezi Platinum Stars FC"
 
   - canonical: Nichrut FC
     slug: nichrut
@@ -423,6 +433,7 @@ teams:
   - canonical: Simba Bhora
     slug: simba-bhora
     aliases:
+      - "Simba Bhora FC"
 
   - canonical: Sporting Lions
     slug: sporting-lions-zimbabwe

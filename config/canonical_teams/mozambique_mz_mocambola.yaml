@@ -48,6 +48,7 @@ teams:
     aliases:
       - Baía de Pemba
       - Baía Pemba FC
+      - "Baía FC de Pemba"
 
   - canonical: Beira-Mar
     slug: beira-mar-mozambique
@@ -86,6 +87,7 @@ teams:
     slug: black-bulls-maputo
     aliases:
       - Black Bulls (Maputo)
+      - "Associação Black Bulls"
 
   - canonical: Brera Tchumene FC
     slug: brera-tchumene
@@ -117,6 +119,7 @@ teams:
       - CD Chingale
       - CD Chingale (Tete)
       - Chingale (Tete)
+      - "CD Chingale de Tete"
 
   - canonical: Clube de Gaza
     slug: clube-de-gaza
@@ -153,6 +156,7 @@ teams:
     slug: desportivo-matola
     aliases:
       - Desportivo Matola
+      - "CD Matola"
 
   - canonical: Desportivo de Maputo
     slug: desportivo-maputo
@@ -163,12 +167,14 @@ teams:
       - GD de Maputo
       - Grupo Desportivo de Maputo
       - Desportivo (Maputo)
+      - "GD Maputo"
 
   - canonical: Desportivo de Nacala
     slug: desportivo-nacala
     aliases:
       - Desp. Nacala
       - Desportivo Nacala
+      - "CD Nacala"
 
   - canonical: Desportivo de Niassa
     slug: desportivo-niassa
@@ -201,6 +207,7 @@ teams:
       - Vilankulo FC
       - Vilankulo
       - VilanKulo FC
+      - "AD Vilankulo"
 
   - canonical: Estrela Vermelha de Lichinga
     slug: estrela-vermelha-lichinga
@@ -218,6 +225,7 @@ teams:
       - Estrela Vermelha (Maputo)
       - Estrela Vermelha (Beira)
       - Clube Estrela Vermelha de Maputo
+      - "CD Estrela Vermelha de Maputo"
 
   - canonical: Estrela Vermelha de Pemba
     slug: estrela-vermelha-pemba
@@ -254,6 +262,7 @@ teams:
     slug: ferroviario-lichinga
     aliases:
       - Ferroviário Lichinga
+      - "Clube Ferroviário de Lichinga"
 
   - canonical: Ferroviário de Machipanda
     slug: ferroviario-machipanda
@@ -288,6 +297,7 @@ teams:
       - Fer. Nacala
       - Ferroviário Nacala
       - Ferroviario Nacala
+      - "Clube Ferroviário de Nacala"
 
   - canonical: Ferroviário de Nampula
     slug: ferroviario-nampula
@@ -316,6 +326,7 @@ teams:
       - Fer. Quelimane
       - Ferroviário Quelimane
       - Ferroviário (Quelimane)
+      - "Clube Ferroviário de Quelimane"
 
   - canonical: Flamingos
     slug: flamingos-mozambique
@@ -458,6 +469,7 @@ teams:
       - GDR Textáfrica
       - GDR Textáfrica (Chimoio)
       - Textáfrica (Chimoio)
+      - "GDR Textáfrica do Chimoio"
 
   - canonical: Têxtil do Púnguè
     slug: textil-do-pungue
@@ -472,6 +484,7 @@ teams:
       - GDC Têxtil do Púnguè (Beira)
       - GD da Companhia Têxtil do Púnguè (Beira)
       - Grupo Desportivo da Companhia Têxtil do Púnguè (Beira)
+      - "GDC Têxtil do Púnguè"
 
   # HCB Songo (1982), UD Songo (later).
   # Source: Wikipedia, UD Songo.
@@ -486,6 +499,7 @@ teams:
       - GD HCB de Songo
       - União de Songo
       - União Desportiva Songo
+      - "UD do Songo"
 
   - canonical: UP Lichinga
     slug: up-lichinga
@@ -505,3 +519,13 @@ teams:
     slug: aguia-d-ouro-maputo
     aliases:
       - "Águia d'Ouro de Maputo"
+
+  - canonical: "Estrela Vermelha da Beira"
+    slug: "estrela-vermelha-beira"
+    aliases:
+      - "CD Estrela Vermelha da Beira"
+
+  - canonical: "Liga Desportiva de Sofala"
+    slug: "liga-desportiva-sofala"
+    aliases:
+      - "LD Sofala"

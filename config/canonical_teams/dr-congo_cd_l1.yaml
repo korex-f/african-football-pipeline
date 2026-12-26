@@ -9,6 +9,7 @@ teams:
     slug: ac-capaco
     aliases:
       - Capaco
+      - "AC CAPACO de Beni"
 
   - canonical: AC Dibumba
     slug: ac-dibumba
@@ -24,6 +25,7 @@ teams:
     slug: ac-nkoy-bilombe
     aliases:
       - Nkoyi Bilombe
+      - "AC N'koy Bilombe"
 
   - canonical: AC Rangers
     slug: ac-rangers
@@ -52,6 +54,7 @@ teams:
     slug: as-dragons-bilima
     aliases:
       - Dragons
+      - "AS Dragons-Bilima"
 
   - canonical: AS Kabasha
     slug: as-kabasha
@@ -124,6 +127,7 @@ teams:
     slug: as-vutuka
     aliases:
       - Vutuka
+      - "AS Vutuka Club"
 
   - canonical: Blessing FC
     slug: blessing-fc
@@ -163,6 +167,7 @@ teams:
     slug: dc-motema-pembe
     aliases:
       - Motema Pembe
+      - "DC Motema Pembe Imana"
 
   - canonical: DC Virunga
     slug: dc-virunga
@@ -196,6 +201,7 @@ teams:
     slug: fc-mk-etancheite
     aliases:
       - MK Etancheite
+      - "FC MK"
 
   - canonical: FC Mont Bleu
     slug: fc-mont-bleu
@@ -231,6 +237,7 @@ teams:
     aliases:
       - FC St Eloi Lupopo
       - St Eloi Lupopo
+      - "FC Saint-Éloi Lupopo"
 
   - canonical: FC Simba Kamikaze
     slug: fc-simba-kamikaze
@@ -259,6 +266,7 @@ teams:
   - canonical: Les Aigles du Congo
     slug: les-aigles-du-congo
     aliases:
+      - "FC Les Aigles du Congo"
       # Les Aigles du Congo took the place of Jeunesse Sportive de Kinshasa
       # in 2023 (RSSSF page zaire2024). The two never played in the same
       # season: one club.
@@ -291,11 +299,13 @@ teams:
     slug: racing-club-kinshasa
     aliases:
       - RCK
+      - "Racing Club de Kinshasa"
 
   - canonical: Rojolu SC
     slug: rojolu-sc
     aliases:
       - Rojolu
+      - "SC ROJOLU"
 
   - canonical: Shark XI FC
     slug: shark-xi-fc

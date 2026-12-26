@@ -12,6 +12,7 @@ teams:
     slug: airborne-rangers
     aliases:
       - Airborne Rangers (Salima)
+      - "Airborne Rangers FC"
 
   - canonical: Apollo United
     slug: apollo-united-lilongwe
@@ -98,6 +99,7 @@ teams:
     slug: dedza-young-soccer
     aliases:
       - Dedza Young Soccer (Dedza)
+      - "Dedza Young Soccer FC"
 
   # DWASCO changed its name to Dwangwa United in 2005/2006.
   - canonical: Dwangwa United
@@ -174,6 +176,7 @@ teams:
       - Wizards
       - FISD Wizards (Chilomoni)
       - Wizards (Chilomoni)
+      - "Premier Bet Wizards FC"
 
   - canonical: FOMO FC
     slug: fomo

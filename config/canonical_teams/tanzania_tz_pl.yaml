@@ -83,6 +83,7 @@ teams:
       - JKT Ruvu
       - JKT Ruvu (Ruvu S?)
       - JKT Ruvu Stars
+      - "JKT Tanzania SC"
   - canonical: Kagera Stars
     slug: kagera-stars
   - canonical: Kagera Sugar
@@ -121,12 +122,15 @@ teams:
     slug: kmc
     aliases:
       - KMC FC
+      - "Kinondoni Municipal Council FC"
   - canonical: KMKM
     slug: kmkm
     aliases:
       - KM KM
   - canonical: Lipuli
     slug: lipuli
+    aliases:
+      - "Lipuli FC"
   - canonical: Mafunzo
     slug: mafunzo
   - canonical: Majimaji
@@ -143,10 +147,13 @@ teams:
       - Mashujaa FC
   - canonical: Mbao
     slug: mbao
+    aliases:
+      - "Mbao FC"
   - canonical: Mbeya City
     slug: mbeya-city
     aliases:
       - Mbeya City FC
+      - "Mbeya City Council FC"
   - canonical: Mbeya Kwanza
     slug: mbeya-kwanza
     aliases:
@@ -182,10 +189,12 @@ teams:
       - Mtibwa S.
       - Mtiwba Sugar
       - Mtibwa Sugar FC
+      - "Mtibwa Sugar SC"
   - canonical: Mwadui
     slug: mwadui
     aliases:
       - Mwadui FC
+      - "Bigman FC"
   - canonical: Namungo
     slug: namungo
     aliases:
@@ -194,6 +203,8 @@ teams:
     slug: nazareth-tanzania
   - canonical: Ndanda
     slug: ndanda
+    aliases:
+      - "Ndanda SC"
   - canonical: Njombe Mji
     slug: njombe-mji
   - canonical: Nyota Nyekundu
@@ -240,6 +251,7 @@ teams:
       - Mbeya Prisons
       - Tanzania Prisons
       - Tanzania Prisons FC
+      - "Tanzania Prisons SC"
   - canonical: Railways
     slug: railways-tanzania
   - canonical: Reli
@@ -267,6 +279,7 @@ teams:
     aliases:
       - Ihefu
       - Ihefu FC
+      - "Ihefu SC"
   # DTB, Singida Big Stars (2022), Singida Fountain Gate (2023)
   - canonical: Singida Fountain Gate
     slug: singida-fountain-gate
@@ -278,10 +291,13 @@ teams:
     aliases:
       - Singida
       - Singida U.
+      - "Singida United FC"
   - canonical: Small Simba
     slug: small-simba
   - canonical: Stand United
     slug: stand-united
+    aliases:
+      - "Stand United FC"
   - canonical: Tabora United
     slug: tabora-united
     aliases:

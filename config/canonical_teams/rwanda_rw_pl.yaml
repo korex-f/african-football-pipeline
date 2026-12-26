@@ -41,6 +41,7 @@ teams:
     aliases:
       - Muhanga
       - Muhanga (Gitarama)
+      - "AS Muhanga FC"
 
   - canonical: Astrida
     slug: astrida-rwanda
@@ -104,7 +105,8 @@ teams:
 
   - canonical: Gasogi United
     slug: gasogi-united
-    aliases: []
+    aliases:
+      - "Gasogi United FC"
 
   - canonical: Gicumbi FC
     slug: gicumbi
@@ -160,6 +162,7 @@ teams:
     slug: kigali-fc
     aliases:
       - AS Kigali
+      - "AS Kigali FC"
 
   - canonical: Kirehe FC
     slug: kirehe
@@ -199,6 +202,7 @@ teams:
       - FC Marines
       - FC Marines (Gisenyi)
       - Marine
+      - "Marine FC"
 
   - canonical: Military Police FC
     slug: military-police-rwanda
@@ -229,6 +233,7 @@ teams:
       - Mukura VS
       - Mukura
       - Mukura Victory FC (Butare)
+      - "Mukura Victory Sport"
 
   - canonical: Musanze FC
     slug: musanze
@@ -272,6 +277,7 @@ teams:
       - Rayon Sports
       - Rayon Sport (Kigali)
       - Rayon Sports (Kigali)
+      - "Rayon Sports FC"
 
   - canonical: Renaissance FC (Kigali)
     slug: renaissance-kigali
@@ -298,6 +304,7 @@ teams:
       - Kiyovu Sport (Kigali)
       - Kiyovu Sports (Kigali)
       - SC Kiyovu Sport
+      - "Kiyovu SA"
 
   - canonical: Sunrise FC
     slug: sunrise

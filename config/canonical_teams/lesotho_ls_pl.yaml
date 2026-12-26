@@ -53,6 +53,7 @@ teams:
     slug: kick-4-life
     aliases:
       - FC Kick 4 Life (Maseru)
+      - "Kick4Life FC"
 
   - canonical: Galaxy FC
     slug: galaxy-hlotse
@@ -74,6 +75,7 @@ teams:
       - LCS
       - LCS (Maseru)
       - LCS FC (Maseru)
+      - "Lesotho Correctional Services FC"
 
   # RLDF (1992), LDF
   - canonical: LDF FC
@@ -83,6 +85,7 @@ teams:
       - LDF (Maseru)
       - LDF FC (Maseru)
       - RLDF
+      - "Lesotho Defence Force FC"
 
   - canonical: Lerotholi Polytechnic FC
     slug: lerotholi-polytechnic
@@ -111,6 +114,7 @@ teams:
     slug: lijabatho-morija
     aliases:
       - Lijabatho (Morija)
+      - "Lijabatho FC"
 
   - canonical: Likhopo FC
     slug: likhopo-maseru
@@ -118,6 +122,7 @@ teams:
       - FC Likhopo (Maseru)
       - Likhopo
       - Likhopo (Maseru)
+      - "FC Likhopo"
 
   - canonical: Likila United
     slug: likila-united
@@ -188,6 +193,7 @@ teams:
     slug: machokha
     aliases:
       - Machokha
+      - "Machokha FC"
 
   - canonical: Maduma FC
     slug: maduma
@@ -282,6 +288,7 @@ teams:
     slug: qoaling-highlanders
     aliases:
       - Qoaling Highlanders
+      - "Qoaling Highlanders FC"
 
   - canonical: Roaring Lions
     slug: roaring-lions
@@ -304,6 +311,7 @@ teams:
     slug: sefothafotha
     aliases:
       - Sefothafotha (Maseru)
+      - "Sefotha-fotha FC"
 
   - canonical: Sekamaneng Young Stars FC
     slug: sekamaneng-young-stars
@@ -314,11 +322,13 @@ teams:
     slug: sky-batallion
     aliases:
       - Sky Batallion
+      - "Sky Battalion FC"
 
   - canonical: Sundawana
     slug: sundawana-mpharane
     aliases:
       - Sundawana (Mpharane)
+      - "Sandawana FC"
 
   - canonical: Swallows FC
     slug: swallows-mazenod

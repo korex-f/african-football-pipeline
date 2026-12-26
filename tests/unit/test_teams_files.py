@@ -231,3 +231,43 @@ def test_real_canonical_team_files_are_valid(tmp_path):
         TeamNormalizer(gm_path, review_log, season=2016).resolve("Serekunda FC")
         == "GAMTEL FC"
     )
+
+    bw_path = team_file(by_code["bw_pl"], canonical_dir)
+    assert (
+        TeamNormalizer(bw_path, review_log, season=2013).resolve("Gilport Lions SC")
+        == "Botswana Meat Commission"
+    )
+    assert (
+        TeamNormalizer(bw_path, review_log, season=2015).resolve("Gilport Lions SC")
+        == "Gilport Lions"
+    )
+
+    ke_path = team_file(by_code["ke_pl"], canonical_dir)
+    assert (
+        TeamNormalizer(ke_path, review_log, season=2022).resolve("Wazito FC")
+        == "Wazito FC (Nairobi)"
+    )
+    assert (
+        TeamNormalizer(ke_path, review_log, season=2023).resolve("Wazito FC")
+        == "Muhoroni Youth (Muhoroni)"
+    )
+
+    sc_path = team_file(by_code["sc_pl"], canonical_dir)
+    assert (
+        TeamNormalizer(sc_path, review_log, season=2006).resolve("Saint Louis FC")
+        == "St Louis FC"
+    )
+    assert (
+        TeamNormalizer(sc_path, review_log, season=2014).resolve("Saint Louis FC")
+        == "Saint Louis Suns United FC"
+    )
+
+    sz_path = team_file(by_code["sz_pl"], canonical_dir)
+    assert (
+        TeamNormalizer(sz_path, review_log, season=2016).resolve("Denver Sundowns FC")
+        == "Manzini Sundowns"
+    )
+    assert (
+        TeamNormalizer(sz_path, review_log, season=2019).resolve("Denver Sundowns FC")
+        == "Denver Sundowns"
+    )

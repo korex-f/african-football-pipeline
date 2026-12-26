@@ -45,6 +45,7 @@ teams:
     slug: bright-stars-fc
     aliases:
       - Bright Stars
+      - "Soltilo Bright Stars FC"
   - canonical: Bugerere FC
     slug: bugerere-fc
     aliases:
@@ -53,6 +54,7 @@ teams:
     slug: buhimba-united-saints
     aliases:
       - Buhimba
+      - "Buhimba United Saints FC"
   - canonical: Buikwe Red Stars (Mukono)
     slug: buikwe-red-stars-mukono
     aliases:
@@ -69,6 +71,7 @@ teams:
     slug: calvary-fc-yumbe
     aliases:
       - Calvary
+      - "Calvary FC"
   - canonical: Chicago FC (Kampala)
     slug: chicago-fc-kampala
     aliases:
@@ -112,6 +115,7 @@ teams:
     slug: gaddafi-modern-fc
     aliases:
       - Gaddafi
+      - "Gaddafi FC"
   - canonical: Game Boys FC (Tororo)
     slug: game-boys-fc-tororo
     aliases:
@@ -246,6 +250,8 @@ teams:
       - Mbale Dairy-Heroes
   - canonical: Mbarara City
     slug: mbarara-city
+    aliases:
+      - "Mbarara City FC"
   - canonical: Mbarara United FC
     slug: mbarara-united
     aliases:
@@ -269,6 +275,8 @@ teams:
       - Moyo
   - canonical: MYDA
     slug: myda
+    aliases:
+      - "MYDA FC"
   - canonical: Nalubaale FC (Buikwe)
     slug: nalubaale-fc-buikwe
     aliases:
@@ -412,6 +420,7 @@ teams:
       - URA FC (Kampala)
       - Lyantonde/URA (Kampala)
       - Lyantonde/URA
+      - "Uganda Revenue Authority FC"
   # UTODA (Kampala) (2000), Mityana UTODA (2004)
   - canonical: UTODA FC (Kampala)
     slug: utoda

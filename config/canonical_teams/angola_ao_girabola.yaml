@@ -133,6 +133,7 @@ teams:
       - Futebol Clube Onze Bravos do Maqui
       - Onze Bravos
       - Onze Bravos de Moxico (Luena)
+      - "FC Onze Bravos do Maquis"
 
   - canonical: Cambondo SC
     slug: cambondo
@@ -148,6 +149,7 @@ teams:
     slug: sao-salvador
     aliases:
       - CD São Salvador
+      - "CD São Salvador do Kongo"
 
   - canonical: Chicoil
     slug: chicoil
@@ -166,6 +168,7 @@ teams:
       - Clube Desportivo 1º de Agosto (Luanda)
       - Primeiro Agosto
       - Primeiro de Agosto
+      - "CD 1° de Agosto"
 
   - canonical: Clube Recreativo do Uíge
     slug: recreativo-uige
@@ -192,6 +195,7 @@ teams:
     slug: cuando-cubango
     aliases:
       - Cuando Cubango
+      - "Kuando Kubango FC"
 
   - canonical: Desportivo da Chela
     slug: desportivo-da-chela
@@ -225,6 +229,7 @@ teams:
     slug: desportivo-da-lunda-sul
     aliases:
       - Desportivo da Lunda-Sul
+      - "CD Lunda Sul"
 
   - canonical: Desportivo da Nocal
     slug: desportivo-da-nocal
@@ -276,6 +281,7 @@ teams:
     slug: escolinha-isaac
     aliases:
       - GD Escolinha Isaac
+      - "GD Escolinha do Isaac"
 
   - canonical: Estrela Clube 1º de Maio
     slug: primeiro-de-maio-benguela
@@ -288,6 +294,7 @@ teams:
       - EC 1º de Maio (Benguela)
       - Estrela Clube 1º de Maio (Benguela)
       - Primeiro de Maio (Benguela)
+      - "EC 1° de Maio"
 
   - canonical: Fabril do Uíge
     slug: fabril-do-uige
@@ -333,6 +340,7 @@ teams:
       - Clube Desportivo Ferrovia de Nova Lisboa
       - Clube Desportivo Ferrovia de Nova Lisboa [Huambo]
       - Ferrovia
+      - "CD Ferrovia do Huambo"
 
   - canonical: Ferrovia Vila Luso
     slug: ferrovia-vila-luso
@@ -412,6 +420,7 @@ teams:
     slug: jgm
     aliases:
       - Clube Desportivo JGM
+      - "JGM ASC do Huambo"
 
   - canonical: Juventude Huilana
     slug: juventude-huilana
@@ -431,6 +440,7 @@ teams:
       - Kabuscorp SC do Palanca (Luanda)
       - Kabuscorp Palanca
       - Kabuscorp do Palanca
+      - "Kabuscorp SC do Palanca"
 
   - canonical: Leões de Luanda
     slug: leoes-de-luanda
@@ -451,6 +461,7 @@ teams:
       - Rec. Libolo
       - Recreativo Libolo
       - Recreativo do Libolo
+      - "CRD Libolo"
 
   - canonical: Lobito Sport Clube
     slug: lobito-sport-clube
@@ -584,6 +595,7 @@ teams:
       - Sagrada Esp.
       - Sagrada Esperana
       - Sagrada Esperanca
+      - "GD Sagrada Esperança"
 
   - canonical: Saneamentos Rangol
     slug: rangol
@@ -630,6 +642,7 @@ teams:
       - Sporting Clube Petróleos de Cabinda
       - Sporting Clube de Cabinda (Cabinda)
       - Sporting de Cabinda
+      - "SC Cabinda"
 
   - canonical: Sporting Clube Petróleos do Bié
     slug: sporting-bie
@@ -642,6 +655,7 @@ teams:
     slug: sporting-benguela
     aliases:
       - Sporting Benguela
+      - "SC Benguela"
 
   - canonical: Sporting de Luanda
     slug: sporting-luanda

@@ -7,6 +7,7 @@ teams:
     slug: amawele
     aliases:
       - Amawele
+      - "Amawele FC"
 
   - canonical: Bad Boys FC
     slug: bad-boys-fairview
@@ -35,6 +36,8 @@ teams:
       - D Sundowns
       - Denver Sundowns (Manzini)
       - Denver Sundowns (Mbabane)
+      - {name: "Denver Sundowns FC", to: "2004/2005"}
+      - {name: "Denver Sundowns FC", from: "2019/2020"}
 
   # Eleven Men in Flight: many spellings of one name
   - canonical: Eleven Men In Flight
@@ -51,6 +54,7 @@ teams:
     slug: ezulwini-united
     aliases:
       - Ezulwini United
+      - "Ezulwini United FC"
 
   - canonical: Flyers
     slug: flyers-eswatini
@@ -95,6 +99,7 @@ teams:
     slug: madlenya
     aliases:
       - Madlenya
+      - "Madlenya FC"
 
   - canonical: Magwanyana FC
     slug: magwanyana
@@ -115,16 +120,19 @@ teams:
     slug: manzini-sea-birds
     aliases:
       - Manzini Sea Birds
+      - "Manzini Sea Birds FC"
 
   - canonical: Manzini Sundowns
     slug: manzini-sundowns
     aliases:
       - Manzini Sundowns
+      - {name: "Denver Sundowns FC", from: "2005/2006", to: "2018/2019"}
 
   - canonical: Manzini Wanderers
     slug: manzini-wanderers
     aliases:
       - Wanderers
+      - "Manzini Wanderers FC"
 
   # Matsapha United (formerly), Mhlume Peacemakers (renamed)
   - canonical: Mhlume Peacemakers
@@ -148,6 +156,7 @@ teams:
     aliases:
       - Highlanders
       - Mbanane Highlanders
+      - "Mbabane Highlanders FC"
 
   # Midas City (2006), Mbabane Midas City
   - canonical: Mbabane Midas City
@@ -156,12 +165,14 @@ teams:
       - Midas City
       - Midas City (Mbabane)
       - Midas Mbabane City
+      - "Midas City FC"
 
   - canonical: Mbabane Swallows
     slug: mbabane-swallows
     aliases:
       - Swallows
       - Mbanane Swallows
+      - "Mbabane Swallows FC"
 
   - canonical: MFP United
     slug: mfp-united
@@ -192,6 +203,7 @@ teams:
     aliases:
       - Moneni Pirates (Manzini)
       - Pirates
+      - "Moneni Pirates FC"
 
   - canonical: Nkomazi Sundowns
     slug: nkomazi-sundowns
@@ -207,6 +219,7 @@ teams:
       - Vovovo (Motshane)
       - Vovovo FC
       - Vovovo FC (Motshane)
+      - "Nsingizini Hotspurs FC"
 
   - canonical: Pastor Limited FC
     slug: pastor-limited
@@ -229,6 +242,7 @@ teams:
     slug: red-lions-eswatini
     aliases:
       - Red Lions
+      - "Red Lions FC"
 
   - canonical: Red Rhinos
     slug: red-rhinos
@@ -240,6 +254,7 @@ teams:
     aliases:
       - Leopards
       - Royal Leopards (Simunye)
+      - "Royal Leopard FC"
 
   # RSSC United formed in 2005 from a merger; it is a new club, separate from Mhlume United.
   - canonical: RSSC United
@@ -256,6 +271,7 @@ teams:
     slug: sidvwashini-united
     aliases:
       - Sidvwashini United
+      - "Sidvwashini United FC"
 
   - canonical: Simunye FC
     slug: simunye
@@ -266,11 +282,13 @@ teams:
     slug: sisonkhe
     aliases:
       - Sisonkhe
+      - "Sisonkhe FC"
 
   - canonical: Stumbo's XI
     slug: stumbos-xi
     aliases:
       - Stumbo's XI
+      - "Stumbo's XI FC"
 
   - canonical: Sundowns
     slug: sundowns-1997
@@ -293,6 +311,7 @@ teams:
     slug: tambuti
     aliases:
       - Tambuti
+      - "Tambuti FC"
 
   - canonical: Tinyosi
     slug: tinyosi
@@ -323,3 +342,4 @@ teams:
     aliases:
       - Buffaloes
       - Young Buffaloes (Simunye)
+      - "Young Buffaloes FC"
