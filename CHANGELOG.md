@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## Unreleased: Expand Global Sports Archive URLs to all 48 top-flight leagues (ADR 72)
+
+**What happened:** Added `38` live-verified Global Sports Archive (GSA) `gsa_url` entries to `config/leagues.yaml`, expanding GSA coverage from `10` Wave 1 leagues to all `48` top-flight African leagues (only second-tier `nnl` is excluded). Updated `tests/unit/test_config_loader.py` and recorded [decision 72](docs/decisions/0072-gsa-full-top-flight-rollout.md).
+
+**Why it was necessary:** Wave 1 GSA rollout finished cleanly (`0` failed runs, `6,210 / 6,210` resolved matches, `10` new seasons submitted to `openfootball/world`). Adding GSA to the remaining `38` top-flight leagues provides an independent third source for historical gap-filling, cross-source verification, and missing-date repair across the entire top-flight catalog.
+
+**How the project did it:** Resolved and live-verified all `38` senior men's domestic league URLs against `globalsportsarchive.com` (`HTTP 200` and `parse_competition_meta()`), added canonical `/en/soccer/competition/<slug>/<id>` values to `config/leagues.yaml`, and tightened `test_real_config_has_valid_and_unique_gsa_urls` to assert all `48` top-flight leagues carry unique canonical URLs.
+
+**Verification:** Verified `38 / 38` new URLs live (`HTTP 200`, matching country and competition titles, `parse_competition_meta()` succeeded) and passed `pytest -q tests/unit/`, `ruff check .`, `ruff format --check .`, and `basedpyright`.
+
+**Trade-offs:** Initial GSA collection on these `38` leagues will surface new raw club spellings that need alias review in `config/canonical_teams/*.yaml`, so backfill runs will execute in bounded regional batches via `weekly-pipeline.yml`.
+
 ## Unreleased: Add Global Sports Archive Wave 1 canonical team aliases
 
 **What happened:** Added `104` Global Sports Archive (GSA) club-name aliases and `6` newly promoted or missing historical club entries (`Damietta SC` in `eg_pl`, `ES Dominicaine`, `FC Bagatelle`, `FC La Ville`, and `FC Rivière des Galets` in `re_r1`, and `Milford FC` in `za_psl`) across all `10` Wave 1 canonical team files in `config/canonical_teams/`. Added season-scoped aliases for clubs that GSA labels retroactively under newer names (`Ongos SC` → `Tura Magic` through `2022/2023` and `FC Ongos` from `2023/2024`; `Bucks Buccaneers FC` → `Civics FC` through `2023/2024` and `Bucks Buccaneers` from `2024/2025`; `Cape Town Spurs FC` → `Ajax Cape Town` from `1999/2000`).
