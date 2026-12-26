@@ -85,6 +85,7 @@ leagues:
     incomplete_seasons:
       "1958": "RSSSF page gha58 has only the known results (2 teams)"
       "1971": "RSSSF page gha71 has only the known results (2 teams)"
+      "2015/2016": "GSA label duplicates 2016 (Feb to Sep 2016); submitted under 2016"
 
   - code: eg_pl
     name: Egypt Premier League
@@ -188,6 +189,8 @@ leagues:
     submission_code: bf1
     rsssf_index: tablesb/burkfchamp.html
     gsa_url: "https://globalsportsarchive.com/en/soccer/competition/fasofoot-ligue-1-2025-2026/77434"
+    incomplete_seasons:
+      "2012": "GSA covers only the 8-team championship stage (56 matches), missing the group stage"
 
   - code: bi_pl
     name: Burundi Primus League
@@ -339,6 +342,8 @@ leagues:
     rsssf_index: tablesg/gabchamp.html
     rsssf_section: "Championnat National"
     gsa_url: "https://globalsportsarchive.com/en/soccer/competition/national-foot-1-2026-2027/82706"
+    incomplete_seasons:
+      "2025/2026": "GSA label duplicates 2026 (Mar to Jul 2026); submitted under 2026"
 
   - code: gm_gfa
     name: GFA League First Division
@@ -417,6 +422,8 @@ leagues:
       # Suspended on Mar 16 and abandoned on Jul 16 due to Covid-19; Bantu
       # declared champions (decision 44). RSSSF page leso2020: table agrees (129).
       "2019/2020": 129
+    incomplete_seasons:
+      "2020": "GSA label 2020-2022 parsed as 2020; duplicate of 2021/2022 (Dec 2020 to May 2022)"
 
   - code: lr_fd
     name: Liberia First Division
@@ -441,6 +448,9 @@ leagues:
       # 11 teams: 110 league matches and a championship playoff of 1 match
       # (Al-Ahli Tripoli 1-0 Al-Ahli SC Benghazi). RSSSF page lib73.
       "1972/1973": 111
+    incomplete_seasons:
+      "2005/2006": "GSA covers only the 6-team championship playoff (30 matches), missing the regular season"
+      "2017/2018": "GSA covers only the 4-team championship playoff (12 matches), missing the 28-team group stage"
 
   - code: mw_sl
     name: Super League of Malawi
@@ -671,6 +681,8 @@ leagues:
       # 13 teams: 156 league matches and a relegation playoff of 2 matches.
       # RSSSF page soed09.
       "2009": 158
+    incomplete_seasons:
+      "2018": "GSA covers only the 8-team championship group (56 matches), missing the first stage"
 
   - code: tz_pl
     name: Tanzanian Premier League

@@ -2,6 +2,18 @@
 
 Each entry records what changed, why, how, the verification and the trade-offs. The newest entry is first.
 
+## Unreleased: Guard GSA single-match year typos and hold partial or duplicate GSA seasons (ADR 73)
+
+**What happened:** Added `fix_round_year_typos()` in `src/african_football/sources/gsa/parser.py` (wired into `GsaAdapter.parse()`), added `7` `incomplete_seasons` holds in `config/leagues.yaml` (`bf_pl 2012`, `ga_d1 2025/2026`, `gh_pl 2015/2016`, `ls_pl 2020`, `ly_pl 2005/2006`, `ly_pl 2017/2018`, `sd_pl 2018`), added unit tests in `tests/unit/test_gsa_parser.py`, and recorded [decision 73](docs/decisions/0073-gsa-round-year-typo-guard-and-partial-season-holds.md).
+
+**Why it was necessary:** Wave 2 submission audit caught one GSA explicit-year typo (`bf_pl 2005/2006` Matchday 20 dated `2007-05-06` instead of `2006-05-06`), `4` playoff-only GSA pages missing their league regular seasons, and `3` cross-label GSA seasons duplicating files already merged in `openfootball/world`.
+
+**How the project did it:** Checked each numbered GSA round with at least `3` dated matches for single-match dates more than `240` days from the round median whose +/-1 year shifted date falls within `[start_year, end_year]` and within `30` days of the round median. Held back the `4` playoff-only and `3` duplicate-label seasons via `incomplete_seasons` in `config/leagues.yaml`.
+
+**Verification:** Verified all `7` held seasons against PostgreSQL `source_matches`, verified `fix_round_year_typos()` repairs +/-1 year typos while preserving postponed and COVID-resumed rounds, and passed `pytest -q tests/unit/`, `ruff check .`, `ruff format --check .`, and `basedpyright`.
+
+**Trade-offs:** Rounds with fewer than `3` dated matches are left unchanged to avoid guessing the year when no majority anchor exists.
+
 ## Unreleased: Add Wave 2 Global Sports Archive canonical team aliases (Batches A and B)
 
 **What happened:** Added `437` verified Global Sports Archive (GSA) club-name aliases (`175` in Batch A across `15` North, West, and Central African leagues; `262` in Batch B across `18` Central, East, and Southern African leagues) and `2` new Mozambique canonical club entries (`Estrela Vermelha da Beira` and `Liga Desportiva de Sofala`) across `33` files in `config/canonical_teams/`. Used season-scoped aliases (decision 34) for retroactive GSA club renames in `bj_l1` (`Loto-Popo FC`), `bi_pl` (`Unité New Oil FC`), `bw_pl` (`Gilport Lions SC`), `ke_pl` (`Wazito FC`), `sc_pl` (`Saint Louis FC`), and `sz_pl` (`Denver Sundowns FC`). Extended `test_real_canonical_team_files_are_valid` in `tests/unit/test_teams_files.py`.

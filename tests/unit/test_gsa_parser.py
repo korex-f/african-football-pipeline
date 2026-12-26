@@ -9,6 +9,7 @@ from datetime import date, time
 
 from african_football.models.source_match import MatchStatus
 from african_football.sources.gsa.parser import (
+    fix_round_year_typos,
     parse_competition_meta,
     parse_halftime,
     parse_matches,
@@ -416,6 +417,65 @@ def test_parse_standings_disambiguates_duplicate_unnamed_tables():
         ("Regular Season", 1),
         ("Regular Season (2)", 1),
     ]
+
+
+def _gsa_match(match_id: str, round_number: int, match_date: date | None):
+    from african_football.models.source_match import SourceMatch
+
+    return SourceMatch(
+        source="gsa",
+        source_match_id=f"gsa:{match_id}",
+        league_code="bf_pl",
+        season="2005/2006",
+        stage="Regular Season",
+        round_name=f"Round {round_number}",
+        round_number=round_number,
+        match_date=match_date,
+        home_team_raw=f"Home {match_id}",
+        away_team_raw=f"Away {match_id}",
+        home_goals=1,
+        away_goals=0,
+        status=MatchStatus.PLAYED,
+        timezone="Africa/Ouagadougou",
+    )
+
+
+def test_fix_round_year_typos_repairs_off_by_one_year_in_round():
+    matches = [
+        _gsa_match("1", 20, date(2006, 5, 6)),
+        _gsa_match("2", 20, date(2006, 5, 6)),
+        _gsa_match("3", 20, date(2006, 5, 7)),
+        _gsa_match("4", 20, date(2006, 5, 7)),
+        _gsa_match("5", 20, date(2007, 5, 6)),  # +1 year typo (bf_pl 2005/2006)
+        _gsa_match("6", 20, date(2005, 5, 6)),  # -1 year typo
+    ]
+    repaired = fix_round_year_typos(matches, "2005/2006")
+    assert [m.match_date for m in repaired] == [
+        date(2006, 5, 6),
+        date(2006, 5, 6),
+        date(2006, 5, 7),
+        date(2006, 5, 7),
+        date(2006, 5, 6),
+        date(2006, 5, 6),
+    ]
+
+
+def test_fix_round_year_typos_preserves_postponed_and_covid_resumed_rounds():
+    matches = [
+        # Normal round with one match postponed by 45 days (<= 240d): untouched
+        _gsa_match("1", 10, date(2019, 11, 10)),
+        _gsa_match("2", 10, date(2019, 11, 10)),
+        _gsa_match("3", 10, date(2019, 12, 25)),
+        # COVID resumed round where all matches share Oct 2020: untouched
+        _gsa_match("4", 30, date(2020, 10, 20)),
+        _gsa_match("5", 30, date(2020, 10, 21)),
+        _gsa_match("6", 30, date(2020, 10, 24)),
+        # Small round (< 3 dated matches): untouched
+        _gsa_match("7", 31, date(2020, 5, 1)),
+        _gsa_match("8", 31, date(2021, 5, 1)),
+    ]
+    repaired = fix_round_year_typos(matches, "2019/2020")
+    assert [m.match_date for m in repaired] == [m.match_date for m in matches]
 
 
 def test_parse_standings_skips_inconsistent_rows():
