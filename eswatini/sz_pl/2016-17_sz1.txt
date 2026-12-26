@@ -1,0 +1,234 @@
+= Eswatini | Premier League of Eswatini 2016/2017
+
+# Date       Sat Sep 17 2016 - Thu May 25 2017 (250d)
+# Teams      12
+# Matches    132
+# Source     https://globalsportsarchive.com/en/soccer/competition/mtn-premier-league-2016-2017/12223
+
+
+▪ Matchday 1
+  Sat Sep 17 2016
+           Tambuti FC             v Midas City FC           1-0
+           Moneni Pirates FC      v Manzini Wanderers FC    0-2
+           Mbabane Highlanders FC v Red Lions FC            0-0
+           Denver Sundowns FC     v Manzini Sea Birds FC    1-1
+           Royal Leopard FC       v Green Mamba FC          1-0
+           Young Buffaloes FC     v Mbabane Swallows FC     0-1
+
+▪ Matchday 2
+  Sat Sep 24
+           Manzini Sea Birds FC   v Moneni Pirates FC       1-2
+           Red Lions FC           v Tambuti FC              2-0
+           Denver Sundowns FC     v Midas City FC           2-1
+           Green Mamba FC         v Young Buffaloes FC      0-0
+  Sun Sep 25
+           Manzini Wanderers FC   v Royal Leopard FC        0-1
+           Mbabane Swallows FC    v Mbabane Highlanders FC  3-2
+
+▪ Matchday 3
+  Fri Oct 7
+           Manzini Sea Birds FC   v Manzini Wanderers FC    0-4
+  Sat Oct 8
+           Red Lions FC           v Young Buffaloes FC      2-4
+           Tambuti FC             v Denver Sundowns FC      0-1
+           Green Mamba FC         v Moneni Pirates FC       1-1
+  Sun Oct 9
+           Midas City FC          v Mbabane Highlanders FC  0-0
+           Mbabane Swallows FC    v Royal Leopard FC        4-1
+
+▪ Matchday 4
+  Tue Oct 11
+           Manzini Sea Birds FC   v Green Mamba FC          2-0
+           Manzini Wanderers FC   v Denver Sundowns FC      1-1
+  Wed Oct 12
+           Moneni Pirates FC      v Mbabane Swallows FC     0-4
+           Mbabane Highlanders FC v Tambuti FC              4-0
+  Thu Oct 13
+           Young Buffaloes FC     v Midas City FC           0-0
+           Royal Leopard FC       v Red Lions FC            3-0
+
+▪ Matchday 5
+  Sat Oct 15
+           Red Lions FC           v Manzini Sea Birds FC    2-1
+           Mbabane Swallows FC    v Manzini Wanderers FC    2-0
+  Sun Oct 16
+           Moneni Pirates FC      v Midas City FC           1-1
+           Green Mamba FC         v Denver Sundowns FC      2-0
+           Young Buffaloes FC     v Mbabane Highlanders FC  0-0
+           Royal Leopard FC       v Tambuti FC              0-1
+
+▪ Matchday 6
+  Tue Oct 18
+           Mbabane Swallows FC    v Manzini Sea Birds FC    1-0
+           Red Lions FC           v Moneni Pirates FC       1-1
+  Wed Oct 19
+           Manzini Wanderers FC   v Green Mamba FC          0-0
+           Denver Sundowns FC     v Mbabane Highlanders FC  2-1
+  Thu Oct 20
+           Midas City FC          v Royal Leopard FC        2-1
+           Tambuti FC             v Young Buffaloes FC      2-3
+
+▪ Matchday 7
+  Sat Oct 22
+           Denver Sundowns FC     v Young Buffaloes FC      0-2
+           Green Mamba FC         v Mbabane Swallows FC     0-1
+  Sun Oct 23
+           Manzini Sea Birds FC   v Midas City FC           2-2
+           Moneni Pirates FC      v Tambuti FC              2-1
+           Mbabane Highlanders FC v Royal Leopard FC        0-3
+           Manzini Wanderers FC   v Red Lions FC            2-1
+
+▪ Matchday 8
+  Fri Oct 28
+           Red Lions FC           v Green Mamba FC          0-3
+           Mbabane Swallows FC    v Denver Sundowns FC      2-0
+  Sat Oct 29
+           Tambuti FC             v Manzini Sea Birds FC    2-0
+  Sun Oct 30
+           Royal Leopard FC       v Young Buffaloes FC      0-0
+           Midas City FC          v Manzini Wanderers FC    1-1
+  Wed Nov 16
+           Mbabane Highlanders FC v Moneni Pirates FC       1-3
+
+▪ Matchday 9
+  Wed Nov 2
+           Midas City FC          v Green Mamba FC          1-0
+           Denver Sundowns FC     v Royal Leopard FC        2-2
+           Young Buffaloes FC     v Moneni Pirates FC       1-0
+           Manzini Wanderers FC   v Tambuti FC              3-1
+  Wed Nov 9
+           Red Lions FC           v Mbabane Swallows FC     1-8
+           Manzini Sea Birds FC   v Mbabane Highlanders FC  0-1
+
+▪ Matchday 10
+  Sat Nov 5
+           Moneni Pirates FC      v Denver Sundowns FC      2-3
+           Mbabane Highlanders FC v Green Mamba FC          1-4
+  Sun Nov 6
+           Young Buffaloes FC     v Manzini Wanderers FC    1-1
+           Tambuti FC             v Mbabane Swallows FC     0-3
+  Tue Nov 15
+           Royal Leopard FC       v Manzini Sea Birds FC    1-0
+  Wed Nov 16
+           Midas City FC          v Red Lions FC            2-3
+
+▪ Matchday 11
+  Sat Nov 12
+           Denver Sundowns FC     v Red Lions FC            1-1
+           Moneni Pirates FC      v Royal Leopard FC        2-2
+           Manzini Sea Birds FC   v Young Buffaloes FC      0-0
+  Sun Nov 13
+           Mbabane Swallows FC    v Midas City FC           3-0
+           Manzini Wanderers FC   v Mbabane Highlanders FC  1-1
+  Wed Nov 23
+           Green Mamba FC         v Tambuti FC              2-0
+
+▪ Matchday 12
+  Sat Nov 19
+           Denver Sundowns FC     v Tambuti FC              0-0
+           Moneni Pirates FC      v Green Mamba FC          2-1
+           Manzini Wanderers FC   v Manzini Sea Birds FC    5-1
+           Young Buffaloes FC     v Red Lions FC            2-0
+           Royal Leopard FC       v Mbabane Swallows FC     1-2
+           Mbabane Highlanders FC v Midas City FC           3-4
+
+▪ Matchday 13
+  Wed Nov 23
+           Manzini Sea Birds FC   v Denver Sundowns FC      1-3
+  Sat Nov 26
+           Midas City FC          v Tambuti FC              3-1
+           Green Mamba FC         v Royal Leopard FC        0-1
+  Sun Nov 27
+           Red Lions FC           v Mbabane Highlanders FC  1-2
+           Manzini Wanderers FC   v Moneni Pirates FC       0-3
+           Mbabane Swallows FC    v Young Buffaloes FC      3-1
+
+▪ Matchday 14
+  Sat Jan 7 2017
+           Midas City FC          v Manzini Sea Birds FC    1-1
+           Red Lions FC           v Manzini Wanderers FC    2-4
+           Tambuti FC             v Moneni Pirates FC       0-0
+           Young Buffaloes FC     v Denver Sundowns FC      2-1
+  Sun Jan 8
+           Royal Leopard FC       v Mbabane Highlanders FC  3-2
+           Mbabane Swallows FC    v Green Mamba FC          3-1
+
+▪ Matchday 15
+  Sat Dec 3 2016
+           Manzini Sea Birds FC   v Tambuti FC              2-3
+           Moneni Pirates FC      v Mbabane Highlanders FC  3-2
+           Green Mamba FC         v Red Lions FC            2-0
+  Sun Dec 4
+           Manzini Wanderers FC   v Midas City FC           1-1
+           Denver Sundowns FC     v Mbabane Swallows FC     0-2
+           Young Buffaloes FC     v Royal Leopard FC        2-0
+
+▪ Matchday 16
+  Sat Jan 28 2017
+           Royal Leopard FC       v Midas City FC           2-1
+           Green Mamba FC         v Manzini Wanderers FC    1-0
+           Young Buffaloes FC     v Tambuti FC              2-1
+  Sun Jan 29
+           Moneni Pirates FC      v Red Lions FC            2-1
+           Mbabane Highlanders FC v Denver Sundowns FC      0-0
+           Manzini Sea Birds FC   v Mbabane Swallows FC     0-2
+
+▪ Matchday 17
+  Sat Mar 11
+           Red Lions FC           v Royal Leopard FC        2-1
+           Tambuti FC             v Mbabane Highlanders FC  2-1
+           Denver Sundowns FC     v Manzini Wanderers FC    1-1
+           Midas City FC          v Young Buffaloes FC      1-0
+  Sun Mar 12
+           Green Mamba FC         v Manzini Sea Birds FC    5-0
+  Thu Apr 27
+           Mbabane Swallows FC    v Moneni Pirates FC       1-1
+
+▪ Matchday 18
+  Sat Mar 25
+           Young Buffaloes FC     v Manzini Sea Birds FC    2-0
+           Tambuti FC             v Green Mamba FC          3-3
+           Royal Leopard FC       v Moneni Pirates FC       1-0
+  Sun Mar 26
+           Red Lions FC           v Denver Sundowns FC      0-1
+           Mbabane Highlanders FC v Manzini Wanderers FC    0-0
+           Midas City FC          v Mbabane Swallows FC     1-1
+
+▪ Matchday 19
+  Mon Apr 17
+           Green Mamba FC         v Midas City FC           2-2
+           Mbabane Highlanders FC v Manzini Sea Birds FC    2-2
+           Tambuti FC             v Manzini Wanderers FC    0-1
+           Royal Leopard FC       v Denver Sundowns FC      1-2
+           Moneni Pirates FC      v Young Buffaloes FC      0-0
+  Thu Apr 20
+           Mbabane Swallows FC    v Red Lions FC            3-0
+
+▪ Matchday 20
+  Sun Apr 23
+           Denver Sundowns FC     v Moneni Pirates FC       0-0
+           Manzini Sea Birds FC   v Royal Leopard FC        0-2
+           Green Mamba FC         v Mbabane Highlanders FC  1-2
+           Mbabane Swallows FC    v Tambuti FC              4-3
+           Red Lions FC           v Midas City FC           2-1
+           Manzini Wanderers FC   v Young Buffaloes FC      2-0
+
+▪ Matchday 21
+  Mon May 1
+           Midas City FC          v Moneni Pirates FC       0-1
+           Denver Sundowns FC     v Green Mamba FC          3-1
+           Manzini Wanderers FC   v Mbabane Swallows FC     2-2
+  Wed May 3
+           Manzini Sea Birds FC   v Red Lions FC            0-1
+           Tambuti FC             v Royal Leopard FC        2-0
+           Mbabane Highlanders FC v Young Buffaloes FC      2-3
+
+▪ Matchday 22
+  Sat May 6
+           Moneni Pirates FC      v Manzini Sea Birds FC    7-1
+           Midas City FC          v Denver Sundowns FC      0-0
+  Thu May 25
+           Young Buffaloes FC     v Green Mamba FC          0-3 [awarded]
+           Royal Leopard FC       v Manzini Wanderers FC    2-0
+           Tambuti FC             v Red Lions FC            3-2
+           Mbabane Highlanders FC v Mbabane Swallows FC     1-3

@@ -1,0 +1,480 @@
+= Kenya | Kenyan Premier League 2018
+
+# Date       Sat Feb 03 2018 - Sun Oct 07 2018 (246d)
+# Teams      18
+# Matches    306
+# Source     https://globalsportsarchive.com/en/soccer/competition/sportpesa-premier-league-2018/15204
+
+
+▪ Matchday 1
+  Sat Feb 3 2018
+           Ulinzi Stars FC      v Zoo FC                4-2
+           Chemelil Sugar FC    v Tusker FC             2-0
+           Nzoia Sugar FC       v Kariobangi Sharks FC  0-1
+           Gor Mahia FC         v Mt Kenya United FC    4-0
+           Wazito FC            v SoNy Sugar FC         1-0
+           Posta Rangers FC     v AFC Leopards SC       1-1
+  Sun Feb 4
+           Sofapaka FC          v Bandari FC Mombasa    0-3
+           Vihiga United FC     v Mathare United FC     1-2
+           Thika United FC      v Kakamega Homeboyz FC  0-1
+
+▪ Matchday 2
+  Sat Feb 10
+           Bandari FC Mombasa   v Chemelil Sugar FC     0-0
+           Kakamega Homeboyz FC v Sofapaka FC           0-1
+           Mt Kenya United FC   v Thika United FC       3-3
+  Sun Feb 11
+           Kariobangi Sharks FC v Vihiga United FC      2-2
+           Tusker FC            v Posta Rangers FC      0-0
+           SoNy Sugar FC        v Ulinzi Stars FC       1-0
+           Mathare United FC    v Nzoia Sugar FC        2-1
+  Thu Feb 15
+           Zoo FC               v Gor Mahia FC          2-4
+  Wed Mar 14
+           AFC Leopards SC      v Wazito FC             3-2
+
+▪ Matchday 3
+  Sat Feb 17
+           Chemelil Sugar FC    v Kariobangi Sharks FC  1-1
+           Nzoia Sugar FC       v Mt Kenya United FC    0-1
+           Ulinzi Stars FC      v Mathare United FC     0-0
+           Wazito FC            v Kakamega Homeboyz FC  0-0
+  Sun Feb 18
+           Thika United FC      v Bandari FC Mombasa    0-0
+           SoNy Sugar FC        v Zoo FC                1-0
+           Vihiga United FC     v Posta Rangers FC      0-0
+  Wed Feb 28
+           Gor Mahia FC         v Tusker FC             0-0
+           Sofapaka FC          v AFC Leopards SC       2-1
+
+▪ Matchday 4
+  Sat Feb 24
+           Mt Kenya United FC   v SoNy Sugar FC         0-0
+           Bandari FC Mombasa   v Wazito FC             1-0
+           Kakamega Homeboyz FC v Vihiga United FC      2-1
+           Posta Rangers FC     v Chemelil Sugar FC     1-0
+           Tusker FC            v Nzoia Sugar FC        2-1
+  Sun Feb 25
+           Mathare United FC    v Sofapaka FC           3-1
+           AFC Leopards SC      v Ulinzi Stars FC       2-1
+           Zoo FC               v Thika United FC       2-1
+           Kariobangi Sharks FC v Gor Mahia FC          1-2
+
+▪ Matchday 5
+  Sat Mar 3
+           Sofapaka FC          v Posta Rangers FC      2-1
+           Chemelil Sugar FC    v Zoo FC                2-1
+           Vihiga United FC     v Mt Kenya United FC    0-0
+           Nzoia Sugar FC       v Kakamega Homeboyz FC  3-1
+           Gor Mahia FC         v Bandari FC Mombasa    2-0
+  Sun Mar 4
+           SoNy Sugar FC        v AFC Leopards SC       0-2
+           Ulinzi Stars FC      v Tusker FC             1-0
+           Wazito FC            v Kariobangi Sharks FC  1-4
+           Thika United FC      v Mathare United FC     1-1
+
+▪ Matchday 6
+  Sat Mar 10
+           Kariobangi Sharks FC v Sofapaka FC           0-0
+           Tusker FC            v Thika United FC       0-0
+           Posta Rangers FC     v Wazito FC             0-0
+           Zoo FC               v Vihiga United FC      0-0
+           Kakamega Homeboyz FC v Ulinzi Stars FC       0-1
+           Mathare United FC    v AFC Leopards SC       3-4
+  Sun Mar 11
+           Mt Kenya United FC   v Chemelil Sugar FC     1-4
+           Bandari FC Mombasa   v SoNy Sugar FC         3-0
+           Gor Mahia FC         v Nzoia Sugar FC        1-0
+
+▪ Matchday 7
+  Sat Mar 17
+           Nzoia Sugar FC       v Zoo FC                2-1
+           Thika United FC      v Kariobangi Sharks FC  0-1
+           Vihiga United FC     v Bandari FC Mombasa    0-1
+  Sun Mar 18
+           Sofapaka FC          v Tusker FC             5-4
+           Ulinzi Stars FC      v Posta Rangers FC      2-2
+           SoNy Sugar FC        v Mathare United FC     1-2
+           Wazito FC            v Mt Kenya United FC    2-0
+           AFC Leopards SC      v Kakamega Homeboyz FC  2-1
+  Wed Apr 25
+           Chemelil Sugar FC    v Gor Mahia FC          2-2
+
+▪ Matchday 8
+  Fri Mar 30
+           Mathare United FC    v Chemelil Sugar FC     1-0
+  Sat Mar 31
+           Posta Rangers FC     v Thika United FC       3-1
+           Nzoia Sugar FC       v SoNy Sugar FC         1-0
+           Gor Mahia FC         v Vihiga United FC      1-0
+           Kakamega Homeboyz FC v Bandari FC Mombasa    1-0
+           Mt Kenya United FC   v Sofapaka FC           0-2
+           Kariobangi Sharks FC v Ulinzi Stars FC       0-1
+  Mon Apr 2
+           Zoo FC               v Wazito FC             0-2
+           Tusker FC            v AFC Leopards SC       4-2
+
+▪ Matchday 9
+  Wed Apr 4
+           Chemelil Sugar FC    v Thika United FC       0-0
+           Mt Kenya United FC   v Mathare United FC     2-3
+           Ulinzi Stars FC      v Vihiga United FC      0-1
+           Posta Rangers FC     v Kakamega Homeboyz FC  2-0
+           Sofapaka FC          v Nzoia Sugar FC        0-1
+  Wed Apr 25
+           AFC Leopards SC      v Kariobangi Sharks FC  1-1
+           Bandari FC Mombasa   v Zoo FC                2-2
+           Wazito FC            v Tusker FC             0-1
+  Wed May 30
+           SoNy Sugar FC        v Gor Mahia FC          0-1
+
+▪ Matchday 10
+  Sun Apr 8
+           Vihiga United FC     v Chemelil Sugar FC     1-1
+           Kakamega Homeboyz FC v Mt Kenya United FC    2-0
+           SoNy Sugar FC        v Kariobangi Sharks FC  2-2
+           Zoo FC               v Posta Rangers FC      1-0
+           Bandari FC Mombasa   v Ulinzi Stars FC       1-1
+           Thika United FC      v Sofapaka FC           2-1
+           Mathare United FC    v Tusker FC             1-0
+           Nzoia Sugar FC       v AFC Leopards SC       2-2
+  Wed Apr 11
+           Gor Mahia FC         v Wazito FC             1-0
+
+▪ Matchday 11
+  Sat Apr 14
+           Kariobangi Sharks FC v Mt Kenya United FC    0-0
+           AFC Leopards SC      v Zoo FC                2-2
+  Sun Apr 15
+           Chemelil Sugar FC    v Wazito FC             3-1
+           Nzoia Sugar FC       v Bandari FC Mombasa    1-0
+           Tusker FC            v Vihiga United FC      0-0
+           Ulinzi Stars FC      v Thika United FC       0-0
+           Posta Rangers FC     v Mathare United FC     2-1
+           Sofapaka FC          v SoNy Sugar FC         1-1
+  Wed May 9
+           Kakamega Homeboyz FC v Gor Mahia FC          2-3
+
+▪ Matchday 12
+  Sat Apr 21
+           Chemelil Sugar FC    v Sofapaka FC           1-1
+           Kariobangi Sharks FC v Kakamega Homeboyz FC  1-2
+           Bandari FC Mombasa   v AFC Leopards SC       1-0
+           Zoo FC               v Tusker FC             3-1
+           Wazito FC            v Mathare United FC     1-0
+  Sun Apr 22
+           Mt Kenya United FC   v Ulinzi Stars FC       2-3
+           SoNy Sugar FC        v Posta Rangers FC      0-0
+           Vihiga United FC     v Nzoia Sugar FC        3-1
+           Gor Mahia FC         v Thika United FC       5-2
+
+▪ Matchday 13
+  Sat Apr 28
+           AFC Leopards SC      v Vihiga United FC      2-2
+  Sun Apr 29
+           Tusker FC            v SoNy Sugar FC         3-2
+           Mt Kenya United FC   v Bandari FC Mombasa    1-2
+           Thika United FC      v Nzoia Sugar FC        0-3
+           Ulinzi Stars FC      v Chemelil Sugar FC     2-0
+           Posta Rangers FC     v Kariobangi Sharks FC  0-0
+           Mathare United FC    v Gor Mahia FC          2-2
+           Sofapaka FC          v Wazito FC             0-1
+  Mon Apr 30
+           Kakamega Homeboyz FC v Zoo FC                1-2
+
+▪ Matchday 14
+  Sat May 5
+           Bandari FC Mombasa   v Tusker FC             0-2
+           Chemelil Sugar FC    v AFC Leopards SC       0-0
+           Nzoia Sugar FC       v Ulinzi Stars FC       0-2
+           SoNy Sugar FC        v Kakamega Homeboyz FC  0-0
+  Sun May 6
+           Wazito FC            v Thika United FC       0-1
+           Zoo FC               v Mt Kenya United FC    2-3
+           Vihiga United FC     v Sofapaka FC           0-1
+           Kariobangi Sharks FC v Mathare United FC     1-1
+  Tue Jun 26
+           Gor Mahia FC         v Posta Rangers FC      5-0
+
+▪ Matchday 15
+  Sat May 12
+           Mathare United FC    v Bandari FC Mombasa    0-0
+           Sofapaka FC          v Zoo FC                2-1
+           AFC Leopards SC      v Mt Kenya United FC    2-2
+  Sun May 13
+           Thika United FC      v SoNy Sugar FC         3-1
+           Vihiga United FC     v Wazito FC             2-1
+           Tusker FC            v Kariobangi Sharks FC  1-2
+           Posta Rangers FC     v Nzoia Sugar FC        1-2
+           Kakamega Homeboyz FC v Chemelil Sugar FC     2-0
+  Sat Jun 23
+           Ulinzi Stars FC      v Gor Mahia FC          0-2
+
+▪ Matchday 16
+  Sat May 19
+           SoNy Sugar FC        v Vihiga United FC      0-2
+           Wazito FC            v Ulinzi Stars FC       0-2
+           Zoo FC               v Kariobangi Sharks FC  1-1
+           Bandari FC Mombasa   v Posta Rangers FC      0-0
+           Kakamega Homeboyz FC v Mathare United FC     0-0
+           Nzoia Sugar FC       v Chemelil Sugar FC     0-0
+  Sun May 20
+           Mt Kenya United FC   v Tusker FC             2-1
+           Thika United FC      v AFC Leopards SC       0-2
+           Gor Mahia FC         v Sofapaka FC           3-3
+
+▪ Matchday 17
+  Sat May 26
+           Chemelil Sugar FC    v SoNy Sugar FC         0-1
+           Tusker FC            v Kakamega Homeboyz FC  0-2
+  Sun May 27
+           Kariobangi Sharks FC v Bandari FC Mombasa    1-0
+           Posta Rangers FC     v Mt Kenya United FC    0-2
+           Vihiga United FC     v Thika United FC       0-1
+           Ulinzi Stars FC      v Sofapaka FC           1-2
+           Wazito FC            v Nzoia Sugar FC        0-3
+  Sat Jun 2
+           Mathare United FC    v Zoo FC                3-1
+  Sun Jul 22
+           AFC Leopards SC      v Gor Mahia FC          1-2
+
+▪ Matchday 18
+  Wed Jun 6
+           Nzoia Sugar FC       v Mathare United FC     2-2
+           Thika United FC      v Posta Rangers FC      0-1
+           Sofapaka FC          v Chemelil Sugar FC     1-0
+           Mt Kenya United FC   v Wazito FC             3-0
+  Thu Jun 7
+           Tusker FC            v Ulinzi Stars FC       3-0
+           Bandari FC Mombasa   v Vihiga United FC      1-0
+  Wed Jun 27
+           Zoo FC               v AFC Leopards SC       0-0
+  Thu Jun 28
+           Kakamega Homeboyz FC v Kariobangi Sharks FC  1-0
+  Fri Jun 29
+           Gor Mahia FC         v SoNy Sugar FC         1-0
+
+▪ Matchday 19
+  Sun Jun 10
+           SoNy Sugar FC        v Mt Kenya United FC    3-1
+           Mathare United FC    v Thika United FC       1-1
+  Mon Jun 11
+           Posta Rangers FC     v Tusker FC             2-2
+  Tue Jun 12
+           Chemelil Sugar FC    v Bandari FC Mombasa    0-1
+           Vihiga United FC     v Zoo FC                0-1
+  Wed Jun 13
+           Wazito FC            v Gor Mahia FC          0-4
+           Kariobangi Sharks FC v Nzoia Sugar FC        2-1
+           Ulinzi Stars FC      v Kakamega Homeboyz FC  1-1
+           AFC Leopards SC      v Sofapaka FC           1-0
+
+▪ Matchday 20
+  Sat Jun 16
+           Zoo FC               v SoNy Sugar FC         1-1
+           Mathare United FC    v Vihiga United FC      1-1
+           AFC Leopards SC      v Chemelil Sugar FC     2-0
+  Sun Jun 17
+           Mt Kenya United FC   v Kakamega Homeboyz FC  6-1
+           Kariobangi Sharks FC v Posta Rangers FC      1-0
+           Tusker FC            v Wazito FC             1-1
+           Ulinzi Stars FC      v Bandari FC Mombasa    0-0
+           Nzoia Sugar FC       v Gor Mahia FC          1-3
+           Sofapaka FC          v Thika United FC       3-0
+
+▪ Matchday 21
+  Sat Jun 30
+           Wazito FC            v Sofapaka FC           0-2
+           Vihiga United FC     v Tusker FC             0-2
+           Bandari FC Mombasa   v Mathare United FC     1-1
+           Chemelil Sugar FC    v Mt Kenya United FC    0-0
+  Sun Jul 1
+           Thika United FC      v Ulinzi Stars FC       0-2
+           Kakamega Homeboyz FC v AFC Leopards SC       3-0
+           Posta Rangers FC     v Zoo FC                1-0
+  Wed Jul 4
+           SoNy Sugar FC        v Nzoia Sugar FC        2-0
+  Wed Aug 1
+           Gor Mahia FC         v Kariobangi Sharks FC  3-0
+
+▪ Matchday 22
+  Tue Aug 7
+           Zoo FC               v Chemelil Sugar FC     1-0
+           Bandari FC Mombasa   v Kakamega Homeboyz FC  1-0
+  Wed Aug 8
+           Sofapaka FC          v Mathare United FC     3-2
+           Ulinzi Stars FC      v Kariobangi Sharks FC  1-1
+           Wazito FC            v Vihiga United FC      0-1
+           Tusker FC            v Mt Kenya United FC    1-0
+           Nzoia Sugar FC       v Posta Rangers FC      0-0
+           AFC Leopards SC      v SoNy Sugar FC         1-0
+  Sun Sep 16
+           Thika United FC      v Gor Mahia FC          1-0
+
+▪ Matchday 23
+  Sat Jul 14
+           Mathare United FC    v Wazito FC             3-3
+           Kakamega Homeboyz FC v Thika United FC       1-1
+           Kariobangi Sharks FC v Tusker FC             5-2
+           AFC Leopards SC      v Bandari FC Mombasa    0-0
+  Sun Jul 15
+           Mt Kenya United FC   v Zoo FC                1-1
+           Vihiga United FC     v Ulinzi Stars FC       0-2
+           SoNy Sugar FC        v Sofapaka FC           2-0
+           Chemelil Sugar FC    v Nzoia Sugar FC        1-0
+  Fri Aug 10
+           Posta Rangers FC     v Gor Mahia FC          1-2
+
+▪ Matchday 24
+  Sat Jul 28
+           Bandari FC Mombasa   v Kariobangi Sharks FC  3-0
+           Thika United FC      v Mt Kenya United FC    1-2
+  Sun Jul 29
+           Ulinzi Stars FC      v Nzoia Sugar FC        0-0
+           Vihiga United FC     v AFC Leopards SC       0-1
+           Wazito FC            v Posta Rangers FC      2-3
+           Zoo FC               v Kakamega Homeboyz FC  1-1
+           Mathare United FC    v SoNy Sugar FC         0-2
+  Mon Jul 30
+           Tusker FC            v Sofapaka FC           2-1
+  Thu Aug 16
+           Gor Mahia FC         v Chemelil Sugar FC     1-0
+
+▪ Matchday 25
+  Sat Aug 4
+           Mt Kenya United FC   v Gor Mahia FC          2-2
+           Posta Rangers FC     v Bandari FC Mombasa    1-3
+           Chemelil Sugar FC    v Vihiga United FC      1-0
+           Kakamega Homeboyz FC v Tusker FC             0-2
+  Sun Aug 5
+           Kariobangi Sharks FC v Zoo FC                1-2
+           Nzoia Sugar FC       v Wazito FC             0-0
+           SoNy Sugar FC        v Thika United FC       3-1
+           Sofapaka FC          v Ulinzi Stars FC       1-0
+           AFC Leopards SC      v Mathare United FC     2-1
+
+▪ Matchday 26
+  Sat Aug 11
+           Zoo FC               v Nzoia Sugar FC        3-1
+  Sun Aug 12
+           Mt Kenya United FC   v AFC Leopards SC       2-4
+           Ulinzi Stars FC      v SoNy Sugar FC         0-1
+           Tusker FC            v Bandari FC Mombasa    0-1
+           Mathare United FC    v Kariobangi Sharks FC  2-1
+           Thika United FC      v Wazito FC             1-3
+           Sofapaka FC          v Vihiga United FC      0-1
+  Mon Aug 13
+           Gor Mahia FC         v Kakamega Homeboyz FC  3-1
+  Sun Sep 2
+           Chemelil Sugar FC    v Posta Rangers FC      0-1
+
+▪ Matchday 27
+  Tue Aug 7
+           Bandari FC Mombasa   v Gor Mahia FC          2-1
+  Sat Aug 18
+           Mathare United FC    v Mt Kenya United FC    0-4
+           AFC Leopards SC      v Thika United FC       2-0
+           Nzoia Sugar FC       v Sofapaka FC           2-2
+  Sun Aug 19
+           Kariobangi Sharks FC v SoNy Sugar FC         0-2
+           Vihiga United FC     v Kakamega Homeboyz FC  1-1
+           Tusker FC            v Zoo FC                1-0
+           Posta Rangers FC     v Ulinzi Stars FC       1-0
+  Mon Aug 20
+           Wazito FC            v Chemelil Sugar FC     0-0
+
+▪ Matchday 28
+  Sat Aug 25
+           Mt Kenya United FC   v Posta Rangers FC      3-2
+           Kakamega Homeboyz FC v Wazito FC             3-2
+           SoNy Sugar FC        v Tusker FC             0-0
+           Sofapaka FC          v Kariobangi Sharks FC  0-1
+           Bandari FC Mombasa   v Nzoia Sugar FC        1-0
+           Chemelil Sugar FC    v Ulinzi Stars FC       0-2
+           Gor Mahia FC         v AFC Leopards SC       2-0
+  Sun Aug 26
+           Thika United FC      v Vihiga United FC      0-1
+           Zoo FC               v Mathare United FC     1-1
+
+▪ Matchday 29
+  Wed Aug 29
+           Kariobangi Sharks FC v Thika United FC       3-0
+           Ulinzi Stars FC      v Mt Kenya United FC    3-0
+           Posta Rangers FC     v Sofapaka FC           0-1
+           Wazito FC            v AFC Leopards SC       2-1
+           Tusker FC            v Chemelil Sugar FC     2-0
+  Sat Sep 1
+           Mathare United FC    v Kakamega Homeboyz FC  2-0
+           Nzoia Sugar FC       v Vihiga United FC      1-0
+           SoNy Sugar FC        v Bandari FC Mombasa    0-1
+  Thu Oct 4
+           Gor Mahia FC         v Zoo FC                4-1
+
+▪ Matchday 30
+  Wed Aug 22
+           Sofapaka FC          v Gor Mahia FC          0-3
+  Sat Sep 15
+           Chemelil Sugar FC    v Mathare United FC     1-0
+           Mt Kenya United FC   v Kariobangi Sharks FC  2-5
+           AFC Leopards SC      v Posta Rangers FC      2-1
+  Sun Sep 16
+           Ulinzi Stars FC      v Wazito FC             1-0
+           Vihiga United FC     v SoNy Sugar FC         1-1
+           Kakamega Homeboyz FC v Nzoia Sugar FC        3-2
+           Zoo FC               v Bandari FC Mombasa    1-1
+  Wed Sep 19
+           Thika United FC      v Tusker FC             0-2
+
+▪ Matchday 31
+  Tue Sep 18
+           Kariobangi Sharks FC v AFC Leopards SC       3-1
+  Wed Sep 19
+           Gor Mahia FC         v Ulinzi Stars FC       0-2
+           Sofapaka FC          v Kakamega Homeboyz FC  4-1
+  Sat Sep 22
+           SoNy Sugar FC        v Chemelil Sugar FC     1-1
+           Bandari FC Mombasa   v Mt Kenya United FC    3-1
+           Posta Rangers FC     v Vihiga United FC      0-1
+  Sun Sep 23
+           Wazito FC            v Zoo FC                3-3
+           Nzoia Sugar FC       v Thika United FC       1-0
+           Tusker FC            v Mathare United FC     2-2
+
+▪ Matchday 32
+  Wed Sep 26
+           Kakamega Homeboyz FC v SoNy Sugar FC         1-0
+           AFC Leopards SC      v Tusker FC             0-4
+           Zoo FC               v Ulinzi Stars FC       1-0
+           Mathare United FC    v Posta Rangers FC      1-0
+           Vihiga United FC     v Gor Mahia FC          2-0
+           Mt Kenya United FC   v Nzoia Sugar FC        1-1
+           Kariobangi Sharks FC v Wazito FC             2-1
+  Thu Sep 27
+           Bandari FC Mombasa   v Sofapaka FC           1-1
+           Thika United FC      v Chemelil Sugar FC     0-1
+
+▪ Matchday 33
+  Sun Sep 30
+           Gor Mahia FC         v Mathare United FC     2-2
+           Nzoia Sugar FC       v Tusker FC             0-1
+           Thika United FC      v Zoo FC                1-2
+           Vihiga United FC     v Kariobangi Sharks FC  3-3
+           Posta Rangers FC     v SoNy Sugar FC         0-2
+           Ulinzi Stars FC      v AFC Leopards SC       2-1
+           Sofapaka FC          v Mt Kenya United FC    2-2
+           Wazito FC            v Bandari FC Mombasa    2-1
+  Mon Oct 1
+           Chemelil Sugar FC    v Kakamega Homeboyz FC  2-0
+
+▪ Matchday 34
+  Sun Oct 7
+           Bandari FC Mombasa   v Thika United FC       5-1
+           Kakamega Homeboyz FC v Posta Rangers FC      0-0
+           Kariobangi Sharks FC v Chemelil Sugar FC     1-1
+           Mathare United FC    v Ulinzi Stars FC       1-1
+           Tusker FC            v Gor Mahia FC          1-0
+           Zoo FC               v Sofapaka FC           0-0
+           SoNy Sugar FC        v Wazito FC             3-0
+           AFC Leopards SC      v Nzoia Sugar FC        0-2
+           Mt Kenya United FC   v Vihiga United FC      0-2

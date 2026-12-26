@@ -1,0 +1,128 @@
+= Sudan | Premier League 2018
+
+# Date       Sat Jul 07 2018 - Sun Oct 07 2018 (92d)
+# Teams      8
+# Matches    56
+# Source     https://globalsportsarchive.com/en/soccer/competition/sudani-premier-league-2018/15401
+
+
+▪ Matchday 1
+  Sat Jul 7 2018
+           Al Ahli SC Merowe         v Hay El Arab SC Port Sudan  0-1
+           Al Hilal SC Omdurman      v El Merreikh SC El Fasher   4-0
+  Sun Jul 8
+           Khartoum National Club    v El Ahly FC Shendy          0-2
+           El Hilal SC El Obied      v El Merreikh SC Omdurman    1-0
+
+▪ Matchday 2
+  Fri Jul 13
+           El Merreikh SC El Fasher  v Al Ahli SC Merowe          3-1
+           Hay El Arab SC Port Sudan v Khartoum National Club     0-0
+  Sat Jul 14
+           El Ahly FC Shendy         v El Hilal SC El Obied       2-1
+  Sat Sep 29
+           El Merreikh SC Omdurman   v Al Hilal SC Omdurman       0-1
+
+▪ Matchday 3
+  Tue Jul 17
+           El Merreikh SC Omdurman   v El Merreikh SC El Fasher   2-1
+  Wed Jul 18
+           El Hilal SC El Obied      v Hay El Arab SC Port Sudan  1-0
+  Thu Jul 19
+           Khartoum National Club    v Al Ahli SC Merowe          0-1
+  Wed Sep 26
+           Al Hilal SC Omdurman      v El Ahly FC Shendy          2-0
+
+▪ Matchday 4
+  Sun Jul 22
+           El Ahly FC Shendy         v El Merreikh SC Omdurman    0-1
+  Mon Jul 23
+           Hay El Arab SC Port Sudan v Al Hilal SC Omdurman       0-4
+  Tue Jul 24
+           El Merreikh SC El Fasher  v Khartoum National Club     1-4
+           Al Ahli SC Merowe         v El Hilal SC El Obied       2-0
+
+▪ Matchday 5
+  Fri Jul 27
+           El Merreikh SC Omdurman   v Hay El Arab SC Port Sudan  2-1
+  Sun Jul 29
+           El Hilal SC El Obied      v Khartoum National Club     5-0
+           El Ahly FC Shendy         v El Merreikh SC El Fasher   0-1
+  Thu Aug 23
+           Al Hilal SC Omdurman      v Al Ahli SC Merowe          3-0
+
+▪ Matchday 6
+  Fri Aug 3
+           El Merreikh SC El Fasher  v El Hilal SC El Obied       0-2
+           Hay El Arab SC Port Sudan v El Ahly FC Shendy          0-0
+  Sun Aug 5
+           Khartoum National Club    v Al Hilal SC Omdurman       1-2
+  Mon Aug 6
+           Al Ahli SC Merowe         v El Merreikh SC Omdurman    1-2
+
+▪ Matchday 7
+  Thu Aug 9
+           Hay El Arab SC Port Sudan v El Merreikh SC El Fasher   2-0
+  Fri Aug 10
+           Al Hilal SC Omdurman      v El Hilal SC El Obied       3-0
+  Sat Aug 11
+           El Ahly FC Shendy         v Al Ahli SC Merowe          4-2
+  Sun Aug 19
+           El Merreikh SC Omdurman   v Khartoum National Club     3-0
+
+▪ Matchday 8
+  Mon Aug 27
+           El Merreikh SC Omdurman   v El Hilal SC El Obied       0-0
+           El Ahly FC Shendy         v Khartoum National Club     3-2
+           Hay El Arab SC Port Sudan v Al Ahli SC Merowe          1-0
+  Sun Oct 7
+           El Merreikh SC El Fasher  v Al Hilal SC Omdurman       0-0
+
+▪ Matchday 9
+  Fri Aug 31
+           El Merreikh SC Omdurman   v Al Ahli SC Merowe          5-0
+           El Hilal SC El Obied      v El Ahly FC Shendy          1-1
+  Sat Sep 1
+           El Merreikh SC El Fasher  v Hay El Arab SC Port Sudan  2-1
+           Al Hilal SC Omdurman      v Khartoum National Club     4-0
+
+▪ Matchday 10
+  Tue Sep 11
+           Al Ahli SC Merowe         v Khartoum National Club     0-0
+           El Hilal SC El Obied      v El Merreikh SC El Fasher   1-0
+           El Ahly FC Shendy         v Hay El Arab SC Port Sudan  3-0
+  Wed Sep 12
+           El Merreikh SC Omdurman   v Al Hilal SC Omdurman       2-1
+
+▪ Matchday 11
+  Sat Sep 15
+           Al Ahli SC Merowe         v Al Hilal SC Omdurman       1-2
+           El Merreikh SC El Fasher  v El Ahly FC Shendy          2-0
+  Sun Sep 16
+           Hay El Arab SC Port Sudan v El Hilal SC El Obied       2-3
+           Khartoum National Club    v El Merreikh SC Omdurman    0-1
+
+▪ Matchday 12
+  Wed Sep 19
+           El Ahly FC Shendy         v Al Hilal SC Omdurman       0-1
+  Thu Sep 20
+           El Hilal SC El Obied      v Al Ahli SC Merowe          1-1
+           Hay El Arab SC Port Sudan v El Merreikh SC Omdurman    0-1
+  Fri Sep 21
+           Khartoum National Club    v El Merreikh SC El Fasher   4-0
+
+▪ Matchday 13
+  Sun Sep 23
+           El Merreikh SC Omdurman   v El Ahly FC Shendy          4-1
+           Hay El Arab SC Port Sudan v Al Hilal SC Omdurman       0-2
+  Tue Sep 25
+           Al Ahli SC Merowe         v El Merreikh SC El Fasher   0-0
+           Khartoum National Club    v El Hilal SC El Obied       1-0
+
+▪ Matchday 14
+  Mon Oct 1
+           Khartoum National Club    v Hay El Arab SC Port Sudan  2-0
+  Wed Oct 3
+           Al Ahli SC Merowe         v El Ahly FC Shendy          0-2
+           El Merreikh SC El Fasher  v El Merreikh SC Omdurman    0-2 [awarded]
+           El Hilal SC El Obied      v Al Hilal SC Omdurman       0-1

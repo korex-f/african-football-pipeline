@@ -1,0 +1,392 @@
+= Botswana | Premier League 2013/2014
+
+# Date       Fri Sep 13 2013 - Sun Apr 27 2014 (226d)
+# Teams      16
+# Matches    240
+# Source     https://globalsportsarchive.com/en/soccer/competition/bemobile-premier-league-2013-2014/3240
+
+
+▪ Matchday 1
+  Fri Sep 13 2013
+           Township Rollers FC          v Extension Gunners FC          0-1
+  Sat Sep 14
+           Notwane FC                   v Police XI FC                  3-1
+           Orapa United FC              v Union Flamengo Santos FC      2-1
+           ECCO City Greens SC          v Botswana Defence Force XI SC  1-2
+           Nico United SC               v TAFIC SC                      4-0
+           Motlakase Power Dynamos FC   v Gilport Lions SC              2-0 [awarded]
+  Sun Sep 15
+           Miscellaneous SC             v Gaborone United SC            1-1
+           Satmos                       v Mochudi Centre Chiefs SC      0-2
+
+▪ Matchday 2
+  Tue Sep 17
+           ECCO City Greens SC          v Satmos                        0-1
+           Botswana Defence Force XI SC v Extension Gunners FC          1-0
+           Mochudi Centre Chiefs SC     v TAFIC SC                      3-1
+           Union Flamengo Santos FC     v Notwane FC                    1-0
+  Wed Sep 18
+           Motlakase Power Dynamos FC   v Nico United SC                0-0
+           Police XI FC                 v Gaborone United SC            0-1
+           Orapa United FC              v Miscellaneous SC              2-3
+  Tue Nov 26
+           Gilport Lions SC             v Township Rollers FC           0-2
+
+▪ Matchday 3
+  Fri Sep 20
+           Satmos                       v Union Flamengo Santos FC      3-2
+  Sat Sep 21
+           Nico United SC               v Notwane FC                    1-1
+           Miscellaneous SC             v ECCO City Greens SC           1-0
+           Township Rollers FC          v Motlakase Power Dynamos FC    0-2
+           Extension Gunners FC         v Orapa United FC               0-1
+           TAFIC SC                     v Botswana Defence Force XI SC  0-3
+  Sun Sep 22
+           Mochudi Centre Chiefs SC     v Police XI FC                  2-1
+  Thu Nov 28
+           Gaborone United SC           v Gilport Lions SC              1-0
+
+▪ Matchday 4
+  Tue Sep 24
+           Notwane FC                   v Township Rollers FC           0-4
+  Wed Sep 25
+           ECCO City Greens SC          v Extension Gunners FC          1-1
+           Motlakase Power Dynamos FC   v Gaborone United SC            2-2
+           Botswana Defence Force XI SC v Police XI FC                  0-0
+           Union Flamengo Santos FC     v Nico United SC                1-3
+           Satmos                       v Miscellaneous SC              4-0
+           Orapa United FC              v TAFIC SC                      1-0
+  Wed Dec 4
+           Gilport Lions SC             v Mochudi Centre Chiefs SC      2-2
+
+▪ Matchday 5
+  Fri Oct 11
+           Police XI FC                 v Orapa United FC               2-1
+           Gaborone United SC           v Notwane FC                    1-2
+  Sat Oct 12
+           Miscellaneous SC             v Union Flamengo Santos FC      0-1
+           Extension Gunners FC         v Satmos                        1-2
+           TAFIC SC                     v ECCO City Greens SC           0-1
+           Mochudi Centre Chiefs SC     v Motlakase Power Dynamos FC    2-0
+  Sun Oct 13
+           Township Rollers FC          v Nico United SC                4-0
+  Wed Dec 11
+           Botswana Defence Force XI SC v Gilport Lions SC              2-0
+
+▪ Matchday 6
+  Sat Oct 5
+           Miscellaneous SC             v Extension Gunners FC          1-0
+           Satmos                       v TAFIC SC                      2-0
+           Notwane FC                   v Mochudi Centre Chiefs SC      0-1
+           ECCO City Greens SC          v Police XI FC                  0-1
+  Sun Oct 6
+           Union Flamengo Santos FC     v Township Rollers FC           0-2
+           Motlakase Power Dynamos FC   v Botswana Defence Force XI SC  0-1
+  Tue Nov 19
+           Orapa United FC              v Gilport Lions SC              2-3
+  Wed Dec 4
+           Nico United SC               v Gaborone United SC            0-1
+
+▪ Matchday 7
+  Tue Oct 15
+           Notwane FC                   v Motlakase Power Dynamos FC    3-1
+           Satmos                       v Orapa United FC               1-3
+  Wed Oct 16
+           ECCO City Greens SC          v Union Flamengo Santos FC      1-0
+           Miscellaneous SC             v Botswana Defence Force XI SC  0-1
+           Nico United SC               v Gilport Lions SC              1-0
+           Township Rollers FC          v Police XI FC                  0-0
+           Extension Gunners FC         v Mochudi Centre Chiefs SC      0-3
+           Gaborone United SC           v TAFIC SC                      0-0
+
+▪ Matchday 8
+  Sat Oct 19
+           TAFIC SC                     v Miscellaneous SC              2-1
+           Police XI FC                 v Satmos                        2-1
+           Gilport Lions SC             v ECCO City Greens SC           0-1
+           Orapa United FC              v Motlakase Power Dynamos FC    1-2
+           Gaborone United SC           v Township Rollers FC           1-1
+  Sun Oct 20
+           Extension Gunners FC         v Union Flamengo Santos FC      1-3
+           Mochudi Centre Chiefs SC     v Nico United SC                3-1
+           Botswana Defence Force XI SC v Notwane FC                    1-0
+
+▪ Matchday 9
+  Fri Oct 25
+           Union Flamengo Santos FC     v Gaborone United SC            0-2
+           Nico United SC               v Botswana Defence Force XI SC  1-2
+  Sat Oct 26
+           Extension Gunners FC         v TAFIC SC                      0-2
+           Miscellaneous SC             v Police XI FC                  0-4
+           Notwane FC                   v Orapa United FC               0-2
+           ECCO City Greens SC          v Motlakase Power Dynamos FC    1-2
+  Sun Oct 27
+           Satmos                       v Gilport Lions SC              1-1
+           Township Rollers FC          v Mochudi Centre Chiefs SC      2-1
+
+▪ Matchday 10
+  Sat Nov 9
+           TAFIC SC                     v Union Flamengo Santos FC      2-1
+           Mochudi Centre Chiefs SC     v Gaborone United SC            0-1
+           Police XI FC                 v Extension Gunners FC          0-4
+           Gilport Lions SC             v Miscellaneous SC              2-2
+           Orapa United FC              v Nico United SC                1-0
+           Motlakase Power Dynamos FC   v Satmos                        3-2
+  Sun Nov 10
+           Botswana Defence Force XI SC v Township Rollers FC           0-0
+           ECCO City Greens SC          v Notwane FC                    7-1
+
+▪ Matchday 11
+  Tue Nov 12
+           Gaborone United SC           v Botswana Defence Force XI SC  1-0
+           Satmos                       v Notwane FC                    3-1
+  Wed Nov 13
+           TAFIC SC                     v Police XI FC                  1-1
+           Miscellaneous SC             v Motlakase Power Dynamos FC    1-2
+           Union Flamengo Santos FC     v Mochudi Centre Chiefs SC      2-2
+           Extension Gunners FC         v Gilport Lions SC              0-0
+           Nico United SC               v ECCO City Greens SC           0-2
+  Thu Nov 14
+           Township Rollers FC          v Orapa United FC               2-0
+
+▪ Matchday 12
+  Sat Nov 16
+           Gilport Lions SC             v TAFIC SC                      4-2
+           Motlakase Power Dynamos FC   v Extension Gunners FC          1-1
+           ECCO City Greens SC          v Township Rollers FC           1-2
+           Notwane FC                   v Miscellaneous SC              0-1
+  Sun Nov 17
+           Orapa United FC              v Gaborone United SC            0-2
+           Botswana Defence Force XI SC v Mochudi Centre Chiefs SC      2-0
+           Satmos                       v Nico United SC                1-3
+           Police XI FC                 v Union Flamengo Santos FC      4-1
+
+▪ Matchday 13
+  Fri Nov 22
+           Union Flamengo Santos FC     v Botswana Defence Force XI SC  0-2
+  Sat Nov 23
+           Gaborone United SC           v ECCO City Greens SC           2-2
+           Mochudi Centre Chiefs SC     v Orapa United FC               3-0
+           TAFIC SC                     v Motlakase Power Dynamos FC    0-1
+           Extension Gunners FC         v Notwane FC                    1-0
+           Miscellaneous SC             v Nico United SC                1-1
+  Sun Nov 24
+           Police XI FC                 v Gilport Lions SC              2-0
+           Township Rollers FC          v Satmos                        2-1
+
+▪ Matchday 14
+  Fri Dec 6
+           Township Rollers FC          v Miscellaneous SC              3-0
+           Gaborone United SC           v Satmos                        1-1
+  Sat Dec 7
+           Extension Gunners FC         v Nico United SC                0-0
+           TAFIC SC                     v Notwane FC                    3-2
+           Mochudi Centre Chiefs SC     v ECCO City Greens SC           3-0
+           Police XI FC                 v Motlakase Power Dynamos FC    2-1
+  Sun Dec 8
+           Botswana Defence Force XI SC v Orapa United FC               1-0
+           Union Flamengo Santos FC     v Gilport Lions SC              0-2
+
+▪ Matchday 15
+  Fri Dec 13
+           Police XI FC                 v Nico United SC                2-1
+  Sat Dec 14
+           Gilport Lions SC             v Notwane FC                    1-0
+           Botswana Defence Force XI SC v Satmos                        1-2
+           Orapa United FC              v ECCO City Greens SC           1-3
+           TAFIC SC                     v Township Rollers FC           0-1
+           Union Flamengo Santos FC     v Motlakase Power Dynamos FC    1-2
+           Gaborone United SC           v Extension Gunners FC          2-1
+  Sun Dec 15
+           Mochudi Centre Chiefs SC     v Miscellaneous SC              1-2
+
+▪ Matchday 16
+  Wed Dec 18
+           ECCO City Greens SC          v Gaborone United SC            1-3
+           Motlakase Power Dynamos FC   v TAFIC SC                      0-0
+           Botswana Defence Force XI SC v Union Flamengo Santos FC      4-1
+           Nico United SC               v Miscellaneous SC              2-0
+           Notwane FC                   v Extension Gunners FC          1-0
+           Orapa United FC              v Mochudi Centre Chiefs SC      0-1
+  Thu Dec 19
+           Gilport Lions SC             v Police XI FC                  0-0
+           Satmos                       v Township Rollers FC           0-2
+
+▪ Matchday 17
+  Sat Dec 21
+           Miscellaneous SC             v Notwane FC                    0-2
+           Extension Gunners FC         v Motlakase Power Dynamos FC    0-1
+           Gaborone United SC           v Orapa United FC               1-1
+           TAFIC SC                     v Gilport Lions SC              1-2
+           Township Rollers FC          v ECCO City Greens SC           0-0
+  Sun Dec 22
+           Nico United SC               v Satmos                        1-1
+           Mochudi Centre Chiefs SC     v Botswana Defence Force XI SC  1-0
+           Union Flamengo Santos FC     v Police XI FC                  2-1
+
+▪ Matchday 18
+  Fri Jan 10 2014
+           Notwane FC                   v Satmos                        1-1
+  Sat Jan 11
+           ECCO City Greens SC          v Nico United SC                1-2
+           Motlakase Power Dynamos FC   v Miscellaneous SC              1-1
+           Orapa United FC              v Township Rollers FC           1-1
+           Gilport Lions SC             v Extension Gunners FC          1-0
+           Botswana Defence Force XI SC v Gaborone United SC            1-0
+           Police XI FC                 v TAFIC SC                      2-1
+  Sun Jan 12
+           Mochudi Centre Chiefs SC     v Union Flamengo Santos FC      3-0
+
+▪ Matchday 19
+  Fri Jan 17
+           Satmos                       v Motlakase Power Dynamos FC    2-0
+           Township Rollers FC          v Botswana Defence Force XI SC  2-1
+  Sat Jan 18
+           Notwane FC                   v ECCO City Greens SC           1-1
+           Nico United SC               v Orapa United FC               1-0
+           Miscellaneous SC             v Gilport Lions SC              1-1
+           Extension Gunners FC         v Police XI FC                  1-0
+           Union Flamengo Santos FC     v TAFIC SC                      5-0
+  Sun Jan 19
+           Gaborone United SC           v Mochudi Centre Chiefs SC      1-1
+
+▪ Matchday 20
+  Fri Jan 31
+           Gaborone United SC           v Union Flamengo Santos FC      4-0
+  Sat Feb 1
+           Orapa United FC              v Notwane FC                    0-2
+           Gilport Lions SC             v Satmos                        0-1
+           Botswana Defence Force XI SC v Nico United SC                3-1
+           Police XI FC                 v Miscellaneous SC              2-0
+           TAFIC SC                     v Extension Gunners FC          0-3
+  Sun Feb 2
+           Mochudi Centre Chiefs SC     v Township Rollers FC           0-0
+  Fri Feb 7
+           Motlakase Power Dynamos FC   v ECCO City Greens SC           1-1
+
+▪ Matchday 21
+  Fri Feb 14
+           Notwane FC                   v Botswana Defence Force XI SC  0-3
+           Satmos                       v Police XI FC                  1-1
+  Sat Feb 15
+           Motlakase Power Dynamos FC   v Orapa United FC               1-1
+           ECCO City Greens SC          v Gilport Lions SC              2-0
+  Sun Feb 16
+           Miscellaneous SC             v TAFIC SC                      2-0
+           Union Flamengo Santos FC     v Extension Gunners FC          1-0
+  Wed Feb 19
+           Nico United SC               v Mochudi Centre Chiefs SC      2-1
+  Wed Mar 19
+           Township Rollers FC          v Gaborone United SC            0-0
+
+▪ Matchday 22
+  Sat Feb 22
+           Botswana Defence Force XI SC v Motlakase Power Dynamos FC    1-0
+           Police XI FC                 v ECCO City Greens SC           3-2
+           TAFIC SC                     v Satmos                        2-1
+           Extension Gunners FC         v Miscellaneous SC              6-1
+           Mochudi Centre Chiefs SC     v Notwane FC                    0-0
+  Sun Feb 23
+           Gaborone United SC           v Nico United SC                4-3
+           Township Rollers FC          v Union Flamengo Santos FC      1-0
+           Gilport Lions SC             v Orapa United FC               1-1
+
+▪ Matchday 23
+  Fri Mar 7
+           Satmos                       v Extension Gunners FC          1-2
+  Sat Mar 8
+           Gilport Lions SC             v Botswana Defence Force XI SC  0-0
+           Orapa United FC              v Police XI FC                  3-0
+           Nico United SC               v Township Rollers FC           1-1
+           Union Flamengo Santos FC     v Miscellaneous SC              1-3
+  Sun Mar 9
+           ECCO City Greens SC          v TAFIC SC                      2-0
+           Notwane FC                   v Gaborone United SC            0-2
+  Wed Mar 19
+           Motlakase Power Dynamos FC   v Mochudi Centre Chiefs SC      0-1
+
+▪ Matchday 24
+  Fri Mar 14
+           Mochudi Centre Chiefs SC     v Gilport Lions SC              3-0
+           Miscellaneous SC             v Satmos                        1-2
+  Sat Mar 15
+           Police XI FC                 v Botswana Defence Force XI SC  0-3
+           TAFIC SC                     v Orapa United FC               6-0
+           Gaborone United SC           v Motlakase Power Dynamos FC    1-0
+           Extension Gunners FC         v ECCO City Greens SC           3-0
+           Nico United SC               v Union Flamengo Santos FC      3-6
+  Sun Mar 16
+           Township Rollers FC          v Notwane FC                    2-0
+
+▪ Matchday 25
+  Fri Mar 21
+           Union Flamengo Santos FC     v Satmos                        2-1
+  Sat Mar 22
+           Police XI FC                 v Mochudi Centre Chiefs SC      1-2
+           Botswana Defence Force XI SC v TAFIC SC                      0-3
+           Gilport Lions SC             v Gaborone United SC            1-0
+           Orapa United FC              v Extension Gunners FC          1-0
+           Motlakase Power Dynamos FC   v Township Rollers FC           0-1
+           ECCO City Greens SC          v Miscellaneous SC              1-1
+  Sun Mar 23
+           Notwane FC                   v Nico United SC                1-1
+
+▪ Matchday 26
+  Sat Mar 29
+           TAFIC SC                     v Mochudi Centre Chiefs SC      2-4
+           Gaborone United SC           v Police XI FC                  2-0
+           Extension Gunners FC         v Botswana Defence Force XI SC  2-1
+           Township Rollers FC          v Gilport Lions SC              1-1
+           Miscellaneous SC             v Orapa United FC               1-2
+           Nico United SC               v Motlakase Power Dynamos FC    2-1
+           Notwane FC                   v Union Flamengo Santos FC      2-1
+  Sun Mar 30
+           Satmos                       v ECCO City Greens SC           2-1
+
+▪ Matchday 27
+  Sat Apr 5
+           TAFIC SC                     v Gaborone United SC            0-1
+           Police XI FC                 v Township Rollers FC           0-2
+           Botswana Defence Force XI SC v Miscellaneous SC              1-0
+           Orapa United FC              v Satmos                        1-3
+           Motlakase Power Dynamos FC   v Notwane FC                    1-1
+           Union Flamengo Santos FC     v ECCO City Greens SC           2-2
+           Mochudi Centre Chiefs SC     v Extension Gunners FC          0-1
+  Sun Apr 6
+           Gilport Lions SC             v Nico United SC                2-2
+
+▪ Matchday 28
+  Fri Apr 11
+           Nico United SC               v Police XI FC                  2-0
+  Sat Apr 12
+           Extension Gunners FC         v Gaborone United SC            0-2
+           Township Rollers FC          v TAFIC SC                      3-1
+           Miscellaneous SC             v Mochudi Centre Chiefs SC      0-2
+           ECCO City Greens SC          v Orapa United FC               2-2
+           Motlakase Power Dynamos FC   v Union Flamengo Santos FC      1-2
+           Satmos                       v Botswana Defence Force XI SC  0-1
+           Notwane FC                   v Gilport Lions SC              1-0
+
+▪ Matchday 29
+  Sat Apr 19
+           Union Flamengo Santos FC     v Orapa United FC               0-0
+           Gilport Lions SC             v Motlakase Power Dynamos FC    4-1
+           Police XI FC                 v Notwane FC                    0-0
+           Gaborone United SC           v Miscellaneous SC              0-0
+           TAFIC SC                     v Nico United SC                2-3
+           Extension Gunners FC         v Township Rollers FC           2-2
+           Botswana Defence Force XI SC v ECCO City Greens SC           1-1
+  Sun Apr 20
+           Mochudi Centre Chiefs SC     v Satmos                        1-0
+
+▪ Matchday 30
+  Sat Apr 26
+           Miscellaneous SC             v Township Rollers FC           0-1
+           Notwane FC                   v TAFIC SC                      2-0
+           ECCO City Greens SC          v Mochudi Centre Chiefs SC      1-1
+           Orapa United FC              v Botswana Defence Force XI SC  0-2
+           Gilport Lions SC             v Union Flamengo Santos FC      3-2
+           Satmos                       v Gaborone United SC            2-3
+  Sun Apr 27
+           Nico United SC               v Extension Gunners FC          2-1
+           Motlakase Power Dynamos FC   v Police XI FC                  1-0

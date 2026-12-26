@@ -13,10 +13,10 @@ The column Differences then gives the OpenFootball name. A submission must use t
 
 | Status | Seasons |
 |---|---|
-| NEW | 49 |
-| SAME | 697 |
-| DIFFERENT | 34 |
-| ONLY OPENFOOTBALL | 20 |
+| NEW | 73 |
+| SAME | 692 |
+| DIFFERENT | 45 |
+| ONLY OPENFOOTBALL | 14 |
 
 | Country | File | Pipeline | OpenFootball | Status | Differences |
 |---|---|---|---|---|---|
@@ -106,7 +106,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | angola | 2021-22_ao1.txt | 240 | 240 | SAME |  |
 | angola | 2023-24_ao1.txt | 210 | 210 | SAME |  |
 | angola | 2024-25_ao1.txt | 240 | 240 | SAME |  |
-| angola | 2025-26_ao1.txt | 240 | 240 | SAME |  |
+| angola | 2025-26_ao1.txt | 240 | 240 | DIFFERENT | 20 date |
 | benin | 2001-02_bj1.txt | 72 | 72 | SAME |  |
 | benin | 2007_bj1.txt | 306 | 306 | SAME |  |
 | benin | 2009-10_bj1.txt | 182 | 182 | SAME |  |
@@ -118,6 +118,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | botswana | 2008-09_bw1.txt | 240 | 240 | SAME |  |
 | botswana | 2010-11_bw1.txt | 240 | 240 | SAME |  |
 | botswana | 2012-13_bw1.txt | 240 | 240 | SAME |  |
+| botswana | 2013-14_bw1.txt | 240 | 0 | NEW |  |
 | botswana | 2014-15_bw1.txt | 240 | 240 | SAME |  |
 | botswana | 2015-16_bw1.txt | 241 | 241 | SAME |  |
 | botswana | 2016-17_bw1.txt | 240 | 240 | SAME |  |
@@ -128,7 +129,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | botswana | 2022-23_bw1.txt | 240 | 240 | SAME |  |
 | botswana | 2023-24_bw1.txt | 240 | 240 | SAME |  |
 | botswana | 2024-25_bw1.txt | 240 | 240 | SAME |  |
-| botswana | 2025-26_bw1.txt | 240 | 240 | SAME |  |
+| botswana | 2025-26_bw1.txt | 240 | 240 | DIFFERENT | 7 date |
 | burkina-faso | 2002-03_bf1.txt | 132 | 132 | SAME |  |
 | burkina-faso | 2002_bf1.txt | 132 | 132 | SAME |  |
 | burkina-faso | 2003-04_bf1.txt | 132 | 132 | SAME |  |
@@ -250,6 +251,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | eswatini | 2013-14_sz1.txt | 132 | 132 | SAME |  |
 | eswatini | 2014-15_sz1.txt | 132 | 132 | SAME |  |
 | eswatini | 2015-16_sz1.txt | 132 | 132 | SAME |  |
+| eswatini | 2016-17_sz1.txt | 132 | 0 | NEW |  |
 | eswatini | 2017-18_sz1.txt | 182 | 182 | SAME |  |
 | eswatini | 2018-19_sz1.txt | 182 | 182 | SAME |  |
 | eswatini | 2019-20_sz1.txt | 125 | 125 | SAME |  |
@@ -257,6 +259,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | eswatini | 2021-22_sz1.txt | 240 | 240 | SAME |  |
 | eswatini | 2022-23_sz1.txt | 182 | 182 | SAME |  |
 | eswatini | 2023-24_sz1.txt | 182 | 182 | SAME |  |
+| eswatini | 2024-25_sz1.txt | 182 | 0 | NEW |  |
 | ethiopia | 1998-99_et1.txt | 90 | 90 | SAME |  |
 | ethiopia | 2003-04_et1.txt | 180 | 180 | SAME |  |
 | ethiopia | 2004-05_et1.txt | 182 | 182 | SAME |  |
@@ -267,11 +270,12 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | ethiopia | 2015-16_et1.txt | 182 | 182 | SAME |  |
 | ethiopia | 2016-17_et1.txt | 240 | 240 | SAME |  |
 | ethiopia | 2017-18_et1.txt | 240 | 240 | SAME |  |
+| ethiopia | 2020-21_et1.txt | 156 | 0 | NEW |  |
 | ethiopia | 2021-22_et1.txt | 240 | 240 | SAME |  |
 | ethiopia | 2022-23_et1.txt | 240 | 240 | SAME |  |
 | ethiopia | 2023-24_et1.txt | 240 | 240 | SAME |  |
 | ethiopia | 2024-25_et1.txt | 306 | 306 | SAME |  |
-| ethiopia | 2025-26_et1.txt | 380 | 380 | SAME |  |
+| ethiopia | 2025-26_et1.txt | 380 | 380 | DIFFERENT | 2 date, 2 score |
 | gabon | 2003_ga1.txt | 132 | 132 | SAME |  |
 | gabon | 2007-08_ga1.txt | 132 | 132 | SAME |  |
 | gabon | 2008-09_ga1.txt | 132 | 132 | SAME |  |
@@ -280,6 +284,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | gabon | 2015-16_ga1.txt | 182 | 182 | SAME |  |
 | gabon | 2015_ga1.txt | 156 | 156 | SAME |  |
 | gabon | 2024-25_ga1.txt | 156 | 156 | SAME |  |
+| gabon | 2025-26_ga1.txt | 182 | 0 | NEW |  |
 | gabon | 2026_ga1.txt | 182 | 182 | SAME |  |
 | gambia | 2003-04_gm1.txt | 90 | 90 | SAME |  |
 | gambia | 2008_gm1.txt | 132 | 132 | SAME |  |
@@ -371,21 +376,25 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | kenya | 2015_ke1.txt | 240 | 240 | SAME |  |
 | kenya | 2016_ke1.txt | 240 | 240 | SAME |  |
 | kenya | 2017_ke1.txt | 306 | 306 | SAME |  |
+| kenya | 2018-19_ke1.txt | 306 | 0 | NEW |  |
+| kenya | 2018_ke1.txt | 306 | 0 | NEW |  |
 | kenya | 2019-20_ke1.txt | 203 | 203 | SAME |  |
-| kenya | 2022-23_ke1.txt | 0 | 306 | ONLY OPENFOOTBALL |  |
-| kenya | 2023-24_ke1.txt | 0 | 306 | ONLY OPENFOOTBALL |  |
-| kenya | 2024-25_ke1.txt | 0 | 306 | ONLY OPENFOOTBALL |  |
-| kenya | 2025-26_ke1.txt | 0 | 306 | ONLY OPENFOOTBALL |  |
+| kenya | 2022-23_ke1.txt | 306 | 306 | DIFFERENT | 12 date, 1 score |
+| kenya | 2023-24_ke1.txt | 306 | 306 | DIFFERENT | 8 date |
+| kenya | 2024-25_ke1.txt | 306 | 306 | DIFFERENT | 9 date |
+| kenya | 2025-26_ke1.txt | 306 | 306 | DIFFERENT | 3 date |
 | lesotho | 2007-08_ls1.txt | 240 | 240 | SAME |  |
 | lesotho | 2008-09_ls1.txt | 240 | 240 | SAME |  |
 | lesotho | 2009-10_ls1.txt | 240 | 240 | SAME |  |
 | lesotho | 2010-11_ls1.txt | 182 | 182 | SAME |  |
+| lesotho | 2011-12_ls1.txt | 132 | 0 | NEW |  |
 | lesotho | 2013-14_ls1.txt | 182 | 182 | SAME |  |
 | lesotho | 2014-15_ls1.txt | 182 | 182 | SAME |  |
 | lesotho | 2015-16_ls1.txt | 182 | 182 | SAME |  |
 | lesotho | 2016-17_ls1.txt | 182 | 182 | SAME |  |
 | lesotho | 2018-19_ls1.txt | 182 | 182 | SAME |  |
 | lesotho | 2019-20_ls1.txt | 129 | 129 | SAME |  |
+| lesotho | 2020_ls1.txt | 240 | 0 | NEW |  |
 | lesotho | 2021-22_ls1.txt | 240 | 240 | SAME |  |
 | lesotho | 2022-23_ls1.txt | 240 | 240 | SAME |  |
 | lesotho | 2023-24_ls1.txt | 240 | 240 | SAME |  |
@@ -505,6 +514,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | morocco | 2024-25_ma1.txt | 0 | 200 | ONLY OPENFOOTBALL |  |
 | mozambique | 1980_mz1.txt | 0 | 0 | SAME |  |
 | mozambique | 1992_mz1.txt | 41 | 41 | SAME |  |
+| mozambique | 2000-01_mz1.txt | 132 | 0 | NEW |  |
 | mozambique | 2002_mz1.txt | 132 | 132 | SAME |  |
 | mozambique | 2003_mz1.txt | 132 | 132 | SAME |  |
 | mozambique | 2004_mz1.txt | 132 | 132 | SAME |  |
@@ -517,6 +527,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | mozambique | 2011_mz1.txt | 182 | 182 | SAME |  |
 | mozambique | 2012_mz1.txt | 182 | 182 | SAME |  |
 | mozambique | 2013_mz1.txt | 182 | 182 | SAME |  |
+| mozambique | 2014_mz1.txt | 182 | 0 | NEW |  |
 | mozambique | 2015_mz1.txt | 182 | 182 | SAME |  |
 | mozambique | 2016_mz1.txt | 240 | 240 | SAME |  |
 | mozambique | 2017_mz1.txt | 240 | 240 | SAME |  |
@@ -526,6 +537,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | mozambique | 2022_mz1.txt | 132 | 132 | SAME |  |
 | mozambique | 2023_mz1.txt | 132 | 132 | SAME |  |
 | mozambique | 2024_mz1.txt | 132 | 132 | SAME |  |
+| mozambique | 2026_mz1.txt | 182 | 0 | NEW |  |
 | namibia | 2005-06_na1.txt | 132 | 132 | SAME |  |
 | namibia | 2006-07_na1.txt | 132 | 132 | SAME |  |
 | namibia | 2007-08_na1.txt | 132 | 132 | SAME |  |
@@ -640,8 +652,10 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | seychelles | 2008_sc1.txt | 84 | 84 | SAME |  |
 | seychelles | 2009_sc1.txt | 56 | 56 | SAME |  |
 | seychelles | 2010_sc1.txt | 85 | 85 | SAME |  |
+| seychelles | 2014_sc1.txt | 90 | 0 | NEW |  |
 | seychelles | 2017_sc1.txt | 133 | 133 | SAME |  |
 | seychelles | 2019-20_sc1.txt | 133 | 133 | SAME |  |
+| seychelles | 2024-25_sc1.txt | 90 | 0 | NEW |  |
 | sierra-leone | 2021-22_sl1.txt | 306 | 306 | SAME |  |
 | sierra-leone | 2022-23_sl1.txt | 306 | 306 | SAME |  |
 | sierra-leone | 2023-24_sl1.txt | 306 | 306 | SAME |  |
@@ -662,7 +676,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | somalia | 2021_so1.txt | 90 | 90 | SAME |  |
 | somalia | 2023-24_so1.txt | 132 | 132 | SAME |  |
 | somalia | 2024-25_so1.txt | 132 | 132 | SAME |  |
-| somalia | 2025-26_so1.txt | 132 | 132 | SAME |  |
+| somalia | 2025-26_so1.txt | 132 | 132 | DIFFERENT | 5 date |
 | south-africa | 1998-99_za1.txt | 306 | 306 | SAME |  |
 | south-africa | 1999-00_za1.txt | 306 | 306 | SAME |  |
 | south-africa | 2000-01_za1.txt | 306 | 306 | SAME |  |
@@ -699,6 +713,14 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | sudan | 2010_sd1.txt | 182 | 182 | SAME |  |
 | sudan | 2011_sd1.txt | 182 | 182 | SAME |  |
 | sudan | 2012_sd1.txt | 182 | 182 | SAME |  |
+| sudan | 2013_sd1.txt | 182 | 0 | NEW |  |
+| sudan | 2014_sd1.txt | 182 | 0 | NEW |  |
+| sudan | 2015_sd1.txt | 210 | 0 | NEW |  |
+| sudan | 2016_sd1.txt | 306 | 0 | NEW |  |
+| sudan | 2017_sd1.txt | 306 | 0 | NEW |  |
+| sudan | 2018_sd1.txt | 56 | 0 | NEW |  |
+| sudan | 2019-20_sd1.txt | 272 | 0 | NEW |  |
+| sudan | 2020-21_sd1.txt | 240 | 0 | NEW |  |
 | sudan | 2022_sd1.txt | 240 | 240 | SAME |  |
 | tanzania | 2007-08_tz1.txt | 182 | 182 | SAME |  |
 | tanzania | 2008-09_tz1.txt | 132 | 132 | SAME |  |
@@ -710,8 +732,10 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | tanzania | 2015-16_tz1.txt | 240 | 240 | SAME |  |
 | tanzania | 2016-17_tz1.txt | 240 | 240 | SAME |  |
 | tanzania | 2017-18_tz1.txt | 240 | 240 | SAME |  |
-| tanzania | 2020-21_tz1.txt | 0 | 306 | ONLY OPENFOOTBALL |  |
-| tanzania | 2021-22_tz1.txt | 0 | 240 | ONLY OPENFOOTBALL |  |
+| tanzania | 2018-19_tz1.txt | 380 | 0 | NEW |  |
+| tanzania | 2019-20_tz1.txt | 380 | 0 | NEW |  |
+| tanzania | 2020-21_tz1.txt | 306 | 306 | DIFFERENT | 13 date |
+| tanzania | 2021-22_tz1.txt | 240 | 240 | DIFFERENT | 17 date |
 | tanzania | 2023-24_tz1.txt | 0 | 240 | ONLY OPENFOOTBALL |  |
 | tanzania | 2024-25_tz1.txt | 0 | 240 | ONLY OPENFOOTBALL |  |
 | tanzania | 2025-26_tz1.txt | 0 | 240 | ONLY OPENFOOTBALL |  |
@@ -769,7 +793,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | uganda | 2022-23_ug1.txt | 210 | 210 | SAME |  |
 | uganda | 2023-24_ug1.txt | 0 | 225 | ONLY OPENFOOTBALL |  |
 | uganda | 2024-25_ug1.txt | 240 | 240 | SAME |  |
-| uganda | 2025-26_ug1.txt | 240 | 240 | DIFFERENT | 4 date |
+| uganda | 2025-26_ug1.txt | 240 | 240 | DIFFERENT | 6 date |
 | zambia | 2002_zm1.txt | 239 | 239 | SAME |  |
 | zambia | 2003_zm1.txt | 239 | 239 | SAME |  |
 | zambia | 2004_zm1.txt | 238 | 238 | SAME |  |
@@ -819,7 +843,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | zimbabwe | 2023_zw1.txt | 306 | 306 | SAME |  |
 | zimbabwe | 2024_zw1.txt | 306 | 306 | SAME |  |
 | zimbabwe | 2025_zw1.txt | 306 | 306 | DIFFERENT | 5 date |
-| zimbabwe | 2026_zw1.txt | 305 | 305 | SAME |  |
+| zimbabwe | 2026_zw1.txt | 306 | 305 | DIFFERENT | 2 date, 1 only ours |
 
 ## The differences
 
@@ -853,6 +877,50 @@ Other date:
 - 2025-09-27 ASO Chlef v MB Rouissat 1-1 (OpenFootball: 2025-10-27)
 - 2025-09-28 CR Belouizdad v CS Constantine 2-2 (OpenFootball: 2025-10-28)
 - 2025-12-25 CR Belouizdad v ES Sétif 3-1 (OpenFootball: 2025-10-25)
+
+### angola/2025-26_ao1.txt
+
+Other date:
+- 2026-01-25 FC Onze Bravos do Maquis v Luanda City FC 1-3 (OpenFootball: 2026-01-24)
+- 2026-03-07 Desportivo da Huíla v CD 1° de Agosto 2-2 (OpenFootball: 2026-04-04)
+- 2026-03-08 Académica do Lobito v Kabuscorp SC do Palanca 1-1 (OpenFootball: 2026-03-07)
+- 2026-03-21 CD 1° de Agosto v Petro de Luanda 0-3 (OpenFootball: 2026-03-22)
+- 2026-04-18 CD 1° de Agosto v Wiliete Sport Clube 1-1 (OpenFootball: 2026-04-19)
+
+Team names (pipeline → OpenFootball):
+- CD 1° de Agosto → Clube Desportivo 1º de Agosto
+- CD Lunda Sul → Desportivo da Lunda-Sul
+- CD São Salvador do Kongo → CD São Salvador
+- CRD Libolo → Libolo
+- EC 1° de Maio → Estrela Clube 1º de Maio
+- FC Onze Bravos do Maquis → Bravos do Maqui
+- GD Sagrada Esperança → Sagrada Esperança
+- Kabuscorp SC do Palanca → Kabuscorp SC
+
+### botswana/2025-26_bw1.txt
+
+Other date:
+- 2025-11-09 Sua Flamingoes FC v Botswana Defence Force XI SC 0-1 (OpenFootball: 2025-11-08)
+- 2026-01-17 Police XI FC v Morupule Wanderers FC 0-0 (OpenFootball: 2026-01-18)
+- 2026-02-07 Nico United SC v Calendar Stars FC 0-1 (OpenFootball: 2026-02-08)
+- 2026-02-07 Police XI FC v Gaborone United SC 0-0 (OpenFootball: 2026-02-08)
+- 2026-03-14 Matebele FC v Gaborone United SC 0-3 (OpenFootball: 2026-03-13)
+
+Team names (pipeline → OpenFootball):
+- Black Lions FC → Black Lions
+- Botswana Defence Force XI SC → Botswana Defence Force XI
+- Calendar Stars FC → Calendar Stars
+- Extension Gunners FC → Extension Gunners
+- Gaborone United SC → Gaborone United
+- Jwaneng Galaxy FC → Jwaneng Galaxy
+- Mochudi Centre Chiefs SC → Centre Chiefs
+- Morupule Wanderers FC → Morupule Wanderers
+- Nico United SC → Nico United
+- Orapa United FC → Orapa United
+- Police XI FC → Police XI
+- Sua Flamingoes FC → Sua Flamingoes
+- TAFIC SC → TAFIC
+- Township Rollers FC → Township Rollers
 
 ### djibouti/2025-26_dj1.txt
 
@@ -930,6 +998,38 @@ Team names (pipeline → OpenFootball):
 - Smouha SC → Smouha Sporting Club
 - Zamalek SC → Zamalek
 
+### ethiopia/2025-26_et1.txt
+
+Other score:
+- 2026-01-04 Negele Arsi FC v Mechal SC 2-0 (OpenFootball: 2026-05-14 Negele Arsii v Defence 0-4)
+- 2026-05-14 Mechal SC v Negele Arsi FC 4-0 (OpenFootball: 2026-01-04 Defence v Negele Arsii 0-2)
+
+Other date:
+- 2026-02-10 Fasil Kenema FC v Hadiya Hossana FC 0-1 (OpenFootball: 2026-02-09)
+- 2026-06-21 Midre Genet Shire SC v Kidus Giorgis SA 0-0 (OpenFootball: 2026-06-22)
+
+Team names (pipeline → OpenFootball):
+- Adama Ketema FC → Adama City
+- Arba Minch Ketema FC → Arba Minch City
+- Bahir Dar Ketema FC → Bahir Dar City
+- Dire Dawa Ketema SC → Dire Dawa City
+- Ethio Electric SC → EEPCO
+- Ethiopia Bunna SC → Ethiopian Coffee
+- Ethiopia Medin SC → Ethiopia Medhin
+- Ethiopia Nigd Bank SA → Commercial Bank of Ethiopia
+- Fasil Kenema FC → Fasil City
+- Hadiya Hossana FC → Hadiya Hossana
+- Hawassa Ketema FC → Awassa City
+- Kidus Giorgis SA → Saint George
+- Mechal SC → Defence
+- Mekele 70 Enderta SC → Mekelle 70 Enderta
+- Midre Genet Shire SC → Midre Genet Shire
+- Negele Arsi FC → Negele Arsii
+- Sheger Ketema SC → Sheger City
+- Sidama Bunna SC → Sidama Coffee
+- Wolaita Dicha SC → Welayta Dicha
+- Wolwalo Adigrat University FC → Welwalo Adigrat University
+
 ### ghana/2017_gh1.txt
 
 Other score:
@@ -966,6 +1066,68 @@ Team names (pipeline → OpenFootball):
 
 Other date:
 - 2017-09-08 Soumba FC v ASFAG 0-0 (OpenFootball: 2017-06-08)
+
+### kenya/2022-23_ke1.txt
+
+Other score:
+- 2023-01-25 Nzoia Sugar FC v Vihiga Bullets FC 2-1 (OpenFootball: 2023-01-25 Nzoia Sugar FC v Vihiga Bullets FC 2-0)
+
+Other date:
+- 2022-11-19 Bandari FC Mombasa v Sofapaka FC 2-1 (OpenFootball: 2022-11-20)
+- 2023-01-14 Bidco United FC v Posta Rangers FC 2-1 (OpenFootball: 2023-01-15)
+- 2023-02-04 Bidco United FC v Kenya Police FC 0-1 (OpenFootball: 2023-02-05)
+- 2023-02-18 Bidco United FC v Sofapaka FC 2-0 (OpenFootball: 2023-02-19)
+- 2023-03-08 Bidco United FC v Nairobi City Stars FC 0-0 (OpenFootball: 2023-03-07)
+
+Team names (pipeline → OpenFootball):
+- AFC Leopards SC → AFC Leopards
+- Bandari FC Mombasa → Bandari FC
+- Kenya Commercial Bank FC → KCB FC
+
+### kenya/2023-24_ke1.txt
+
+Other date:
+- 2023-09-02 Bidco United FC v Nairobi City Stars FC 1-1 (OpenFootball: 2023-09-03)
+- 2023-12-02 Kakamega Homeboyz FC v Bidco United FC 1-0 (OpenFootball: 2023-12-03)
+- 2024-05-18 Bandari FC Mombasa v Sofapaka FC 2-2 (OpenFootball: 2024-05-19)
+- 2024-05-18 Gor Mahia FC v Wazito FC 3-0 (OpenFootball: 2024-05-19)
+- 2024-05-19 Kariobangi Sharks FC v Shabana FC 2-1 (OpenFootball: 2024-05-18)
+
+Team names (pipeline → OpenFootball):
+- AFC Leopards SC → AFC Leopards
+- Bandari FC Mombasa → Bandari FC
+- Kenya Commercial Bank FC → KCB FC
+- Murang'a SEAL FC → Murang'a Seal FC
+- Wazito FC → Muhoroni Youth FC
+
+### kenya/2024-25_ke1.txt
+
+Other date:
+- 2024-09-29 Kakamega Homeboyz FC v Kariobangi Sharks FC 0-1 (OpenFootball: 2024-09-30)
+- 2024-10-20 Kenya Commercial Bank FC v Kakamega Homeboyz FC 4-1 (OpenFootball: 2024-10-19)
+- 2024-12-07 Bandari FC Mombasa v Kenya Commercial Bank FC 1-1 (OpenFootball: 2024-12-08)
+- 2025-01-27 Mara Sugar FC v Kenya Police FC 0-1 (OpenFootball: 2025-01-26)
+- 2025-04-05 Kariobangi Sharks FC v FC Talanta 2-1 (OpenFootball: 2025-04-06)
+
+Team names (pipeline → OpenFootball):
+- AFC Leopards SC → AFC Leopards
+- Bandari FC Mombasa → Bandari FC
+- Kenya Commercial Bank FC → KCB FC
+- Murang'a SEAL FC → Murang'a Seal FC
+
+### kenya/2025-26_ke1.txt
+
+Other date:
+- 2025-12-06 Kenya Commercial Bank FC v Sofapaka FC 1-0 (OpenFootball: 2025-12-07)
+- 2026-02-22 Shabana FC v Tusker FC 1-0 (OpenFootball: 2026-02-21)
+- 2026-03-28 AP's Bomet FC v Nairobi United FC 0-0 (OpenFootball: 2026-03-29)
+
+Team names (pipeline → OpenFootball):
+- AFC Leopards SC → AFC Leopards
+- AP's Bomet FC → APS Bomet FC
+- Bandari FC Mombasa → Bandari FC
+- Kenya Commercial Bank FC → KCB FC
+- Murang'a SEAL FC → Murang'a Seal FC
 
 ### mauritania/2025-26_mr1.txt
 
@@ -1256,20 +1418,85 @@ Team names (pipeline → OpenFootball):
 - Teungueth FC → Teunguéth FC
 - Union Sportive de Gorée → US Gorée
 
+### somalia/2025-26_so1.txt
+
+Other date:
+- 2026-07-20 Jeenyo FC v Raadsan SC 0-0 (OpenFootball: 2026-02-20)
+- 2026-07-20 Jubba FC v FC Badbadoo 2-7 (OpenFootball: 2026-02-20)
+- 2026-07-21 Dekedda SC v Horseed SC 2-1 (OpenFootball: 2026-02-21)
+- 2026-07-21 Heegan FC v Elman FC 2-1 (OpenFootball: 2026-02-21)
+- 2026-07-22 Jazeera SC v Gaadiidka FC 1-3 (OpenFootball: 2026-02-22)
+
+Team names (pipeline → OpenFootball):
+- FC Badbadoo → Muqdisho FC
+- FC Gantaalaha → Gantaalaha Afgooye
+
+### tanzania/2020-21_tz1.txt
+
+Other date:
+- 2021-04-15 Coastal Union v Azam FC 2-1 (OpenFootball: 2021-02-11)
+- 2021-06-22 Gwambina v Dodoma Jiji 2-0 (OpenFootball: 2021-06-23)
+- 2021-07-08 Coastal Union v Mwadui 5-0 (OpenFootball: 2021-07-15)
+- 2021-07-08 Dodoma Jiji v Mtibwa Sugar SC 0-0 (OpenFootball: 2021-07-15)
+- 2021-07-08 Kinondoni Municipal Council FC v JKT Tanzania SC 5-2 (OpenFootball: 2021-07-15)
+
+Team names (pipeline → OpenFootball):
+- Biashara United → Biashara United FC
+- Coastal Union → Coastal Union FC
+- Dodoma Jiji → Dodoma Jiji FC
+- Gwambina → Gwambina FC
+- Ihefu SC → Ihefu FC
+- JKT Tanzania SC → JKT Tanzania FC
+- Kagera Sugar → Kagera Sugar FC
+- Kinondoni Municipal Council FC → KMC FC
+- Mbeya City Council FC → Mbeya City FC
+- Mtibwa Sugar SC → Mtibwa Sugar FC
+- Mwadui → Mwadui FC
+- Namungo → Namungo FC
+- Polisi Tanzania → Polisi Tanzania FC
+- Ruvu Shooting → Ruvu Shooting FC
+- Tanzania Prisons SC → Tanzania Prisons FC
+- Young Africans → Young Africans SC
+
+### tanzania/2021-22_tz1.txt
+
+Other date:
+- 2021-12-09 Azam FC v Kagera Sugar 0-0 (OpenFootball: 2021-12-12)
+- 2022-03-05 Azam FC v Coastal Union 0-0 (OpenFootball: 2022-03-01)
+- 2022-03-06 Azam FC v Polisi Tanzania 0-1 (OpenFootball: 2022-03-05)
+- 2022-05-31 Azam FC v Simba SC 1-1 (OpenFootball: 2022-05-18)
+- 2022-05-31 Biashara United v Namungo 1-2 (OpenFootball: 2022-05-17)
+
+Team names (pipeline → OpenFootball):
+- Biashara United → Biashara United FC
+- Coastal Union → Coastal Union FC
+- Dodoma Jiji → Dodoma Jiji FC
+- Geita Gold → Geita Gold FC
+- Kagera Sugar → Kagera Sugar FC
+- Kinondoni Municipal Council FC → KMC FC
+- Mbeya City Council FC → Mbeya City FC
+- Mbeya Kwanza → Mbeya Kwanza FC
+- Mtibwa Sugar SC → Mtibwa Sugar FC
+- Namungo → Namungo FC
+- Polisi Tanzania → Polisi Tanzania FC
+- Ruvu Shooting → Ruvu Shooting FC
+- Tanzania Prisons SC → Tanzania Prisons FC
+- Young Africans → Young Africans SC
+
 ### uganda/2025-26_ug1.txt
 
 Other date:
+- 2025-12-05 Express FC v Calvary FC 4-0 (OpenFootball: 2025-12-04)
+- 2025-12-05 Uganda Revenue Authority FC v Kitara FC 0-1 (OpenFootball: 2025-12-04)
 - 2026-03-03 Kitara FC v Entebbe UPPC FC 2-0 (OpenFootball: 2026-03-02)
 - 2026-03-03 NEC FC v UPDF FC Bombo 1-0 (OpenFootball: 2026-03-02)
 - 2026-03-03 Police FC v BUL FC 0-2 (OpenFootball: 2026-03-02)
-- 2026-03-03 Vipers SC v Lugazi FC 3-0 (OpenFootball: 2026-03-02)
 
 Team names (pipeline → OpenFootball):
-- Calvary FC Yumbe → Calvary FC
-- Mbarara City → Mbarara City FC
+- Buhimba United Saints FC → Buhimba United Saints
 - SC Villa Kampala → SC Villa
 - UPDF FC Bombo → UPDF FC
-- URA SC Kampala → URA FC
+- Uganda Revenue Authority FC → URA FC
 
 ### zambia/2024-25_zm1.txt
 
@@ -1341,3 +1568,25 @@ Team names (pipeline → OpenFootball):
 - Ngezi Platinum → Ngezi Platinum Stars FC
 - Simba Bhora → Simba Bhora FC
 - Yadah → Yadah Stars FC
+
+### zimbabwe/2026_zw1.txt
+
+Other date:
+- 2026-03-07 TelOne FC v Dynamos FC 1-2 (OpenFootball: 2026-03-08)
+- 2026-07-26 MWOS FC v FC Platinum 2-0 (OpenFootball: 2026-07-25)
+
+Only in the pipeline file:
+- 2026-04-13 MWOS FC v Simba Bhora FC 1-0
+
+Team names (pipeline → OpenFootball):
+- Agama FC → Agama
+- Bulawayo Chiefs FC → Bulawayo Chiefs
+- CAPS United FC → CAPS United
+- Chicken Inn FC → Chicken Inn
+- Dynamos FC → Dynamos
+- Hard Rock FC → Hardrock
+- Herentals College FC → Herentals College
+- Highlanders FC → Highlanders
+- Manica Diamonds FC → Manica Diamonds
+- Ngezi Platinum Stars FC → Ngezi Platinum
+- Simba Bhora FC → Simba Bhora
