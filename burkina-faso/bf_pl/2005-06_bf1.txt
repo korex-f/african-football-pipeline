@@ -1,6 +1,6 @@
 = Burkina Faso | Premier League 2005/2006
 
-# Date       Sat Dec 17 2005 - Sun May 06 2007 (505d)
+# Date       Sat Dec 17 2005 - Sat Jun 24 2006 (189d)
 # Teams      14
 # Matches    182
 # Source     https://globalsportsarchive.com/en/soccer/competition/championnat-national-premiere-division-2005-2006/28904
@@ -225,15 +225,14 @@
            Jeunesse Club Bobo-Dioulasso  v AS Faso-Yennenga               0-2
            Rail Club du Kadiogo          v Union Sportive de Ouagadougou  0-3
            Union Sportive de la Comoé    v AS SONABEL                     1-0
+           Étoile Filante de Ouagadougou v Racing Club Bobo-Dioulasso     2-1
   Sun May 7
            Santos FC de Ouagadougou      v Commune FC                     1-3
            US Forces Armées              v ASFB de Bobo-Dioulasso         4-0
            USFRAN de Bobo-Dioulasso      v AS Koudougou                   1-0
-  Sun May 6 2007
-           Étoile Filante de Ouagadougou v Racing Club Bobo-Dioulasso     2-1
 
 ▪ Matchday 21
-  Sat May 13 2006
+  Sat May 13
            AS Koudougou                  v US Forces Armées               1-0
            Union Sportive de Ouagadougou v Union Sportive de la Comoé     0-0
            AS SONABEL                    v Santos FC de Ouagadougou       1-1
