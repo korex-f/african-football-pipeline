@@ -40,6 +40,7 @@ teams:
     slug: chipukizi
     aliases:
       - Chipikuzi
+      - Chipukizi FC
       - Chipukizi SC
   - canonical: Chuoni
     slug: chuoni
@@ -63,6 +64,8 @@ teams:
     slug: dogomoro
   - canonical: Dulla Boys
     slug: dulla-boys
+    aliases:
+      - Dulla Boys FC
   - canonical: Duma
     slug: duma-zanzibar
   - canonical: FSC
@@ -71,6 +74,7 @@ teams:
     slug: fufuni
     aliases:
       - Fufuni FC
+      - Fufuni SC
   - canonical: Hard Rock
     slug: hard-rock-zanzibar
     aliases:
@@ -216,6 +220,7 @@ teams:
     slug: mlandege
     aliases:
       - Mlandege FC
+      - Mlandege SC
   - canonical: Mmbanga
     slug: mmbanga
   - canonical: Moro United
@@ -266,6 +271,8 @@ teams:
     slug: new-stars-zanzibar
   - canonical: New Stone Town
     slug: new-stone-town
+    aliases:
+      - New Stone Town FC
   - canonical: Ngome
     slug: ngome-zanzibar
     aliases:
@@ -337,6 +344,8 @@ teams:
       - Selem View FC
   - canonical: Shaba
     slug: shaba-zanzibar
+    aliases:
+      - Shaba SC
   - canonical: Sharp Boys
     slug: sharp-boys-zanzibar
   - canonical: Simba SC
@@ -357,6 +366,7 @@ teams:
     slug: taifa-ya-jangombe
     aliases:
       - Taifa Jang'ombe
+      - Taifa ya Jang'ombe SC
   - canonical: Tekeleza
     slug: tekeleza
     aliases:

@@ -70,6 +70,7 @@ teams:
     slug: chabab-kasbah-tadla
     aliases:
       - Kasbah Tadla
+      - JS Kasba Tadla
 
   - canonical: Cheminots Rabat
     slug: cheminots-rabat
@@ -101,6 +102,7 @@ teams:
     slug: cr-al-hoceima
     aliases:
       - CR Al Hoceima
+      - Chabab Rif Al Hoceima
 
   - canonical: Difaâ Hassani El Jadidi
     slug: dh-el-jadida
@@ -110,6 +112,7 @@ teams:
       - El Jadida
       - Difah Hassani Jadidi (El Jadida)
       - DH Jadidi
+      - Difaâ Hassani El Jadida
 
   - canonical: FAR Rabat
     slug: far-rabat
@@ -118,6 +121,7 @@ teams:
       - FAR
       - FAR Ranat
       - AS Forces Armées Royales (Rabat)
+      - AS FAR
 
   - canonical: Fedala Sport
     slug: fedala-sport
@@ -138,6 +142,7 @@ teams:
       - Fath de Rabat
       - Fath Rabat
       - Fath Union Sport (Rabat)
+      - Fath Union Sport
 
   - canonical: Hassania Union Sport Agadir
     slug: hassania-agadir
@@ -240,6 +245,7 @@ teams:
       - Kawkab Athlétique Club de Marrakech
       - Kawkab Marrakech
       - KAC
+      - Kawkab AC
       - Marrakech
 
   - canonical: Kénitra Athletic Club
@@ -262,6 +268,7 @@ teams:
     slug: mas-fes
     aliases:
       - Maghrib AS Fès
+      - Maghreb AS de Fès
       - MAS Fès
       - MAS Fes
       - MAS
@@ -280,6 +287,7 @@ teams:
     aliases:
       - MAT Tétouan
       - Moghreb Atlético Tétouan
+      - Moghreb Athletic Tétouan
       - Moghreb Tetouan
       - Tetouan
       - Mohgreb Tetouan
@@ -364,6 +372,7 @@ teams:
       - Raja Casablanca
       - Raja
       - RCA Casablanca
+      - Raja Club Athletic
       - Raja Club Athletic (Casablanca)
 
   - canonical: Rapide Oued Zem
@@ -544,12 +553,14 @@ teams:
       - WAC Casablanca ´
       - Widad Casablanca
       - Widad de Casablanca
+      - Wydad Athletic Club
       - Wydad Athletic Club (Casablanca)
 
   - canonical: Wydad Athletic de Fès
     slug: wydad-fes
     aliases:
       - Wydad A. Fès
+      - Wydad Athletic Club de Fès
       - WA Fes
       - WAF
       - WAF Fès

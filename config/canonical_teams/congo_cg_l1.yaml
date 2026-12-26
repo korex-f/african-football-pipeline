@@ -123,7 +123,8 @@ teams:
 
   - canonical: Bana Nouvelle Génération
     slug: bana-nouvelle-generation
-    aliases: []
+    aliases:
+      - AS BNG
 
   - canonical: Baïgon rouge
     slug: baigon-rouge
@@ -171,6 +172,7 @@ teams:
     aliases:
       - Diables Noirs
       - Diables
+      - CSMD Diables Noirs
 
   # Owner decision: "Diables-Noires Espérance du Pool" (2001) is a source error (RSSSF lost the hyphen
   # between Diables-Noirs and Espérance du Pool). It has no team on purpose.
@@ -208,7 +210,8 @@ teams:
 
   - canonical: FC Cuvette
     slug: cuvette
-    aliases: []
+    aliases:
+      - Cuvette FC
 
   - canonical: FC Erosion
     slug: erosion
@@ -254,6 +257,7 @@ teams:
       - Interclub
       - Inter Club B
       - Inter Club
+      - AS Inter Club
       - Inter
       - Interclub de Brazzaville
 
@@ -360,6 +364,7 @@ teams:
       - Mancha
       - CS La Mancha
       - CF La Mancha
+      - SS La Mancha
 
   - canonical: Le CFA
     slug: cfa
@@ -386,6 +391,7 @@ teams:
     slug: munisport-atlantic
     aliases:
       - Munisport
+      - MuniSport AFC
 
   - canonical: Ngando
     slug: ngando
@@ -397,6 +403,7 @@ teams:
       - Nico Nicoye de Pte-Noire
       - Nico-Nicoye (Pointe-Noire)
       - Nico-Nicoyé
+      - AS Nico-Nicoyé
 
   - canonical: Olympic
     slug: olympic
@@ -443,6 +450,7 @@ teams:
       - Saint-Michel de Ouenzé
       - St Michel de Ouenzé
       - Saint Michel de Ouenzé
+      - Saint Michel d'Ouenzé
 
   - canonical: Saint-Michel de Madingou
     slug: saint-michel-madingou
@@ -532,6 +540,7 @@ teams:
       - V. Club Mokanda
       - V.Club
       - V. Club
+      - AS V.Club Mokanda
 
   - canonical: Vasariah
     slug: vasariah
@@ -560,3 +569,4 @@ teams:
       - Étoile du Congo de Brazzaville
       - Etoile
       - Etoile du Congo (Brazzaville)
+      - AS Étoile du Congo

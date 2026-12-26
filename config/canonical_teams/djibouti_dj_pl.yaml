@@ -70,6 +70,7 @@ teams:
       - Jeunes Jago
       - AS Jeunes Jago/Mairie Djibouti
       - AS Jeunes Jago/Sapeurs Pompiers
+      - AS JJ/Sapeur Pompier
   # Owner decision: Kartileh 2 is a reserve side. It stays separate from Kartileh.
   - canonical: AS Kartileh 2/UCIG
     slug: as-kartileh-2
@@ -153,6 +154,8 @@ teams:
       - Fratacci (Balbala)
   - canonical: Garde Côtes
     slug: garde-cotes-djibouti
+    aliases:
+      - Garde-Côtes Djiboutiennes
   - canonical: Gendarmerie Nationale
     slug: gendarmerie-nationale-djibouti
     aliases:
