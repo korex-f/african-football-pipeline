@@ -317,24 +317,17 @@ class TestLoadLeagues:
         gsa_url_re = re.compile(
             r"https://globalsportsarchive\.com/en/soccer/competition/[a-z0-9-]+/\d+"
         )
+        leagues = load_leagues("config/leagues.yaml")
         gsa_entries = [
             (league.code, league.gsa_url)
-            for league in load_leagues("config/leagues.yaml")
+            for league in leagues
             if league.gsa_url is not None
         ]
-        wave_1_codes = {
-            "ma_botola",
-            "eg_pl",
-            "za_psl",
-            "mu_sl",
-            "cg_l1",
-            "dj_pl",
-            "gw_cn",
-            "na_pl",
-            "re_r1",
-            "znz_pl",
-        }
-        assert wave_1_codes <= {code for code, _ in gsa_entries}
+        # Every top-flight league in config/leagues.yaml has a verified GSA URL;
+        # only second-tier nnl is not indexed on GSA (decision 72).
+        expected_codes = {league.code for league in leagues if league.code != "nnl"}
+        assert {code for code, _ in gsa_entries} == expected_codes
+        assert len(gsa_entries) == 48
         for code, url in gsa_entries:
             assert url.startswith(
                 "https://globalsportsarchive.com/en/soccer/competition/"

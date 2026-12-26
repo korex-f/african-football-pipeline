@@ -34,6 +34,7 @@ leagues:
     submission_code: ng1
     rsssf_index: tablesn/nigchamp.html
     rsssf_section: National League/Nigeria Football League
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/nigeria-premier-football-league-2026-2027/81511"
     expected_matches:
       # 2 groups of 10 (90 matches each) and a Super League of 4 teams (6).
       # RSSSF page nig06; group tables played 18 each.
@@ -76,6 +77,7 @@ leagues:
     timezone: Africa/Accra
     submission_code: gh1
     rsssf_index: tablesg/ghachamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/ghana-premier-league-2025-2026/77241"
     expected_matches:
       # Normalization Committee special competition: group A 7 teams (42),
       # group B 8 teams (56), and 3 playoff matches. RSSSF page gha2019.
@@ -123,6 +125,7 @@ leagues:
     submission_code: dz1
     rsssf_index: tablesa/algchamp.html
     rsssf_section: "since independence"
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/ligue-1-mobilis-2026-2027/81231"
     expected_matches:
       # Stopped due to Covid-19; CR Bélouizdad declared champions (decision 44).
       # RSSSF page alg2020: table at abandonment has 172 matches (CAS overturned
@@ -146,6 +149,7 @@ leagues:
     timezone: Africa/Luanda
     submission_code: ao1
     rsssf_index: tablesa/angochamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/liga-unitel-girabola-2026-2027/81370"
 
   - code: bj_l1
     name: Benin Ligue 1
@@ -155,6 +159,7 @@ leagues:
     timezone: Africa/Porto-Novo
     submission_code: bj1
     rsssf_index: tablesb/beninchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/celtiis-ligue-pro-2025-2026/77478"
 
   - code: bw_pl
     name: Botswana Premier League
@@ -164,6 +169,7 @@ leagues:
     timezone: Africa/Gaborone
     submission_code: bw1
     rsssf_index: tablesb/botschamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/fnb-premiership-2026-2027/81376"
     expected_matches:
       # Stopped due to Covid-19 after 20 rounds; Jwaneng Galaxy declared
       # champions (decision 44). RSSSF page bots2020: final table agrees (160).
@@ -181,6 +187,7 @@ leagues:
     timezone: Africa/Ouagadougou
     submission_code: bf1
     rsssf_index: tablesb/burkfchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/fasofoot-ligue-1-2025-2026/77434"
 
   - code: bi_pl
     name: Burundi Primus League
@@ -190,6 +197,7 @@ leagues:
     timezone: Africa/Bujumbura
     submission_code: bi1
     rsssf_index: tablesb/buruchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/primus-ligue-a-2026-2027/81324"
 
   - code: cm_e1
     name: Cameroon Elite One
@@ -199,6 +207,7 @@ leagues:
     timezone: Africa/Douala
     submission_code: cm1
     rsssf_index: tablesk/kamchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/mtn-elite-one-2026-2027/81943"
     expected_matches:
       # Abandoned on May 12 due to Covid-19; PWD de Bamenda declared champions
       # (decision 44). RSSSF page kam2020: final table agrees (253).
@@ -212,6 +221,7 @@ leagues:
     timezone: Atlantic/Cape_Verde
     submission_code: cv1
     rsssf_index: tablesk/kaapvchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/campeonato-nacional-de-futebol-2025-2026/79963"
 
   - code: cg_l1
     name: Congo Ligue 1
@@ -252,6 +262,7 @@ leagues:
     timezone: Africa/Kinshasa
     submission_code: cd1
     rsssf_index: tablesz/zairechamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/illicocash-ligue-1-2026-2027/81990"
     # The list of champions gives these seasons by their last year; the
     # season pages give the two years ("Linafoot 2020/21"). Decision 53.
     rsssf_labels:
@@ -302,6 +313,7 @@ leagues:
     timezone: Africa/Mbabane
     submission_code: sz1
     rsssf_index: tabless/swazchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/mtn-premier-league-2026-2027/81743"
     expected_matches:
       # Stopped due to Covid-19; Young Buffaloes declared champions
       # (decision 44). RSSSF page swaz2020: table at abandonment agrees (125).
@@ -315,6 +327,7 @@ leagues:
     timezone: Africa/Addis_Ababa
     submission_code: et1
     rsssf_index: tablese/ethichamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/ethiopian-premier-league-2026-2027/81723"
 
   - code: ga_d1
     name: Gabon Championnat National D1
@@ -325,6 +338,7 @@ leagues:
     submission_code: ga1
     rsssf_index: tablesg/gabchamp.html
     rsssf_section: "Championnat National"
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/national-foot-1-2026-2027/82706"
 
   - code: gm_gfa
     name: GFA League First Division
@@ -334,6 +348,7 @@ leagues:
     timezone: Africa/Banjul
     submission_code: gm1
     rsssf_index: tablesg/gambchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/gff-first-division-league-2026-2027/83096"
 
   - code: gn_l1
     name: Guinea Ligue 1
@@ -343,6 +358,7 @@ leagues:
     timezone: Africa/Conakry
     submission_code: gn1
     rsssf_index: tablesg/guineachamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/championnat-national-ligue-1-guicopres-2025-2026/77602"
     expected_matches:
       # Abandoned on Apr 30 due to Covid-19; Horoya AC declared champions
       # (decision 44). RSSSF page guinea2020: table at abandonment agrees (94).
@@ -366,6 +382,7 @@ leagues:
     timezone: Africa/Abidjan
     submission_code: ci1
     rsssf_index: tablesi/ivochamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/lonaci-ligue-1-2026-2027/81742"
     expected_matches:
       # Abandoned on Jun 25 due to Covid-19; Racing Club d'Abidjan declared
       # champions (decision 44). RSSSF page ivo2020: table agrees (140).
@@ -379,6 +396,7 @@ leagues:
     timezone: Africa/Nairobi
     submission_code: ke1
     rsssf_index: tablesk/kenyachamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/sportpesa-league-2026-2027/81586"
     expected_matches:
       # Stopped on Apr 30 due to Covid-19; Gor Mahia declared champions
       # (decision 44). RSSSF page kenya2020: 17-club table has 192 matches
@@ -394,6 +412,7 @@ leagues:
     timezone: Africa/Maseru
     submission_code: ls1
     rsssf_index: tablesl/lesochamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/vodacom-premier-league-2026-2027/81377"
     expected_matches:
       # Suspended on Mar 16 and abandoned on Jul 16 due to Covid-19; Bantu
       # declared champions (decision 44). RSSSF page leso2020: table agrees (129).
@@ -407,6 +426,7 @@ leagues:
     timezone: Africa/Monrovia
     submission_code: lr1
     rsssf_index: tablesl/liberchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/lfa-first-division-league-2026-2027/81971"
 
   - code: ly_pl
     name: Libyan Premier League
@@ -416,6 +436,7 @@ leagues:
     timezone: Africa/Tripoli
     submission_code: ly1
     rsssf_index: tablesl/libchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/libyan-premier-league-2025-2026/77973"
     expected_matches:
       # 11 teams: 110 league matches and a championship playoff of 1 match
       # (Al-Ahli Tripoli 1-0 Al-Ahli SC Benghazi). RSSSF page lib73.
@@ -433,6 +454,7 @@ leagues:
       - "National Champions"
       - "National Playoff Winners"
       - "Super League Champions"
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/tnm-super-league-2025/75537"
 
   - code: ml_pd
     name: Mali Première Division
@@ -442,6 +464,7 @@ leagues:
     timezone: Africa/Bamako
     submission_code: ml1
     rsssf_index: tablesm/malichamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/championnat-national-ligue-1-orange-2025-2026/77803"
 
   - code: mr_l1
     name: Mauritania Ligue 1
@@ -451,6 +474,7 @@ leagues:
     timezone: Africa/Nouakchott
     submission_code: mr1
     rsssf_index: tablesm/maurchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/super-d1-2026-2027/81797"
 
   - code: mu_sl
     name: Mauritian Super League
@@ -491,6 +515,7 @@ leagues:
     submission_code: mz1
     rsssf_index: tablesm/mozchamp.html
     rsssf_section: "After Independence"
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/mocambola-2023/68151"
 
   - code: na_pl
     name: Namibia Premiership
@@ -513,6 +538,7 @@ leagues:
     timezone: Africa/Niamey
     submission_code: ne1
     rsssf_index: tablesn/nigerchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/super-ligue-2026-2027/81514"
 
   - code: rw_pl
     name: Rwanda Premier League
@@ -522,6 +548,7 @@ leagues:
     timezone: Africa/Kigali
     submission_code: rw1
     rsssf_index: tablesr/rwanchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/bk-pro-league-2026-2027/81414"
 
   - code: sn_l1
     name: Senegal Ligue 1
@@ -531,6 +558,7 @@ leagues:
     timezone: Africa/Dakar
     submission_code: sn1
     rsssf_index: tabless/senechamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/championnat-professionnel-ligue-1-2026-2027/81673"
     incomplete_seasons:
       # RSSSF page sene99 has wrong team pairs: ASAC Ndiambour and Union
       # Sportive de Gorée meet 3 times, and AS Pikine and Union Sportive de
@@ -545,6 +573,7 @@ leagues:
     timezone: Indian/Mahe
     submission_code: sc1
     rsssf_index: tabless/seychamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/absa-premier-league-2026-2027/81378"
     expected_matches:
       # 8 teams in a 4x round-robin (112 matches). RSSSF page sey00.
       "2000": 112
@@ -575,6 +604,7 @@ leagues:
     rsssf_section:
       - "National Club Championship"
       - "National League"
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/leone-rock-premier-league-2025-2026/77695"
 
   - code: so_nl
     name: Somalia National League
@@ -588,6 +618,7 @@ leagues:
       - "as Italian colony"
       - "as UN trust area"
       - "since independence"
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/somali-national-league-2025-2026/78158"
 
   - code: za_psl
     name: South African Premiership
@@ -635,6 +666,7 @@ leagues:
     timezone: Africa/Khartoum
     submission_code: sd1
     rsssf_index: tabless/soedchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/sudanese-premier-league-2026-2027/82683"
     expected_matches:
       # 13 teams: 156 league matches and a relegation playoff of 2 matches.
       # RSSSF page soed09.
@@ -651,6 +683,7 @@ leagues:
     rsssf_section:
       - "national (mainland) league"
       - "Tanzania Mainland (Tanzania Bara)"
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/nbc-premier-league-2026-2027/81048"
 
   - code: tg_cn
     name: Togo Championnat National
@@ -660,6 +693,7 @@ leagues:
     timezone: Africa/Lome
     submission_code: tg1
     rsssf_index: tablest/togochamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/d1-lonato-2025-2026/77607"
     expected_matches:
       # Stopped due to Covid-19 after 20 rounds; ASKO de Kara declared champions
       # (decision 44). RSSSF page togo2020: final table agrees (140).
@@ -673,6 +707,7 @@ leagues:
     timezone: Africa/Tunis
     submission_code: tn1
     rsssf_index: tablest/tunchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/ligue-professionnelle-1-2026-2027/81302"
 
   - code: ug_pl
     name: Uganda Premier League
@@ -683,6 +718,7 @@ leagues:
     submission_code: ug1
     rsssf_index: tableso/oegchamp.html
     rsssf_section: "official championships"
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/startimes-uganda-premier-league-2026-2027/81415"
 
   - code: zm_sl
     name: Zambia Super League
@@ -692,6 +728,7 @@ leagues:
     timezone: Africa/Lusaka
     submission_code: zm1
     rsssf_index: tablesz/zambchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/mtn-faz-super-league-2025-2026/76372"
     expected_matches:
       # Ended on Aug 6 due to Covid-19 (last seven rounds cancelled); Nkana
       # declared champions (decision 44). RSSSF page zamb2020: table agrees (243).
@@ -705,6 +742,7 @@ leagues:
     timezone: Africa/Harare
     submission_code: zw1
     rsssf_index: tablesz/zimbchamp.html
+    gsa_url: "https://globalsportsarchive.com/en/soccer/competition/castle-lager-premier-soccer-league-2026/78916"
 
   - code: znz_pl
     name: Zanzibar Premier League

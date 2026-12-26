@@ -77,3 +77,4 @@ Each file is one decision. A decision file is not deleted. If the project change
 | 69 | [Anchor RSSSF dates to round starts and guard Soccerway explicit-year typos](0069-rsssf-round-anchor-and-soccerway-explicit-year-guard.md) |
 | 70 | [Add South Africa playoff match overrides and Global Sports Archive Wave 1 URLs](0070-za-playoff-overrides-and-gsa-wave-1-rollout.md) |
 | 71 | [Disambiguate multi-table Global Sports Archive standings stages](0071-gsa-multi-table-standings-stage-disambiguation.md) |
+| 72 | [Expand Global Sports Archive URLs to all 48 top-flight African leagues](0072-gsa-full-top-flight-rollout.md) |
