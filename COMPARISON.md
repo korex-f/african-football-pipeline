@@ -13,9 +13,9 @@ The column Differences then gives the OpenFootball name. A submission must use t
 
 | Status | Seasons |
 |---|---|
-| NEW | 41 |
-| SAME | 691 |
-| DIFFERENT | 30 |
+| NEW | 49 |
+| SAME | 697 |
+| DIFFERENT | 34 |
 | ONLY OPENFOOTBALL | 20 |
 
 | Country | File | Pipeline | OpenFootball | Status | Differences |
@@ -69,7 +69,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | algeria | 2022-23_dz1.txt | 240 | 240 | SAME |  |
 | algeria | 2023-24_dz1.txt | 240 | 240 | SAME |  |
 | algeria | 2024-25_dz1.txt | 240 | 160 | DIFFERENT | 4 date, 80 only ours |
-| algeria | 2025-26_dz1.txt | 240 | 240 | SAME |  |
+| algeria | 2025-26_dz1.txt | 240 | 240 | DIFFERENT | 36 date, 2 score |
 | angola | 1980_ao1.txt | 42 | 42 | SAME |  |
 | angola | 1983_ao1.txt | 182 | 182 | SAME |  |
 | angola | 1984_ao1.txt | 182 | 182 | SAME |  |
@@ -133,10 +133,14 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | burkina-faso | 2002_bf1.txt | 132 | 132 | SAME |  |
 | burkina-faso | 2003-04_bf1.txt | 132 | 132 | SAME |  |
 | burkina-faso | 2004-05_bf1.txt | 182 | 182 | SAME |  |
+| burkina-faso | 2005-06_bf1.txt | 182 | 0 | NEW |  |
 | burkina-faso | 2007-08_bf1.txt | 182 | 182 | SAME |  |
 | burkina-faso | 2007_bf1.txt | 182 | 182 | SAME |  |
 | burkina-faso | 2008-09_bf1.txt | 182 | 182 | SAME |  |
+| burkina-faso | 2009-10_bf1.txt | 182 | 0 | NEW |  |
+| burkina-faso | 2010-11_bf1.txt | 182 | 0 | NEW |  |
 | burkina-faso | 2011-12_bf1.txt | 56 | 56 | SAME |  |
+| burkina-faso | 2012_bf1.txt | 56 | 0 | NEW |  |
 | burkina-faso | 2013-14_bf1.txt | 240 | 240 | SAME |  |
 | burkina-faso | 2013_bf1.txt | 240 | 240 | SAME |  |
 | burkina-faso | 2014-15_bf1.txt | 240 | 240 | SAME |  |
@@ -148,6 +152,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | burkina-faso | 2021-22_bf1.txt | 240 | 240 | SAME |  |
 | burkina-faso | 2022-23_bf1.txt | 240 | 240 | SAME |  |
 | burkina-faso | 2023-24_bf1.txt | 240 | 240 | SAME |  |
+| burkina-faso | 2024-25_bf1.txt | 240 | 0 | NEW |  |
 | burundi | 2010-11_bi1.txt | 132 | 132 | SAME |  |
 | burundi | 2010_bi1.txt | 132 | 132 | SAME |  |
 | burundi | 2011-12_bi1.txt | 132 | 132 | SAME |  |
@@ -182,8 +187,8 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | congo | 2016_cg1.txt | 377 | 377 | SAME |  |
 | congo | 2017_cg1.txt | 306 | 306 | SAME |  |
 | congo | 2019-20_cg1.txt | 154 | 154 | SAME |  |
-| congo | 2021-22_cg1.txt | 182 | 0 | NEW |  |
-| congo | 2022-23_cg1.txt | 182 | 0 | NEW |  |
+| congo | 2021-22_cg1.txt | 182 | 182 | SAME |  |
+| congo | 2022-23_cg1.txt | 182 | 182 | SAME |  |
 | congo | 2023-24_cg1.txt | 182 | 182 | SAME |  |
 | djibouti | 2011-12_dj1.txt | 90 | 90 | SAME |  |
 | djibouti | 2012-13_dj1.txt | 90 | 90 | SAME |  |
@@ -206,7 +211,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | dr-congo | 2021-22_cd1.txt | 190 | 190 | SAME |  |
 | dr-congo | 2023-24_cd1.txt | 264 | 264 | SAME |  |
 | dr-congo | 2024-25_cd1.txt | 349 | 349 | SAME |  |
-| egypt | 1995-96_eg1.txt | 240 | 0 | NEW |  |
+| egypt | 1995-96_eg1.txt | 240 | 240 | SAME |  |
 | egypt | 1997-98_eg1.txt | 240 | 240 | SAME |  |
 | egypt | 1998-99_eg1.txt | 182 | 182 | SAME |  |
 | egypt | 1999-00_eg1.txt | 182 | 182 | SAME |  |
@@ -220,7 +225,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | egypt | 2007-08_eg1.txt | 240 | 240 | SAME |  |
 | egypt | 2008-09_eg1.txt | 241 | 241 | SAME |  |
 | egypt | 2009-10_eg1.txt | 240 | 240 | SAME |  |
-| egypt | 2010-11_eg1.txt | 240 | 0 | NEW |  |
+| egypt | 2010-11_eg1.txt | 240 | 240 | SAME |  |
 | egypt | 2013-14_eg1.txt | 227 | 227 | SAME |  |
 | egypt | 2014-15_eg1.txt | 380 | 380 | SAME |  |
 | egypt | 2015-16_eg1.txt | 306 | 306 | SAME |  |
@@ -300,6 +305,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | ghana | 2012-13_gh1.txt | 240 | 240 | SAME |  |
 | ghana | 2013-14_gh1.txt | 240 | 240 | SAME |  |
 | ghana | 2014-15_gh1.txt | 240 | 240 | SAME | OpenFootball name: 2015_gh1.txt |
+| ghana | 2015-16_gh1.txt | 240 | 0 | NEW |  |
 | ghana | 2016_gh1.txt | 240 | 240 | SAME |  |
 | ghana | 2017_gh1.txt | 240 | 240 | DIFFERENT | 1 date, 1 score |
 | ghana | 2019_gh1.txt | 101 | 99 | DIFFERENT | 2 only ours |
@@ -334,7 +340,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | guinea-bissau | 2023-24_gw1.txt | 240 | 240 | SAME |  |
 | guinea-bissau | 2024-25_gw1.txt | 240 | 240 | SAME |  |
 | guinea-bissau | 2025-26_gw1.txt | 240 | 240 | SAME |  |
-| guinea-bissau | 2026_gw1.txt | 240 | 0 | NEW |  |
+| guinea-bissau | 2026_gw1.txt | 240 | 240 | SAME |  |
 | ivory-coast | 2004_ci1.txt | 182 | 182 | SAME |  |
 | ivory-coast | 2005_ci1.txt | 182 | 182 | SAME |  |
 | ivory-coast | 2006_ci1.txt | 182 | 182 | SAME |  |
@@ -385,6 +391,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | lesotho | 2023-24_ls1.txt | 240 | 240 | SAME |  |
 | lesotho | 2024-25_ls1.txt | 240 | 240 | SAME |  |
 | lesotho | 2025-26_ls1.txt | 240 | 240 | SAME |  |
+| liberia | 2013-14_lr1.txt | 132 | 0 | NEW |  |
 | liberia | 2016-17_lr1.txt | 132 | 132 | SAME |  |
 | liberia | 2019_lr1.txt | 132 | 132 | SAME |  |
 | liberia | 2020-21_lr1.txt | 132 | 132 | SAME |  |
@@ -402,8 +409,10 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | libya | 1984-85_ly1.txt | 56 | 56 | SAME |  |
 | libya | 2001-02_ly1.txt | 240 | 240 | SAME |  |
 | libya | 2003-04_ly1.txt | 182 | 182 | SAME |  |
+| libya | 2005-06_ly1.txt | 30 | 0 | NEW |  |
 | libya | 2007-08_ly1.txt | 240 | 240 | SAME |  |
 | libya | 2008-09_ly1.txt | 240 | 240 | SAME |  |
+| libya | 2017-18_ly1.txt | 12 | 0 | NEW |  |
 | malawi | 2007_mw1.txt | 210 | 210 | SAME |  |
 | malawi | 2008_mw1.txt | 210 | 210 | SAME |  |
 | malawi | 2009-10_mw1.txt | 210 | 210 | SAME |  |
@@ -427,6 +436,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | mali | 2007-08_ml1.txt | 182 | 182 | SAME |  |
 | mali | 2007_ml1.txt | 182 | 182 | SAME |  |
 | mali | 2008-09_ml1.txt | 182 | 182 | SAME |  |
+| mali | 2011-12_ml1.txt | 240 | 0 | NEW |  |
 | mali | 2012-13_ml1.txt | 240 | 240 | SAME |  |
 | mali | 2013-14_ml1.txt | 240 | 240 | SAME |  |
 | mali | 2021-22_ml1.txt | 306 | 306 | SAME |  |
@@ -450,14 +460,14 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | mauritania | 2022-23_mr1.txt | 182 | 182 | SAME |  |
 | mauritania | 2023-24_mr1.txt | 182 | 182 | SAME |  |
 | mauritania | 2024-25_mr1.txt | 240 | 240 | SAME |  |
-| mauritania | 2025-26_mr1.txt | 182 | 182 | SAME |  |
+| mauritania | 2025-26_mr1.txt | 182 | 182 | DIFFERENT | 7 date |
 | mauritius | 1998-99_mu1.txt | 28 | 28 | SAME |  |
 | mauritius | 2000-01_mu1.txt | 110 | 110 | SAME |  |
 | mauritius | 2002_mu1.txt | 132 | 132 | SAME |  |
 | mauritius | 2003-04_mu1.txt | 132 | 132 | SAME |  |
 | mauritius | 2006-07_mu1.txt | 132 | 132 | SAME |  |
 | mauritius | 2008-09_mu1.txt | 110 | 110 | SAME |  |
-| mauritius | 2013-14_mu1.txt | 90 | 0 | NEW |  |
+| mauritius | 2013-14_mu1.txt | 90 | 90 | SAME |  |
 | mauritius | 2018-19_mu1.txt | 90 | 90 | SAME |  |
 | mauritius | 2022-23_mu1.txt | 90 | 90 | SAME |  |
 | mauritius | 2023-24_mu1.txt | 90 | 90 | SAME |  |
@@ -478,8 +488,8 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | morocco | 2007-08_ma1.txt | 240 | 240 | SAME |  |
 | morocco | 2008-09_ma1.txt | 240 | 240 | SAME |  |
 | morocco | 2009-10_ma1.txt | 240 | 240 | SAME |  |
-| morocco | 2010-11_ma1.txt | 240 | 0 | NEW |  |
-| morocco | 2011-12_ma1.txt | 240 | 0 | NEW |  |
+| morocco | 2010-11_ma1.txt | 240 | 240 | SAME |  |
+| morocco | 2011-12_ma1.txt | 240 | 240 | SAME |  |
 | morocco | 2012-13_ma1.txt | 240 | 240 | SAME |  |
 | morocco | 2013-14_ma1.txt | 240 | 240 | SAME |  |
 | morocco | 2014-15_ma1.txt | 240 | 240 | SAME |  |
@@ -523,21 +533,25 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | namibia | 2009-10_na1.txt | 132 | 132 | SAME |  |
 | namibia | 2010-11_na1.txt | 132 | 132 | SAME |  |
 | namibia | 2012-13_na1.txt | 132 | 132 | SAME |  |
-| namibia | 2013-14_na1.txt | 132 | 0 | NEW |  |
+| namibia | 2013-14_na1.txt | 132 | 132 | SAME |  |
 | namibia | 2014-15_na1.txt | 240 | 240 | SAME |  |
 | namibia | 2015-16_na1.txt | 240 | 240 | SAME |  |
 | namibia | 2017-18_na1.txt | 240 | 240 | SAME |  |
 | namibia | 2022-23_na1.txt | 240 | 240 | SAME |  |
 | namibia | 2023-24_na1.txt | 240 | 240 | SAME |  |
-| namibia | 2024-25_na1.txt | 240 | 0 | NEW |  |
+| namibia | 2024-25_na1.txt | 240 | 240 | SAME |  |
 | namibia | 2025-26_na1.txt | 240 | 240 | DIFFERENT | 8 date, 1 only OpenFootball, 1 only ours |
+| niger | 2013-14_ne1.txt | 182 | 0 | NEW |  |
+| niger | 2014-15_ne1.txt | 182 | 0 | NEW |  |
+| niger | 2015-16_ne1.txt | 182 | 0 | NEW |  |
+| niger | 2016-17_ne1.txt | 182 | 0 | NEW |  |
 | niger | 2017-18_ne1.txt | 240 | 240 | SAME |  |
 | niger | 2018-19_ne1.txt | 180 | 180 | SAME |  |
 | niger | 2020-21_ne1.txt | 178 | 178 | SAME |  |
 | niger | 2021-22_ne1.txt | 182 | 182 | SAME |  |
 | niger | 2023-24_ne1.txt | 272 | 272 | SAME |  |
 | niger | 2024-25_ne1.txt | 239 | 239 | SAME |  |
-| niger | 2025-26_ne1.txt | 238 | 238 | SAME |  |
+| niger | 2025-26_ne1.txt | 240 | 238 | DIFFERENT | 2 only ours |
 | nigeria | 2003_ng1.txt | 306 | 306 | SAME |  |
 | nigeria | 2004_ng1.txt | 306 | 306 | SAME |  |
 | nigeria | 2005_ng1.txt | 380 | 380 | SAME |  |
@@ -558,7 +572,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | nigeria | 2022-23_ng1.txt | 195 | 195 | SAME |  |
 | nigeria | 2023-24_ng1.txt | 380 | 380 | SAME |  |
 | nigeria | 2024-25_ng1.txt | 380 | 380 | SAME |  |
-| nigeria | 2025-26_ng1.txt | 380 | 380 | SAME |  |
+| nigeria | 2025-26_ng1.txt | 380 | 380 | DIFFERENT | 10 date |
 | reunion | 1999.txt | 140 | 0 | NEW |  |
 | reunion | 2000.txt | 70 | 0 | NEW |  |
 | reunion | 2001.txt | 182 | 0 | NEW |  |
@@ -617,7 +631,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | senegal | 2022-23_sn1.txt | 182 | 90 | DIFFERENT | 1 date, 92 only ours, 12 year only |
 | senegal | 2023-24_sn1.txt | 182 | 182 | SAME |  |
 | senegal | 2024-25_sn1.txt | 240 | 110 | DIFFERENT | 130 only ours |
-| senegal | 2025-26_sn1.txt | 240 | 110 | DIFFERENT | 130 only ours, 1 score |
+| senegal | 2025-26_sn1.txt | 240 | 110 | DIFFERENT | 130 only ours |
 | seychelles | 2000_sc1.txt | 112 | 112 | SAME |  |
 | seychelles | 2002_sc1.txt | 143 | 143 | SAME |  |
 | seychelles | 2005_sc1.txt | 90 | 90 | SAME |  |
@@ -732,8 +746,12 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | tunisia | 2013-14_tn1.txt | 240 | 240 | SAME |  |
 | tunisia | 2014-15_tn1.txt | 240 | 240 | SAME |  |
 | tunisia | 2015-16_tn1.txt | 240 | 240 | SAME |  |
+| tunisia | 2017-18_tn1.txt | 182 | 0 | NEW |  |
 | tunisia | 2018-19_tn1.txt | 182 | 182 | SAME |  |
+| tunisia | 2019-20_tn1.txt | 182 | 0 | NEW |  |
+| tunisia | 2020-21_tn1.txt | 182 | 0 | NEW |  |
 | tunisia | 2024-25_tn1.txt | 240 | 240 | SAME |  |
+| tunisia | 2025-26_tn1.txt | 240 | 0 | NEW |  |
 | uganda | 2006-07_ug1.txt | 272 | 272 | SAME |  |
 | uganda | 2006_ug1.txt | 210 | 210 | SAME |  |
 | uganda | 2007-08_ug1.txt | 306 | 306 | SAME |  |
@@ -822,6 +840,19 @@ Only in the pipeline file:
 
 Team names (pipeline → OpenFootball):
 - CR Belouizdad → CR Bélouizdad
+
+### algeria/2025-26_dz1.txt
+
+Other score:
+- 2025-09-12 Olympique Akbou v MC Alger 0-1 (OpenFootball: 2025-10-12 Olympique Akbou v MC Alger 1-0)
+- 2026-02-13 CS Constantine v ES Sétif 2-0 (OpenFootball: 2026-02-13 CS Constantine v ES Sétif 1-0)
+
+Other date:
+- 2025-09-13 ASO Chlef v MC El Bayadh 2-0 (OpenFootball: 2025-10-13)
+- 2025-09-13 CR Belouizdad v JS Saoura 1-2 (OpenFootball: 2025-10-13)
+- 2025-09-27 ASO Chlef v MB Rouissat 1-1 (OpenFootball: 2025-10-27)
+- 2025-09-28 CR Belouizdad v CS Constantine 2-2 (OpenFootball: 2025-10-28)
+- 2025-12-25 CR Belouizdad v ES Sétif 3-1 (OpenFootball: 2025-10-25)
 
 ### djibouti/2025-26_dj1.txt
 
@@ -936,6 +967,20 @@ Team names (pipeline → OpenFootball):
 Other date:
 - 2017-09-08 Soumba FC v ASFAG 0-0 (OpenFootball: 2017-06-08)
 
+### mauritania/2025-26_mr1.txt
+
+Other date:
+- 2026-03-01 FC Inter Nouakchott v AS Douanes Nouakchott 2-3 (OpenFootball: 2026-02-28)
+- 2026-03-03 Chemal FC v Kaédi FC 2-0 (OpenFootball: 2026-03-02)
+- 2026-03-08 FC Ksar v ASC SNIM Nouadhibou 2-2 (OpenFootball: 2026-03-07)
+- 2026-03-09 ASC Corpus Police Nouakchott v FC Inter Nouakchott 0-0 (OpenFootball: 2026-03-08)
+- 2026-03-14 Chemal FC v FC Nzidane 2-0 (OpenFootball: 2026-03-13)
+
+Team names (pipeline → OpenFootball):
+- AS Pompier → AS Pompiers Nouakchott
+- Nouakchott AF → Nouakchott Académie
+- Nouakchott Kings → Nouakchott King's
+
 ### morocco/2023-24_ma1.txt
 
 Other date:
@@ -972,6 +1017,19 @@ Only in the pipeline file:
 
 Only in the OpenFootball file:
 - 2026-02-08 King Kauluma Palace FC v Chula Chula FC 0-0
+
+### niger/2025-26_ne1.txt
+
+Only in the pipeline file:
+- 2025-11-15 Urana FC v Sahel SC 0-0
+- 2025-11-23 Sahel SC v AS UAM 0-0
+
+Team names (pipeline → OpenFootball):
+- AS Garde Nationale du Niger → AS GNN
+- AS/FAN → AS FAN
+- Espoir FC de Zinder → Espoir FC
+- Renaissance Club de Boukoki → AS Renaissance
+- Tagour Provincial Club → Tagour PC
 
 ### nigeria/2009-10_ng1.txt
 
@@ -1079,6 +1137,15 @@ Other date:
 - 2022-05-22 Abia Warriors FC v Plateau United FC 2-0 (OpenFootball: 2022-05-21)
 - 2022-06-19 Abia Warriors FC v Kano Pillars FC 3-2 (OpenFootball: 2022-06-18)
 
+### nigeria/2025-26_ng1.txt
+
+Other date:
+- 2025-09-14 Bendel FC v Niger Tornadoes FC 1-0 (OpenFootball: 2025-09-13)
+- 2026-02-01 Barau FC v Ikorodu City FC 1-0 (OpenFootball: 2026-02-02)
+- 2026-02-01 El-Kanemi Warriors FC v Kun Khalifat FC 3-0 (OpenFootball: 2026-02-02)
+- 2026-02-08 Bendel FC v Enyimba FC 2-0 (OpenFootball: 2026-02-07)
+- 2026-02-08 Katsina United FC v Abia Warriors FC 2-0 (OpenFootball: 2026-02-01)
+
 ### rwanda/2024-25_rw1.txt
 
 Other date:
@@ -1173,18 +1240,19 @@ Team names (pipeline → OpenFootball):
 
 ### senegal/2025-26_sn1.txt
 
-Other score:
-- 2026-02-15 AS Pikine v ASC HLM 0-0 (OpenFootball: 2026-02-15 AS Pikine v ASC HLM (Dakar) 2-0)
-
 Only in the pipeline file:
 - 2025-11-08 AJEL de Rufisque v AS Pikine 1-0
-- 2025-12-07 AJEL de Rufisque v ASC HLM 1-1
-- 2026-03-08 AJEL de Rufisque v ASC Jaraaf 1-0
-- 2026-03-25 AJEL de Rufisque v AS Cambérène 0-0
-- 2026-05-22 AJEL de Rufisque v ASC La Linguère 2-1
+- 2025-12-07 AJEL de Rufisque v ASC HLM Nationale 1-1
+- 2026-03-08 AJEL de Rufisque v ASC Les Jaraaf 1-0
+- 2026-03-25 AJEL de Rufisque v ASC Cambérène 0-0
+- 2026-05-22 AJEL de Rufisque v ASC La Linguère de Saint-Louis 2-1
 
 Team names (pipeline → OpenFootball):
-- ASC HLM → ASC HLM (Dakar)
+- AS Dakar Sacré-Cœur → Dakar Sacré-Cœur
+- ASC Cambérène → AS Cambérène
+- ASC HLM Nationale → ASC HLM (Dakar)
+- ASC Les Jaraaf → ASC Jaraaf
+- Académie Génération Foot → Génération Foot
 - Teungueth FC → Teunguéth FC
 - Union Sportive de Gorée → US Gorée
 

@@ -1,0 +1,107 @@
+= Burkina Faso | Premier League 2012
+
+# Date       Sun Aug 12 2012 - Sat Oct 13 2012 (62d)
+# Teams      8
+# Matches    56
+# Source     https://globalsportsarchive.com/en/soccer/competition/championnat-national-premiere-division-2012/21141
+
+
+▪ Matchday 1
+  Sun Aug 12 2012
+           US Forces Armées           v AS Faso-Yennenga            1-2
+           Racing Club Bobo-Dioulasso v AS SONABEL                  0-0
+           Etoile Filante Ouagadougou v Club Bobo Sports            2-2
+           BPS Koudougou              v US Yatenga                  0-0
+
+▪ Matchday 2
+  Wed Aug 15
+           AS Faso-Yennenga           v Racing Club Bobo-Dioulasso  1-0
+           AS SONABEL                 v Etoile Filante Ouagadougou  0-0
+           Club Bobo Sports           v BPS Koudougou               0-3
+           US Yatenga                 v US Forces Armées            1-0
+
+▪ Matchday 3
+  Sun Aug 19
+           AS Faso-Yennenga           v BPS Koudougou               0-0
+           US Forces Armées           v AS SONABEL                  0-0
+           Etoile Filante Ouagadougou v US Yatenga                  2-0
+           Racing Club Bobo-Dioulasso v Club Bobo Sports            1-1
+
+▪ Matchday 4
+  Sat Aug 25
+           AS Faso-Yennenga           v Etoile Filante Ouagadougou  0-0
+           Club Bobo Sports           v US Forces Armées            1-1
+           US Yatenga                 v Racing Club Bobo-Dioulasso  0-2
+  Wed Sep 5
+           BPS Koudougou              v AS SONABEL                  1-1
+
+▪ Matchday 5
+  Wed Aug 29
+           AS SONABEL                 v Club Bobo Sports            1-1
+           US Yatenga                 v AS Faso-Yennenga            0-2
+           US Forces Armées           v BPS Koudougou               2-0
+           Racing Club Bobo-Dioulasso v Etoile Filante Ouagadougou  2-0
+
+▪ Matchday 6
+  Sat Sep 1
+           US Forces Armées           v Racing Club Bobo-Dioulasso  2-0
+           AS Faso-Yennenga           v AS SONABEL                  0-2
+           Club Bobo Sports           v US Yatenga                  3-0
+           BPS Koudougou              v Etoile Filante Ouagadougou  1-0
+
+▪ Matchday 7
+  Sat Sep 8
+           AS Faso-Yennenga           v Club Bobo Sports            3-0
+           BPS Koudougou              v Racing Club Bobo-Dioulasso  0-0
+           Etoile Filante Ouagadougou v US Forces Armées            0-0
+           AS SONABEL                 v US Yatenga                  1-0
+
+▪ Matchday 8
+  Sat Sep 15
+           AS SONABEL                 v Racing Club Bobo-Dioulasso  0-1
+           AS Faso-Yennenga           v US Forces Armées            2-0
+           Club Bobo Sports           v Etoile Filante Ouagadougou  1-2
+           US Yatenga                 v BPS Koudougou               0-0
+
+▪ Matchday 9
+  Wed Oct 10
+           Racing Club Bobo-Dioulasso v AS Faso-Yennenga            0-2
+           Club Bobo Sports           v BPS Koudougou               0-0
+           Etoile Filante Ouagadougou v AS SONABEL                  0-2
+           US Forces Armées           v US Yatenga                  2-0
+
+▪ Matchday 10
+  Sun Sep 23
+           AS SONABEL                 v US Forces Armées            1-0
+           AS Faso-Yennenga           v BPS Koudougou               0-0
+           US Yatenga                 v Etoile Filante Ouagadougou  0-0
+  Wed Oct 3
+           Club Bobo Sports           v Racing Club Bobo-Dioulasso  0-1
+
+▪ Matchday 11
+  Wed Sep 26
+           US Forces Armées           v Club Bobo Sports            2-1
+           AS SONABEL                 v BPS Koudougou               4-0
+           AS Faso-Yennenga           v Etoile Filante Ouagadougou  1-0
+           Racing Club Bobo-Dioulasso v US Yatenga                  3-0
+
+▪ Matchday 12
+  Sat Sep 29
+           Etoile Filante Ouagadougou v Racing Club Bobo-Dioulasso  0-1
+           BPS Koudougou              v US Forces Armées            0-1
+           Club Bobo Sports           v AS SONABEL                  0-1
+           AS Faso-Yennenga           v US Yatenga                  3-1
+
+▪ Matchday 13
+  Sat Oct 6
+           Racing Club Bobo-Dioulasso v US Forces Armées            1-0
+           AS SONABEL                 v AS Faso-Yennenga            2-0
+           US Yatenga                 v Club Bobo Sports            1-3
+           Etoile Filante Ouagadougou v BPS Koudougou               0-0
+
+▪ Matchday 14
+  Sat Oct 13
+           Club Bobo Sports           v AS Faso-Yennenga            1-3
+           US Forces Armées           v Etoile Filante Ouagadougou  1-0
+           Racing Club Bobo-Dioulasso v BPS Koudougou               1-0
+           US Yatenga                 v AS SONABEL                  0-1
