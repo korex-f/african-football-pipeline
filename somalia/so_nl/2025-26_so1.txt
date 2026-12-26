@@ -12,7 +12,7 @@
   Wed Feb 11 2026
            Raadsan SC         v Horseed SC          1-2
   Fri Feb 13
-           FC Badbadoo        v FC Gantaalaha       5-0
+           Muqdisho FC        v Gantaalaha Afgooye  5-0
   Sat Feb 14
            Jeenyo FC          v Muqdisho City Club  0-1
   Sun Feb 15
@@ -24,11 +24,11 @@
   Fri Apr 3
            Jazeera SC         v Raadsan SC          3-1
   Sat Apr 4
-           Horseed SC         v FC Gantaalaha       6-0
+           Horseed SC         v Gantaalaha Afgooye  6-0
   Sun Apr 5
            Elman FC           v Muqdisho City Club  0-0
   Mon Apr 6
-           Gaadiidka FC       v FC Badbadoo         1-1
+           Gaadiidka FC       v Muqdisho FC         1-1
   Tue Apr 7
            Jeenyo FC          v Dekedda SC          1-2
   Wed Apr 8
@@ -36,7 +36,7 @@
 
 ▪ Matchday 3
   Thu Apr 9
-           Raadsan SC         v FC Gantaalaha       5-1
+           Raadsan SC         v Gantaalaha Afgooye  5-1
   Fri Apr 10
            Muqdisho City Club v Jazeera SC          4-0
   Sat Apr 11
@@ -44,7 +44,7 @@
   Sun Apr 12
            Dekedda SC         v Elman FC            1-2
   Mon Apr 13
-           FC Badbadoo        v Heegan FC           0-2
+           Muqdisho FC        v Heegan FC           0-2
   Tue Apr 14
            Jeenyo FC          v Jubba FC            5-2
 
@@ -52,7 +52,7 @@
   Wed Apr 15
            Raadsan SC         v Muqdisho City Club  1-2
   Thu Apr 16
-           FC Gantaalaha      v Gaadiidka FC        1-7
+           Gantaalaha Afgooye v Gaadiidka FC        1-7
   Fri Apr 17
            Jazeera SC         v Dekedda SC          2-2
   Sat Apr 18
@@ -60,7 +60,7 @@
   Sun Apr 19
            Elman FC           v Jubba FC            4-1
   Mon Apr 20
-           FC Badbadoo        v Jeenyo FC           0-1
+           Muqdisho FC        v Jeenyo FC           0-1
 
 ▪ Matchday 5
   Tue Apr 21
@@ -68,13 +68,13 @@
   Wed Apr 22
            Muqdisho City Club v Dekedda SC          1-1
   Thu Apr 23
-           Heegan FC          v FC Gantaalaha       8-1
+           Heegan FC          v Gantaalaha Afgooye  8-1
   Fri Apr 24
            Jubba FC           v Jazeera SC          1-5
   Sat Apr 25
            Jeenyo FC          v Horseed SC          0-1
   Sun Apr 26
-           Elman FC           v FC Badbadoo         1-2
+           Elman FC           v Muqdisho FC         1-2
 
 ▪ Matchday 6
   Mon Apr 27
@@ -84,9 +84,9 @@
   Wed Apr 29
            Muqdisho City Club v Jubba FC            3-0
   Thu Apr 30
-           FC Gantaalaha      v Jeenyo FC           1-7
+           Gantaalaha Afgooye v Jeenyo FC           1-7
   Fri May 1
-           Jazeera SC         v FC Badbadoo         2-4
+           Jazeera SC         v Muqdisho FC         2-4
   Sat May 2
            Horseed SC         v Elman FC            0-3
 
@@ -98,9 +98,9 @@
   Tue May 5
            Jeenyo FC          v Gaadiidka FC        2-3
   Wed May 6
-           FC Badbadoo        v Muqdisho City Club  1-2
+           Muqdisho FC        v Muqdisho City Club  1-2
   Thu May 7
-           Elman FC           v FC Gantaalaha       5-0
+           Elman FC           v Gantaalaha Afgooye  5-0
   Fri May 8
            Jazeera SC         v Horseed SC          0-0
 
@@ -110,19 +110,19 @@
   Sun May 10
            Heegan FC          v Jeenyo FC           3-3
   Mon May 11
-           Dekedda SC         v FC Badbadoo         3-2
+           Dekedda SC         v Muqdisho FC         3-2
   Tue May 12
            Gaadiidka FC       v Elman FC            1-0
   Wed May 13
            Horseed SC         v Muqdisho City Club  1-0
   Thu May 14
-           FC Gantaalaha      v Jazeera SC          3-2
+           Gantaalaha Afgooye v Jazeera SC          3-2
 
 ▪ Matchday 9
   Fri May 15
            Raadsan SC         v Jeenyo FC           1-1
   Sat May 16
-           FC Badbadoo        v Jubba FC            4-0
+           Muqdisho FC        v Jubba FC            4-0
   Sun May 17
            Elman FC           v Heegan FC           0-2
   Mon May 18
@@ -130,11 +130,11 @@
   Tue May 19
            Gaadiidka FC       v Jazeera SC          3-0
   Wed May 20
-           Muqdisho City Club v FC Gantaalaha       5-0
+           Muqdisho City Club v Gantaalaha Afgooye  5-0
 
 ▪ Matchday 10
   Thu May 21
-           Raadsan SC         v FC Badbadoo         2-1
+           Raadsan SC         v Muqdisho FC         2-1
   Fri May 22
            Jeenyo FC          v Elman FC            0-1
   Sat May 23
@@ -142,7 +142,7 @@
   Sun May 24
            Jazeera SC         v Heegan FC           1-1
   Mon May 25
-           FC Gantaalaha      v Dekedda SC          0-5
+           Gantaalaha Afgooye v Dekedda SC          0-5
   Fri May 29
            Muqdisho City Club v Gaadiidka FC        1-1
 
@@ -150,11 +150,11 @@
   Sat May 30
            Elman FC           v Raadsan SC          3-1
   Sun May 31
-           FC Badbadoo        v Horseed SC          0-2
+           Muqdisho FC        v Horseed SC          0-2
   Mon Jun 1
            Jazeera SC         v Jeenyo FC           1-1
   Tue Jun 2
-           FC Gantaalaha      v Jubba FC            0-1
+           Gantaalaha Afgooye v Jubba FC            0-1
   Wed Jun 3
            Heegan FC          v Muqdisho City Club  1-0
   Thu Jun 4
@@ -166,7 +166,7 @@
   Sat Jun 6
            Jazeera SC         v Elman FC            0-1
   Sun Jun 7
-           FC Gantaalaha      v FC Badbadoo         2-4
+           Gantaalaha Afgooye v Muqdisho FC         2-4
   Mon Jun 8
            Muqdisho City Club v Jeenyo FC           5-2
   Tue Jun 9
@@ -178,11 +178,11 @@
   Thu Jun 11
            Raadsan SC         v Jazeera SC          2-4
   Fri Jun 12
-           FC Gantaalaha      v Horseed SC          2-6
+           Gantaalaha Afgooye v Horseed SC          2-6
   Sat Jun 13
            Muqdisho City Club v Elman FC            1-1
   Sun Jun 14
-           FC Badbadoo        v Gaadiidka FC        0-3
+           Muqdisho FC        v Gaadiidka FC        0-3
   Mon Jun 15
            Dekedda SC         v Jeenyo FC           1-1
   Tue Jun 16
@@ -190,7 +190,7 @@
 
 ▪ Matchday 14
   Wed Jun 17
-           FC Gantaalaha      v Raadsan SC          1-5
+           Gantaalaha Afgooye v Raadsan SC          1-5
   Thu Jun 18
            Jazeera SC         v Muqdisho City Club  1-3
   Fri Jun 19
@@ -198,7 +198,7 @@
   Sat Jun 20
            Elman FC           v Dekedda SC          0-1
   Sun Jun 21
-           Heegan FC          v FC Badbadoo         2-1
+           Heegan FC          v Muqdisho FC         2-1
   Mon Jun 22
            Jubba FC           v Jeenyo FC           1-0
 
@@ -206,7 +206,7 @@
   Tue Jun 23
            Muqdisho City Club v Raadsan SC          1-0
   Wed Jun 24
-           Gaadiidka FC       v FC Gantaalaha       3-3
+           Gaadiidka FC       v Gantaalaha Afgooye  3-3
   Thu Jun 25
            Dekedda SC         v Jazeera SC          1-0
   Fri Jun 26
@@ -214,7 +214,7 @@
   Sat Jun 27
            Jubba FC           v Elman FC            0-5
   Sun Jun 28
-           Jeenyo FC          v FC Badbadoo         2-2
+           Jeenyo FC          v Muqdisho FC         2-2
 
 ▪ Matchday 16
   Mon Jun 29
@@ -222,13 +222,13 @@
   Tue Jun 30
            Dekedda SC         v Muqdisho City Club  0-0
   Wed Jul 1
-           FC Gantaalaha      v Heegan FC           1-3
+           Gantaalaha Afgooye v Heegan FC           1-3
   Thu Jul 2
            Jazeera SC         v Jubba FC            4-2
   Fri Jul 3
            Horseed SC         v Jeenyo FC           1-1
   Sat Jul 4
-           FC Badbadoo        v Elman FC            1-2
+           Muqdisho FC        v Elman FC            1-2
 
 ▪ Matchday 17
   Mon Jul 6
@@ -238,9 +238,9 @@
   Wed Jul 8
            Jubba FC           v Muqdisho City Club  0-4
   Thu Jul 9
-           Jeenyo FC          v FC Gantaalaha       3-2
+           Jeenyo FC          v Gantaalaha Afgooye  3-2
   Fri Jul 10
-           FC Badbadoo        v Jazeera SC          4-1
+           Muqdisho FC        v Jazeera SC          4-1
   Sat Jul 11
            Elman FC           v Horseed SC          0-0
 
@@ -249,26 +249,26 @@
            Jubba FC           v Dekedda SC          1-7
            Raadsan SC         v Heegan FC           0-4
   Mon Jul 13
-           Muqdisho City Club v FC Badbadoo         2-1
+           Muqdisho City Club v Muqdisho FC         2-1
            Gaadiidka FC       v Jeenyo FC           2-0
   Tue Jul 14
            Horseed SC         v Jazeera SC          2-2
-           FC Gantaalaha      v Elman FC            0-2
+           Gantaalaha Afgooye v Elman FC            0-2
 
 ▪ Matchday 19
   Thu Jul 16
            Jeenyo FC          v Heegan FC           0-0
            Raadsan SC         v Jubba FC            8-2
   Fri Jul 17
-           FC Badbadoo        v Dekedda SC          1-3
+           Muqdisho FC        v Dekedda SC          1-3
            Elman FC           v Gaadiidka FC        0-2
   Sat Jul 18
            Muqdisho City Club v Horseed SC          1-1
-           Jazeera SC         v FC Gantaalaha       9-1
+           Jazeera SC         v Gantaalaha Afgooye  9-1
 
 ▪ Matchday 20
   Mon Jul 20
-           Jubba FC           v FC Badbadoo         2-7
+           Jubba FC           v Muqdisho FC         2-7
            Jeenyo FC          v Raadsan SC          0-0
   Tue Jul 21
            Dekedda SC         v Horseed SC          2-1
@@ -276,25 +276,25 @@
   Wed Jul 22
            Jazeera SC         v Gaadiidka FC        1-3
   Thu Aug 6
-           FC Gantaalaha      v Muqdisho City Club  2-4
+           Gantaalaha Afgooye v Muqdisho City Club  2-4
 
 ▪ Matchday 21
   Fri Aug 7
            Elman FC           v Jeenyo FC           0-1
-           FC Badbadoo        v Raadsan SC          4-2
+           Muqdisho FC        v Raadsan SC          4-2
   Sat Aug 8
            Heegan FC          v Jazeera SC          4-0
            Horseed SC         v Jubba FC            3-1
   Sun Aug 9
            Gaadiidka FC       v Muqdisho City Club  3-1
-           Dekedda SC         v FC Gantaalaha       5-2
+           Dekedda SC         v Gantaalaha Afgooye  5-2
 
 ▪ Matchday 22
   Tue Aug 11
-           Horseed SC         v FC Badbadoo         3-1
+           Horseed SC         v Muqdisho FC         3-1
            Raadsan SC         v Elman FC            2-6
   Wed Aug 12
-           Jubba FC           v FC Gantaalaha       1-5
+           Jubba FC           v Gantaalaha Afgooye  1-5
            Jeenyo FC          v Jazeera SC          6-0
   Thu Aug 13
            Muqdisho City Club v Heegan FC           0-1

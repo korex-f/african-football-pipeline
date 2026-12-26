@@ -881,46 +881,20 @@ Other date:
 ### angola/2025-26_ao1.txt
 
 Other date:
-- 2026-01-25 FC Onze Bravos do Maquis v Luanda City FC 1-3 (OpenFootball: 2026-01-24)
-- 2026-03-07 Desportivo da Huíla v CD 1° de Agosto 2-2 (OpenFootball: 2026-04-04)
-- 2026-03-08 Académica do Lobito v Kabuscorp SC do Palanca 1-1 (OpenFootball: 2026-03-07)
-- 2026-03-21 CD 1° de Agosto v Petro de Luanda 0-3 (OpenFootball: 2026-03-22)
-- 2026-04-18 CD 1° de Agosto v Wiliete Sport Clube 1-1 (OpenFootball: 2026-04-19)
-
-Team names (pipeline → OpenFootball):
-- CD 1° de Agosto → Clube Desportivo 1º de Agosto
-- CD Lunda Sul → Desportivo da Lunda-Sul
-- CD São Salvador do Kongo → CD São Salvador
-- CRD Libolo → Libolo
-- EC 1° de Maio → Estrela Clube 1º de Maio
-- FC Onze Bravos do Maquis → Bravos do Maqui
-- GD Sagrada Esperança → Sagrada Esperança
-- Kabuscorp SC do Palanca → Kabuscorp SC
+- 2026-01-25 Bravos do Maqui v Luanda City FC 1-3 (OpenFootball: 2026-01-24)
+- 2026-03-07 Desportivo da Huíla v Clube Desportivo 1º de Agosto 2-2 (OpenFootball: 2026-04-04)
+- 2026-03-08 Académica do Lobito v Kabuscorp SC 1-1 (OpenFootball: 2026-03-07)
+- 2026-03-21 Clube Desportivo 1º de Agosto v Petro de Luanda 0-3 (OpenFootball: 2026-03-22)
+- 2026-04-18 Clube Desportivo 1º de Agosto v Wiliete Sport Clube 1-1 (OpenFootball: 2026-04-19)
 
 ### botswana/2025-26_bw1.txt
 
 Other date:
-- 2025-11-09 Sua Flamingoes FC v Botswana Defence Force XI SC 0-1 (OpenFootball: 2025-11-08)
-- 2026-01-17 Police XI FC v Morupule Wanderers FC 0-0 (OpenFootball: 2026-01-18)
-- 2026-02-07 Nico United SC v Calendar Stars FC 0-1 (OpenFootball: 2026-02-08)
-- 2026-02-07 Police XI FC v Gaborone United SC 0-0 (OpenFootball: 2026-02-08)
-- 2026-03-14 Matebele FC v Gaborone United SC 0-3 (OpenFootball: 2026-03-13)
-
-Team names (pipeline → OpenFootball):
-- Black Lions FC → Black Lions
-- Botswana Defence Force XI SC → Botswana Defence Force XI
-- Calendar Stars FC → Calendar Stars
-- Extension Gunners FC → Extension Gunners
-- Gaborone United SC → Gaborone United
-- Jwaneng Galaxy FC → Jwaneng Galaxy
-- Mochudi Centre Chiefs SC → Centre Chiefs
-- Morupule Wanderers FC → Morupule Wanderers
-- Nico United SC → Nico United
-- Orapa United FC → Orapa United
-- Police XI FC → Police XI
-- Sua Flamingoes FC → Sua Flamingoes
-- TAFIC SC → TAFIC
-- Township Rollers FC → Township Rollers
+- 2025-11-09 Sua Flamingoes v Botswana Defence Force XI 0-1 (OpenFootball: 2025-11-08)
+- 2026-01-17 Police XI v Morupule Wanderers 0-0 (OpenFootball: 2026-01-18)
+- 2026-02-07 Nico United v Calendar Stars 0-1 (OpenFootball: 2026-02-08)
+- 2026-02-07 Police XI v Gaborone United 0-0 (OpenFootball: 2026-02-08)
+- 2026-03-14 Matebele FC v Gaborone United 0-3 (OpenFootball: 2026-03-13)
 
 ### djibouti/2025-26_dj1.txt
 
@@ -1001,34 +975,12 @@ Team names (pipeline → OpenFootball):
 ### ethiopia/2025-26_et1.txt
 
 Other score:
-- 2026-01-04 Negele Arsi FC v Mechal SC 2-0 (OpenFootball: 2026-05-14 Negele Arsii v Defence 0-4)
-- 2026-05-14 Mechal SC v Negele Arsi FC 4-0 (OpenFootball: 2026-01-04 Defence v Negele Arsii 0-2)
+- 2026-01-04 Negele Arsii v Defence 2-0 (OpenFootball: 2026-05-14 Negele Arsii v Defence 0-4)
+- 2026-05-14 Defence v Negele Arsii 4-0 (OpenFootball: 2026-01-04 Defence v Negele Arsii 0-2)
 
 Other date:
-- 2026-02-10 Fasil Kenema FC v Hadiya Hossana FC 0-1 (OpenFootball: 2026-02-09)
-- 2026-06-21 Midre Genet Shire SC v Kidus Giorgis SA 0-0 (OpenFootball: 2026-06-22)
-
-Team names (pipeline → OpenFootball):
-- Adama Ketema FC → Adama City
-- Arba Minch Ketema FC → Arba Minch City
-- Bahir Dar Ketema FC → Bahir Dar City
-- Dire Dawa Ketema SC → Dire Dawa City
-- Ethio Electric SC → EEPCO
-- Ethiopia Bunna SC → Ethiopian Coffee
-- Ethiopia Medin SC → Ethiopia Medhin
-- Ethiopia Nigd Bank SA → Commercial Bank of Ethiopia
-- Fasil Kenema FC → Fasil City
-- Hadiya Hossana FC → Hadiya Hossana
-- Hawassa Ketema FC → Awassa City
-- Kidus Giorgis SA → Saint George
-- Mechal SC → Defence
-- Mekele 70 Enderta SC → Mekelle 70 Enderta
-- Midre Genet Shire SC → Midre Genet Shire
-- Negele Arsi FC → Negele Arsii
-- Sheger Ketema SC → Sheger City
-- Sidama Bunna SC → Sidama Coffee
-- Wolaita Dicha SC → Welayta Dicha
-- Wolwalo Adigrat University FC → Welwalo Adigrat University
+- 2026-02-10 Fasil City v Hadiya Hossana 0-1 (OpenFootball: 2026-02-09)
+- 2026-06-21 Midre Genet Shire v Saint George 0-0 (OpenFootball: 2026-06-22)
 
 ### ghana/2017_gh1.txt
 
@@ -1070,64 +1022,114 @@ Other date:
 ### kenya/2022-23_ke1.txt
 
 Other score:
-- 2023-01-25 Nzoia Sugar FC v Vihiga Bullets FC 2-1 (OpenFootball: 2023-01-25 Nzoia Sugar FC v Vihiga Bullets FC 2-0)
+- 2023-01-25 Nzoia Sugar Bungoma v Vihiga Bullets Mbale 2-1 (OpenFootball: 2023-01-25 Nzoia Sugar FC v Vihiga Bullets FC 2-0)
 
 Other date:
-- 2022-11-19 Bandari FC Mombasa v Sofapaka FC 2-1 (OpenFootball: 2022-11-20)
-- 2023-01-14 Bidco United FC v Posta Rangers FC 2-1 (OpenFootball: 2023-01-15)
-- 2023-02-04 Bidco United FC v Kenya Police FC 0-1 (OpenFootball: 2023-02-05)
-- 2023-02-18 Bidco United FC v Sofapaka FC 2-0 (OpenFootball: 2023-02-19)
-- 2023-03-08 Bidco United FC v Nairobi City Stars FC 0-0 (OpenFootball: 2023-03-07)
+- 2022-11-19 Bandari FC Mombasa v Sofapaka Nairobi 2-1 (OpenFootball: 2022-11-20)
+- 2023-01-14 Bidco United Thika v Posta Rangers Nairobi 2-1 (OpenFootball: 2023-01-15)
+- 2023-02-04 Bidco United Thika v Kenya Police FC Nairobi 0-1 (OpenFootball: 2023-02-05)
+- 2023-02-18 Bidco United Thika v Sofapaka Nairobi 2-0 (OpenFootball: 2023-02-19)
+- 2023-03-08 Bidco United Thika v Nairobi City Stars Nairobi 0-0 (OpenFootball: 2023-03-07)
 
 Team names (pipeline → OpenFootball):
 - AFC Leopards SC → AFC Leopards
 - Bandari FC Mombasa → Bandari FC
-- Kenya Commercial Bank FC → KCB FC
+- Bidco United Thika → Bidco United FC
+- FC Talanta Nairobi → FC Talanta
+- Gor Mahia Nairobi → Gor Mahia FC
+- Kakamega Homeboyz Kakamega → Kakamega Homeboyz FC
+- Kariobangi Sharks Nairobi → Kariobangi Sharks FC
+- Kenya Commercial Bank Nairobi → KCB FC
+- Kenya Police FC Nairobi → Kenya Police FC
+- Mathare United Nairobi → Mathare United FC
+- Nairobi City Stars Nairobi → Nairobi City Stars FC
+- Nzoia Sugar Bungoma → Nzoia Sugar FC
+- Posta Rangers Nairobi → Posta Rangers FC
+- Sofapaka Nairobi → Sofapaka FC
+- Ulinzi Stars Thika → Ulinzi Stars FC
+- Vihiga Bullets Mbale → Vihiga Bullets FC
+- Wazito FC Nairobi → Wazito FC
 
 ### kenya/2023-24_ke1.txt
 
 Other date:
-- 2023-09-02 Bidco United FC v Nairobi City Stars FC 1-1 (OpenFootball: 2023-09-03)
-- 2023-12-02 Kakamega Homeboyz FC v Bidco United FC 1-0 (OpenFootball: 2023-12-03)
-- 2024-05-18 Bandari FC Mombasa v Sofapaka FC 2-2 (OpenFootball: 2024-05-19)
-- 2024-05-18 Gor Mahia FC v Wazito FC 3-0 (OpenFootball: 2024-05-19)
-- 2024-05-19 Kariobangi Sharks FC v Shabana FC 2-1 (OpenFootball: 2024-05-18)
+- 2023-09-02 Bidco United Thika v Nairobi City Stars Nairobi 1-1 (OpenFootball: 2023-09-03)
+- 2023-12-02 Kakamega Homeboyz Kakamega v Bidco United Thika 1-0 (OpenFootball: 2023-12-03)
+- 2024-05-18 Bandari FC Mombasa v Sofapaka Nairobi 2-2 (OpenFootball: 2024-05-19)
+- 2024-05-18 Gor Mahia Nairobi v Muhoroni Youth Muhoroni 3-0 (OpenFootball: 2024-05-19)
+- 2024-05-19 Kariobangi Sharks Nairobi v Shabana FC Kisii 2-1 (OpenFootball: 2024-05-18)
 
 Team names (pipeline → OpenFootball):
 - AFC Leopards SC → AFC Leopards
 - Bandari FC Mombasa → Bandari FC
-- Kenya Commercial Bank FC → KCB FC
-- Murang'a SEAL FC → Murang'a Seal FC
-- Wazito FC → Muhoroni Youth FC
+- Bidco United Thika → Bidco United FC
+- FC Talanta Nairobi → FC Talanta
+- Gor Mahia Nairobi → Gor Mahia FC
+- Kakamega Homeboyz Kakamega → Kakamega Homeboyz FC
+- Kariobangi Sharks Nairobi → Kariobangi Sharks FC
+- Kenya Commercial Bank Nairobi → KCB FC
+- Kenya Police FC Nairobi → Kenya Police FC
+- Muhoroni Youth Muhoroni → Muhoroni Youth FC
+- Muranga SEA → Murang'a Seal FC
+- Nairobi City Stars Nairobi → Nairobi City Stars FC
+- Nzoia Sugar Bungoma → Nzoia Sugar FC
+- Posta Rangers Nairobi → Posta Rangers FC
+- Shabana FC Kisii → Shabana FC
+- Sofapaka Nairobi → Sofapaka FC
+- Ulinzi Stars Thika → Ulinzi Stars FC
 
 ### kenya/2024-25_ke1.txt
 
 Other date:
-- 2024-09-29 Kakamega Homeboyz FC v Kariobangi Sharks FC 0-1 (OpenFootball: 2024-09-30)
-- 2024-10-20 Kenya Commercial Bank FC v Kakamega Homeboyz FC 4-1 (OpenFootball: 2024-10-19)
-- 2024-12-07 Bandari FC Mombasa v Kenya Commercial Bank FC 1-1 (OpenFootball: 2024-12-08)
-- 2025-01-27 Mara Sugar FC v Kenya Police FC 0-1 (OpenFootball: 2025-01-26)
-- 2025-04-05 Kariobangi Sharks FC v FC Talanta 2-1 (OpenFootball: 2025-04-06)
+- 2024-09-29 Kakamega Homeboyz Kakamega v Kariobangi Sharks Nairobi 0-1 (OpenFootball: 2024-09-30)
+- 2024-10-20 Kenya Commercial Bank Nairobi v Kakamega Homeboyz Kakamega 4-1 (OpenFootball: 2024-10-19)
+- 2024-12-07 Bandari FC Mombasa v Kenya Commercial Bank Nairobi 1-1 (OpenFootball: 2024-12-08)
+- 2025-01-27 Mara Sugar FC Narok v Kenya Police FC Nairobi 0-1 (OpenFootball: 2025-01-26)
+- 2025-04-05 Kariobangi Sharks Nairobi v FC Talanta Nairobi 2-1 (OpenFootball: 2025-04-06)
 
 Team names (pipeline → OpenFootball):
 - AFC Leopards SC → AFC Leopards
 - Bandari FC Mombasa → Bandari FC
-- Kenya Commercial Bank FC → KCB FC
-- Murang'a SEAL FC → Murang'a Seal FC
+- Bidco United Thika → Bidco United FC
+- FC Talanta Nairobi → FC Talanta
+- Gor Mahia Nairobi → Gor Mahia FC
+- Kakamega Homeboyz Kakamega → Kakamega Homeboyz FC
+- Kariobangi Sharks Nairobi → Kariobangi Sharks FC
+- Kenya Commercial Bank Nairobi → KCB FC
+- Kenya Police FC Nairobi → Kenya Police FC
+- Mara Sugar FC Narok → Mara Sugar FC
+- Mathare United Nairobi → Mathare United FC
+- Muranga SEA → Murang'a Seal FC
+- Nairobi City Stars Nairobi → Nairobi City Stars FC
+- Posta Rangers Nairobi → Posta Rangers FC
+- Shabana FC Kisii → Shabana FC
+- Sofapaka Nairobi → Sofapaka FC
+- Ulinzi Stars Thika → Ulinzi Stars FC
 
 ### kenya/2025-26_ke1.txt
 
 Other date:
-- 2025-12-06 Kenya Commercial Bank FC v Sofapaka FC 1-0 (OpenFootball: 2025-12-07)
-- 2026-02-22 Shabana FC v Tusker FC 1-0 (OpenFootball: 2026-02-21)
-- 2026-03-28 AP's Bomet FC v Nairobi United FC 0-0 (OpenFootball: 2026-03-29)
+- 2025-12-06 Kenya Commercial Bank Nairobi v Sofapaka Nairobi 1-0 (OpenFootball: 2025-12-07)
+- 2026-02-22 Shabana FC Kisii v Tusker FC 1-0 (OpenFootball: 2026-02-21)
+- 2026-03-28 APS Bomet FC v Nairobi United 0-0 (OpenFootball: 2026-03-29)
 
 Team names (pipeline → OpenFootball):
 - AFC Leopards SC → AFC Leopards
-- AP's Bomet FC → APS Bomet FC
 - Bandari FC Mombasa → Bandari FC
-- Kenya Commercial Bank FC → KCB FC
-- Murang'a SEAL FC → Murang'a Seal FC
+- Bidco United Thika → Bidco United FC
+- Gor Mahia Nairobi → Gor Mahia FC
+- Kakamega Homeboyz Kakamega → Kakamega Homeboyz FC
+- Kariobangi Sharks Nairobi → Kariobangi Sharks FC
+- Kenya Commercial Bank Nairobi → KCB FC
+- Kenya Police FC Nairobi → Kenya Police FC
+- Mara Sugar FC Narok → Mara Sugar FC
+- Mathare United Nairobi → Mathare United FC
+- Muranga SEA → Murang'a Seal FC
+- Nairobi United → Nairobi United FC
+- Posta Rangers Nairobi → Posta Rangers FC
+- Shabana FC Kisii → Shabana FC
+- Sofapaka Nairobi → Sofapaka FC
+- Ulinzi Stars Thika → Ulinzi Stars FC
 
 ### mauritania/2025-26_mr1.txt
 
@@ -1137,11 +1139,6 @@ Other date:
 - 2026-03-08 FC Ksar v ASC SNIM Nouadhibou 2-2 (OpenFootball: 2026-03-07)
 - 2026-03-09 ASC Corpus Police Nouakchott v FC Inter Nouakchott 0-0 (OpenFootball: 2026-03-08)
 - 2026-03-14 Chemal FC v FC Nzidane 2-0 (OpenFootball: 2026-03-13)
-
-Team names (pipeline → OpenFootball):
-- AS Pompier → AS Pompiers Nouakchott
-- Nouakchott AF → Nouakchott Académie
-- Nouakchott Kings → Nouakchott King's
 
 ### morocco/2023-24_ma1.txt
 
@@ -1185,13 +1182,6 @@ Only in the OpenFootball file:
 Only in the pipeline file:
 - 2025-11-15 Urana FC v Sahel SC 0-0
 - 2025-11-23 Sahel SC v AS UAM 0-0
-
-Team names (pipeline → OpenFootball):
-- AS Garde Nationale du Niger → AS GNN
-- AS/FAN → AS FAN
-- Espoir FC de Zinder → Espoir FC
-- Renaissance Club de Boukoki → AS Renaissance
-- Tagour Provincial Club → Tagour PC
 
 ### nigeria/2009-10_ng1.txt
 
@@ -1404,17 +1394,13 @@ Team names (pipeline → OpenFootball):
 
 Only in the pipeline file:
 - 2025-11-08 AJEL de Rufisque v AS Pikine 1-0
-- 2025-12-07 AJEL de Rufisque v ASC HLM Nationale 1-1
-- 2026-03-08 AJEL de Rufisque v ASC Les Jaraaf 1-0
-- 2026-03-25 AJEL de Rufisque v ASC Cambérène 0-0
-- 2026-05-22 AJEL de Rufisque v ASC La Linguère de Saint-Louis 2-1
+- 2025-12-07 AJEL de Rufisque v ASC HLM 1-1
+- 2026-03-08 AJEL de Rufisque v ASC Jaraaf 1-0
+- 2026-03-25 AJEL de Rufisque v AS Cambérène 0-0
+- 2026-05-22 AJEL de Rufisque v ASC La Linguère 2-1
 
 Team names (pipeline → OpenFootball):
-- AS Dakar Sacré-Cœur → Dakar Sacré-Cœur
-- ASC Cambérène → AS Cambérène
-- ASC HLM Nationale → ASC HLM (Dakar)
-- ASC Les Jaraaf → ASC Jaraaf
-- Académie Génération Foot → Génération Foot
+- ASC HLM → ASC HLM (Dakar)
 - Teungueth FC → Teunguéth FC
 - Union Sportive de Gorée → US Gorée
 
@@ -1422,14 +1408,10 @@ Team names (pipeline → OpenFootball):
 
 Other date:
 - 2026-07-20 Jeenyo FC v Raadsan SC 0-0 (OpenFootball: 2026-02-20)
-- 2026-07-20 Jubba FC v FC Badbadoo 2-7 (OpenFootball: 2026-02-20)
+- 2026-07-20 Jubba FC v Muqdisho FC 2-7 (OpenFootball: 2026-02-20)
 - 2026-07-21 Dekedda SC v Horseed SC 2-1 (OpenFootball: 2026-02-21)
 - 2026-07-21 Heegan FC v Elman FC 2-1 (OpenFootball: 2026-02-21)
 - 2026-07-22 Jazeera SC v Gaadiidka FC 1-3 (OpenFootball: 2026-02-22)
-
-Team names (pipeline → OpenFootball):
-- FC Badbadoo → Muqdisho FC
-- FC Gantaalaha → Gantaalaha Afgooye
 
 ### tanzania/2020-21_tz1.txt
 
@@ -1437,25 +1419,25 @@ Other date:
 - 2021-04-15 Coastal Union v Azam FC 2-1 (OpenFootball: 2021-02-11)
 - 2021-06-22 Gwambina v Dodoma Jiji 2-0 (OpenFootball: 2021-06-23)
 - 2021-07-08 Coastal Union v Mwadui 5-0 (OpenFootball: 2021-07-15)
-- 2021-07-08 Dodoma Jiji v Mtibwa Sugar SC 0-0 (OpenFootball: 2021-07-15)
-- 2021-07-08 Kinondoni Municipal Council FC v JKT Tanzania SC 5-2 (OpenFootball: 2021-07-15)
+- 2021-07-08 Dodoma Jiji v Mtibwa Sugar 0-0 (OpenFootball: 2021-07-15)
+- 2021-07-08 KMC v JKT Tanzania 5-2 (OpenFootball: 2021-07-15)
 
 Team names (pipeline → OpenFootball):
 - Biashara United → Biashara United FC
 - Coastal Union → Coastal Union FC
 - Dodoma Jiji → Dodoma Jiji FC
 - Gwambina → Gwambina FC
-- Ihefu SC → Ihefu FC
-- JKT Tanzania SC → JKT Tanzania FC
+- JKT Tanzania → JKT Tanzania FC
+- KMC → KMC FC
 - Kagera Sugar → Kagera Sugar FC
-- Kinondoni Municipal Council FC → KMC FC
-- Mbeya City Council FC → Mbeya City FC
-- Mtibwa Sugar SC → Mtibwa Sugar FC
+- Mbeya City → Mbeya City FC
+- Mtibwa Sugar → Mtibwa Sugar FC
 - Mwadui → Mwadui FC
 - Namungo → Namungo FC
 - Polisi Tanzania → Polisi Tanzania FC
+- Prisons Mbeya → Tanzania Prisons FC
 - Ruvu Shooting → Ruvu Shooting FC
-- Tanzania Prisons SC → Tanzania Prisons FC
+- Singida Black Stars → Ihefu FC
 - Young Africans → Young Africans SC
 
 ### tanzania/2021-22_tz1.txt
@@ -1472,31 +1454,32 @@ Team names (pipeline → OpenFootball):
 - Coastal Union → Coastal Union FC
 - Dodoma Jiji → Dodoma Jiji FC
 - Geita Gold → Geita Gold FC
+- KMC → KMC FC
 - Kagera Sugar → Kagera Sugar FC
-- Kinondoni Municipal Council FC → KMC FC
-- Mbeya City Council FC → Mbeya City FC
+- Mbeya City → Mbeya City FC
 - Mbeya Kwanza → Mbeya Kwanza FC
-- Mtibwa Sugar SC → Mtibwa Sugar FC
+- Mtibwa Sugar → Mtibwa Sugar FC
 - Namungo → Namungo FC
 - Polisi Tanzania → Polisi Tanzania FC
+- Prisons Mbeya → Tanzania Prisons FC
 - Ruvu Shooting → Ruvu Shooting FC
-- Tanzania Prisons SC → Tanzania Prisons FC
 - Young Africans → Young Africans SC
 
 ### uganda/2025-26_ug1.txt
 
 Other date:
-- 2025-12-05 Express FC v Calvary FC 4-0 (OpenFootball: 2025-12-04)
-- 2025-12-05 Uganda Revenue Authority FC v Kitara FC 0-1 (OpenFootball: 2025-12-04)
+- 2025-12-05 Express FC v Calvary FC Yumbe 4-0 (OpenFootball: 2025-12-04)
+- 2025-12-05 URA SC Kampala v Kitara FC 0-1 (OpenFootball: 2025-12-04)
 - 2026-03-03 Kitara FC v Entebbe UPPC FC 2-0 (OpenFootball: 2026-03-02)
 - 2026-03-03 NEC FC v UPDF FC Bombo 1-0 (OpenFootball: 2026-03-02)
 - 2026-03-03 Police FC v BUL FC 0-2 (OpenFootball: 2026-03-02)
 
 Team names (pipeline → OpenFootball):
-- Buhimba United Saints FC → Buhimba United Saints
+- Calvary FC Yumbe → Calvary FC
+- Mbarara City → Mbarara City FC
 - SC Villa Kampala → SC Villa
 - UPDF FC Bombo → UPDF FC
-- Uganda Revenue Authority FC → URA FC
+- URA SC Kampala → URA FC
 
 ### zambia/2024-25_zm1.txt
 
@@ -1572,21 +1555,8 @@ Team names (pipeline → OpenFootball):
 ### zimbabwe/2026_zw1.txt
 
 Other date:
-- 2026-03-07 TelOne FC v Dynamos FC 1-2 (OpenFootball: 2026-03-08)
+- 2026-03-07 TelOne FC v Dynamos 1-2 (OpenFootball: 2026-03-08)
 - 2026-07-26 MWOS FC v FC Platinum 2-0 (OpenFootball: 2026-07-25)
 
 Only in the pipeline file:
-- 2026-04-13 MWOS FC v Simba Bhora FC 1-0
-
-Team names (pipeline → OpenFootball):
-- Agama FC → Agama
-- Bulawayo Chiefs FC → Bulawayo Chiefs
-- CAPS United FC → CAPS United
-- Chicken Inn FC → Chicken Inn
-- Dynamos FC → Dynamos
-- Hard Rock FC → Hardrock
-- Herentals College FC → Herentals College
-- Highlanders FC → Highlanders
-- Manica Diamonds FC → Manica Diamonds
-- Ngezi Platinum Stars FC → Ngezi Platinum
-- Simba Bhora FC → Simba Bhora
+- 2026-04-13 MWOS FC v Simba Bhora 1-0

@@ -8,7 +8,7 @@
 
 ▪ Matchday 1
   Sat Aug 24 2019
-           Jeunesse Sportive Kairouanaise v AS Soliman                      1-2
+           Jeunesse Sportive Kairouanaise v AS Solimane                     1-2
            Club Africain                  v Stade Tunisien Tunis            3-0
            US Tataouine                   v Espérance Sportive de Tunis     0-1
   Sun Aug 25
@@ -23,7 +23,7 @@
 ▪ Matchday 2
   Wed Aug 28
            Club Sportif de Hammam-Lif     v Club Africain                   0-1
-           AS Soliman                     v US Tataouine                    1-1
+           AS Solimane                    v US Tataouine                    1-1
            Stade Tunisien Tunis           v CS Chebba                       0-0
            Club Sportif Sfaxien           v ES Metlaoui                     1-0
   Thu Aug 29
@@ -35,7 +35,7 @@
 
 ▪ Matchday 3
   Tue Sep 24
-           Club Athlétique Bizertin       v AS Soliman                      2-1
+           Club Athlétique Bizertin       v AS Solimane                     2-1
            CS Chebba                      v Club Africain                   0-2
            Jeunesse Sportive Kairouanaise v Club Sportif Sfaxien            2-3
            US Tataouine                   v US Ben Guerdane                 0-1
@@ -55,12 +55,12 @@
            Étoile Sportive du Sahel       v Jeunesse Sportive Kairouanaise  2-0
            Club Sportif Sfaxien           v US Tataouine                    1-0
   Sun Jan 5 2020
-           AS Soliman                     v Espérance Sportive de Tunis     0-1
+           AS Solimane                    v Espérance Sportive de Tunis     0-1
 
 ▪ Matchday 5
   Wed Oct 23 2019
            Club Athlétique Bizertin       v Club Sportif Sfaxien            1-2
-           AS Soliman                     v Club Sportif de Hammam-Lif      1-2
+           AS Solimane                    v Club Sportif de Hammam-Lif      1-2
            Jeunesse Sportive Kairouanaise v Stade Tunisien Tunis            0-1
            Union Sportive Monastirienne   v CS Chebba                       2-0
   Thu Oct 24
@@ -72,7 +72,7 @@
   Sun Oct 27
            Club Africain                  v Jeunesse Sportive Kairouanaise  2-0
            Club Sportif de Hammam-Lif     v Union Sportive Monastirienne    1-1
-           US Ben Guerdane                v AS Soliman                      2-1
+           US Ben Guerdane                v AS Solimane                     2-1
            CS Chebba                      v ES Metlaoui                     2-0
            Étoile Sportive du Sahel       v Club Athlétique Bizertin        1-2
            Club Sportif Sfaxien           v Espérance Sportive de Tunis     0-2
@@ -84,7 +84,7 @@
            Jeunesse Sportive Kairouanaise v CS Chebba                       1-3
   Sun Nov 3
            US Ben Guerdane                v Club Sportif de Hammam-Lif      4-2
-           AS Soliman                     v Club Sportif Sfaxien            1-2
+           AS Solimane                    v Club Sportif Sfaxien            1-2
            ES Metlaoui                    v Union Sportive Monastirienne    2-2
            US Tataouine                   v Club Africain                   0-2
   Wed Jan 15 2020
@@ -98,7 +98,7 @@
            Club Africain                  v Club Athlétique Bizertin        2-0
            Club Sportif de Hammam-Lif     v ES Metlaoui                     0-0
            CS Chebba                      v US Tataouine                    0-0
-           Étoile Sportive du Sahel       v AS Soliman                      1-0
+           Étoile Sportive du Sahel       v AS Solimane                     1-0
            Stade Tunisien Tunis           v Espérance Sportive de Tunis     0-0
 
 ▪ Matchday 9
@@ -108,14 +108,14 @@
   Sun Nov 24
            Club Athlétique Bizertin       v CS Chebba                       2-0
            US Ben Guerdane                v Étoile Sportive du Sahel        1-1
-           AS Soliman                     v Stade Tunisien Tunis            2-0
+           AS Solimane                    v Stade Tunisien Tunis            2-0
            Jeunesse Sportive Kairouanaise v ES Metlaoui                     1-0
   Sun Jan 19 2020
            Espérance Sportive de Tunis    v Club Africain                   2-1
 
 ▪ Matchday 10
   Sat Nov 30 2019
-           Club Africain                  v AS Soliman                      2-0
+           Club Africain                  v AS Solimane                     2-0
            ES Metlaoui                    v US Tataouine                    1-0
   Sun Dec 1
            Union Sportive Monastirienne   v Club Athlétique Bizertin        2-0
@@ -131,7 +131,7 @@
            Club Athlétique Bizertin       v ES Metlaoui                     1-1
            US Ben Guerdane                v Club Africain                   0-0
   Sun Dec 8
-           AS Soliman                     v CS Chebba                       4-2
+           AS Solimane                    v CS Chebba                       4-2
            US Tataouine                   v Jeunesse Sportive Kairouanaise  1-0
            Club Sportif Sfaxien           v Stade Tunisien Tunis            1-2
   Wed Dec 11
@@ -141,7 +141,7 @@
 
 ▪ Matchday 12
   Sat Dec 14 2019
-           Union Sportive Monastirienne   v AS Soliman                      0-0
+           Union Sportive Monastirienne   v AS Solimane                     0-0
   Sun Dec 15
            Club Sportif de Hammam-Lif     v US Tataouine                    2-1
            CS Chebba                      v US Ben Guerdane                 3-1
@@ -157,7 +157,7 @@
            US Ben Guerdane                v Union Sportive Monastirienne    0-2
            Stade Tunisien Tunis           v Club Sportif de Hammam-Lif      2-0
   Sun Dec 29
-           AS Soliman                     v ES Metlaoui                     1-0
+           AS Solimane                    v ES Metlaoui                     1-0
            Club Sportif Sfaxien           v CS Chebba                       2-0
   Tue Dec 31
            Espérance Sportive de Tunis    v Jeunesse Sportive Kairouanaise  7-1
@@ -172,7 +172,7 @@
            Club Sportif Sfaxien           v Union Sportive Monastirienne    1-0
            Stade Tunisien Tunis           v Club Africain                   1-0
            US Ben Guerdane                v ES Metlaoui                     2-2
-           AS Soliman                     v Jeunesse Sportive Kairouanaise  2-0
+           AS Solimane                    v Jeunesse Sportive Kairouanaise  2-0
            Espérance Sportive de Tunis    v US Tataouine                    1-1
 
 ▪ Matchday 15
@@ -183,7 +183,7 @@
   Sun Feb 16
            Club Africain                  v Club Sportif de Hammam-Lif      0-0
            Jeunesse Sportive Kairouanaise v US Ben Guerdane                 0-1
-           US Tataouine                   v AS Soliman                      1-0
+           US Tataouine                   v AS Solimane                     1-0
   Wed Feb 19
            Club Athlétique Bizertin       v Espérance Sportive de Tunis     0-2
 
@@ -195,14 +195,14 @@
   Sun Feb 23
            Club Sportif de Hammam-Lif     v Espérance Sportive de Tunis     0-1
            Stade Tunisien Tunis           v Union Sportive Monastirienne    0-4
-           AS Soliman                     v Club Athlétique Bizertin        2-0
+           AS Solimane                    v Club Athlétique Bizertin        2-0
            Club Sportif Sfaxien           v Jeunesse Sportive Kairouanaise  2-1
 
 ▪ Matchday 17
   Sat Aug 1
            Club Athlétique Bizertin       v US Ben Guerdane                 0-0
            Jeunesse Sportive Kairouanaise v Étoile Sportive du Sahel        1-3
-           Espérance Sportive de Tunis    v AS Soliman                      2-1
+           Espérance Sportive de Tunis    v AS Solimane                     2-1
   Sun Aug 2
            CS Chebba                      v Club Sportif de Hammam-Lif      3-0
            ES Metlaoui                    v Stade Tunisien Tunis            2-1
@@ -211,7 +211,7 @@
 
 ▪ Matchday 18
   Sat Aug 8
-           Club Sportif de Hammam-Lif     v AS Soliman                      1-1
+           Club Sportif de Hammam-Lif     v AS Solimane                     1-1
            Stade Tunisien Tunis           v Jeunesse Sportive Kairouanaise  0-1
            US Ben Guerdane                v Espérance Sportive de Tunis     0-0
            CS Chebba                      v Union Sportive Monastirienne    2-3
@@ -222,7 +222,7 @@
 
 ▪ Matchday 19
   Tue Aug 11
-           AS Soliman                     v US Ben Guerdane                 0-2
+           AS Solimane                    v US Ben Guerdane                 0-2
            Union Sportive Monastirienne   v Club Sportif de Hammam-Lif      3-1
   Wed Aug 12
            Club Athlétique Bizertin       v Étoile Sportive du Sahel        2-2
@@ -237,14 +237,14 @@
            Club Sportif de Hammam-Lif     v US Ben Guerdane                 1-2
   Sun Aug 16
            Stade Tunisien Tunis           v Club Athlétique Bizertin        0-0
-           Club Sportif Sfaxien           v AS Soliman                      1-0
+           Club Sportif Sfaxien           v AS Solimane                     1-0
            CS Chebba                      v Jeunesse Sportive Kairouanaise  4-1
            Union Sportive Monastirienne   v ES Metlaoui                     1-1
            Club Africain                  v US Tataouine                    1-1
 
 ▪ Matchday 21
   Sat Aug 22
-           AS Soliman                     v Étoile Sportive du Sahel        2-0
+           AS Solimane                    v Étoile Sportive du Sahel        2-0
            ES Metlaoui                    v Club Sportif de Hammam-Lif      1-1
            Club Athlétique Bizertin       v Club Africain                   0-1
            US Ben Guerdane                v Club Sportif Sfaxien            0-4
@@ -259,7 +259,7 @@
            Club Sportif de Hammam-Lif     v Club Sportif Sfaxien            2-1
   Wed Aug 26
            CS Chebba                      v Club Athlétique Bizertin        0-0
-           Stade Tunisien Tunis           v AS Soliman                      1-0
+           Stade Tunisien Tunis           v AS Solimane                     1-0
            ES Metlaoui                    v Jeunesse Sportive Kairouanaise  2-0
            Union Sportive Monastirienne   v US Tataouine                    1-1
            Club Africain                  v Espérance Sportive de Tunis     0-0
@@ -270,7 +270,7 @@
            Club Athlétique Bizertin       v Union Sportive Monastirienne    2-1
            US Tataouine                   v ES Metlaoui                     3-1
   Sun Aug 30
-           AS Soliman                     v Club Africain                   2-0
+           AS Solimane                    v Club Africain                   2-0
            Club Sportif Sfaxien           v Étoile Sportive du Sahel        2-1
            US Ben Guerdane                v Stade Tunisien Tunis            2-2
            Espérance Sportive de Tunis    v CS Chebba                       1-1
@@ -278,7 +278,7 @@
 ▪ Matchday 24
   Sat Sep 5
            ES Metlaoui                    v Club Athlétique Bizertin        0-0
-           CS Chebba                      v AS Soliman                      3-3
+           CS Chebba                      v AS Solimane                     3-3
            Club Sportif de Hammam-Lif     v Étoile Sportive du Sahel        1-0
            Jeunesse Sportive Kairouanaise v US Tataouine                    0-0
            Club Africain                  v US Ben Guerdane                 1-0
@@ -292,7 +292,7 @@
            US Tataouine                   v Club Sportif de Hammam-Lif      1-1
            Club Sportif Sfaxien           v Club Africain                   1-0
            US Ben Guerdane                v CS Chebba                       0-0
-           AS Soliman                     v Union Sportive Monastirienne    1-2
+           AS Solimane                    v Union Sportive Monastirienne    1-2
            Espérance Sportive de Tunis    v ES Metlaoui                     2-1
            Club Athlétique Bizertin       v Jeunesse Sportive Kairouanaise  1-0
            Étoile Sportive du Sahel       v Stade Tunisien Tunis            2-1
@@ -301,7 +301,7 @@
   Sun Sep 13
            US Tataouine                   v Club Athlétique Bizertin        1-0
            Jeunesse Sportive Kairouanaise v Espérance Sportive de Tunis     0-0
-           ES Metlaoui                    v AS Soliman                      3-1
+           ES Metlaoui                    v AS Solimane                     3-1
            CS Chebba                      v Club Sportif Sfaxien            2-2
            Club Sportif de Hammam-Lif     v Stade Tunisien Tunis            0-2
            Club Africain                  v Étoile Sportive du Sahel        2-3

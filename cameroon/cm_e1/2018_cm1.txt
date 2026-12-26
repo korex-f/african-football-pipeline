@@ -14,7 +14,7 @@
            Dragon de Yaounde               v UMS de Loum                      1-0
            Fortuna Mfou                    v Unisport FC du Haut Nkam Bafang  0-2
            Stade Renard de Melong          v Union Sportive de Douala         4-1
-           Yong Sports Academy             v Yafoot 2                         0-0
+           YOSA Bamenda                    v Yafoot 2                         0-0
            Fovu Club Baham                 v Coton Sport FC Garoua            2-2
   Wed Feb 28
            Les Astres FC de Douala         v Eding Sport FC de la Lékié Mfou  1-1
@@ -28,7 +28,7 @@
            Fovu Club Baham                 v Yafoot 2                         1-0
            UMS de Loum                     v Aigle Royal de la Menoua         2-0
            Unisport FC du Haut Nkam Bafang v Dragon de Yaounde                1-1
-           Yong Sports Academy             v Bamboutos FC                     0-0
+           YOSA Bamenda                    v Bamboutos FC                     0-0
            APEJES Academy                  v Les Astres FC de Douala          1-2
   Wed Mar 14
            Union Sportive de Douala        v New Star FC CNIC UIC Douala      2-1
@@ -42,14 +42,14 @@
            Dragon de Yaounde               v Fovu Club Baham                  1-2
            Fortuna Mfou                    v UMS de Loum                      2-1
            New Star FC CNIC UIC Douala     v Eding Sport FC de la Lékié Mfou  2-0
-           Stade Renard de Melong          v Yong Sports Academy              0-1
+           Stade Renard de Melong          v YOSA Bamenda                     0-1
            Yafoot 2                        v Unisport FC du Haut Nkam Bafang  1-0
 
 ▪ Matchday 4
   Sun Feb 25
            Eding Sport FC de la Lékié Mfou v Yafoot 2                         2-1
            Union Sportive de Douala        v Dragon de Yaounde                2-1
-           APEJES Academy                  v Yong Sports Academy              0-0
+           APEJES Academy                  v YOSA Bamenda                     0-0
            Bamboutos FC                    v Les Astres FC de Douala          0-0
            Colombe Sportive du Dja et Lobo v Feutcheu FC                      1-1
            Coton Sport FC Garoua           v Fortuna Mfou                     0-1
@@ -67,7 +67,7 @@
            Fovu Club Baham                 v Eding Sport FC de la Lékié Mfou  1-1
            New Star FC CNIC UIC Douala     v Stade Renard de Melong           2-1
            Yafoot 2                        v UMS de Loum                      0-2
-           Yong Sports Academy             v Unisport FC du Haut Nkam Bafang  1-0
+           YOSA Bamenda                    v Unisport FC du Haut Nkam Bafang  1-0
 
 ▪ Matchday 6
   Wed Mar 7
@@ -77,7 +77,7 @@
            UMS de Loum                     v Stade Renard de Melong           0-0
            Union Sportive de Douala        v Coton Sport FC Garoua            0-1
            Unisport FC du Haut Nkam Bafang v Les Astres FC de Douala          1-0
-           Yong Sports Academy             v Dragon de Yaounde                0-0
+           YOSA Bamenda                    v Dragon de Yaounde                0-0
            Colombe Sportive du Dja et Lobo v Aigle Royal de la Menoua         1-0
            Yafoot 2                        v Feutcheu FC                      0-2
 
@@ -86,7 +86,7 @@
            Dragon de Yaounde               v Eding Sport FC de la Lékié Mfou  2-2
            New Star FC CNIC UIC Douala     v UMS de Loum                      0-3
            Aigle Royal de la Menoua        v Fovu Club Baham                  0-1
-           Coton Sport FC Garoua           v Yong Sports Academy              1-0
+           Coton Sport FC Garoua           v YOSA Bamenda                     1-0
            Feutcheu FC                     v Unisport FC du Haut Nkam Bafang  3-2
            Fortuna Mfou                    v Yafoot 2                         1-2
            Stade Renard de Melong          v Colombe Sportive du Dja et Lobo  1-0
@@ -97,7 +97,7 @@
   Sun Mar 18
            APEJES Academy                  v Stade Renard de Melong           2-1
            Bamboutos FC                    v Dragon de Yaounde                3-0
-           Colombe Sportive du Dja et Lobo v Yong Sports Academy              0-1
+           Colombe Sportive du Dja et Lobo v YOSA Bamenda                     0-1
            Eding Sport FC de la Lékié Mfou v Fortuna Mfou                     3-0
            Les Astres FC de Douala         v Fovu Club Baham                  1-2
            UMS de Loum                     v Feutcheu FC                      0-0
@@ -112,7 +112,7 @@
            Feutcheu FC                     v Aigle Royal de la Menoua         3-1
            Fovu Club Baham                 v Union Sportive de Douala         0-0
            Stade Renard de Melong          v Unisport FC du Haut Nkam Bafang  0-0
-           Yong Sports Academy             v Les Astres FC de Douala          2-1
+           YOSA Bamenda                    v Les Astres FC de Douala          2-1
            Yafoot 2                        v APEJES Academy                   2-1
   Thu Mar 22
            New Star FC CNIC UIC Douala     v Bamboutos FC                     2-1
@@ -129,14 +129,14 @@
            APEJES Academy                  v Colombe Sportive du Dja et Lobo  0-0
            Les Astres FC de Douala         v Stade Renard de Melong           0-1
   Mon Mar 26
-           Yong Sports Academy             v Fovu Club Baham                  1-0
+           YOSA Bamenda                    v Fovu Club Baham                  1-0
 
 ▪ Matchday 11
   Sat Mar 31
            Colombe Sportive du Dja et Lobo v UMS de Loum                      0-1
            Union Sportive de Douala        v Bamboutos FC                     1-0
            Aigle Royal de la Menoua        v Unisport FC du Haut Nkam Bafang  1-2
-           Fortuna Mfou                    v Yong Sports Academy              0-0
+           Fortuna Mfou                    v YOSA Bamenda                     0-0
            Fovu Club Baham                 v Feutcheu FC                      2-1
            Stade Renard de Melong          v Yafoot 2                         0-0
            Dragon de Yaounde               v APEJES Academy                   1-0
@@ -156,7 +156,7 @@
   Thu Apr 5
            Coton Sport FC Garoua           v Stade Renard de Melong           3-0
   Wed Apr 25
-           Eding Sport FC de la Lékié Mfou v Yong Sports Academy              1-0
+           Eding Sport FC de la Lékié Mfou v YOSA Bamenda                     1-0
 
 ▪ Matchday 13
   Sun Apr 8
@@ -166,7 +166,7 @@
            Fovu Club Baham                 v Colombe Sportive du Dja et Lobo  2-1
            New Star FC CNIC UIC Douala     v Yafoot 2                         0-0
            UMS de Loum                     v APEJES Academy                   2-1
-           Yong Sports Academy             v Feutcheu FC                      1-1
+           YOSA Bamenda                    v Feutcheu FC                      1-1
   Wed Apr 11
            Stade Renard de Melong          v Bamboutos FC                     0-1
            Unisport FC du Haut Nkam Bafang v Coton Sport FC Garoua            1-1
@@ -179,7 +179,7 @@
            Feutcheu FC                     v Coton Sport FC Garoua            0-4
            Stade Renard de Melong          v Fortuna Mfou                     0-0
            Unisport FC du Haut Nkam Bafang v Fovu Club Baham                  0-1
-           Yong Sports Academy             v New Star FC CNIC UIC Douala      1-0
+           YOSA Bamenda                    v New Star FC CNIC UIC Douala      1-0
            Union Sportive de Douala        v Colombe Sportive du Dja et Lobo  2-1
            Les Astres FC de Douala         v Aigle Royal de la Menoua         3-2
 
@@ -189,7 +189,7 @@
            Colombe Sportive du Dja et Lobo v Les Astres FC de Douala          1-2
            Eding Sport FC de la Lékié Mfou v Union Sportive de Douala         1-1
            Fovu Club Baham                 v Bamboutos FC                     0-0
-           UMS de Loum                     v Yong Sports Academy              1-0
+           UMS de Loum                     v YOSA Bamenda                     1-0
            APEJES Academy                  v Unisport FC du Haut Nkam Bafang  1-1
            Dragon de Yaounde               v New Star FC CNIC UIC Douala      2-0
            Feutcheu FC                     v Stade Renard de Melong           2-0
@@ -203,7 +203,7 @@
            Fortuna Mfou                    v Fovu Club Baham                  0-2
            Les Astres FC de Douala         v UMS de Loum                      0-0
            Stade Renard de Melong          v Dragon de Yaounde                1-0
-           Union Sportive de Douala        v Yong Sports Academy              0-0
+           Union Sportive de Douala        v YOSA Bamenda                     0-0
            New Star FC CNIC UIC Douala     v APEJES Academy                   1-0
   Mon Apr 23
            Coton Sport FC Garoua           v Aigle Royal de la Menoua         2-0
@@ -219,7 +219,7 @@
            Fovu Club Baham                 v Stade Renard de Melong           1-1
            UMS de Loum                     v Eding Sport FC de la Lékié Mfou  0-0
            Unisport FC du Haut Nkam Bafang v Colombe Sportive du Dja et Lobo  1-0
-           Yong Sports Academy             v Aigle Royal de la Menoua         1-0
+           YOSA Bamenda                    v Aigle Royal de la Menoua         1-0
            APEJES Academy                  v Union Sportive de Douala         2-3
 
 ▪ Matchday 18
@@ -229,7 +229,7 @@
            UMS de Loum                     v Dragon de Yaounde                0-0
            Union Sportive de Douala        v Stade Renard de Melong           0-3
            Unisport FC du Haut Nkam Bafang v Fortuna Mfou                     0-1
-           Yafoot 2                        v Yong Sports Academy              0-3
+           Yafoot 2                        v YOSA Bamenda                     0-3
            Bamboutos FC                    v Aigle Royal de la Menoua         0-1
            Colombe Sportive du Dja et Lobo v New Star FC CNIC UIC Douala      1-2
            Eding Sport FC de la Lékié Mfou v Les Astres FC de Douala          2-1
@@ -237,7 +237,7 @@
 ▪ Matchday 19
   Wed May 16
            Aigle Royal de la Menoua        v UMS de Loum                      2-0
-           Bamboutos FC                    v Yong Sports Academy              2-1
+           Bamboutos FC                    v YOSA Bamenda                     2-1
            Fortuna Mfou                    v Feutcheu FC                      1-0
            Les Astres FC de Douala         v APEJES Academy                   1-2
            Stade Renard de Melong          v Eding Sport FC de la Lékié Mfou  3-1
@@ -254,7 +254,7 @@
            UMS de Loum                     v Fortuna Mfou                     0-1
            Union Sportive de Douala        v Aigle Royal de la Menoua         1-3
            Unisport FC du Haut Nkam Bafang v Yafoot 2                         1-1
-           Yong Sports Academy             v Stade Renard de Melong           0-0
+           YOSA Bamenda                    v Stade Renard de Melong           0-0
            Colombe Sportive du Dja et Lobo v Bamboutos FC                     0-0
            Eding Sport FC de la Lékié Mfou v New Star FC CNIC UIC Douala      1-0
            Feutcheu FC                     v Les Astres FC de Douala          1-0
@@ -264,7 +264,7 @@
            Fortuna Mfou                    v Coton Sport FC Garoua            0-1
            Fovu Club Baham                 v UMS de Loum                      1-2
            New Star FC CNIC UIC Douala     v Unisport FC du Haut Nkam Bafang  1-0
-           Yong Sports Academy             v APEJES Academy                   2-1
+           YOSA Bamenda                    v APEJES Academy                   2-1
            Aigle Royal de la Menoua        v Stade Renard de Melong           0-1
            Dragon de Yaounde               v Union Sportive de Douala         0-3
            Les Astres FC de Douala         v Bamboutos FC                     0-1
@@ -280,14 +280,14 @@
            Stade Renard de Melong          v New Star FC CNIC UIC Douala      1-0
            UMS de Loum                     v Yafoot 2                         2-0
            Union Sportive de Douala        v Feutcheu FC                      1-1
-           Unisport FC du Haut Nkam Bafang v Yong Sports Academy              2-1
+           Unisport FC du Haut Nkam Bafang v YOSA Bamenda                     2-1
            APEJES Academy                  v Aigle Royal de la Menoua         3-2
            Bamboutos FC                    v Fortuna Mfou                     2-0
 
 ▪ Matchday 23
   Sun Jun 3
            Aigle Royal de la Menoua        v Colombe Sportive du Dja et Lobo  1-1
-           Dragon de Yaounde               v Yong Sports Academy              0-0
+           Dragon de Yaounde               v YOSA Bamenda                     0-0
            New Star FC CNIC UIC Douala     v Fovu Club Baham                  1-0
            Stade Renard de Melong          v UMS de Loum                      0-0
            Bamboutos FC                    v Eding Sport FC de la Lékié Mfou  1-1
@@ -306,7 +306,7 @@
            UMS de Loum                     v New Star FC CNIC UIC Douala      0-0
            Unisport FC du Haut Nkam Bafang v Feutcheu FC                      0-0
            Yafoot 2                        v Fortuna Mfou                     0-1
-           Yong Sports Academy             v Coton Sport FC Garoua            0-0
+           YOSA Bamenda                    v Coton Sport FC Garoua            0-0
            Eding Sport FC de la Lékié Mfou v Dragon de Yaounde                1-1
 
 ▪ Matchday 25
@@ -316,7 +316,7 @@
            Fovu Club Baham                 v Les Astres FC de Douala          0-0
            New Star FC CNIC UIC Douala     v Coton Sport FC Garoua            2-0
            Stade Renard de Melong          v APEJES Academy                   0-1
-           Yong Sports Academy             v Colombe Sportive du Dja et Lobo  1-1
+           YOSA Bamenda                    v Colombe Sportive du Dja et Lobo  1-1
            Aigle Royal de la Menoua        v Yafoot 2                         1-0
            Fortuna Mfou                    v Eding Sport FC de la Lékié Mfou  0-2
            Union Sportive de Douala        v Unisport FC du Haut Nkam Bafang  1-0
@@ -332,7 +332,7 @@
            APEJES Academy                  v Yafoot 2                         4-1
            Union Sportive de Douala        v Fovu Club Baham                  1-2
   Mon Jun 18
-           Les Astres FC de Douala         v Yong Sports Academy              0-0
+           Les Astres FC de Douala         v YOSA Bamenda                     0-0
 
 ▪ Matchday 27
   Sun Jun 24
@@ -340,7 +340,7 @@
            Coton Sport FC Garoua           v Bamboutos FC                     3-1
            Dragon de Yaounde               v Aigle Royal de la Menoua         1-1
            Feutcheu FC                     v Eding Sport FC de la Lékié Mfou  3-1
-           Fovu Club Baham                 v Yong Sports Academy              0-0
+           Fovu Club Baham                 v YOSA Bamenda                     0-0
            New Star FC CNIC UIC Douala     v Fortuna Mfou                     2-1
            Stade Renard de Melong          v Les Astres FC de Douala          1-0
            UMS de Loum                     v Unisport FC du Haut Nkam Bafang  1-0
@@ -354,7 +354,7 @@
            UMS de Loum                     v Colombe Sportive du Dja et Lobo  0-0
            Unisport FC du Haut Nkam Bafang v Aigle Royal de la Menoua         2-1
            Yafoot 2                        v Stade Renard de Melong           2-0
-           Yong Sports Academy             v Fortuna Mfou                     2-1
+           YOSA Bamenda                    v Fortuna Mfou                     2-1
            APEJES Academy                  v Dragon de Yaounde                1-1
            Bamboutos FC                    v Union Sportive de Douala         1-0
 
@@ -364,7 +364,7 @@
            Stade Renard de Melong          v Coton Sport FC Garoua            1-1
            Union Sportive de Douala        v UMS de Loum                      0-0
            Unisport FC du Haut Nkam Bafang v Bamboutos FC                     0-1
-           Yong Sports Academy             v Eding Sport FC de la Lékié Mfou  0-1
+           YOSA Bamenda                    v Eding Sport FC de la Lékié Mfou  0-1
            Aigle Royal de la Menoua        v New Star FC CNIC UIC Douala      1-0
            Dragon de Yaounde               v Feutcheu FC                      3-2
            Fortuna Mfou                    v Colombe Sportive du Dja et Lobo  2-4
@@ -377,7 +377,7 @@
            Colombe Sportive du Dja et Lobo v Fovu Club Baham                  1-0
            Coton Sport FC Garoua           v Unisport FC du Haut Nkam Bafang  4-0
            Eding Sport FC de la Lékié Mfou v Aigle Royal de la Menoua         3-2
-           Feutcheu FC                     v Yong Sports Academy              0-0
+           Feutcheu FC                     v YOSA Bamenda                     0-0
            Les Astres FC de Douala         v Dragon de Yaounde                2-0
            Union Sportive de Douala        v Fortuna Mfou                     2-2
            Yafoot 2                        v New Star FC CNIC UIC Douala      2-3
@@ -391,7 +391,7 @@
            Eding Sport FC de la Lékié Mfou v APEJES Academy                   0-1
            Fortuna Mfou                    v Stade Renard de Melong           4-0
            Fovu Club Baham                 v Unisport FC du Haut Nkam Bafang  0-0
-           New Star FC CNIC UIC Douala     v Yong Sports Academy              0-0
+           New Star FC CNIC UIC Douala     v YOSA Bamenda                     0-0
            UMS de Loum                     v Bamboutos FC                     0-0
 
 ▪ Matchday 32
@@ -404,7 +404,7 @@
            Union Sportive de Douala        v Eding Sport FC de la Lékié Mfou  1-0
            Unisport FC du Haut Nkam Bafang v APEJES Academy                   0-0
            Yafoot 2                        v Coton Sport FC Garoua            1-0
-           Yong Sports Academy             v UMS de Loum                      0-1
+           YOSA Bamenda                    v UMS de Loum                      0-1
 
 ▪ Matchday 33
   Wed Jul 25
@@ -415,12 +415,12 @@
            Fovu Club Baham                 v Fortuna Mfou                     2-1
            UMS de Loum                     v Les Astres FC de Douala          0-0
            Unisport FC du Haut Nkam Bafang v Eding Sport FC de la Lékié Mfou  0-0
-           Yong Sports Academy             v Union Sportive de Douala         1-1
+           YOSA Bamenda                    v Union Sportive de Douala         1-1
            Aigle Royal de la Menoua        v Coton Sport FC Garoua            1-1
 
 ▪ Matchday 34
   Sun Jul 29
-           Aigle Royal de la Menoua        v Yong Sports Academy              0-0
+           Aigle Royal de la Menoua        v YOSA Bamenda                     0-0
            Bamboutos FC                    v Yafoot 2                         2-0
            Colombe Sportive du Dja et Lobo v Unisport FC du Haut Nkam Bafang  2-0
            Coton Sport FC Garoua           v Dragon de Yaounde                3-0
