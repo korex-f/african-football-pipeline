@@ -405,6 +405,13 @@ def _read_int_cell(row: Tag, selector: str) -> int | None:
 
 def _table_stage(table: Tag, default_stage: str) -> str:
     """Determine the stage name for one GSA standings table."""
+    standing = table.find_parent(class_="gsa-match-standing")
+    if standing is not None:
+        heading = standing.select_one(".gsa-match-standing__title")
+        if heading is not None:
+            title = _clean_text(heading.get_text(" ", strip=True))
+            if title and title.lower() not in _GENERIC_STANDING_TITLES:
+                return title
     container = table.find_parent(class_="gsa-widget-match-team-standing")
     if container is not None:
         heading = container.select_one(".gsa-widget-match-team-standing__swiper-title")
@@ -413,6 +420,21 @@ def _table_stage(table: Tag, default_stage: str) -> str:
             if title and title.lower() not in _GENERIC_STANDING_TITLES:
                 return title
     return default_stage
+
+
+def _unique_stage(stage: str, seen_stages: dict[str, int]) -> str:
+    """Return a unique stage label across all standings tables on one page."""
+    count = seen_stages.get(stage, 0) + 1
+    seen_stages[stage] = count
+    if count == 1:
+        return stage
+    candidate = f"{stage} ({count})"
+    while candidate in seen_stages:
+        count += 1
+        candidate = f"{stage} ({count})"
+    seen_stages[stage] = count
+    seen_stages[candidate] = 1
+    return candidate
 
 
 def parse_standings(
@@ -429,9 +451,11 @@ def parse_standings(
     soup = BeautifulSoup(html, "html.parser")
     default_stage = stage.strip() if stage and stage.strip() else "Regular Season"
     result: list[SourceTableRow] = []
+    seen_stages: dict[str, int] = {}
 
     for table in soup.select(".gsa-comp-table"):
-        table_stage = _table_stage(table, default_stage)
+        base_stage = _table_stage(table, default_stage)
+        table_rows: list[SourceTableRow] = []
         row_number = 0
         for row in table.select(".gsa-comp-table__row"):
             position = _read_int_cell(row, ".gsa-comp-table__row-ranking")
@@ -469,7 +493,7 @@ def parse_standings(
                     source=SOURCE_NAME,
                     league_code=league_code,
                     season=season,
-                    stage=table_stage,
+                    stage=base_stage,
                     row_number=row_number,
                     position=position,
                     team_raw=team_raw,
@@ -485,7 +509,16 @@ def parse_standings(
             except ValidationError:
                 row_number -= 1
                 continue
-            result.append(table_row)
+            table_rows.append(table_row)
+
+        if not table_rows:
+            continue
+        table_stage = _unique_stage(base_stage, seen_stages)
+        if table_stage != base_stage:
+            table_rows = [
+                r.model_copy(update={"stage": table_stage}) for r in table_rows
+            ]
+        result.extend(table_rows)
     return result
 
 
