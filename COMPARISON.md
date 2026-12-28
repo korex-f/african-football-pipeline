@@ -13,10 +13,10 @@ The column Differences then gives the OpenFootball name. A submission must use t
 
 | Status | Seasons |
 |---|---|
-| NEW | 43 |
-| SAME | 715 |
-| DIFFERENT | 45 |
-| ONLY OPENFOOTBALL | 14 |
+| NEW | 31 |
+| SAME | 725 |
+| DIFFERENT | 46 |
+| ONLY OPENFOOTBALL | 15 |
 
 | Country | File | Pipeline | OpenFootball | Status | Differences |
 |---|---|---|---|---|---|
@@ -134,12 +134,12 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | burkina-faso | 2002_bf1.txt | 132 | 132 | SAME |  |
 | burkina-faso | 2003-04_bf1.txt | 132 | 132 | SAME |  |
 | burkina-faso | 2004-05_bf1.txt | 182 | 182 | SAME |  |
-| burkina-faso | 2005-06_bf1.txt | 182 | 0 | NEW |  |
+| burkina-faso | 2005-06_bf1.txt | 182 | 182 | SAME |  |
 | burkina-faso | 2007-08_bf1.txt | 182 | 182 | SAME |  |
 | burkina-faso | 2007_bf1.txt | 182 | 182 | SAME |  |
 | burkina-faso | 2008-09_bf1.txt | 182 | 182 | SAME |  |
-| burkina-faso | 2009-10_bf1.txt | 182 | 0 | NEW |  |
-| burkina-faso | 2010-11_bf1.txt | 182 | 0 | NEW |  |
+| burkina-faso | 2009-10_bf1.txt | 182 | 182 | SAME |  |
+| burkina-faso | 2010-11_bf1.txt | 182 | 182 | SAME |  |
 | burkina-faso | 2011-12_bf1.txt | 56 | 56 | SAME |  |
 | burkina-faso | 2013-14_bf1.txt | 240 | 240 | SAME |  |
 | burkina-faso | 2013_bf1.txt | 240 | 240 | SAME |  |
@@ -152,7 +152,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | burkina-faso | 2021-22_bf1.txt | 240 | 240 | SAME |  |
 | burkina-faso | 2022-23_bf1.txt | 240 | 240 | SAME |  |
 | burkina-faso | 2023-24_bf1.txt | 240 | 240 | SAME |  |
-| burkina-faso | 2024-25_bf1.txt | 240 | 0 | NEW |  |
+| burkina-faso | 2024-25_bf1.txt | 240 | 240 | SAME |  |
 | burundi | 2010-11_bi1.txt | 132 | 132 | SAME |  |
 | burundi | 2010_bi1.txt | 132 | 132 | SAME |  |
 | burundi | 2011-12_bi1.txt | 132 | 132 | SAME |  |
@@ -308,7 +308,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | ghana | 2012-13_gh1.txt | 240 | 240 | SAME |  |
 | ghana | 2013-14_gh1.txt | 240 | 240 | SAME |  |
 | ghana | 2014-15_gh1.txt | 240 | 240 | SAME | OpenFootball name: 2015_gh1.txt |
-| ghana | 2016_gh1.txt | 240 | 240 | SAME |  |
+| ghana | 2016_gh1.txt | 0 | 240 | ONLY OPENFOOTBALL |  |
 | ghana | 2017_gh1.txt | 240 | 240 | DIFFERENT | 1 date, 1 score |
 | ghana | 2019_gh1.txt | 101 | 99 | DIFFERENT | 2 only ours |
 | ghana | 2020-21_gh1.txt | 306 | 306 | SAME |  |
@@ -384,7 +384,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | lesotho | 2008-09_ls1.txt | 240 | 240 | SAME |  |
 | lesotho | 2009-10_ls1.txt | 240 | 240 | SAME |  |
 | lesotho | 2010-11_ls1.txt | 182 | 182 | SAME |  |
-| lesotho | 2011-12_ls1.txt | 132 | 0 | NEW |  |
+| lesotho | 2011-12_ls1.txt | 132 | 132 | SAME |  |
 | lesotho | 2013-14_ls1.txt | 182 | 182 | SAME |  |
 | lesotho | 2014-15_ls1.txt | 182 | 182 | SAME |  |
 | lesotho | 2015-16_ls1.txt | 182 | 182 | SAME |  |
@@ -552,7 +552,7 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | niger | 2015-16_ne1.txt | 182 | 182 | SAME |  |
 | niger | 2016-17_ne1.txt | 182 | 182 | SAME |  |
 | niger | 2017-18_ne1.txt | 240 | 240 | SAME |  |
-| niger | 2018-19_ne1.txt | 180 | 180 | SAME |  |
+| niger | 2018-19_ne1.txt | 181 | 180 | DIFFERENT | 1 only ours |
 | niger | 2020-21_ne1.txt | 178 | 178 | SAME |  |
 | niger | 2021-22_ne1.txt | 182 | 182 | SAME |  |
 | niger | 2023-24_ne1.txt | 272 | 272 | SAME |  |
@@ -707,13 +707,13 @@ The column Differences then gives the OpenFootball name. A submission must use t
 | sudan | 2010_sd1.txt | 182 | 182 | SAME |  |
 | sudan | 2011_sd1.txt | 182 | 182 | SAME |  |
 | sudan | 2012_sd1.txt | 182 | 182 | SAME |  |
-| sudan | 2013_sd1.txt | 182 | 0 | NEW |  |
-| sudan | 2014_sd1.txt | 182 | 0 | NEW |  |
-| sudan | 2015_sd1.txt | 210 | 0 | NEW |  |
-| sudan | 2016_sd1.txt | 306 | 0 | NEW |  |
-| sudan | 2017_sd1.txt | 306 | 0 | NEW |  |
-| sudan | 2019-20_sd1.txt | 272 | 0 | NEW |  |
-| sudan | 2020-21_sd1.txt | 240 | 0 | NEW |  |
+| sudan | 2013_sd1.txt | 182 | 182 | SAME |  |
+| sudan | 2014_sd1.txt | 182 | 182 | SAME |  |
+| sudan | 2015_sd1.txt | 210 | 210 | SAME |  |
+| sudan | 2016_sd1.txt | 306 | 306 | SAME |  |
+| sudan | 2017_sd1.txt | 306 | 306 | SAME |  |
+| sudan | 2019-20_sd1.txt | 272 | 272 | SAME |  |
+| sudan | 2020-21_sd1.txt | 240 | 240 | SAME |  |
 | sudan | 2022_sd1.txt | 240 | 240 | SAME |  |
 | tanzania | 2007-08_tz1.txt | 182 | 182 | SAME |  |
 | tanzania | 2008-09_tz1.txt | 132 | 132 | SAME |  |
@@ -1169,6 +1169,11 @@ Only in the pipeline file:
 
 Only in the OpenFootball file:
 - 2026-02-08 King Kauluma Palace FC v Chula Chula FC 0-0
+
+### niger/2018-19_ne1.txt
+
+Only in the pipeline file:
+- 2019-03-30 Espoir FC v AS Racing FC de Boukoki 0-3
 
 ### niger/2025-26_ne1.txt
 

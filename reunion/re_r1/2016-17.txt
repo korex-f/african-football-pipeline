@@ -4,6 +4,8 @@
 # Teams      14
 # Matches    182
 # Source     https://www.rsssf.org/tablesr/reunion2016.html
+# Source     https://globalsportsarchive.com/en/soccer/match/2017-11-25/ass-jeanne-darc-vs-as-marsouins/2059845
+# Source     https://globalsportsarchive.com/en/soccer/match/2017-11-01/js-saint-pierroise-vs-aj-petite-ile/2059818
 # Source     https://globalsportsarchive.com/en/soccer/match/2017-09-02/saint-denis-fc-vs-as-saint-louisienne/2059746
 # Source     https://globalsportsarchive.com/en/soccer/match/2017-11-29/js-saint-pierroise-vs-sdefa/2059851
 
@@ -200,17 +202,19 @@
 
 ▪ Matchday 18
   Sat Nov 26
-           AS Jeanne d'Arc     v AS Marsouins         3-1
            RC Saint-Benoît     v Saint-Pauloise FC    4-0
            ACF Piton Saint-Leu v AS Sainte-Suzanne    1-1
            AS Saint-Louisienne v SS Capricorne        3-1
   Sun Nov 27
-           JS Saint-Pierroise  v AJ Petite-Ile        3-1
            AS Excelsior        v US Sainte-Marienne   2-0
            SDEFA               v Saint-Denis FC       2-3
+  Wed Nov 1 2017
+           JS Saint-Pierroise  v AJ Petite-Ile        3-1
+  Sat Nov 25
+           AS Jeanne d'Arc     v AS Marsouins         3-1
 
 ▪ Matchday 19
-  Sat Dec 10
+  Sat Dec 10 2016
            Saint-Pauloise FC   v SDEFA                3-2
            AS Marsouins        v ACF Piton Saint-Leu  1-0
   Sun Dec 11

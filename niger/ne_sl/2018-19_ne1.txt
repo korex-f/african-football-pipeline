@@ -2,12 +2,12 @@
 
 # Date       Fri Dec 28 2018 - Mon Jun 24 2019 (178d)
 # Teams      14
-# Matches    180
+# Matches    181
 # Source     https://www.rsssf.org/tablesn/niger2019.html
 # Source     https://ng.soccerway.com/match/jangorzo-pp50v6Q9/police-nZojyofR/?mid=CvQBZkTI
 # Source     https://ng.soccerway.com/match/sahel-WKdnEd5s/us-gendarmerie-4OI9Vfj6/?mid=byM7zWDC
+# Source     https://ng.soccerway.com/match/espoir-8bhhX7RA/racing-fc-de-boukoki-hA44wQuG/?mid=SQUPjibg
 # No date    AS Douanes v AS FAN  0-1
-# No date    Espoir FC v AS Racing FC de Boukoki  0-3
 
 
 ▪ Matchday 1
@@ -142,6 +142,8 @@
            Urana FC                 v AS GNN                    1-1
   Fri Mar 29
            JS Tahoua FC             v AS NIGELEC                1-1
+  Sat Mar 30
+           Espoir FC                v AS Racing FC de Boukoki   0-3
 
 ▪ Matchday 13
   Wed Mar 27
